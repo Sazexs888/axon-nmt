@@ -33,11 +33,13 @@ export function buildTelemetrySummary(state) {
   const lastRaw = exams.length ? exams[exams.length - 1] : null;
   let lastExam = null;
   if (lastRaw && typeof lastRaw === 'object') {
-    const est = estimateNmt200(lastRaw.subjectId, Number(lastRaw.correct) || 0, Number(lastRaw.total) || 0);
+    const raw = Number(lastRaw.score ?? lastRaw.correct) || 0;
+    const total = Number(lastRaw.maxScore ?? lastRaw.total) || 0;
+    const est = estimateNmt200(lastRaw.subjectId, raw, total);
     lastExam = {
       subjectId: String(lastRaw.subjectId || ''),
-      raw: Number(lastRaw.correct) || 0,
-      total: Number(lastRaw.total) || 0,
+      raw,
+      total,
       score200: est?.passed ? est.score200 : null,
       passed: est ? est.passed : null,
     };

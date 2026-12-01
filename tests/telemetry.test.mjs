@@ -29,7 +29,7 @@ test('buildTelemetrySummary aggregates 4 subjects, vocab counts, and last NMT 20
       w3: {status: 'unknown'},
     },
     examHistory: [
-      {subjectId: 'english', correct: 24, total: 32},
+      {subjectId: 'english', score: 24, maxScore: 32},
     ],
   };
 
