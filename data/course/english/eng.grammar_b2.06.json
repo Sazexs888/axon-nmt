@@ -1,0 +1,269 @@
+{
+  "id": "eng.grammar_b2.06",
+  "subject_id": "english",
+  "module_id": "grammar_b2",
+  "title": "Змішані завдання B2 у контексті",
+  "status": "draft",
+  "source_refs": [
+    "eng.program.grammar_b2"
+  ],
+  "estimated_minutes": 30,
+  "goal": "Ти зможеш застосувати лексику та граматику разом у незнайомому тексті.",
+  "why_this_matters": "Підсумкові завдання НМТ поєднують граматику й лексику в одному тексті; урок тренує стратегію заповнення пропусків у незнайомому тексті.",
+  "theory": [
+    {
+      "heading": "Спершу текст",
+      "text": "Прочитай весь текст, не заповнюючи пропусків. Зрозумій тему, час подій і логіку, щоб пропуски не виривати з контексту."
+    },
+    {
+      "heading": "Граматичний пропуск",
+      "text": "Якщо варіанти — форми одного слова (go, went, gone, going), пропуск граматичний: перевір час, узгодження з підметом і сигнальні слова."
+    },
+    {
+      "heading": "Лексичний пропуск",
+      "text": "Якщо варіанти — різні слова однієї частини мови, пропуск лексичний: перевір значення й колокацію."
+    },
+    {
+      "heading": "Логічний пропуск",
+      "text": "Якщо варіанти — сполучники (however, because, so), визнач зв’язок між реченнями: причина, наслідок, протиставлення."
+    },
+    {
+      "heading": "Узгодження в тексті",
+      "text": "Займенники й дієслова мають узгоджуватися з іменником, названим раніше: «The students … They were…»."
+    },
+    {
+      "heading": "Час у тексті",
+      "text": "Розповідь про минуле зазвичай тримається Past Simple; вставки про ранішу подію — Past Perfect; загальні істини — Present Simple."
+    },
+    {
+      "heading": "Перевірка",
+      "text": "Після заповнення прочитай текст ще раз повністю. Речення мають звучати природно й не суперечити одне одному."
+    },
+    {
+      "heading": "Типові пастки",
+      "text": "Пастка-варіант часто підходить граматично, але не за змістом, або підходить за змістом, але порушує колокацію."
+    }
+  ],
+  "worked_examples": [
+    {
+      "prompt": "Текст: «Last summer my family ___ (travel) to the Carpathians. We ___ (never/be) there before». Заповніть.",
+      "solution": "travelled; had never been.",
+      "explanation": "Подорож — Past Simple, раніший досвід — Past Perfect."
+    },
+    {
+      "prompt": "Як визначити, що пропуск лексичний?",
+      "solution": "Варіанти — різні слова однієї частини мови.",
+      "explanation": "Наприклад, journey / trip / travel / voyage: обираємо за значенням і колокацією."
+    },
+    {
+      "prompt": "Текст: «The weather was awful. ___, we enjoyed the trip». Який сполучник?",
+      "solution": "However.",
+      "explanation": "Друге речення протиставлене першому."
+    }
+  ],
+  "common_traps": [
+    {
+      "trap": "Заповнювати пропуски, не прочитавши текст",
+      "fix": "Спершу — весь текст, щоб зрозуміти час і логіку."
+    },
+    {
+      "trap": "Обирати варіант лише за граматикою",
+      "fix": "Перевіряй і значення, і колокацію."
+    },
+    {
+      "trap": "Забувати про узгодження з попереднім реченням",
+      "fix": "The students… They…"
+    }
+  ],
+  "mini_test": [
+    {
+      "id": "eng.grammar_b2.06.check.01",
+      "prompt": "Text: «My grandmother ___ in a small village near Poltava. Every morning she feeds her chickens». Choose the verb.",
+      "choices": [
+        "lives",
+        "lived",
+        "is living since",
+        "had lived"
+      ],
+      "answer": 0,
+      "hint": "Друге речення в Present Simple, звичка зараз.",
+      "explanation": {
+        "idea": "Теперішній постійний стан — lives.",
+        "steps": [
+          "Every morning she feeds — теперішній час.",
+          "Отже, lives."
+        ],
+        "answer": "Правильна відповідь: lives.",
+        "wrong_options": [
+          "«lived» — минулий час суперечить теперішньому другому реченню",
+          "«is living since» — since без вказівки часу й з Continuous тут неправильне",
+          "«had lived» — Past Perfect потребує минулого орієнтира"
+        ]
+      }
+    },
+    {
+      "id": "eng.grammar_b2.06.check.02",
+      "prompt": "Text: «The museum was closed. ___, we went to the park instead». Choose the linker.",
+      "choices": [
+        "Although",
+        "Unless",
+        "So",
+        "Despite"
+      ],
+      "answer": 2,
+      "hint": "Друге речення — наслідок першого.",
+      "explanation": {
+        "idea": "Наслідок — so.",
+        "steps": [
+          "Музей зачинено — тому пішли в парк.",
+          "So."
+        ],
+        "answer": "Правильна відповідь: So.",
+        "wrong_options": [
+          "«Although» — вводить поступку й вимагає речення в тій самій конструкції",
+          "«Unless» — вводить умову",
+          "«Despite» — вимагає іменника"
+        ]
+      }
+    },
+    {
+      "id": "eng.grammar_b2.06.check.03",
+      "prompt": "Text: «Our class went on a school ___ to Lviv. We spent two days there». Choose the noun.",
+      "choices": [
+        "trip",
+        "travel",
+        "voyage",
+        "way"
+      ],
+      "answer": 0,
+      "hint": "Коротка поїздка з поверненням.",
+      "explanation": {
+        "idea": "School trip — стала колокація.",
+        "steps": [
+          "Йдеться про коротку шкільну поїздку.",
+          "School trip."
+        ],
+        "answer": "Правильна відповідь: trip.",
+        "wrong_options": [
+          "«travel» — загальне поняття, не злічувана поїздка",
+          "«voyage» — довга морська подорож",
+          "«way» — шлях, дорога, а не поїздка"
+        ]
+      }
+    },
+    {
+      "id": "eng.grammar_b2.06.check.04",
+      "prompt": "Text: «The students worked hard all year. ___ results were excellent». Choose the word.",
+      "choices": [
+        "They",
+        "Their",
+        "There",
+        "Them"
+      ],
+      "answer": 1,
+      "hint": "Перед іменником results — присвійна форма.",
+      "explanation": {
+        "idea": "Results учнів — their.",
+        "steps": [
+          "Чиї результати? — учнів.",
+          "Their results."
+        ],
+        "answer": "Правильна відповідь: Their.",
+        "wrong_options": [
+          "«They» — форма підмета, не присвійна",
+          "«There» — прислівник «там»",
+          "«Them» — об’єктна форма"
+        ]
+      }
+    },
+    {
+      "id": "eng.grammar_b2.06.check.05",
+      "prompt": "Text: «When we reached the station, the train ___ already ___». Choose the form.",
+      "choices": [
+        "has / left",
+        "was / leaving",
+        "did / leave",
+        "had / left"
+      ],
+      "answer": 3,
+      "hint": "Потяг пішов раніше, ніж ми прийшли.",
+      "explanation": {
+        "idea": "Раніша минула дія — Past Perfect.",
+        "steps": [
+          "Reached — минуле.",
+          "Потяг пішов ще раніше: had left."
+        ],
+        "answer": "Правильна відповідь: had / left.",
+        "wrong_options": [
+          "«has / left» — Present Perfect не узгоджується з минулим reached",
+          "«was / leaving» — Past Continuous змінює зміст: потяг саме від’їжджав",
+          "«did / leave» — did не вживаємо з already в ствердженні"
+        ]
+      }
+    },
+    {
+      "id": "eng.grammar_b2.06.check.06",
+      "prompt": "Text: «She is very good ___ maths and wants to become an engineer». Choose the preposition.",
+      "choices": [
+        "in",
+        "at",
+        "on",
+        "for"
+      ],
+      "answer": 1,
+      "hint": "Стала сполука з good.",
+      "explanation": {
+        "idea": "Good at.",
+        "steps": [
+          "Прикметник good поєднуємо з at.",
+          "Good at maths."
+        ],
+        "answer": "Правильна відповідь: at.",
+        "wrong_options": [
+          "«in» — good in не є нормою для вмінь",
+          "«on» — не поєднуємо з good у цьому значенні",
+          "«for» — good for означає «корисний для»"
+        ]
+      }
+    }
+  ],
+  "summary": [
+    "Спершу прочитай увесь текст: тема, час, логіка.",
+    "Форми одного слова — граматичний пропуск.",
+    "Різні слова однієї частини мови — лексичний пропуск.",
+    "Сполучники — логічний пропуск: причина, наслідок, протиставлення.",
+    "Узгоджуй займенники й дієслова з попередніми реченнями.",
+    "Після заповнення перечитай увесь текст."
+  ],
+  "cards": [
+    {
+      "front": "Граматичний пропуск",
+      "back": "Варіанти — форми одного слова."
+    },
+    {
+      "front": "Лексичний пропуск",
+      "back": "Різні слова однієї частини мови."
+    },
+    {
+      "front": "School ___ (поїздка)",
+      "back": "trip."
+    },
+    {
+      "front": "Good ___ maths",
+      "back": "at."
+    },
+    {
+      "front": "When we arrived, the train ___",
+      "back": "had left."
+    },
+    {
+      "front": "Остання перевірка",
+      "back": "Перечитати весь текст."
+    }
+  ],
+  "review_note": "Claude Code 28.11.2026 (задача 66): урок написано за планом курсу; статус draft — потребує перевірки вчителем.",
+  "prerequisites": [
+    "eng.grammar_b2.05"
+  ],
+  "course_quality": "claude_written"
+}

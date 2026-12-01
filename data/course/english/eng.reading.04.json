@@ -1,0 +1,269 @@
+{
+  "id": "eng.reading.04",
+  "subject_id": "english",
+  "module_id": "reading",
+  "title": "Значення незнайомого слова",
+  "status": "draft",
+  "source_refs": [
+    "eng.program.communication"
+  ],
+  "estimated_minutes": 30,
+  "goal": "Ти зможеш здогадатися про значення слова за контекстом і перевірити, чи підходить воно до речення.",
+  "why_this_matters": "У текстах НМТ трапляються незнайомі слова; уміння здогадатися про значення з контексту рятує бал без словника.",
+  "theory": [
+    {
+      "heading": "Не зупиняйся на слові",
+      "text": "Незнайоме слово не завжди потрібне для відповіді. Спершу дочитай речення й абзац — часто сенс зрозумілий і без нього."
+    },
+    {
+      "heading": "Підказка-визначення",
+      "text": "Автор може пояснити слово поруч: «a hostel, a cheap place to stay for young travellers». Після коми чи тире часто стоїть пояснення."
+    },
+    {
+      "heading": "Підказка-синонім",
+      "text": "Значення відкриває синонім у сусідньому реченні: «The path was narrow. It was so thin that only one person could pass»."
+    },
+    {
+      "heading": "Підказка-антонім",
+      "text": "Протиставлення з but, unlike, while дає протилежне слово: «Unlike his brave sister, Tom was timid» — timid означає протилежне до brave, тобто боязкий."
+    },
+    {
+      "heading": "Підказка-приклад",
+      "text": "Приклади після such as, like, for example показують категорію: «citrus fruits, such as oranges and lemons»."
+    },
+    {
+      "heading": "Будова слова",
+      "text": "Префікси й суфікси підказують значення: un-known — невідомий, care-less — недбалий, re-build — перебудувати."
+    },
+    {
+      "heading": "Частина мови",
+      "text": "Визнач частину мови за місцем: після артикля — іменник, після very — прикметник. Це звужує можливі значення."
+    },
+    {
+      "heading": "Перевірка підстановкою",
+      "text": "Підстав обране значення в речення. Якщо зміст речення й абзацу зберігся, здогадка правильна."
+    }
+  ],
+  "worked_examples": [
+    {
+      "prompt": "«The soup was bland; it had almost no taste». Що означає bland?",
+      "solution": "Прісний, без смаку.",
+      "explanation": "Пояснення стоїть одразу після крапки з комою."
+    },
+    {
+      "prompt": "«Unlike the noisy city, the village was tranquil». Що означає tranquil?",
+      "solution": "Спокійний, тихий.",
+      "explanation": "Unlike протиставляє слово до noisy."
+    },
+    {
+      "prompt": "«She felt exhausted after the marathon and slept for twelve hours». Яке значення exhausted найімовірніше?",
+      "solution": "Дуже втомлена.",
+      "explanation": "Марафон і дванадцять годин сну підказують сильну втому."
+    }
+  ],
+  "common_traps": [
+    {
+      "trap": "Здаватися через одне незнайоме слово",
+      "fix": "Дочитай речення: сенс часто зрозумілий із контексту."
+    },
+    {
+      "trap": "Брати значення схожого українського слова",
+      "fix": "Перевіряй підстановкою в речення."
+    },
+    {
+      "trap": "Не помічати протиставлення",
+      "fix": "But, unlike, while перевертають значення."
+    }
+  ],
+  "mini_test": [
+    {
+      "id": "eng.reading.04.check.01",
+      "prompt": "«The museum was packed: there was hardly room to move». What does «packed» mean?",
+      "choices": [
+        "closed for repairs",
+        "very crowded",
+        "very quiet",
+        "well organised"
+      ],
+      "answer": 1,
+      "hint": "Друга частина пояснює першу.",
+      "explanation": {
+        "idea": "Ледве можна рухатися — дуже людно.",
+        "steps": [
+          "Після двокрапки — пояснення.",
+          "Hardly room to move = дуже багато людей."
+        ],
+        "answer": "Правильна відповідь: very crowded.",
+        "wrong_options": [
+          "«closed for repairs» — у зачиненому музеї не було б тісно",
+          "«very quiet» — тиша суперечить відсутності місця",
+          "«well organised» — організованість не пов’язана з тіснотою"
+        ]
+      }
+    },
+    {
+      "id": "eng.reading.04.check.02",
+      "prompt": "«Unlike his talkative friend, Ivan was reserved and spoke little». «Reserved» means:",
+      "choices": [
+        "booked in advance",
+        "very talkative",
+        "quiet and not open",
+        "angry and rude"
+      ],
+      "answer": 2,
+      "hint": "Unlike протиставляє talkative.",
+      "explanation": {
+        "idea": "Протилежне до балакучого — стриманий.",
+        "steps": [
+          "Unlike — протиставлення.",
+          "Spoke little підтверджує: стриманий."
+        ],
+        "answer": "Правильна відповідь: quiet and not open.",
+        "wrong_options": [
+          "«booked in advance» — це значення слова про квитки, а тут йдеться про характер",
+          "«very talkative» — talkative описує друга, а Іван протиставлений йому",
+          "«angry and rude» — у реченні немає ознак гніву чи грубості"
+        ]
+      }
+    },
+    {
+      "id": "eng.reading.04.check.03",
+      "prompt": "«Citrus fruits, such as oranges, lemons and limes, are rich in vitamin C». What are citrus fruits?",
+      "choices": [
+        "a group of fruits like oranges and lemons",
+        "a kind of green vegetable for salads",
+        "fruits that grow only in Ukraine",
+        "dried fruits sold in winter"
+      ],
+      "answer": 0,
+      "hint": "Приклади після such as.",
+      "explanation": {
+        "idea": "Приклади показують категорію.",
+        "steps": [
+          "Such as вводить приклади.",
+          "Апельсини й лимони — цитрусові."
+        ],
+        "answer": "Правильна відповідь: a group of fruits like oranges and lemons.",
+        "wrong_options": [
+          "«a kind of green vegetable for salads» — у тексті йдеться про фрукти, а не овочі",
+          "«fruits that grow only in Ukraine» — про місце вирощування нічого не сказано",
+          "«dried fruits sold in winter» — про сушіння в тексті нічого немає"
+        ]
+      }
+    },
+    {
+      "id": "eng.reading.04.check.04",
+      "prompt": "«The instructions were so ambiguous that everyone understood them differently». «Ambiguous» means:",
+      "choices": [
+        "very short and written quickly",
+        "written in a foreign language",
+        "completely clear to every reader",
+        "having more than one possible meaning"
+      ],
+      "answer": 3,
+      "hint": "Наслідок: усі зрозуміли по-різному.",
+      "explanation": {
+        "idea": "Можна зрозуміти кількома способами — неоднозначний.",
+        "steps": [
+          "So … that показує наслідок.",
+          "Різне розуміння — неоднозначність."
+        ],
+        "answer": "Правильна відповідь: having more than one possible meaning.",
+        "wrong_options": [
+          "«very short and written quickly» — стислість сама не спричиняє різного розуміння",
+          "«written in a foreign language» — про мову інструкцій нічого не сказано",
+          "«completely clear to every reader» — ясні інструкції всі зрозуміли б однаково"
+        ]
+      }
+    },
+    {
+      "id": "eng.reading.04.check.05",
+      "prompt": "Which word part helps you understand «unbreakable»?",
+      "choices": [
+        "unbreak + -able (to stop breaking)",
+        "un- (not) + break + -able (can be)",
+        "un- (again) + breakable (can break)",
+        "-able (without) + break (to damage)"
+      ],
+      "answer": 1,
+      "hint": "Розбери слово на частини.",
+      "explanation": {
+        "idea": "Unbreakable — такий, що не може зламатися.",
+        "steps": [
+          "Un- — заперечення.",
+          "-able — можна; разом: неможливо зламати."
+        ],
+        "answer": "Правильна відповідь: un- (not) + break + -able (can be).",
+        "wrong_options": [
+          "«unbreak + -able (to stop breaking)» — слова unbreak не існує",
+          "«un- (again) + breakable (can break)» — префікс un- означає заперечення, а не повтор",
+          "«-able (without) + break (to damage)» — -able означає можливість, а не відсутність"
+        ]
+      }
+    },
+    {
+      "id": "eng.reading.04.check.06",
+      "prompt": "«After the long hike, the children were famished and ate everything on the table». «Famished» means:",
+      "choices": [
+        "very hungry",
+        "very famous",
+        "very sleepy",
+        "very cold"
+      ],
+      "answer": 0,
+      "hint": "Що зробили діти після походу?",
+      "explanation": {
+        "idea": "З’їли все — були дуже голодні.",
+        "steps": [
+          "Ate everything — наслідок.",
+          "Отже, дуже голодні."
+        ],
+        "answer": "Правильна відповідь: very hungry.",
+        "wrong_options": [
+          "«very famous» — подібність до famous оманлива, зміст про їжу",
+          "«very sleepy» — сонливість не пояснює, чому все з’їли",
+          "«very cold» — холод не пов’язаний з тим, що діти все з’їли"
+        ]
+      }
+    }
+  ],
+  "summary": [
+    "Не зупиняйся на незнайомому слові — дочитай речення й абзац.",
+    "Підказки: визначення, синонім, антонім, приклад.",
+    "Unlike, but, while — протиставлення.",
+    "Префікси й суфікси підказують значення.",
+    "Частина мови звужує вибір.",
+    "Перевір здогадку підстановкою."
+  ],
+  "cards": [
+    {
+      "front": "Підказка-визначення",
+      "back": "Пояснення після коми, тире чи двокрапки."
+    },
+    {
+      "front": "Unlike …",
+      "back": "Сигнал протиставлення."
+    },
+    {
+      "front": "Such as …",
+      "back": "Сигнал прикладів."
+    },
+    {
+      "front": "Un- / -able",
+      "back": "Не / можна."
+    },
+    {
+      "front": "Перевірка здогадки",
+      "back": "Підставити значення в речення."
+    },
+    {
+      "front": "Packed museum",
+      "back": "Дуже людний."
+    }
+  ],
+  "review_note": "Claude Code 28.11.2026 (задача 66): урок написано за планом курсу; статус draft — потребує перевірки вчителем.",
+  "prerequisites": [
+    "eng.reading.03"
+  ],
+  "course_quality": "claude_written"
+}

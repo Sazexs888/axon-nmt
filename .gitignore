@@ -1,0 +1,17 @@
+__pycache__/
+*.pyc
+.venv/
+.pytest_cache/
+.Trash-1000/
+.claude/
+Claude outputs/
+incoming/
+tmp/
+dist/
+.env
+.env.*
+data/pilot/cloud/
+docs/man/
+node_modules/
+.DS_Store
+Thumbs.db

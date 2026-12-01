@@ -1,0 +1,219 @@
+{
+  "id": "eng.foundation.06",
+  "subject_id": "english",
+  "module_id": "foundation_a1_a2",
+  "title": "Система часів англійської (12 часів): карта від A1 до B2",
+  "status": "draft",
+  "source_refs": [
+    "eng.program.grammar_b1",
+    "eng.program.grammar_b2"
+  ],
+  "estimated_minutes": 25,
+  "goal": "Ти побачиш усю матрицю часів як єдину логічну систему (3 часи × 4 аспекти) й навчишся безпомилково обирати потрібний час.",
+  "why_this_matters": "Коли бачиш систему 3×4 цілком, перестаєш вгадувати часи на НМТ і швидко будуєш складні речення рівня B2.",
+  "theory": [
+    {
+      "heading": "Система 12 часів (3×4)",
+      "text": "Англійська має 3 часові осі (Past, Present, Future) та 4 аспекти: Simple (факт/регулярність), Continuous (процес у момент: be + V-ing), Perfect (результат до моменту: have + V3), Perfect Continuous (тривалість до моменту: have been + V-ing)."
+    },
+    {
+      "heading": "Present Perfect: досвід і результат",
+      "text": "• Present Perfect (have/has + V3): досвід («Have you ever been to Paris?») або результат зараз («I have lost my key» — ключа немає зараз) без точного часу в минулому.\n• Past Continuous + Past Simple: довгий процес перервано короткою дією («I was sleeping when you called»).\n• Past Perfect (had + V3): дія, що сталася РАНІШЕ іншої дії в минулому («When we arrived, the train had already left»)."
+    },
+    {
+      "heading": "Present Perfect vs Past Simple",
+      "text": "Past Simple (V2) потребує завершеного часу в минулому (yesterday, in 2020, two days ago). Present Perfect (have/has + V3) передає досвід або результат на зараз без точного часу в минулому (already, yet, just, ever, never, since, for)."
+    },
+    {
+      "heading": "Present Perfect Continuous: тривалість",
+      "text": "Present Perfect Continuous (have/has been + V-ing) підкреслює тривалість дії до теперішнього моменту («I have been learning English for two years»). Past Perfect (had + V3) показує дію, що відбулася РАНІШЕ за іншу дію в минулому («The train had left before we arrived»)."
+    },
+    {
+      "heading": "Past Perfect: дія до минулого",
+      "text": "Крок 1: Знайди точку відліку — теперішнє, минуле чи майбутнє. Крок 2: Визнач аспект — факт/звичка (Simple), процес (Continuous), результат до моменту (Perfect) чи тривалість до моменту (Perfect Continuous). Крок 3: Перевір активний чи пасивний стан і узгодь із підметом."
+    },
+    {
+      "heading": "Future Continuous та Future Perfect",
+      "text": "Future Continuous (will be + V-ing) показує дію в процесі в майбутньому («At 10 a.m. tomorrow I will be flying to Paris»). Future Perfect (will have + V3) — дію, що завершиться ДО певного моменту в майбутньому («By June, I will have learned 5,000 words»)."
+    }
+  ],
+  "worked_examples": [
+    {
+      "prompt": "When I got to the gate, the plane ___ (already / take off).",
+      "solution": "had already taken off",
+      "explanation": "Літак злетів ДО моменту прибуття в минулому → Past Perfect (had + V3)."
+    },
+    {
+      "prompt": "Поясни різницю: «I lost my passport yesterday» vs «I have lost my passport!»",
+      "solution": "1) Past Simple (є маркер yesterday). 2) Present Perfect (важливий результат зараз — паспорта немає).",
+      "explanation": "Наявність завершеного минулого часу (yesterday) завжди вимагає Past Simple."
+    },
+    {
+      "prompt": "Обери час: «By the time we reached the gate, the plane ___ (already/take off)».",
+      "solution": "had already taken off",
+      "explanation": "Літак злетів раніше, ніж ми дійшли до виходу в минулому → Past Perfect."
+    }
+  ],
+  "common_traps": [
+    {
+      "trap": "«I have seen him yesterday».",
+      "fix": "Якщо є точний час у минулому (yesterday, in 2020, ago) — ТІЛЬКИ Past Simple: «I saw him yesterday»."
+    }
+  ],
+  "summary": [
+    "Simple = факт · Continuous = процес · Perfect = результат до точки · Perfect Continuous = тривалість до точки.",
+    "Present Perfect ніколи не вживається з yesterday / ago / in 2020.",
+    "Past Perfect = «передминуле» (дія А раніше за дію Б у минулому).",
+    "Present Perfect (have/has + V3) показує результат на зараз без точної дати в минулому.",
+    "Past Perfect (had + V3) позначає дію, що відбулася раніше за іншу в минулому."
+  ],
+  "cards": [
+    {
+      "front": "Present Perfect vs Past Simple",
+      "back": "Present Perfect — результат зараз (без коли); Past Simple — коли саме (yesterday, ago)."
+    },
+    {
+      "front": "Past Perfect — коли вживаємо?",
+      "back": "Дія відбулася раніше за іншу дію в минулому (had + V3)."
+    },
+    {
+      "front": "Вчу англійську з 2023",
+      "back": "I have been learning English since 2023."
+    },
+    {
+      "front": "Літак уже злетів, коли ми прийшли",
+      "back": "The plane had already taken off when we arrived."
+    }
+  ],
+  "prerequisites": [
+    "eng.foundation.04"
+  ],
+  "course_quality": "claude_written",
+  "mini_test": [
+    {
+      "id": "eng.foundation.06.check.01",
+      "prompt": "I can’t enter my room because I ___ my key card.",
+      "choices": [
+        "have lost",
+        "lost",
+        "had lost",
+        "am losing"
+      ],
+      "answer": 0,
+      "hint": "Дія в минулому дала очевидний результат просто зараз.",
+      "explanation": {
+        "idea": "Результат у теперішньому без зазначення коли → Present Perfect.",
+        "steps": [
+          "Не можемо зайти зараз — це результат.",
+          "Present Perfect: have lost."
+        ],
+        "answer": "Правильна відповідь: have lost.",
+        "wrong_options": [
+          "«lost» — просто факт у минулому без фокусу на теперішньому результаті",
+          "«had lost» — передує іншій минулій дії",
+          "«am losing» — процес"
+        ]
+      }
+    },
+    {
+      "id": "eng.foundation.06.check.02",
+      "prompt": "While we ___ dinner, the lights suddenly went out.",
+      "choices": [
+        "had",
+        "were having",
+        "have had",
+        "had had"
+      ],
+      "answer": 1,
+      "hint": "Довгу дію (вечеряли) перервала раптова коротка (went out).",
+      "explanation": {
+        "idea": "Фоновий процес у минулому → Past Continuous.",
+        "steps": [
+          "While + тривалий процес.",
+          "Для we → were having."
+        ],
+        "answer": "Правильна відповідь: were having.",
+        "wrong_options": [
+          "«had» — коротка послідовна дія",
+          "«have had» — теперішній зв’язок",
+          "«had had» — дія до іншої"
+        ]
+      }
+    },
+    {
+      "id": "eng.foundation.06.check.03",
+      "prompt": "By the time she arrived at the station, the bus ___ .",
+      "choices": [
+        "already left",
+        "has already left",
+        "was leaving",
+        "had already left"
+      ],
+      "answer": 3,
+      "hint": "Автобус поїхав ДО її прибуття (arrived — Past Simple).",
+      "explanation": {
+        "idea": "Дія, що відбулася раніше за іншу в минулому → Past Perfect.",
+        "steps": [
+          "Опорна точка в минулому — arrived.",
+          "Попередня дія — had already left."
+        ],
+        "answer": "Правильна відповідь: had already left.",
+        "wrong_options": [
+          "«already left» — не передає чіткого передування одній минулій дії",
+          "«has already left» — теперішній перфект не поєднується з точкою в минулому",
+          "«was leaving» — описує незавершений процес у момент прибуття"
+        ]
+      }
+    },
+    {
+      "id": "eng.foundation.06.check.04",
+      "prompt": "How long ___ English? — Since 2023.",
+      "choices": [
+        "do you learn",
+        "are you learning",
+        "have you been learning",
+        "did you learn"
+      ],
+      "answer": 2,
+      "hint": "How long + Since 2023 показує тривалість дії від минулого до зараз.",
+      "explanation": {
+        "idea": "Для дії, що почалася в минулому і триває досі, вживаємо Present Perfect Continuous.",
+        "steps": [
+          "показник часу since 2023 пов’язує минуле з теперішнім.",
+          "Тому обираємо have you been learning."
+        ],
+        "answer": "Правильна відповідь: have you been learning.",
+        "wrong_options": [
+          "«do you learn» — запитує про звичку, а не тривалість від 2023 року",
+          "«are you learning» — описує лише теперішній період без зв’язку з минулим",
+          "«did you learn» — означає повністю завершене навчання в минулому"
+        ]
+      }
+    },
+    {
+      "id": "eng.foundation.06.check.05",
+      "prompt": "When I arrived at the hotel, they ___ my room yet.",
+      "choices": [
+        "hadn’t cleaned",
+        "haven’t cleaned",
+        "didn’t cleaned",
+        "aren’t cleaning"
+      ],
+      "answer": 0,
+      "hint": "Дія не відбулася ДО іншої дії в минулому (arrived).",
+      "explanation": {
+        "idea": "Попередній момент у минулому + yet → Past Perfect (hadn’t cleaned).",
+        "steps": [
+          "Опорний час у минулому: arrived.",
+          "До того моменту кімнату ще не прибрали → hadn’t cleaned."
+        ],
+        "answer": "Правильна відповідь: hadn’t cleaned.",
+        "wrong_options": [
+          "«haven’t cleaned» — теперішній результат замість минулого",
+          "«didn’t cleaned» — граматична помилка (після didn’t потрібне V1)",
+          "«aren’t cleaning» — теперішній час"
+        ]
+      }
+    }
+  ]
+}

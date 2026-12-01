@@ -1,0 +1,261 @@
+{
+  "id": "eng.grammar_b1.04",
+  "subject_id": "english",
+  "module_id": "grammar_b1",
+  "title": "Present Perfect: досвід і результат",
+  "status": "draft",
+  "source_refs": [
+    "eng.program.grammar_b1"
+  ],
+  "estimated_minutes": 30,
+  "goal": "Ти зможеш обирати Present Perfect, коли важливий досвід або теперішній результат.",
+  "why_this_matters": "Present Perfect часто плутають із Past Simple. На НМТ цей вибір трапляється в граматичних завданнях на заповнення пропусків.",
+  "theory": [
+    {
+      "heading": "Утворення",
+      "text": "Present Perfect = have/has + третя форма дієслова: I have seen, she has finished. Для правильних дієслів третя форма закінчується на -ed, неправильні треба знати: go — went — gone."
+    },
+    {
+      "heading": "Досвід",
+      "text": "Present Perfect говорить про досвід без точного часу: I have been to London. Have you ever tried sushi? Важливий сам факт, а не дата."
+    },
+    {
+      "heading": "Результат зараз",
+      "text": "Дія в минулому має результат у теперішньому: I have lost my keys (і зараз їх немає). She has broken her arm."
+    },
+    {
+      "heading": "For і since",
+      "text": "З дією, що почалася в минулому й триває досі: I have lived here for five years (тривалість) / since 2021 (початок)."
+    },
+    {
+      "heading": "Маркери",
+      "text": "ever, never, already, yet, just, recently, so far, for, since. Yet уживаємо в запитаннях і запереченнях: Have you finished yet?"
+    },
+    {
+      "heading": "Межа з Past Simple",
+      "text": "Якщо названо минулий час — yesterday, last year, in 2020, ago — потрібен Past Simple: I saw him yesterday, а не I have seen him yesterday."
+    }
+  ],
+  "visualization": {
+    "asset": "/data/course/english/visuals/eng.grammar_b1.04.svg",
+    "alt": "Present Perfect: досвід і результат",
+    "caption": "Схема для швидкого повторення."
+  },
+  "worked_examples": [
+    {
+      "prompt": "Оберіть: «I (already/do) my homework».",
+      "solution": "have already done",
+      "explanation": "Already — маркер Present Perfect; результат є зараз."
+    },
+    {
+      "prompt": "Оберіть: «She (live) in Kyiv since 2020».",
+      "solution": "has lived",
+      "explanation": "Since 2020 показує початок дії, що триває досі."
+    },
+    {
+      "prompt": "Оберіть: «We (visit) Odesa last summer».",
+      "solution": "visited",
+      "explanation": "Last summer — точний минулий час, тому Past Simple."
+    }
+  ],
+  "common_traps": [
+    {
+      "trap": "Вживати Present Perfect із yesterday",
+      "fix": "Точний минулий час вимагає Past Simple."
+    },
+    {
+      "trap": "Плутати for і since",
+      "fix": "For — тривалість, since — точка початку."
+    },
+    {
+      "trap": "Писати has went",
+      "fix": "Третя форма — gone: has gone."
+    }
+  ],
+  "mini_test": [
+    {
+      "id": "eng.grammar_b1.04.check.01",
+      "prompt": "Choose the correct form: «I ___ this film three times».",
+      "choices": [
+        "saw",
+        "have saw",
+        "seen",
+        "have seen"
+      ],
+      "answer": 3,
+      "hint": "Досвід без точного часу.",
+      "explanation": {
+        "idea": "Кількість разів у житті — досвід, тому Present Perfect.",
+        "steps": [
+          "Have + seen."
+        ],
+        "answer": "Правильна відповідь: have seen.",
+        "wrong_options": [
+          "«saw» — Past Simple вимагав би вказівки на конкретний момент у минулому",
+          "«have saw» — після have потрібна третя форма, а не друга",
+          "«seen» — без допоміжного have/has третя форма не утворює присудка"
+        ]
+      }
+    },
+    {
+      "id": "eng.grammar_b1.04.check.02",
+      "prompt": "Choose the correct form: «They ___ to Poland in 2019».",
+      "choices": [
+        "have gone",
+        "went",
+        "have been",
+        "has gone"
+      ],
+      "answer": 1,
+      "hint": "In 2019 — точна дата.",
+      "explanation": {
+        "idea": "Із точною датою вживаємо Past Simple.",
+        "steps": [
+          "2019 — минуле.",
+          "Go → went."
+        ],
+        "answer": "Правильна відповідь: went.",
+        "wrong_options": [
+          "«have gone» — конкретний рік виключає Present Perfect",
+          "«have been» — рік 2019 — точний минулий час, Present Perfect не пасує",
+          "«has gone» — для they потрібне have, і точна дата все одно вимагає Past Simple"
+        ]
+      }
+    },
+    {
+      "id": "eng.grammar_b1.04.check.03",
+      "prompt": "Choose the correct word: «I have known her ___ ten years».",
+      "choices": [
+        "since",
+        "ago",
+        "during",
+        "for"
+      ],
+      "answer": 3,
+      "hint": "Ten years — тривалість.",
+      "explanation": {
+        "idea": "Тривалість дії до теперішнього моменту — for.",
+        "steps": [
+          "Ten years — скільки часу."
+        ],
+        "answer": "Правильна відповідь: for.",
+        "wrong_options": [
+          "«since» — since вводить точку початку, а не тривалість",
+          "«ago» — ago вживаємо з Past Simple",
+          "«during» — during не поєднується з кількістю років у такій конструкції"
+        ]
+      }
+    },
+    {
+      "id": "eng.grammar_b1.04.check.04",
+      "prompt": "Choose the correct question: «___ you finished your project yet?».",
+      "choices": [
+        "Have",
+        "Did",
+        "Has",
+        "Are"
+      ],
+      "answer": 0,
+      "hint": "Yet і finished підказують час.",
+      "explanation": {
+        "idea": "Питання з yet — Present Perfect, з you — Have.",
+        "steps": [
+          "Have you finished … yet?"
+        ],
+        "answer": "Правильна відповідь: Have.",
+        "wrong_options": [
+          "«Did» — yet у такому питанні вимагає Present Perfect",
+          "«Has» — з you потрібна форма без -s",
+          "«Are» — are поєднується з -ing"
+        ]
+      }
+    },
+    {
+      "id": "eng.grammar_b1.04.check.05",
+      "prompt": "Choose the correct form: «Oh no! I ___ my phone».",
+      "choices": [
+        "lose",
+        "have lost",
+        "was losing",
+        "am losing"
+      ],
+      "answer": 1,
+      "hint": "Результат видно зараз.",
+      "explanation": {
+        "idea": "Минула дія з результатом у теперішньому — Present Perfect.",
+        "steps": [
+          "Телефона немає зараз."
+        ],
+        "answer": "Правильна відповідь: have lost.",
+        "wrong_options": [
+          "«lose» — теперішній простий означав би звичку",
+          "«was losing» — тривалий минулий не показує результату зараз",
+          "«am losing» — тривалий теперішній описує процес, а телефон уже зник"
+        ]
+      }
+    },
+    {
+      "id": "eng.grammar_b1.04.check.06",
+      "prompt": "Which sentence is correct?",
+      "choices": [
+        "She has arrived yesterday.",
+        "She have just arrived.",
+        "She just has arrive.",
+        "She has just arrived."
+      ],
+      "answer": 3,
+      "hint": "Just — маркер Present Perfect.",
+      "explanation": {
+        "idea": "Just означає щойно й поєднується з Present Perfect.",
+        "steps": [
+          "Has + just + arrived."
+        ],
+        "answer": "Правильна відповідь: She has just arrived.",
+        "wrong_options": [
+          "«She has arrived yesterday.» — yesterday вимагає Past Simple",
+          "«She have just arrived.» — з she вживаємо has",
+          "«She just has arrive.» — після has потрібна третя форма дієслова"
+        ]
+      }
+    }
+  ],
+  "summary": [
+    "Present Perfect = have/has + V3.",
+    "Досвід без дати: Have you ever…?",
+    "Результат зараз: I have lost my keys.",
+    "For — тривалість, since — початок.",
+    "Маркери: ever, never, already, yet, just.",
+    "Точна дата в минулому → Past Simple."
+  ],
+  "cards": [
+    {
+      "front": "Утворення",
+      "back": "have/has + V3."
+    },
+    {
+      "front": "Досвід",
+      "back": "I have been to London."
+    },
+    {
+      "front": "Результат",
+      "back": "She has broken her arm."
+    },
+    {
+      "front": "For / since",
+      "back": "for five years / since 2021."
+    },
+    {
+      "front": "Yet",
+      "back": "У питаннях і запереченнях."
+    },
+    {
+      "front": "Межа",
+      "back": "yesterday, ago → Past Simple."
+    }
+  ],
+  "review_note": "Claude 25.11.2026: урок написано з нуля за планом курсу; статус draft — потребує перевірки вчителем.",
+  "prerequisites": [
+    "eng.grammar_b1.03"
+  ],
+  "course_quality": "claude_written"
+}

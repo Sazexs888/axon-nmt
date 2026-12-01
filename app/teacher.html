@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="uk">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#121522">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data:; font-src 'self'; connect-src 'self'">
+  <title>Панель учителя · AXON</title>
+  <link rel="icon" href="icon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="styles.css">
+  <link rel="stylesheet" href="vendor/fonts/fonts.css">
+</head>
+<body class="teacher-page">
+  <main class="content-wrap teacher-wrap">
+    <a class="text-button teacher-back" href="index.html#/settings">← Повернутися до AXON</a>
+    <header class="page-intro">
+      <p class="eyebrow">Для вчителя / дослідника</p>
+      <h1>Огляд класу</h1>
+      <p class="muted">Перетягни сюди файли <b>vektor-pilot-*.json</b>, які учні завантажили в налаштуваннях («Дослідницький пілот»). Файли обробляються лише в цьому браузері й нікуди не надсилаються. Учні позначені тільки кодами P01–P99.</p>
+    </header>
+
+    <section class="panel teacher-drop" id="teacher-drop" aria-labelledby="teacher-drop-title">
+      <h2 id="teacher-drop-title" class="teacher-h">Файли учнів</h2>
+      <p class="muted">Перетягни файли сюди або обери їх кнопкою. Кілька файлів одного учня об’єднуються, повторні спроби не рахуються двічі.</p>
+      <div class="backup-actions">
+        <label class="primary-button teacher-file-button">Обрати файли<input id="teacher-files" type="file" accept=".json,application/json" multiple></label>
+        <button class="subtle-button" id="teacher-export" type="button" disabled>Експортувати зведення CSV</button>
+        <button class="subtle-button" id="teacher-clear" type="button" disabled>Очистити сторінку</button>
+      </div>
+      <p id="teacher-status" class="privacy-note" role="status">Жодного файлу пілоту ще не завантажено.</p>
+      <ul id="teacher-errors" class="teacher-errors" hidden></ul>
+    </section>
+
+    <section class="panel teacher-empty" id="teacher-empty">
+      <h2 class="teacher-h">Тут з’явиться огляд класу</h2>
+      <p class="muted">Після завантаження файлів ти побачиш активність за днями, частку правильних відповідей за темами, карту «учень × навичка», найчастіші помилки та картку кожного учня. Пілот зараз охоплює лише математику.</p>
+    </section>
+
+    <div id="teacher-results" hidden>
+      <div class="insight-summary" id="teacher-summary"></div>
+      <div class="teacher-grid">
+        <section class="panel" aria-labelledby="teacher-days-title"><h2 class="teacher-h" id="teacher-days-title">Активність за днями</h2><div class="teacher-days" id="teacher-days" role="list"></div></section>
+        <section class="panel" aria-labelledby="teacher-topics-title"><h2 class="teacher-h" id="teacher-topics-title">Теми: від найслабшої</h2><div class="teacher-topics" id="teacher-topics"></div></section>
+      </div>
+      <section class="panel teacher-heat-panel" aria-labelledby="teacher-heat-title">
+        <h2 class="teacher-h" id="teacher-heat-title">Учні × навички</h2>
+        <p class="muted">Частка правильних відповідей за навичками. Сірі клітинки — менше 2 спроб (замало даних для висновку). Таблицю можна прокрутити вбік.</p>
+        <div class="teacher-heat-scroll" tabindex="0" aria-label="Таблиця навичок, прокручується горизонтально"><table class="teacher-heat" id="teacher-heat"></table></div>
+      </section>
+      <div class="teacher-grid">
+        <section class="panel"><h2 class="teacher-h">Найчастіші типи помилок</h2><div id="teacher-errors-top"></div></section>
+        <section class="panel"><h2 class="teacher-h">Хибні уявлення</h2><div id="teacher-misconceptions"></div></section>
+        <section class="panel"><h2 class="teacher-h">Що найчастіше радив граф</h2><p class="muted">Можливо, варто повторити з класом.</p><div id="teacher-recommended"></div></section>
+      </div>
+      <section class="panel" aria-labelledby="teacher-card-title">
+        <h2 class="teacher-h" id="teacher-card-title">Картка учня</h2>
+        <label class="setting-row"><span>Код учня</span><select id="teacher-participant"></select></label>
+        <div id="teacher-card" class="teacher-card"></div>
+      </section>
+    </div>
+    <p class="page-footer">AXON · локальна панель. Дані не залишають цей пристрій.</p>
+  </main>
+  <script type="module" src="teacher/teacher_view.js"></script>
+</body>
+</html>

@@ -1,0 +1,222 @@
+{
+  "id": "eng.foundation.02",
+  "subject_id": "english",
+  "module_id": "foundation_a1_a2",
+  "title": "Present Simple і Present Continuous: звичка проти моменту",
+  "status": "draft",
+  "source_refs": [
+    "eng.program.grammar_b1"
+  ],
+  "estimated_minutes": 25,
+  "goal": "Ти чітко розрізнятимеш регулярні дії (Present Simple) та дії, що відбуваються просто зараз (Present Continuous).",
+  "why_this_matters": "Це перше й найчастіше протиставлення часів у мовленні, подорожах та на НМТ.",
+  "theory": [
+    {
+      "heading": "Present Simple: факти й звички",
+      "text": "Схема: V / V-s (для he/she/it додаємо -s/-es: «She works»). Питання й заперечення: do/does + початкова форма дієслова («Do you live here?», «He doesn’t smoke»). Маркери: always, usually, often, every day."
+    },
+    {
+      "heading": "Present Continuous: дія зараз",
+      "text": "Схема: am/is/are + V-ing («I am reading now», «They are staying at a hotel this week»). Маркери: now, at the moment, Look!, Listen!."
+    },
+    {
+      "heading": "Дієслова стану (Stative Verbs)",
+      "text": "Дієслова почуттів, думки та володіння (know, like, love, want, need, understand, have у значенні «мати») зазвичай НЕ вживаються в Continuous, навіть якщо йдеться про зараз: «I want water now» (а не I am wanting)."
+    },
+    {
+      "heading": "Правопис закінчень -s та -ing",
+      "text": "У 3-й особі однини після -s, -sh, -ch, -x, -o додаємо -es (watches, goes), а приголосна + y змінюється на -ies (studies). У Continuous перед -ing зникає німе -e (make → making), а короткий наголошений склад подвоює приголосну (run → running)."
+    },
+    {
+      "heading": "Типові помилки з дієсловами стану",
+      "text": "Дієслова почуттів, думок і володіння (know, like, love, want, need, understand, have у значенні «мати») зазвичай НЕ вживаються в Continuous навіть зі словом now: «I know the answer now», «She wants coffee»."
+    },
+    {
+      "heading": "Слова-підказки для теперішнього часу",
+      "text": "Every day, usually, often, always, never, twice a week → Present Simple. Now, right now, at the moment, Look!, Listen! → Present Continuous. Звертай увагу, чи не є дієслово stative verb."
+    }
+  ],
+  "worked_examples": [
+    {
+      "prompt": "Look! It ___ (rain) outside.",
+      "solution": "is raining",
+      "explanation": "Слово Look! вказує на дію прямо в цю мить — Present Continuous."
+    },
+    {
+      "prompt": "She usually ___ (take) the bus to work.",
+      "solution": "takes",
+      "explanation": "Usually вказує на звичку, підмет she вимагає закінчення -s."
+    },
+    {
+      "prompt": "Постав у правильний час: «Listen! Someone ___ (play) the piano».",
+      "solution": "is playing",
+      "explanation": "Маркер Listen! вказує на дію прямо зараз → Present Continuous."
+    }
+  ],
+  "common_traps": [
+    {
+      "trap": "«I am knowing the answer now» або «Does she works?».",
+      "fix": "Know — дієслово стану (I know); після does дієслово завжди без -s (Does she work?)."
+    },
+    {
+      "trap": "«Does he goes?» — подвійне закінчення -s.",
+      "fix": "Після does дієслово у початковій формі: «Does he go?»."
+    }
+  ],
+  "summary": [
+    "Present Simple: звички, факти, розклад (V / V-s, do/does).",
+    "Present Continuous: прямо зараз / тимчасово (am/is/are + V-ing).",
+    "Stative verbs (know, want, like, understand) — без -ing.",
+    "Дієслова стану (know, love, want, understand) не вживаються в Continuous.",
+    "У Present Continuous перед -ing зникає німе -e (make → making)."
+  ],
+  "cards": [
+    {
+      "front": "Present Simple: заперечення для he/she",
+      "back": "doesn’t + V1 (без -s)"
+    },
+    {
+      "front": "Чому не кажуть I am knowing?",
+      "back": "Know — дієслово стану (stative verb)."
+    },
+    {
+      "front": "Я розумію зараз",
+      "back": "I understand now (stative verb, не am understanding)."
+    },
+    {
+      "front": "Вона вчиться (study)",
+      "back": "She studies (y після приголосної → -ies)."
+    }
+  ],
+  "prerequisites": [
+    "eng.foundation.01"
+  ],
+  "course_quality": "claude_written",
+  "mini_test": [
+    {
+      "id": "eng.foundation.02.check.01",
+      "prompt": "Listen! Somebody ___ at the door.",
+      "choices": [
+        "is knocking",
+        "knocks",
+        "knock",
+        "knocked"
+      ],
+      "answer": 0,
+      "hint": "Listen! означає, що дія триває прямо зараз.",
+      "explanation": {
+        "idea": "показник часу моменту мовлення → Present Continuous.",
+        "steps": [
+          "Listen! = прямо зараз.",
+          "Somebody (однина) + is knocking."
+        ],
+        "answer": "Правильна відповідь: is knocking.",
+        "wrong_options": [
+          "«knocks» — регулярна дія",
+          "«knock» — немає узгодження й тривалості",
+          "«knocked» — минулий час"
+        ]
+      }
+    },
+    {
+      "id": "eng.foundation.02.check.02",
+      "prompt": "My sister ___ coffee in the morning.",
+      "choices": [
+        "don’t drink",
+        "doesn’t drinks",
+        "isn’t drinking",
+        "doesn’t drink"
+      ],
+      "answer": 3,
+      "hint": "Регулярна звичка вранці + підмет she.",
+      "explanation": {
+        "idea": "У Present Simple для she: doesn’t + інфінітив без -s.",
+        "steps": [
+          "My sister = she.",
+          "Після doesn’t дієслово без закінчення -s."
+        ],
+        "answer": "Правильна відповідь: doesn’t drink.",
+        "wrong_options": [
+          "«don’t drink» — не для she",
+          "«doesn’t drinks» — подвійний показник часу -s",
+          "«isn’t drinking» — дія зараз, а не звичка"
+        ]
+      }
+    },
+    {
+      "id": "eng.foundation.02.check.03",
+      "prompt": "I ___ what you mean right now.",
+      "choices": [
+        "am understanding",
+        "understand",
+        "understands",
+        "understood"
+      ],
+      "answer": 1,
+      "hint": "Understand — дієслово стану.",
+      "explanation": {
+        "idea": "Дієслова мислення не ставимо в Continuous.",
+        "steps": [
+          "Understand не вживається в -ing формі в цьому значенні.",
+          "Обираємо Present Simple: understand."
+        ],
+        "answer": "Правильна відповідь: understand.",
+        "wrong_options": [
+          "«am understanding» — помилка стативного дієслова",
+          "«understands» — не узгоджено з I",
+          "«understood» — минулий час"
+        ]
+      }
+    },
+    {
+      "id": "eng.foundation.02.check.04",
+      "prompt": "I ___ what you mean, so you don’t need to repeat.",
+      "choices": [
+        "am understanding",
+        "understands",
+        "understand",
+        "understanding"
+      ],
+      "answer": 2,
+      "hint": "Understand — дієслово стану (stative verb).",
+      "explanation": {
+        "idea": "Stative verbs не вживаються в Continuous.",
+        "steps": [
+          "Дієслово understand описує розумовий стан.",
+          "Для I в Present Simple беремо базову форму understand."
+        ],
+        "answer": "Правильна відповідь: understand.",
+        "wrong_options": [
+          "«am understanding» — помилка, бо інша конструкція не має форми Continuous",
+          "«understands» — лише для he/she/it",
+          "«understanding» — без допоміжного дієслова"
+        ]
+      }
+    },
+    {
+      "id": "eng.foundation.02.check.05",
+      "prompt": "How often ___ to the gym?",
+      "choices": [
+        "does he go",
+        "is he going",
+        "he goes",
+        "does he goes"
+      ],
+      "answer": 0,
+      "hint": "How often питає про регулярність (Present Simple).",
+      "explanation": {
+        "idea": "У питанні Present Simple з he ставимо does + початкова форма.",
+        "steps": [
+          "How often → регулярна дія → Present Simple.",
+          "У питанні з does основне дієслово без -s: does he go."
+        ],
+        "answer": "Правильна відповідь: does he go.",
+        "wrong_options": [
+          "«is he going» — для дії зараз, а не регулярності",
+          "«he goes» — прямий порядок слів замість питального",
+          "«does he goes» — подвійне -s"
+        ]
+      }
+    }
+  ]
+}

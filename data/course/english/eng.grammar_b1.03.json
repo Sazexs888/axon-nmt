@@ -1,0 +1,269 @@
+{
+  "id": "eng.grammar_b1.03",
+  "subject_id": "english",
+  "module_id": "grammar_b1",
+  "title": "Past Simple і Past Continuous",
+  "status": "draft",
+  "source_refs": [
+    "eng.program.grammar_b1"
+  ],
+  "estimated_minutes": 30,
+  "goal": "Ти зможеш говорити про завершену минулу дію та її тло.",
+  "why_this_matters": "Past Simple і Past Continuous часто стоять в одному реченні НМТ: треба бачити, яка дія тривала, а яка її перервала.",
+  "theory": [
+    {
+      "heading": "Past Simple",
+      "text": "Past Simple називає завершену дію в минулому з відомим часом: «I visited Lviv last summer». Правильні дієслова мають -ed, неправильні — окрему форму (go — went)."
+    },
+    {
+      "heading": "Маркери Past Simple",
+      "text": "Yesterday, last week, ago, in 2020, when I was a child — типові маркери Past Simple."
+    },
+    {
+      "heading": "Past Continuous",
+      "text": "Past Continuous (was/were + -ing) описує дію, що тривала в певний момент минулого: «At 8 p.m. I was reading»."
+    },
+    {
+      "heading": "Тло й подія",
+      "text": "Тривала дія — тло (Past Continuous), коротка подія, що її перервала, — Past Simple: «I was cooking when the phone rang»."
+    },
+    {
+      "heading": "When і while",
+      "text": "While частіше вводить тривалу дію (While I was walking...), when — коротку подію (...when it started to rain)."
+    },
+    {
+      "heading": "Дві тривалі дії",
+      "text": "Дві паралельні тривалі дії обидві стоять у Past Continuous: «While Mum was cooking, Dad was washing the car»."
+    },
+    {
+      "heading": "Послідовні дії",
+      "text": "Кілька завершених дій одна за одною — усі в Past Simple: «He opened the door, turned on the light and sat down»."
+    },
+    {
+      "heading": "Дієслова стану",
+      "text": "Know, like, want, believe зазвичай не вживаються в Continuous: «I knew the answer», а не «I was knowing»."
+    }
+  ],
+  "worked_examples": [
+    {
+      "prompt": "Поставте дієслова в правильну форму: I (read) when you (call).",
+      "solution": "I was reading when you called.",
+      "explanation": "Читання тривало (тло), дзвінок — коротка подія."
+    },
+    {
+      "prompt": "Чому в реченні «He opened the door and sat down» обидва дієслова в Past Simple?",
+      "solution": "Бо це послідовні завершені дії.",
+      "explanation": "Одна дія йде за іншою, жодна не триває як тло."
+    },
+    {
+      "prompt": "Виправте: «I was knowing the answer».",
+      "solution": "I knew the answer.",
+      "explanation": "Know — дієслово стану, у Continuous не вживається."
+    }
+  ],
+  "common_traps": [
+    {
+      "trap": "Ставити коротку подію в Past Continuous",
+      "fix": "The phone rang, а не «was ringing», якщо дзвінок перервав дію."
+    },
+    {
+      "trap": "Вживати know чи want у Continuous",
+      "fix": "I knew, she wanted."
+    },
+    {
+      "trap": "Забувати was/were",
+      "fix": "They were playing, а не «They playing»."
+    }
+  ],
+  "mini_test": [
+    {
+      "id": "eng.grammar_b1.03.check.01",
+      "prompt": "I ___ a shower when the lights went out.",
+      "choices": [
+        "was taking",
+        "took",
+        "am taking",
+        "have taken"
+      ],
+      "answer": 0,
+      "hint": "Душ тривав, коли згасло світло.",
+      "explanation": {
+        "idea": "Тривала дія-тло — Past Continuous.",
+        "steps": [
+          "Went out — коротка подія.",
+          "Душ — тло: was taking."
+        ],
+        "answer": "Правильна відповідь: was taking.",
+        "wrong_options": [
+          "«took» — Past Simple означав би, що душ почався після того, як згасло світло",
+          "«am taking» — теперішній час не узгоджується з went out",
+          "«have taken» — Present Perfect не вживається з конкретною минулою подією"
+        ]
+      }
+    },
+    {
+      "id": "eng.grammar_b1.03.check.02",
+      "prompt": "While we ___ dinner, Dad came home.",
+      "choices": [
+        "had",
+        "have",
+        "were having",
+        "was having"
+      ],
+      "answer": 2,
+      "hint": "While вводить тривалу дію.",
+      "explanation": {
+        "idea": "We + Past Continuous = were having.",
+        "steps": [
+          "While — тривала дія.",
+          "Підмет we — were."
+        ],
+        "answer": "Правильна відповідь: were having.",
+        "wrong_options": [
+          "«had» — після while потрібна тривала дія, а не завершена",
+          "«have» — теперішній час суперечить came",
+          "«was having» — was вживаємо з I/he/she/it, а не з we"
+        ]
+      }
+    },
+    {
+      "id": "eng.grammar_b1.03.check.03",
+      "prompt": "She ___ the book in 2019.",
+      "choices": [
+        "was writing",
+        "wrote",
+        "has written",
+        "writes"
+      ],
+      "answer": 1,
+      "hint": "Завершена дія з конкретним роком.",
+      "explanation": {
+        "idea": "In 2019 — Past Simple.",
+        "steps": [
+          "Указано конкретний рік — in 2019.",
+          "Дію завершено, тож обираємо wrote."
+        ],
+        "answer": "Правильна відповідь: wrote.",
+        "wrong_options": [
+          "«was writing» — Continuous описував би процес у певний момент, а не факт написання",
+          "«has written» — Present Perfect не поєднуємо з конкретним роком",
+          "«writes» — теперішній час не підходить до 2019 року"
+        ]
+      }
+    },
+    {
+      "id": "eng.grammar_b1.03.check.04",
+      "prompt": "I ___ him because he wore a strange hat.",
+      "choices": [
+        "was recognising",
+        "recognised",
+        "am recognising",
+        "recognise"
+      ],
+      "answer": 1,
+      "hint": "Recognise — миттєва дія.",
+      "explanation": {
+        "idea": "Миттєва завершена дія — Past Simple.",
+        "steps": [
+          "Упізнати можна одразу.",
+          "Тому Past Simple."
+        ],
+        "answer": "Правильна відповідь: recognised.",
+        "wrong_options": [
+          "«was recognising» — миттєве впізнавання не триває як процес",
+          "«am recognising» — теперішній час суперечить wore",
+          "«recognise» — теперішній час не узгоджується з минулим wore"
+        ]
+      }
+    },
+    {
+      "id": "eng.grammar_b1.03.check.05",
+      "prompt": "At 9 o’clock yesterday they ___ football.",
+      "choices": [
+        "were playing",
+        "played",
+        "are playing",
+        "have played"
+      ],
+      "answer": 0,
+      "hint": "Точний момент у минулому — процес.",
+      "explanation": {
+        "idea": "At 9 o’clock yesterday — Past Continuous.",
+        "steps": [
+          "Питаємо, що відбувалося в той момент.",
+          "Were playing."
+        ],
+        "answer": "Правильна відповідь: were playing.",
+        "wrong_options": [
+          "«played» — Past Simple не підкреслює, що гра тривала саме о дев’ятій",
+          "«are playing» — теперішній час суперечить yesterday",
+          "«have played» — Present Perfect не вживаємо з yesterday"
+        ]
+      }
+    },
+    {
+      "id": "eng.grammar_b1.03.check.06",
+      "prompt": "Choose the correct sentence.",
+      "choices": [
+        "He was knowing the way to the station.",
+        "He knowed the way to the station.",
+        "He is knowing the way to the station.",
+        "He knew the way to the station."
+      ],
+      "answer": 3,
+      "hint": "Know — дієслово стану й неправильне.",
+      "explanation": {
+        "idea": "Know — knew; без Continuous.",
+        "steps": [
+          "Know не вживаємо в Continuous.",
+          "Минула форма — knew."
+        ],
+        "answer": "Правильна відповідь: He knew the way to the station.",
+        "wrong_options": [
+          "«He was knowing the way to the station.» — дієслово стану не вживаємо в Continuous",
+          "«He knowed the way to the station.» — know — неправильне дієслово, форма knew",
+          "«He is knowing the way to the station.» — і Continuous, і теперішній час тут неправильні"
+        ]
+      }
+    }
+  ],
+  "summary": [
+    "Past Simple — завершена дія з відомим часом (yesterday, ago, in 2020).",
+    "Past Continuous (was/were + -ing) — процес у момент минулого.",
+    "Тло — Past Continuous, подія, що перервала, — Past Simple.",
+    "While — тривала дія; when — коротка подія.",
+    "Послідовні завершені дії — усі в Past Simple.",
+    "Know, like, want — без Continuous."
+  ],
+  "cards": [
+    {
+      "front": "I was cooking when ...",
+      "back": "... the phone rang (Past Simple)."
+    },
+    {
+      "front": "While we ___ (have) dinner",
+      "back": "were having."
+    },
+    {
+      "front": "At 9 o’clock yesterday",
+      "back": "Past Continuous."
+    },
+    {
+      "front": "Know — минула форма",
+      "back": "knew (не «was knowing»)."
+    },
+    {
+      "front": "Маркер ago",
+      "back": "Past Simple."
+    },
+    {
+      "front": "Послідовні дії",
+      "back": "He opened the door and sat down."
+    }
+  ],
+  "review_note": "Claude Code 28.11.2026 (задача 66): урок написано за планом курсу; статус draft — потребує перевірки вчителем.",
+  "prerequisites": [
+    "eng.grammar_b1.02"
+  ],
+  "course_quality": "claude_written"
+}

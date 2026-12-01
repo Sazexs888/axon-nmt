@@ -1,0 +1,27 @@
+{
+  "format": "vektor-official-history-index",
+  "version": 1,
+  "banks": [
+    {
+      "file": "nmt-2023-demo.json",
+      "source": "ucocyao-nmt-2023-history-demo",
+      "subject": "history",
+      "year": 2023,
+      "questions": 20
+    },
+    {
+      "file": "nmt-2024-demo.json",
+      "source": "ucocyao-nmt-2024-history-demo",
+      "subject": "history",
+      "year": 2024,
+      "questions": 25
+    },
+    {
+      "file": "nmt-2026-demo.json",
+      "source": "ucocyao-nmt-2026-history-demo",
+      "subject": "history",
+      "year": 2026,
+      "questions": 23
+    }
+  ]
+}

@@ -1,0 +1,269 @@
+{
+  "id": "eng.grammar_b1.15",
+  "subject_id": "english",
+  "module_id": "grammar_b1",
+  "title": "Сполучники й логіка речення",
+  "status": "draft",
+  "source_refs": [
+    "eng.program.grammar_b1"
+  ],
+  "estimated_minutes": 30,
+  "goal": "Ти зможеш зв’язати думки причиною, протиставленням, послідовністю або умовою.",
+  "why_this_matters": "Сполучники показують логіку тексту; на НМТ у пропуску треба обрати слово, що передає причину, протиставлення чи наслідок.",
+  "theory": [
+    {
+      "heading": "Причина",
+      "text": "Because вводить причину: «I stayed home because I was ill». Because of стоїть перед іменником: «because of the rain»."
+    },
+    {
+      "heading": "Наслідок",
+      "text": "So вводить наслідок: «It was raining, so we stayed home». As a result — наслідок між реченнями."
+    },
+    {
+      "heading": "Протиставлення в одному реченні",
+      "text": "But — протиставлення двох частин: «He is rich but unhappy». Although / though вводить поступку: «Although it was cold, we went out»."
+    },
+    {
+      "heading": "However між реченнями",
+      "text": "However стоїть на початку нового речення й відокремлюється комою: «The test was hard. However, everyone passed»."
+    },
+    {
+      "heading": "Despite і in spite of",
+      "text": "Despite / in spite of вживаємо з іменником чи -ing: «Despite the rain, we played». Не плутай з although, після якого йде речення."
+    },
+    {
+      "heading": "Послідовність",
+      "text": "First, then, after that, finally впорядковують дії: «First, mix the flour. Then add the eggs»."
+    },
+    {
+      "heading": "Умова",
+      "text": "If вводить умову, unless — «якщо не»: «You’ll be late unless you hurry»."
+    },
+    {
+      "heading": "Додавання",
+      "text": "And, also, in addition, moreover додають інформацію. Moreover і in addition частіше на початку нового речення."
+    }
+  ],
+  "worked_examples": [
+    {
+      "prompt": "Оберіть: ___ the bad weather, the match continued. (Although / Despite)",
+      "solution": "Despite.",
+      "explanation": "Після пропуску — іменникова група, не речення."
+    },
+    {
+      "prompt": "Оберіть: I was tired, ___ I went to bed early. (because / so)",
+      "solution": "so.",
+      "explanation": "Лягти рано — наслідок утоми."
+    },
+    {
+      "prompt": "Перефразуйте з unless: «If you don’t study, you won’t pass».",
+      "solution": "Unless you study, you won’t pass.",
+      "explanation": "Unless = if not."
+    }
+  ],
+  "common_traps": [
+    {
+      "trap": "Ставити although перед іменником",
+      "fix": "Despite the rain, але although it rained."
+    },
+    {
+      "trap": "Плутати because і so",
+      "fix": "Because — причина, so — наслідок."
+    },
+    {
+      "trap": "Вживати however без коми всередині речення",
+      "fix": "However, everyone passed."
+    }
+  ],
+  "mini_test": [
+    {
+      "id": "eng.grammar_b1.15.check.01",
+      "prompt": "We cancelled the picnic ___ the storm.",
+      "choices": [
+        "because of",
+        "because",
+        "so",
+        "although"
+      ],
+      "answer": 0,
+      "hint": "Після пропуску — іменник.",
+      "explanation": {
+        "idea": "Причина + іменник — because of.",
+        "steps": [
+          "The storm — іменникова група.",
+          "Because of the storm."
+        ],
+        "answer": "Правильна відповідь: because of.",
+        "wrong_options": [
+          "«because» — після because потрібне речення з дієсловом",
+          "«so» — вводить наслідок, а не причину",
+          "«although» — вводить поступку й вимагає речення"
+        ]
+      }
+    },
+    {
+      "id": "eng.grammar_b1.15.check.02",
+      "prompt": "___ she was very tired, she finished her homework.",
+      "choices": [
+        "Despite",
+        "Although",
+        "Because",
+        "So"
+      ],
+      "answer": 1,
+      "hint": "Поступка, далі — речення.",
+      "explanation": {
+        "idea": "Although + речення.",
+        "steps": [
+          "Утома не завадила завершити роботу — поступка.",
+          "Після пропуску — речення, тож although."
+        ],
+        "answer": "Правильна відповідь: Although.",
+        "wrong_options": [
+          "«Despite» — після despite потрібен іменник чи -ing, а не речення",
+          "«Because» — показало б, що вона закінчила через утому",
+          "«So» — не ставимо на початку підрядної поступки"
+        ]
+      }
+    },
+    {
+      "id": "eng.grammar_b1.15.check.03",
+      "prompt": "The film was long. ___, nobody left the cinema.",
+      "choices": [
+        "But",
+        "Because",
+        "However",
+        "So that"
+      ],
+      "answer": 2,
+      "hint": "Протиставлення між двома реченнями з комою.",
+      "explanation": {
+        "idea": "However, + нове речення.",
+        "steps": [
+          "Дві окремі думки протиставлено.",
+          "However з комою на початку речення."
+        ],
+        "answer": "Правильна відповідь: However.",
+        "wrong_options": [
+          "«But» — у нейтральному письмі не ставимо на початок речення з комою",
+          "«Because» — ввело б причину, а її тут немає",
+          "«So that» — означає мету, а не протиставлення"
+        ]
+      }
+    },
+    {
+      "id": "eng.grammar_b1.15.check.04",
+      "prompt": "You won’t catch the bus ___ you run.",
+      "choices": [
+        "unless",
+        "if",
+        "because",
+        "so"
+      ],
+      "answer": 0,
+      "hint": "Якщо не біжиш — не встигнеш.",
+      "explanation": {
+        "idea": "Unless = if not.",
+        "steps": [
+          "Умова із запереченням.",
+          "Unless you run."
+        ],
+        "answer": "Правильна відповідь: unless.",
+        "wrong_options": [
+          "«if» — змінило б зміст: не встигнеш, якщо біжиш",
+          "«because» — додало б нелогічну причину",
+          "«so» — вводить наслідок, а не умову"
+        ]
+      }
+    },
+    {
+      "id": "eng.grammar_b1.15.check.05",
+      "prompt": "First, boil the water. ___, add the pasta.",
+      "choices": [
+        "Although",
+        "Then",
+        "Unless",
+        "Despite"
+      ],
+      "answer": 1,
+      "hint": "Наступний крок.",
+      "explanation": {
+        "idea": "Послідовність — then.",
+        "steps": [
+          "Перший крок — кип’ятити воду.",
+          "Наступний — then."
+        ],
+        "answer": "Правильна відповідь: Then.",
+        "wrong_options": [
+          "«Although» — вводить поступку",
+          "«Unless» — стоїть перед умовою «якщо не», а тут наступний крок інструкції",
+          "«Despite» — вимагає іменника й виражає поступку"
+        ]
+      }
+    },
+    {
+      "id": "eng.grammar_b1.15.check.06",
+      "prompt": "It was cold, ___ we lit a fire.",
+      "choices": [
+        "because",
+        "but",
+        "although",
+        "so"
+      ],
+      "answer": 3,
+      "hint": "Вогонь — наслідок холоду.",
+      "explanation": {
+        "idea": "Наслідок — so.",
+        "steps": [
+          "Було холодно.",
+          "Тому розпалили вогонь — so."
+        ],
+        "answer": "Правильна відповідь: so.",
+        "wrong_options": [
+          "«because» — показав би, що холод виник через вогонь",
+          "«but» — протиставляє, а тут логіка наслідку",
+          "«although» — означав би поступку, якої немає"
+        ]
+      }
+    }
+  ],
+  "summary": [
+    "Причина: because (+ речення), because of (+ іменник).",
+    "Наслідок: so, as a result.",
+    "Протиставлення: but, although (+ речення), despite (+ іменник), however (між реченнями).",
+    "Умова: if, unless (= if not).",
+    "Послідовність: first, then, after that, finally.",
+    "Додавання: and, also, moreover, in addition."
+  ],
+  "cards": [
+    {
+      "front": "Because of ___",
+      "back": "+ іменник: because of the rain."
+    },
+    {
+      "front": "Although ___",
+      "back": "+ речення: although it rained."
+    },
+    {
+      "front": "Despite ___",
+      "back": "+ іменник чи -ing."
+    },
+    {
+      "front": "However",
+      "back": "Між реченнями, з комою."
+    },
+    {
+      "front": "Unless",
+      "back": "= if not."
+    },
+    {
+      "front": "So",
+      "back": "Наслідок."
+    }
+  ],
+  "review_note": "Claude Code 28.11.2026 (задача 66): урок написано за планом курсу; статус draft — потребує перевірки вчителем.",
+  "prerequisites": [
+    "eng.grammar_b1.14"
+  ],
+  "course_quality": "claude_written"
+}

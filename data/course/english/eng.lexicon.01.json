@@ -1,0 +1,267 @@
+{
+  "id": "eng.lexicon.01",
+  "subject_id": "english",
+  "module_id": "lexicon",
+  "title": "Я, родина, друзі й особисті стосунки",
+  "status": "draft",
+  "source_refs": [
+    "eng.program.lexicon"
+  ],
+  "estimated_minutes": 30,
+  "goal": "Ти зможеш зрозуміти й використати слова про особисті дані, родину, характер і дружбу.",
+  "why_this_matters": "Тема «Я, родина, друзі» — найчастіша в текстах НМТ: треба розуміти назви родичів, риси характеру й слова про стосунки.",
+  "theory": [
+    {
+      "heading": "Родина",
+      "text": "Parents (батьки), relatives (родичі), siblings (брати й сестри), grandparents, aunt, uncle, cousin (двоюрідний брат чи сестра), nephew (племінник), niece (племінниця)."
+    },
+    {
+      "heading": "Розширена родина",
+      "text": "Stepmother (мачуха), stepbrother (зведений брат), half-sister (сестра по одному з батьків), in-laws (родичі чоловіка чи дружини)."
+    },
+    {
+      "heading": "Позитивні риси",
+      "text": "Kind, generous (щедрий), reliable (надійний), honest, patient (терплячий), hard-working, sociable (товариський), confident (упевнений)."
+    },
+    {
+      "heading": "Негативні риси",
+      "text": "Selfish (егоїстичний), lazy, rude, stubborn (упертий), jealous (заздрісний), mean (скупий; злий)."
+    },
+    {
+      "heading": "Стосунки",
+      "text": "Get on well with (ладнати), fall out with (посваритися), make up (помиритися), rely on (покладатися на), look up to (рівнятися на), have a lot in common (мати багато спільного)."
+    },
+    {
+      "heading": "Особисті дані",
+      "text": "Full name, date of birth, nationality, address, occupation (рід занять), marital status (сімейний стан)."
+    },
+    {
+      "heading": "Хибні друзі перекладача",
+      "text": "Sympathetic — співчутливий, а не «симпатичний» (це good-looking). Relative — родич, а не «відносний»."
+    },
+    {
+      "heading": "Як описати людину",
+      "text": "Описуючи людину, поєднуй рису з прикладом: «She is reliable — she always keeps her promises»."
+    }
+  ],
+  "worked_examples": [
+    {
+      "prompt": "Хто такий nephew?",
+      "solution": "Син брата чи сестри — племінник.",
+      "explanation": "Niece — племінниця."
+    },
+    {
+      "prompt": "Оберіть: I ___ my sister — we have a lot in common. (get on well with / fall out with)",
+      "solution": "get on well with.",
+      "explanation": "Багато спільного — ладнаємо."
+    },
+    {
+      "prompt": "Що означає «He is stubborn»?",
+      "solution": "Він упертий.",
+      "explanation": "Stubborn — той, хто не змінює думки."
+    }
+  ],
+  "common_traps": [
+    {
+      "trap": "Перекладати sympathetic як «симпатичний»",
+      "fix": "Sympathetic — співчутливий; симпатичний — good-looking."
+    },
+    {
+      "trap": "Плутати cousin і nephew",
+      "fix": "Cousin — двоюрідний брат чи сестра; nephew — племінник."
+    },
+    {
+      "trap": "Плутати make up і fall out",
+      "fix": "Fall out — посваритися; make up — помиритися."
+    }
+  ],
+  "mini_test": [
+    {
+      "id": "eng.lexicon.01.check.01",
+      "prompt": "My mother’s sister’s son is my ___.",
+      "choices": [
+        "nephew",
+        "uncle",
+        "brother-in-law",
+        "cousin"
+      ],
+      "answer": 3,
+      "hint": "Син тітки.",
+      "explanation": {
+        "idea": "Син тітки — двоюрідний брат.",
+        "steps": [
+          "Сестра мами — тітка.",
+          "Її син — cousin."
+        ],
+        "answer": "Правильна відповідь: cousin.",
+        "wrong_options": [
+          "«nephew» — син мого брата чи сестри",
+          "«uncle» — брат батька чи матері",
+          "«brother-in-law» — брат чоловіка чи дружини або чоловік сестри"
+        ]
+      }
+    },
+    {
+      "id": "eng.lexicon.01.check.02",
+      "prompt": "You can always count on Taras; he is very ___.",
+      "choices": [
+        "selfish",
+        "lazy",
+        "reliable",
+        "jealous"
+      ],
+      "answer": 2,
+      "hint": "Count on — покладатися.",
+      "explanation": {
+        "idea": "На кого можна покластися — reliable.",
+        "steps": [
+          "Count on — покладатися.",
+          "Надійна людина — reliable."
+        ],
+        "answer": "Правильна відповідь: reliable.",
+        "wrong_options": [
+          "«selfish» — егоїст думає лише про себе, на нього важко покластися",
+          "«lazy» — ледачий не виконує обіцянок",
+          "«jealous» — заздрісність не пов’язана з надійністю"
+        ]
+      }
+    },
+    {
+      "id": "eng.lexicon.01.check.03",
+      "prompt": "We ___ last week, but yesterday we made up.",
+      "choices": [
+        "got on well",
+        "fell out",
+        "looked up to",
+        "relied on"
+      ],
+      "answer": 1,
+      "hint": "Помирилися — отже, перед тим посварилися.",
+      "explanation": {
+        "idea": "Fall out — посваритися.",
+        "steps": [
+          "Made up — помирилися.",
+          "Перед цим — fell out."
+        ],
+        "answer": "Правильна відповідь: fell out.",
+        "wrong_options": [
+          "«got on well» — ладнали — тоді не треба було б миритися",
+          "«looked up to» — рівнятися на когось — не сварка",
+          "«relied on» — покладатися — не протилежне до примирення"
+        ]
+      }
+    },
+    {
+      "id": "eng.lexicon.01.check.04",
+      "prompt": "She always shares her sweets with everyone. She is ___.",
+      "choices": [
+        "generous",
+        "mean",
+        "stubborn",
+        "rude"
+      ],
+      "answer": 0,
+      "hint": "Ділиться з усіма.",
+      "explanation": {
+        "idea": "Щедра — generous.",
+        "steps": [
+          "Ділиться — щедрість.",
+          "Generous."
+        ],
+        "answer": "Правильна відповідь: generous.",
+        "wrong_options": [
+          "«mean» — скупий, протилежне",
+          "«stubborn» — упертість не стосується поділу",
+          "«rude» — грубість не стосується поділу"
+        ]
+      }
+    },
+    {
+      "id": "eng.lexicon.01.check.05",
+      "prompt": "What does «sympathetic» mean?",
+      "choices": [
+        "showing understanding of someone’s problems",
+        "good-looking and attractive",
+        "very funny and loud",
+        "strict and serious"
+      ],
+      "answer": 0,
+      "hint": "Хибний друг перекладача.",
+      "explanation": {
+        "idea": "Sympathetic — співчутливий.",
+        "steps": [
+          "Схожість із «симпатичний» оманлива.",
+          "Значення — співчутливий."
+        ],
+        "answer": "Правильна відповідь: showing understanding of someone’s problems.",
+        "wrong_options": [
+          "«good-looking and attractive» — це значення good-looking, а не sympathetic",
+          "«very funny and loud» — це опис веселої людини",
+          "«strict and serious» — це опис суворої людини"
+        ]
+      }
+    },
+    {
+      "id": "eng.lexicon.01.check.06",
+      "prompt": "Many young players ___ the team captain — they want to be like him.",
+      "choices": [
+        "fall out with",
+        "look up to",
+        "make up with",
+        "get rid of"
+      ],
+      "answer": 1,
+      "hint": "Хочуть бути схожими.",
+      "explanation": {
+        "idea": "Look up to — рівнятися на.",
+        "steps": [
+          "Хочуть бути як капітан.",
+          "Look up to."
+        ],
+        "answer": "Правильна відповідь: look up to.",
+        "wrong_options": [
+          "«fall out with» — посваритися — протилежне до захоплення",
+          "«make up with» — помиритися передбачає сварку",
+          "«get rid of» — позбутися — протилежне значення"
+        ]
+      }
+    }
+  ],
+  "summary": [
+    "Родина: siblings, cousin, nephew, niece, in-laws, stepbrother.",
+    "Риси: reliable, generous, patient, sociable; selfish, stubborn, jealous.",
+    "Стосунки: get on well, fall out, make up, rely on, look up to.",
+    "Sympathetic — співчутливий, а не «симпатичний».",
+    "Relative — родич.",
+    "Описуючи рису, наводь приклад."
+  ],
+  "cards": [
+    {
+      "front": "Cousin",
+      "back": "Двоюрідний брат чи сестра."
+    },
+    {
+      "front": "Nephew / niece",
+      "back": "Племінник / племінниця."
+    },
+    {
+      "front": "Reliable",
+      "back": "Надійний."
+    },
+    {
+      "front": "Fall out / make up",
+      "back": "Посваритися / помиритися."
+    },
+    {
+      "front": "Look up to",
+      "back": "Рівнятися на когось."
+    },
+    {
+      "front": "Sympathetic",
+      "back": "Співчутливий."
+    }
+  ],
+  "review_note": "Claude Code 28.11.2026 (задача 66): урок написано за планом курсу; статус draft — потребує перевірки вчителем.",
+  "prerequisites": [],
+  "course_quality": "claude_written"
+}

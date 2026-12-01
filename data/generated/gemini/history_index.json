@@ -1,0 +1,54 @@
+{
+  "format": "vektor-gemini-subject-index",
+  "version": 1,
+  "subject": "history",
+  "source": {
+    "id": "gemini-2-pack2",
+    "label": "Gemini 2 package 2",
+    "org": "Gemini",
+    "status": "draft"
+  },
+  "chunks": {
+    "hist.causes": {
+      "file": "history/hist_causes.json",
+      "count": 135,
+      "bytes": 328315
+    },
+    "hist.chronology": {
+      "file": "history/hist_chronology.json",
+      "count": 417,
+      "bytes": 1038529
+    },
+    "hist.culture": {
+      "file": "history/hist_culture.json",
+      "count": 170,
+      "bytes": 427446
+    },
+    "hist.maps": {
+      "file": "history/hist_maps.json",
+      "count": 7,
+      "bytes": 15934
+    },
+    "hist.people": {
+      "file": "history/hist_people.json",
+      "count": 211,
+      "bytes": 523574
+    },
+    "hist.periods": {
+      "file": "history/hist_periods.json",
+      "count": 100,
+      "bytes": 241478
+    },
+    "hist.sources": {
+      "file": "history/hist_sources.json",
+      "count": 30,
+      "bytes": 78231
+    },
+    "hist.statehood": {
+      "file": "history/hist_statehood.json",
+      "count": 1130,
+      "bytes": 2782279
+    }
+  },
+  "count": 2200
+}

@@ -1,0 +1,1722 @@
+{
+  "synthetic": true,
+  "banner": "СИНТЕТИЧНІ ДАНІ — НЕ РЕЗУЛЬТАТ ПІЛОТУ",
+  "seed": 1,
+  "minimum_attempts_per_participant": 20,
+  "cleaning": {
+    "stages": [
+      {
+        "stage": "Усі рядки у файлах",
+        "n": 120
+      },
+      {
+        "stage": "Після дедуплікації",
+        "n": 120
+      },
+      {
+        "stage": "Допустимі режими практики",
+        "n": 120
+      },
+      {
+        "stage": "Спроби після виключення учасників із < 20 спробами",
+        "n": 120
+      }
+    ],
+    "excluded_low_attempt_participants": [],
+    "excluded_modes": 0
+  },
+  "participants": {
+    "total": 5,
+    "by_assigned_variant": {
+      "frequency": 3,
+      "bkt_graph": 2
+    },
+    "attempts_per_participant": {
+      "median": 24,
+      "min": 24,
+      "max": 24
+    },
+    "active_days": {
+      "synthetic-01": 2,
+      "synthetic-02": 2,
+      "synthetic-03": 2,
+      "synthetic-04": 2,
+      "synthetic-05": 2
+    }
+  },
+  "attempts": {
+    "total": 120,
+    "by_subject": {
+      "math": {
+        "title": "Математика",
+        "attempts": 120,
+        "correct": 80,
+        "accuracy": 0.6666666666666666
+      },
+      "english": {
+        "title": "Англійська мова",
+        "attempts": 0,
+        "correct": 0,
+        "accuracy": null
+      },
+      "ukrainian": {
+        "title": "Українська мова",
+        "attempts": 0,
+        "correct": 0,
+        "accuracy": null
+      },
+      "history": {
+        "title": "Історія України",
+        "attempts": 0,
+        "correct": 0,
+        "accuracy": null
+      }
+    },
+    "by_topic": {
+      "math.linear_equations": {
+        "title": "Лінійні рівняння",
+        "attempts": 120,
+        "errors": 40,
+        "accuracy": 0.6666666666666666
+      }
+    },
+    "error_types": {},
+    "median_seconds": 31.5
+  },
+  "offline_model_evaluation": {
+    "metadata": {
+      "synthetic": true,
+      "content_version": "2026-11-10.70",
+      "bkt_version": "bkt-v0-assumed",
+      "seed": 1,
+      "split": "chronological per participant",
+      "train_fraction": 0.7,
+      "participants": 5,
+      "eligible_attempts": 120,
+      "test_attempts": 40,
+      "topics": 42,
+      "allowed_modes": [
+        "diagnostic",
+        "learn",
+        "lesson",
+        "mistakes",
+        "placement",
+        "random20",
+        "topicQuiz"
+      ],
+      "limitation": "Офлайн hit@3 приблизний: історичні учні бачили рекомендації попередньої версії; причинний ефект не оцінюється."
+    },
+    "prospective": {
+      "frequency": {
+        "shown_topics": 3,
+        "practiced_24h": 3,
+        "correct_7d": 3,
+        "practice_rate_24h": 1.0,
+        "correct_rate_7d": 1.0,
+        "note": "недостатньо даних (n < 5)"
+      },
+      "bkt_graph": {
+        "shown_topics": 2,
+        "practiced_24h": 2,
+        "correct_7d": 2,
+        "practice_rate_24h": 1.0,
+        "correct_rate_7d": 1.0,
+        "note": "недостатньо даних (n < 5)"
+      }
+    },
+    "variants": {
+      "frequency": {
+        "n": 40,
+        "auc_roc": 0.1043956043956044,
+        "rmse": 0.4892754071944838,
+        "brier": 0.23939042408532796,
+        "log_loss": 0.6738301489949471,
+        "note": "",
+        "n_errors": 14,
+        "hit_at_3": 1.0,
+        "ci_95": {
+          "hit_at_3": {
+            "low": 1.0,
+            "high": 1.0,
+            "note": "",
+            "iterations": 1000
+          },
+          "auc_roc": {
+            "low": 0.02197802197802198,
+            "high": 0.13675213675213677,
+            "note": "",
+            "iterations": 1000
+          },
+          "brier": {
+            "low": 0.22484399793577667,
+            "high": 0.24674408964516575,
+            "note": "",
+            "iterations": 1000
+          }
+        },
+        "hit_at_3_informative": {
+          "value": null,
+          "n": 0
+        }
+      },
+      "bkt": {
+        "n": 40,
+        "auc_roc": 0.14560439560439561,
+        "rmse": 0.5385236418134818,
+        "brier": 0.29000771279205523,
+        "log_loss": 0.8744315346937951,
+        "note": "",
+        "n_errors": 14,
+        "hit_at_3": 1.0,
+        "ci_95": {
+          "hit_at_3": {
+            "low": 1.0,
+            "high": 1.0,
+            "note": "",
+            "iterations": 1000
+          },
+          "auc_roc": {
+            "low": 0.10133333333333333,
+            "high": 0.15773809523809523,
+            "note": "",
+            "iterations": 1000
+          },
+          "brier": {
+            "low": 0.2500223346013119,
+            "high": 0.31000193513354996,
+            "note": "",
+            "iterations": 1000
+          }
+        },
+        "hit_at_3_informative": {
+          "value": null,
+          "n": 0
+        }
+      },
+      "bkt_graph": {
+        "n": 40,
+        "auc_roc": 0.14560439560439561,
+        "rmse": 0.5385236418134818,
+        "brier": 0.29000771279205523,
+        "log_loss": 0.8744315346937951,
+        "note": "",
+        "n_errors": 14,
+        "hit_at_3": 1.0,
+        "ci_95": {
+          "hit_at_3": {
+            "low": 1.0,
+            "high": 1.0,
+            "note": "",
+            "iterations": 1000
+          },
+          "auc_roc": {
+            "low": 0.10133333333333333,
+            "high": 0.15773809523809523,
+            "note": "",
+            "iterations": 1000
+          },
+          "brier": {
+            "low": 0.2500223346013119,
+            "high": 0.31000193513354996,
+            "note": "",
+            "iterations": 1000
+          }
+        },
+        "hit_at_3_informative": {
+          "value": null,
+          "n": 0
+        }
+      },
+      "fixed": {
+        "n_errors": 14,
+        "hit_at_3": 0.0,
+        "ci_95": {
+          "hit_at_3": {
+            "low": 0.0,
+            "high": 0.0,
+            "note": "",
+            "iterations": 1000
+          }
+        },
+        "hit_at_3_informative": {
+          "value": null,
+          "n": 0
+        }
+      },
+      "baselines": {
+        "recent": {
+          "n_errors": 14,
+          "hit_at_3": 1.0,
+          "ci_95": {
+            "low": 1.0,
+            "high": 1.0,
+            "note": "",
+            "iterations": 1000
+          }
+        },
+        "random": {
+          "n_errors": 14,
+          "hit_at_3": 0.42857142857142855,
+          "ci_95": {
+            "low": 0.2,
+            "high": 0.75,
+            "note": "",
+            "iterations": 1000
+          }
+        }
+      }
+    }
+  },
+  "bkt_parameter_fit": {
+    "training_fraction": 0.7,
+    "minimum_training_attempts_per_subject": 300,
+    "training_attempts": 80,
+    "data_sufficiency": {
+      "participants_with_test_attempts": 5,
+      "status": "adequate_for_descriptive_bootstrap",
+      "note": ""
+    },
+    "fitted_parameters_by_subject": {
+      "math": {
+        "status": "insufficient_data",
+        "n_train": 80,
+        "minimum": 300,
+        "parameters": null,
+        "log_likelihood": null
+      },
+      "english": {
+        "status": "insufficient_data",
+        "n_train": 0,
+        "minimum": 300,
+        "parameters": null,
+        "log_likelihood": null
+      },
+      "ukrainian": {
+        "status": "insufficient_data",
+        "n_train": 0,
+        "minimum": 300,
+        "parameters": null,
+        "log_likelihood": null
+      },
+      "history": {
+        "status": "insufficient_data",
+        "n_train": 0,
+        "minimum": 300,
+        "parameters": null,
+        "log_likelihood": null
+      }
+    },
+    "hierarchical_fit": {
+      "global": {
+        "parameters": {
+          "p_init": 0.9999962100112711,
+          "learn": 0.9999667129935326,
+          "slip": 0.299999,
+          "guess": 0.299999
+        },
+        "log_likelihood": -50.56375301878484,
+        "iterations": 53,
+        "ll_trajectory": [
+          -68.31569359750827,
+          -51.83765929047735,
+          -51.22064924057227,
+          -50.94749201573012,
+          -50.80592869222053,
+          -50.72519190990035,
+          -50.675891191852905,
+          -50.6441542220352,
+          -50.622840974924706,
+          -50.608027438459715,
+          -50.59743866745835,
+          -50.589694492492164,
+          -50.58392392176367,
+          -50.57955796367116,
+          -50.576213440142055,
+          -50.573625317811135,
+          -50.571605938107226,
+          -50.57001968762303,
+          -50.56876681370899,
+          -50.567772813793944,
+          -50.56698131211023,
+          -50.56634917211946,
+          -50.5658430749943,
+          -50.56543708001529,
+          -50.565110855786145,
+          -50.56484837832195,
+          -50.56463695975276,
+          -50.56446651495312,
+          -50.564329001955926,
+          -50.56421799103519,
+          -50.56412833023121,
+          -50.56405588396234,
+          -50.563997327566476,
+          -50.56394998501014,
+          -50.563911700164205,
+          -50.563880734348636,
+          -50.563855684548365,
+          -50.56383541797153,
+          -50.56381901957908,
+          -50.56380574994423,
+          -50.56379501136129,
+          -50.563786320557796,
+          -50.56377928670247,
+          -50.563773593667435,
+          -50.56376898571249,
+          -50.56376525592509,
+          -50.563762236881395,
+          -50.56375979309904,
+          -50.56375781493599,
+          -50.563756213657186,
+          -50.56375491744472,
+          -50.5637538681704,
+          -50.56375301878484
+        ],
+        "starts": 5,
+        "n_sequences": 5,
+        "n_observations": 80,
+        "method": "Baum–Welch EM, forget=0"
+      },
+      "subjects": {
+        "math": {
+          "status": "fitted",
+          "n": 80,
+          "fit": {
+            "parameters": {
+              "p_init": 0.9999963654465805,
+              "learn": 0.999985910485753,
+              "slip": 0.299999,
+              "guess": 0.299999
+            },
+            "log_likelihood": -50.56375287069889,
+            "iterations": 46,
+            "ll_trajectory": [
+              -52.9485945333639,
+              -50.660752017753815,
+              -50.60781353425842,
+              -50.59309336245228,
+              -50.586772313073105,
+              -50.5819173540293,
+              -50.57815380998457,
+              -50.5752138024978,
+              -50.57290244915537,
+              -50.57107574483369,
+              -50.56962580085188,
+              -50.56847080485208,
+              -50.56754806554825,
+              -50.56680910998339,
+              -50.566216170580695,
+              -50.56573962937775,
+              -50.56535613237258,
+              -50.5650471804098,
+              -50.56479806402003,
+              -50.564597049998724,
+              -50.56443475463075,
+              -50.564303656948084,
+              -50.56419771818134,
+              -50.56411208251895,
+              -50.564042840648895,
+              -50.56398684213887,
+              -50.563941546051765,
+              -50.56390490166002,
+              -50.56387525296498,
+              -50.563851262118106,
+              -50.56383184790041,
+              -50.56381613623188,
+              -50.56380342031365,
+              -50.56379312849833,
+              -50.563784798370364,
+              -50.56377805582304,
+              -50.56377259816033,
+              -50.56376818044357,
+              -50.56376460445597,
+              -50.56376170978076,
+              -50.56375936658617,
+              -50.5637574697898,
+              -50.56375593433793,
+              -50.56375469138612,
+              -50.5637536852089,
+              -50.56375287069889
+            ],
+            "starts": 5,
+            "n_sequences": 5,
+            "n_observations": 80,
+            "method": "Baum–Welch EM, forget=0"
+          }
+        }
+      },
+      "skills": {
+        "math|math.skill.linear_transposition": {
+          "status": "fitted_shrunk",
+          "n": 80,
+          "weight": 0.8888888888888888,
+          "parameters": {
+            "p_init": 0.9999969808299987,
+            "learn": 0.9999880154175024,
+            "slip": 0.299999,
+            "guess": 0.299999
+          },
+          "raw_fit": {
+            "parameters": {
+              "p_init": 0.9999970577529259,
+              "learn": 0.999988278533971,
+              "slip": 0.299999,
+              "guess": 0.299999
+            },
+            "log_likelihood": -50.563752211343164,
+            "iterations": 2,
+            "ll_trajectory": [
+              -50.56375287069889,
+              -50.563752211343164
+            ],
+            "starts": 5,
+            "n_sequences": 5,
+            "n_observations": 80,
+            "method": "Baum–Welch EM, forget=0"
+          }
+        }
+      },
+      "min_attempts": 30,
+      "shrink_k": 10.0,
+      "shrink_k_validation": {
+        "method": "chronological inner validation within outer train",
+        "n": 20,
+        "candidates": [
+          10.0,
+          25.0,
+          50.0,
+          100.0
+        ],
+        "scores": {
+          "10.0": 0.6108644468753572,
+          "25.0": 0.6108644518620733,
+          "50.0": 0.6108644571510193,
+          "100.0": 0.6108644627705297
+        }
+      },
+      "method": "hierarchical EM with empirical shrinkage"
+    },
+    "test_metrics": {
+      "assumed": {
+        "n": 40,
+        "auc_roc": 0.14560439560439561,
+        "rmse": 0.5385236418134818,
+        "brier": 0.29000771279205523,
+        "log_loss": 0.8744315346937951,
+        "note": "",
+        "ci_95": {
+          "auc_roc": {
+            "low": 0.10133333333333333,
+            "high": 0.15773809523809523,
+            "note": "",
+            "iterations": 1000
+          },
+          "rmse": {
+            "low": 0.5000223341024997,
+            "high": 0.5567781740815188,
+            "note": "",
+            "iterations": 1000
+          },
+          "brier": {
+            "low": 0.2500223346013119,
+            "high": 0.31000193513354996,
+            "note": "",
+            "iterations": 1000
+          },
+          "log_loss": {
+            "low": 0.7646510449619144,
+            "high": 0.9293303590405454,
+            "note": "",
+            "iterations": 1000
+          }
+        },
+        "calibration_10_bins": [
+          {
+            "bin": 0,
+            "low": 0.0,
+            "high": 0.1,
+            "n": 0,
+            "mean_predicted": null,
+            "observed_accuracy": null
+          },
+          {
+            "bin": 1,
+            "low": 0.1,
+            "high": 0.2,
+            "n": 0,
+            "mean_predicted": null,
+            "observed_accuracy": null
+          },
+          {
+            "bin": 2,
+            "low": 0.2,
+            "high": 0.3,
+            "n": 0,
+            "mean_predicted": null,
+            "observed_accuracy": null
+          },
+          {
+            "bin": 3,
+            "low": 0.3,
+            "high": 0.4,
+            "n": 0,
+            "mean_predicted": null,
+            "observed_accuracy": null
+          },
+          {
+            "bin": 4,
+            "low": 0.4,
+            "high": 0.5,
+            "n": 0,
+            "mean_predicted": null,
+            "observed_accuracy": null
+          },
+          {
+            "bin": 5,
+            "low": 0.5,
+            "high": 0.6,
+            "n": 0,
+            "mean_predicted": null,
+            "observed_accuracy": null
+          },
+          {
+            "bin": 6,
+            "low": 0.6,
+            "high": 0.7,
+            "n": 0,
+            "mean_predicted": null,
+            "observed_accuracy": null
+          },
+          {
+            "bin": 7,
+            "low": 0.7,
+            "high": 0.8,
+            "n": 0,
+            "mean_predicted": null,
+            "observed_accuracy": null
+          },
+          {
+            "bin": 8,
+            "low": 0.8,
+            "high": 0.9,
+            "n": 40,
+            "mean_predicted": 0.899843104337959,
+            "observed_accuracy": 0.65
+          },
+          {
+            "bin": 9,
+            "low": 0.9,
+            "high": 1.0,
+            "n": 40,
+            "mean_predicted": 0.899843104337959,
+            "observed_accuracy": 0.65
+          }
+        ]
+      },
+      "grid": {
+        "n": 40,
+        "auc_roc": 0.14560439560439561,
+        "rmse": 0.5385236418134818,
+        "brier": 0.29000771279205523,
+        "log_loss": 0.8744315346937951,
+        "note": "",
+        "ci_95": {
+          "auc_roc": {
+            "low": 0.10133333333333333,
+            "high": 0.15773809523809523,
+            "note": "",
+            "iterations": 1000
+          },
+          "rmse": {
+            "low": 0.5000223341024997,
+            "high": 0.5567781740815188,
+            "note": "",
+            "iterations": 1000
+          },
+          "brier": {
+            "low": 0.2500223346013119,
+            "high": 0.31000193513354996,
+            "note": "",
+            "iterations": 1000
+          },
+          "log_loss": {
+            "low": 0.7646510449619144,
+            "high": 0.9293303590405454,
+            "note": "",
+            "iterations": 1000
+          }
+        },
+        "calibration_10_bins": [
+          {
+            "bin": 0,
+            "low": 0.0,
+            "high": 0.1,
+            "n": 0,
+            "mean_predicted": null,
+            "observed_accuracy": null
+          },
+          {
+            "bin": 1,
+            "low": 0.1,
+            "high": 0.2,
+            "n": 0,
+            "mean_predicted": null,
+            "observed_accuracy": null
+          },
+          {
+            "bin": 2,
+            "low": 0.2,
+            "high": 0.3,
+            "n": 0,
+            "mean_predicted": null,
+            "observed_accuracy": null
+          },
+          {
+            "bin": 3,
+            "low": 0.3,
+            "high": 0.4,
+            "n": 0,
+            "mean_predicted": null,
+            "observed_accuracy": null
+          },
+          {
+            "bin": 4,
+            "low": 0.4,
+            "high": 0.5,
+            "n": 0,
+            "mean_predicted": null,
+            "observed_accuracy": null
+          },
+          {
+            "bin": 5,
+            "low": 0.5,
+            "high": 0.6,
+            "n": 0,
+            "mean_predicted": null,
+            "observed_accuracy": null
+          },
+          {
+            "bin": 6,
+            "low": 0.6,
+            "high": 0.7,
+            "n": 0,
+            "mean_predicted": null,
+            "observed_accuracy": null
+          },
+          {
+            "bin": 7,
+            "low": 0.7,
+            "high": 0.8,
+            "n": 0,
+            "mean_predicted": null,
+            "observed_accuracy": null
+          },
+          {
+            "bin": 8,
+            "low": 0.8,
+            "high": 0.9,
+            "n": 40,
+            "mean_predicted": 0.899843104337959,
+            "observed_accuracy": 0.65
+          },
+          {
+            "bin": 9,
+            "low": 0.9,
+            "high": 1.0,
+            "n": 40,
+            "mean_predicted": 0.899843104337959,
+            "observed_accuracy": 0.65
+          }
+        ]
+      },
+      "em_global": {
+        "n": 40,
+        "auc_roc": 0.5,
+        "rmse": 0.47958325658951023,
+        "brier": 0.230000100001,
+        "log_loss": 0.6532294331720994,
+        "note": "",
+        "ci_95": {
+          "auc_roc": {
+            "low": 0.5,
+            "high": 0.5,
+            "note": "",
+            "iterations": 1000
+          },
+          "rmse": {
+            "low": 0.45825756949667507,
+            "high": 0.48989810165074127,
+            "note": "",
+            "iterations": 1000
+          },
+          "brier": {
+            "low": 0.210000000001,
+            "high": 0.240000150001,
+            "note": "",
+            "iterations": 1000
+          },
+          "log_loss": {
+            "low": 0.6108643020572744,
+            "high": 0.674411998729512,
+            "note": "",
+            "iterations": 1000
+          }
+        },
+        "calibration_10_bins": [
+          {
+            "bin": 0,
+            "low": 0.0,
+            "high": 0.1,
+            "n": 0,
+            "mean_predicted": null,
+            "observed_accuracy": null
+          },
+          {
+            "bin": 1,
+            "low": 0.1,
+            "high": 0.2,
+            "n": 0,
+            "mean_predicted": null,
+            "observed_accuracy": null
+          },
+          {
+            "bin": 2,
+            "low": 0.2,
+            "high": 0.3,
+            "n": 0,
+            "mean_predicted": null,
+            "observed_accuracy": null
+          },
+          {
+            "bin": 3,
+            "low": 0.3,
+            "high": 0.4,
+            "n": 0,
+            "mean_predicted": null,
+            "observed_accuracy": null
+          },
+          {
+            "bin": 4,
+            "low": 0.4,
+            "high": 0.5,
+            "n": 0,
+            "mean_predicted": null,
+            "observed_accuracy": null
+          },
+          {
+            "bin": 5,
+            "low": 0.5,
+            "high": 0.6,
+            "n": 0,
+            "mean_predicted": null,
+            "observed_accuracy": null
+          },
+          {
+            "bin": 6,
+            "low": 0.6,
+            "high": 0.7,
+            "n": 0,
+            "mean_predicted": null,
+            "observed_accuracy": null
+          },
+          {
+            "bin": 7,
+            "low": 0.7,
+            "high": 0.8,
+            "n": 40,
+            "mean_predicted": 0.700001,
+            "observed_accuracy": 0.65
+          },
+          {
+            "bin": 8,
+            "low": 0.8,
+            "high": 0.9,
+            "n": 0,
+            "mean_predicted": null,
+            "observed_accuracy": null
+          },
+          {
+            "bin": 9,
+            "low": 0.9,
+            "high": 1.0,
+            "n": 40,
+            "mean_predicted": 0.700001,
+            "observed_accuracy": 0.65
+          }
+        ]
+      },
+      "em_subject": {
+        "n": 40,
+        "auc_roc": 0.5,
+        "rmse": 0.47958325658951023,
+        "brier": 0.230000100001,
+        "log_loss": 0.6532294331720994,
+        "note": "",
+        "ci_95": {
+          "auc_roc": {
+            "low": 0.5,
+            "high": 0.5,
+            "note": "",
+            "iterations": 1000
+          },
+          "rmse": {
+            "low": 0.45825756949667507,
+            "high": 0.48989810165074127,
+            "note": "",
+            "iterations": 1000
+          },
+          "brier": {
+            "low": 0.210000000001,
+            "high": 0.240000150001,
+            "note": "",
+            "iterations": 1000
+          },
+          "log_loss": {
+            "low": 0.6108643020572744,
+            "high": 0.674411998729512,
+            "note": "",
+            "iterations": 1000
+          }
+        },
+        "calibration_10_bins": [
+          {
+            "bin": 0,
+            "low": 0.0,
+            "high": 0.1,
+            "n": 0,
+            "mean_predicted": null,
+            "observed_accuracy": null
+          },
+          {
+            "bin": 1,
+            "low": 0.1,
+            "high": 0.2,
+            "n": 0,
+            "mean_predicted": null,
+            "observed_accuracy": null
+          },
+          {
+            "bin": 2,
+            "low": 0.2,
+            "high": 0.3,
+            "n": 0,
+            "mean_predicted": null,
+            "observed_accuracy": null
+          },
+          {
+            "bin": 3,
+            "low": 0.3,
+            "high": 0.4,
+            "n": 0,
+            "mean_predicted": null,
+            "observed_accuracy": null
+          },
+          {
+            "bin": 4,
+            "low": 0.4,
+            "high": 0.5,
+            "n": 0,
+            "mean_predicted": null,
+            "observed_accuracy": null
+          },
+          {
+            "bin": 5,
+            "low": 0.5,
+            "high": 0.6,
+            "n": 0,
+            "mean_predicted": null,
+            "observed_accuracy": null
+          },
+          {
+            "bin": 6,
+            "low": 0.6,
+            "high": 0.7,
+            "n": 0,
+            "mean_predicted": null,
+            "observed_accuracy": null
+          },
+          {
+            "bin": 7,
+            "low": 0.7,
+            "high": 0.8,
+            "n": 40,
+            "mean_predicted": 0.700001,
+            "observed_accuracy": 0.65
+          },
+          {
+            "bin": 8,
+            "low": 0.8,
+            "high": 0.9,
+            "n": 0,
+            "mean_predicted": null,
+            "observed_accuracy": null
+          },
+          {
+            "bin": 9,
+            "low": 0.9,
+            "high": 1.0,
+            "n": 40,
+            "mean_predicted": 0.700001,
+            "observed_accuracy": 0.65
+          }
+        ]
+      },
+      "em_skill_shrunk": {
+        "n": 40,
+        "auc_roc": 0.5,
+        "rmse": 0.47958325658951023,
+        "brier": 0.230000100001,
+        "log_loss": 0.6532294331720994,
+        "note": "",
+        "ci_95": {
+          "auc_roc": {
+            "low": 0.5,
+            "high": 0.5,
+            "note": "",
+            "iterations": 1000
+          },
+          "rmse": {
+            "low": 0.45825756949667507,
+            "high": 0.48989810165074127,
+            "note": "",
+            "iterations": 1000
+          },
+          "brier": {
+            "low": 0.210000000001,
+            "high": 0.240000150001,
+            "note": "",
+            "iterations": 1000
+          },
+          "log_loss": {
+            "low": 0.6108643020572744,
+            "high": 0.674411998729512,
+            "note": "",
+            "iterations": 1000
+          }
+        },
+        "calibration_10_bins": [
+          {
+            "bin": 0,
+            "low": 0.0,
+            "high": 0.1,
+            "n": 0,
+            "mean_predicted": null,
+            "observed_accuracy": null
+          },
+          {
+            "bin": 1,
+            "low": 0.1,
+            "high": 0.2,
+            "n": 0,
+            "mean_predicted": null,
+            "observed_accuracy": null
+          },
+          {
+            "bin": 2,
+            "low": 0.2,
+            "high": 0.3,
+            "n": 0,
+            "mean_predicted": null,
+            "observed_accuracy": null
+          },
+          {
+            "bin": 3,
+            "low": 0.3,
+            "high": 0.4,
+            "n": 0,
+            "mean_predicted": null,
+            "observed_accuracy": null
+          },
+          {
+            "bin": 4,
+            "low": 0.4,
+            "high": 0.5,
+            "n": 0,
+            "mean_predicted": null,
+            "observed_accuracy": null
+          },
+          {
+            "bin": 5,
+            "low": 0.5,
+            "high": 0.6,
+            "n": 0,
+            "mean_predicted": null,
+            "observed_accuracy": null
+          },
+          {
+            "bin": 6,
+            "low": 0.6,
+            "high": 0.7,
+            "n": 0,
+            "mean_predicted": null,
+            "observed_accuracy": null
+          },
+          {
+            "bin": 7,
+            "low": 0.7,
+            "high": 0.8,
+            "n": 40,
+            "mean_predicted": 0.700001,
+            "observed_accuracy": 0.65
+          },
+          {
+            "bin": 8,
+            "low": 0.8,
+            "high": 0.9,
+            "n": 0,
+            "mean_predicted": null,
+            "observed_accuracy": null
+          },
+          {
+            "bin": 9,
+            "low": 0.9,
+            "high": 1.0,
+            "n": 40,
+            "mean_predicted": 0.700001,
+            "observed_accuracy": 0.65
+          }
+        ]
+      }
+    },
+    "pairwise_differences": {
+      "grid_minus_assumed": {
+        "brier": 0.0,
+        "brier_ci95": {
+          "low": 0.0,
+          "high": 0.0,
+          "iterations": 1000,
+          "unit": "participant paired bootstrap"
+        },
+        "log_loss_ci95": {
+          "low": 0.0,
+          "high": 0.0,
+          "iterations": 1000,
+          "unit": "participant paired bootstrap"
+        },
+        "note": ""
+      },
+      "em_global_minus_assumed": {
+        "brier": -0.06000761279105524,
+        "brier_ci95": {
+          "low": -0.07000178513254995,
+          "high": -0.04002386784643497,
+          "iterations": 1000,
+          "unit": "participant paired bootstrap"
+        },
+        "log_loss_ci95": {
+          "low": -0.25491836031103343,
+          "high": -0.15379532238545002,
+          "iterations": 1000,
+          "unit": "participant paired bootstrap"
+        },
+        "note": ""
+      },
+      "em_subject_minus_assumed": {
+        "brier": -0.06000761279105524,
+        "brier_ci95": {
+          "low": -0.07000178513254995,
+          "high": -0.04002386784643497,
+          "iterations": 1000,
+          "unit": "participant paired bootstrap"
+        },
+        "log_loss_ci95": {
+          "low": -0.25491836031103343,
+          "high": -0.15379532238545002,
+          "iterations": 1000,
+          "unit": "participant paired bootstrap"
+        },
+        "note": ""
+      },
+      "em_skill_shrunk_minus_assumed": {
+        "brier": -0.06000761279105524,
+        "brier_ci95": {
+          "low": -0.07000178513254995,
+          "high": -0.04002386784643497,
+          "iterations": 1000,
+          "unit": "participant paired bootstrap"
+        },
+        "log_loss_ci95": {
+          "low": -0.25491836031103343,
+          "high": -0.15379532238545002,
+          "iterations": 1000,
+          "unit": "participant paired bootstrap"
+        },
+        "note": ""
+      }
+    },
+    "test_attempts": 40,
+    "models": [
+      "assumed",
+      "grid",
+      "em_global",
+      "em_subject",
+      "em_skill_shrunk"
+    ],
+    "split": "chronological per participant; fit uses train only"
+  },
+  "misconception_analysis": {
+    "wrong_attempts": 40,
+    "tagged_wrong_attempts": 0,
+    "tagged_fraction": 0.0,
+    "counts_by_misconception": {},
+    "counts_by_misconception_and_skill": {},
+    "repeat_attempts_same_participant_misconception": 0,
+    "random_distractor_repeat_attempts_mean": 0.0,
+    "randomization_replicates": 0
+  },
+  "prerequisite_edge_analysis": [
+    {
+      "prerequisite": "math.linear_equations",
+      "dependent": "math.functions",
+      "low_n": 0,
+      "high_n": 0,
+      "low_participants": 0,
+      "high_participants": 0,
+      "accuracy_low": null,
+      "accuracy_high": null,
+      "difference_high_minus_low": null,
+      "ci_95": {
+        "low": null,
+        "high": null
+      },
+      "status": "недостатньо даних",
+      "interpretation": "асоціація, не доказ причинності"
+    },
+    {
+      "prerequisite": "math.geometry",
+      "dependent": "math.solids",
+      "low_n": 0,
+      "high_n": 0,
+      "low_participants": 0,
+      "high_participants": 0,
+      "accuracy_low": null,
+      "accuracy_high": null,
+      "difference_high_minus_low": null,
+      "ci_95": {
+        "low": null,
+        "high": null
+      },
+      "status": "недостатньо даних",
+      "interpretation": "асоціація, не доказ причинності"
+    },
+    {
+      "prerequisite": "math.linear_equations",
+      "dependent": "math.quadratic_equations",
+      "low_n": 0,
+      "high_n": 0,
+      "low_participants": 0,
+      "high_participants": 0,
+      "accuracy_low": null,
+      "accuracy_high": null,
+      "difference_high_minus_low": null,
+      "ci_95": {
+        "low": null,
+        "high": null
+      },
+      "status": "недостатньо даних",
+      "interpretation": "асоціація, не доказ причинності"
+    },
+    {
+      "prerequisite": "math.linear_equations",
+      "dependent": "math.progressions",
+      "low_n": 0,
+      "high_n": 0,
+      "low_participants": 0,
+      "high_participants": 0,
+      "accuracy_low": null,
+      "accuracy_high": null,
+      "difference_high_minus_low": null,
+      "ci_95": {
+        "low": null,
+        "high": null
+      },
+      "status": "недостатньо даних",
+      "interpretation": "асоціація, не доказ причинності"
+    },
+    {
+      "prerequisite": "math.numbers",
+      "dependent": "math.probability",
+      "low_n": 0,
+      "high_n": 0,
+      "low_participants": 0,
+      "high_participants": 0,
+      "accuracy_low": null,
+      "accuracy_high": null,
+      "difference_high_minus_low": null,
+      "ci_95": {
+        "low": null,
+        "high": null
+      },
+      "status": "недостатньо даних",
+      "interpretation": "асоціація, не доказ причинності"
+    },
+    {
+      "prerequisite": "math.linear_equations",
+      "dependent": "math.inequalities",
+      "low_n": 0,
+      "high_n": 0,
+      "low_participants": 0,
+      "high_participants": 0,
+      "accuracy_low": null,
+      "accuracy_high": null,
+      "difference_high_minus_low": null,
+      "ci_95": {
+        "low": null,
+        "high": null
+      },
+      "status": "недостатньо даних",
+      "interpretation": "асоціація, не доказ причинності"
+    },
+    {
+      "prerequisite": "math.numbers",
+      "dependent": "math.powers_roots",
+      "low_n": 0,
+      "high_n": 0,
+      "low_participants": 0,
+      "high_participants": 0,
+      "accuracy_low": null,
+      "accuracy_high": null,
+      "difference_high_minus_low": null,
+      "ci_95": {
+        "low": null,
+        "high": null
+      },
+      "status": "недостатньо даних",
+      "interpretation": "асоціація, не доказ причинності"
+    },
+    {
+      "prerequisite": "math.functions",
+      "dependent": "math.trigonometry",
+      "low_n": 0,
+      "high_n": 0,
+      "low_participants": 0,
+      "high_participants": 0,
+      "accuracy_low": null,
+      "accuracy_high": null,
+      "difference_high_minus_low": null,
+      "ci_95": {
+        "low": null,
+        "high": null
+      },
+      "status": "недостатньо даних",
+      "interpretation": "асоціація, не доказ причинності"
+    },
+    {
+      "prerequisite": "math.geometry",
+      "dependent": "math.trigonometry",
+      "low_n": 0,
+      "high_n": 0,
+      "low_participants": 0,
+      "high_participants": 0,
+      "accuracy_low": null,
+      "accuracy_high": null,
+      "difference_high_minus_low": null,
+      "ci_95": {
+        "low": null,
+        "high": null
+      },
+      "status": "недостатньо даних",
+      "interpretation": "асоціація, не доказ причинності"
+    },
+    {
+      "prerequisite": "math.powers_roots",
+      "dependent": "math.exponential_logarithmic",
+      "low_n": 0,
+      "high_n": 0,
+      "low_participants": 0,
+      "high_participants": 0,
+      "accuracy_low": null,
+      "accuracy_high": null,
+      "difference_high_minus_low": null,
+      "ci_95": {
+        "low": null,
+        "high": null
+      },
+      "status": "недостатньо даних",
+      "interpretation": "асоціація, не доказ причинності"
+    },
+    {
+      "prerequisite": "math.functions",
+      "dependent": "math.derivative",
+      "low_n": 0,
+      "high_n": 0,
+      "low_participants": 0,
+      "high_participants": 0,
+      "accuracy_low": null,
+      "accuracy_high": null,
+      "difference_high_minus_low": null,
+      "ci_95": {
+        "low": null,
+        "high": null
+      },
+      "status": "недостатньо даних",
+      "interpretation": "асоціація, не доказ причинності"
+    },
+    {
+      "prerequisite": "math.functions",
+      "dependent": "math.vectors",
+      "low_n": 0,
+      "high_n": 0,
+      "low_participants": 0,
+      "high_participants": 0,
+      "accuracy_low": null,
+      "accuracy_high": null,
+      "difference_high_minus_low": null,
+      "ci_95": {
+        "low": null,
+        "high": null
+      },
+      "status": "недостатньо даних",
+      "interpretation": "асоціація, не доказ причинності"
+    },
+    {
+      "prerequisite": "math.probability",
+      "dependent": "math.combinatorics",
+      "low_n": 0,
+      "high_n": 0,
+      "low_participants": 0,
+      "high_participants": 0,
+      "accuracy_low": null,
+      "accuracy_high": null,
+      "difference_high_minus_low": null,
+      "ci_95": {
+        "low": null,
+        "high": null
+      },
+      "status": "недостатньо даних",
+      "interpretation": "асоціація, не доказ причинності"
+    },
+    {
+      "prerequisite": "eng.vocabulary",
+      "dependent": "eng.reading",
+      "low_n": 0,
+      "high_n": 0,
+      "low_participants": 0,
+      "high_participants": 0,
+      "accuracy_low": null,
+      "accuracy_high": null,
+      "difference_high_minus_low": null,
+      "ci_95": {
+        "low": null,
+        "high": null
+      },
+      "status": "недостатньо даних",
+      "interpretation": "асоціація, не доказ причинності"
+    },
+    {
+      "prerequisite": "eng.tenses",
+      "dependent": "eng.conditionals",
+      "low_n": 0,
+      "high_n": 0,
+      "low_participants": 0,
+      "high_participants": 0,
+      "accuracy_low": null,
+      "accuracy_high": null,
+      "difference_high_minus_low": null,
+      "ci_95": {
+        "low": null,
+        "high": null
+      },
+      "status": "недостатньо даних",
+      "interpretation": "асоціація, не доказ причинності"
+    },
+    {
+      "prerequisite": "eng.vocabulary",
+      "dependent": "eng.articles",
+      "low_n": 0,
+      "high_n": 0,
+      "low_participants": 0,
+      "high_participants": 0,
+      "accuracy_low": null,
+      "accuracy_high": null,
+      "difference_high_minus_low": null,
+      "ci_95": {
+        "low": null,
+        "high": null
+      },
+      "status": "недостатньо даних",
+      "interpretation": "асоціація, не доказ причинності"
+    },
+    {
+      "prerequisite": "eng.tenses",
+      "dependent": "eng.passive_voice",
+      "low_n": 0,
+      "high_n": 0,
+      "low_participants": 0,
+      "high_participants": 0,
+      "accuracy_low": null,
+      "accuracy_high": null,
+      "difference_high_minus_low": null,
+      "ci_95": {
+        "low": null,
+        "high": null
+      },
+      "status": "недостатньо даних",
+      "interpretation": "асоціація, не доказ причинності"
+    },
+    {
+      "prerequisite": "eng.vocabulary",
+      "dependent": "eng.word_formation",
+      "low_n": 0,
+      "high_n": 0,
+      "low_participants": 0,
+      "high_participants": 0,
+      "accuracy_low": null,
+      "accuracy_high": null,
+      "difference_high_minus_low": null,
+      "ci_95": {
+        "low": null,
+        "high": null
+      },
+      "status": "недостатньо даних",
+      "interpretation": "асоціація, не доказ причинності"
+    },
+    {
+      "prerequisite": "eng.articles",
+      "dependent": "eng.countability",
+      "low_n": 0,
+      "high_n": 0,
+      "low_participants": 0,
+      "high_participants": 0,
+      "accuracy_low": null,
+      "accuracy_high": null,
+      "difference_high_minus_low": null,
+      "ci_95": {
+        "low": null,
+        "high": null
+      },
+      "status": "недостатньо даних",
+      "interpretation": "асоціація, не доказ причинності"
+    },
+    {
+      "prerequisite": "ukr.phonetics",
+      "dependent": "ukr.spelling",
+      "low_n": 0,
+      "high_n": 0,
+      "low_participants": 0,
+      "high_participants": 0,
+      "accuracy_low": null,
+      "accuracy_high": null,
+      "difference_high_minus_low": null,
+      "ci_95": {
+        "low": null,
+        "high": null
+      },
+      "status": "недостатньо даних",
+      "interpretation": "асоціація, не доказ причинності"
+    },
+    {
+      "prerequisite": "ukr.spelling",
+      "dependent": "ukr.morphology",
+      "low_n": 0,
+      "high_n": 0,
+      "low_participants": 0,
+      "high_participants": 0,
+      "accuracy_low": null,
+      "accuracy_high": null,
+      "difference_high_minus_low": null,
+      "ci_95": {
+        "low": null,
+        "high": null
+      },
+      "status": "недостатньо даних",
+      "interpretation": "асоціація, не доказ причинності"
+    },
+    {
+      "prerequisite": "ukr.syntax",
+      "dependent": "ukr.punctuation",
+      "low_n": 0,
+      "high_n": 0,
+      "low_participants": 0,
+      "high_participants": 0,
+      "accuracy_low": null,
+      "accuracy_high": null,
+      "difference_high_minus_low": null,
+      "ci_95": {
+        "low": null,
+        "high": null
+      },
+      "status": "недостатньо даних",
+      "interpretation": "асоціація, не доказ причинності"
+    },
+    {
+      "prerequisite": "ukr.morphology",
+      "dependent": "ukr.word_formation",
+      "low_n": 0,
+      "high_n": 0,
+      "low_participants": 0,
+      "high_participants": 0,
+      "accuracy_low": null,
+      "accuracy_high": null,
+      "difference_high_minus_low": null,
+      "ci_95": {
+        "low": null,
+        "high": null
+      },
+      "status": "недостатньо даних",
+      "interpretation": "асоціація, не доказ причинності"
+    },
+    {
+      "prerequisite": "ukr.syntax",
+      "dependent": "ukr.text",
+      "low_n": 0,
+      "high_n": 0,
+      "low_participants": 0,
+      "high_participants": 0,
+      "accuracy_low": null,
+      "accuracy_high": null,
+      "difference_high_minus_low": null,
+      "ci_95": {
+        "low": null,
+        "high": null
+      },
+      "status": "недостатньо даних",
+      "interpretation": "асоціація, не доказ причинності"
+    },
+    {
+      "prerequisite": "hist.chronology",
+      "dependent": "hist.people",
+      "low_n": 0,
+      "high_n": 0,
+      "low_participants": 0,
+      "high_participants": 0,
+      "accuracy_low": null,
+      "accuracy_high": null,
+      "difference_high_minus_low": null,
+      "ci_95": {
+        "low": null,
+        "high": null
+      },
+      "status": "недостатньо даних",
+      "interpretation": "асоціація, не доказ причинності"
+    },
+    {
+      "prerequisite": "hist.chronology",
+      "dependent": "hist.causes",
+      "low_n": 0,
+      "high_n": 0,
+      "low_participants": 0,
+      "high_participants": 0,
+      "accuracy_low": null,
+      "accuracy_high": null,
+      "difference_high_minus_low": null,
+      "ci_95": {
+        "low": null,
+        "high": null
+      },
+      "status": "недостатньо даних",
+      "interpretation": "асоціація, не доказ причинності"
+    },
+    {
+      "prerequisite": "hist.chronology",
+      "dependent": "hist.periods",
+      "low_n": 0,
+      "high_n": 0,
+      "low_participants": 0,
+      "high_participants": 0,
+      "accuracy_low": null,
+      "accuracy_high": null,
+      "difference_high_minus_low": null,
+      "ci_95": {
+        "low": null,
+        "high": null
+      },
+      "status": "недостатньо даних",
+      "interpretation": "асоціація, не доказ причинності"
+    },
+    {
+      "prerequisite": "hist.periods",
+      "dependent": "hist.culture",
+      "low_n": 0,
+      "high_n": 0,
+      "low_participants": 0,
+      "high_participants": 0,
+      "accuracy_low": null,
+      "accuracy_high": null,
+      "difference_high_minus_low": null,
+      "ci_95": {
+        "low": null,
+        "high": null
+      },
+      "status": "недостатньо даних",
+      "interpretation": "асоціація, не доказ причинності"
+    },
+    {
+      "prerequisite": "hist.maps",
+      "dependent": "hist.sources",
+      "low_n": 0,
+      "high_n": 0,
+      "low_participants": 0,
+      "high_participants": 0,
+      "accuracy_low": null,
+      "accuracy_high": null,
+      "difference_high_minus_low": null,
+      "ci_95": {
+        "low": null,
+        "high": null
+      },
+      "status": "недостатньо даних",
+      "interpretation": "асоціація, не доказ причинності"
+    },
+    {
+      "prerequisite": "hist.chronology",
+      "dependent": "hist.statehood",
+      "low_n": 0,
+      "high_n": 0,
+      "low_participants": 0,
+      "high_participants": 0,
+      "accuracy_low": null,
+      "accuracy_high": null,
+      "difference_high_minus_low": null,
+      "ci_95": {
+        "low": null,
+        "high": null
+      },
+      "status": "недостатньо даних",
+      "interpretation": "асоціація, не доказ причинності"
+    }
+  ],
+  "bkt_trajectory": {
+    "participant_id": "synthetic-01",
+    "topic_id": "math.linear_equations",
+    "p": [
+      0.25,
+      0.664,
+      0.91509,
+      0.642119,
+      0.907428,
+      0.981379,
+      0.889298,
+      0.977389,
+      0.995704,
+      0.971972,
+      0.994651,
+      0.998997,
+      0.99331,
+      0.998745,
+      0.999765,
+      0.998426,
+      0.999706,
+      0.999945,
+      0.999631,
+      0.999931,
+      0.999987,
+      0.999914,
+      0.999984,
+      0.999997,
+      0.99998
+    ]
+  },
+  "warnings": [
+    "Це синтетичні дані для перевірки аналітичного стенда; не включати їх у результати дослідження.",
+    "Мала кількість учасників (n=5); висновки мають бути лише описовими.",
+    "У варіанті frequency лише 3 учасників; статистичної потужності недостатньо.",
+    "У варіанті bkt_graph лише 2 учасників; статистичної потужності недостатньо."
+  ],
+  "plots": [
+    "accuracy_by_day.svg",
+    "top_errors.svg",
+    "model_metrics.svg",
+    "bkt_trajectory.svg",
+    "prerequisite_edges.svg"
+  ]
+}

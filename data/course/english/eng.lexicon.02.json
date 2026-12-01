@@ -1,0 +1,269 @@
+{
+  "id": "eng.lexicon.02",
+  "subject_id": "english",
+  "module_id": "lexicon",
+  "title": "Дім, житло й побут",
+  "status": "draft",
+  "source_refs": [
+    "eng.program.lexicon"
+  ],
+  "estimated_minutes": 30,
+  "goal": "Ти зможеш описати кімнату, меблі, домашні справи та місце проживання.",
+  "why_this_matters": "Тексти НМТ про житло й побут описують кімнати, меблі й домашні обов’язки; без цієї лексики важко зрозуміти оголошення про оренду.",
+  "theory": [
+    {
+      "heading": "Типи житла",
+      "text": "Flat / apartment (квартира), detached house (окремий будинок), semi-detached (будинок на дві родини), cottage, block of flats (багатоквартирний будинок)."
+    },
+    {
+      "heading": "Кімнати й частини",
+      "text": "Living room, bedroom, kitchen, bathroom, hall (передпокій), attic (горище), basement (підвал), balcony, ground floor (перший поверх у Британії)."
+    },
+    {
+      "heading": "Меблі й техніка",
+      "text": "Wardrobe (шафа для одягу), chest of drawers (комод), shelf, armchair, cooker (плита), fridge, washing machine, dishwasher."
+    },
+    {
+      "heading": "Домашні справи",
+      "text": "Do the washing-up (мити посуд), do the laundry (прати), tidy up (прибирати), vacuum (пилососити), take out the rubbish (винести сміття), make the bed (застелити ліжко)."
+    },
+    {
+      "heading": "Оренда",
+      "text": "Rent (орендна плата; орендувати), landlord (орендодавець), tenant (орендар), furnished (мебльований), bills included (комунальні включено)."
+    },
+    {
+      "heading": "Опис житла",
+      "text": "Spacious (просторий), cosy (затишний), bright, noisy, close to (неподалік від), within walking distance (у пішій доступності)."
+    },
+    {
+      "heading": "Ground floor і перший поверх",
+      "text": "У Британії ground floor — наш перший поверх, а first floor — наш другий. Це важливо в оголошеннях."
+    },
+    {
+      "heading": "Make чи do в побуті",
+      "text": "Make the bed, але do the washing-up, do the laundry. Ці колокації треба запам’ятати."
+    }
+  ],
+  "worked_examples": [
+    {
+      "prompt": "Що означає «a furnished flat, bills included»?",
+      "solution": "Мебльована квартира, комунальні входять у ціну.",
+      "explanation": "Furnished — з меблями; bills included — рахунки включено."
+    },
+    {
+      "prompt": "Оберіть: I ___ the bed every morning. (make / do)",
+      "solution": "make.",
+      "explanation": "Make the bed — стала колокація."
+    },
+    {
+      "prompt": "На якому нашому поверсі «first floor» у британському оголошенні?",
+      "solution": "На другому.",
+      "explanation": "Ground floor — наш перший."
+    }
+  ],
+  "common_traps": [
+    {
+      "trap": "Казати «do the bed»",
+      "fix": "Make the bed."
+    },
+    {
+      "trap": "Вважати first floor першим поверхом",
+      "fix": "У Британії first floor — наш другий."
+    },
+    {
+      "trap": "Плутати landlord і tenant",
+      "fix": "Landlord — власник; tenant — орендар."
+    }
+  ],
+  "mini_test": [
+    {
+      "id": "eng.lexicon.02.check.01",
+      "prompt": "The person who owns a flat and rents it out is the ___.",
+      "choices": [
+        "landlord",
+        "tenant",
+        "neighbour",
+        "flatmate"
+      ],
+      "answer": 0,
+      "hint": "Власник, який здає житло.",
+      "explanation": {
+        "idea": "Landlord — орендодавець.",
+        "steps": [
+          "Owns and rents out — здає.",
+          "Landlord."
+        ],
+        "answer": "Правильна відповідь: landlord.",
+        "wrong_options": [
+          "«tenant» — той, хто орендує",
+          "«neighbour» — сусід живе поруч, але не здає квартиру",
+          "«flatmate» — той, хто живе разом з тобою"
+        ]
+      }
+    },
+    {
+      "id": "eng.lexicon.02.check.02",
+      "prompt": "After dinner, it’s my turn to do the ___.",
+      "choices": [
+        "washing-up",
+        "bed",
+        "rubbish",
+        "vacuum"
+      ],
+      "answer": 0,
+      "hint": "Після вечері миємо посуд.",
+      "explanation": {
+        "idea": "Do the washing-up.",
+        "steps": [
+          "Після вечері — посуд.",
+          "Do the washing-up."
+        ],
+        "answer": "Правильна відповідь: washing-up.",
+        "wrong_options": [
+          "«bed» — ліжко застеляють, і з make",
+          "«rubbish» — сміття виносять: take out the rubbish",
+          "«vacuum» — дієслово, з do не вживаємо"
+        ]
+      }
+    },
+    {
+      "id": "eng.lexicon.02.check.03",
+      "prompt": "We keep old boxes and the bikes in the ___ under the house.",
+      "choices": [
+        "attic",
+        "basement",
+        "balcony",
+        "hall"
+      ],
+      "answer": 1,
+      "hint": "Під будинком.",
+      "explanation": {
+        "idea": "Під будинком — підвал.",
+        "steps": [
+          "Under the house.",
+          "Basement."
+        ],
+        "answer": "Правильна відповідь: basement.",
+        "wrong_options": [
+          "«attic» — горище — над будинком",
+          "«balcony» — балкон — зовні на поверсі",
+          "«hall» — передпокій — біля вхідних дверей"
+        ]
+      }
+    },
+    {
+      "id": "eng.lexicon.02.check.04",
+      "prompt": "The flat is small but warm and comfortable — really ___.",
+      "choices": [
+        "spacious",
+        "noisy",
+        "cosy",
+        "empty"
+      ],
+      "answer": 2,
+      "hint": "Маленька, тепла й зручна.",
+      "explanation": {
+        "idea": "Затишна — cosy.",
+        "steps": [
+          "Warm and comfortable.",
+          "Cosy."
+        ],
+        "answer": "Правильна відповідь: cosy.",
+        "wrong_options": [
+          "«spacious» — просторий, а квартира маленька",
+          "«noisy» — шум не робить житло зручним",
+          "«empty» — порожнє житло не тепле й не затишне"
+        ]
+      }
+    },
+    {
+      "id": "eng.lexicon.02.check.05",
+      "prompt": "I hang my clothes in the ___.",
+      "choices": [
+        "dishwasher",
+        "cooker",
+        "shelf",
+        "wardrobe"
+      ],
+      "answer": 3,
+      "hint": "Меблі для одягу.",
+      "explanation": {
+        "idea": "Wardrobe — шафа для одягу.",
+        "steps": [
+          "Одяг вішаємо.",
+          "Wardrobe."
+        ],
+        "answer": "Правильна відповідь: wardrobe.",
+        "wrong_options": [
+          "«dishwasher» — посудомийна машина для посуду",
+          "«cooker» — плита для приготування їжі",
+          "«shelf» — на полиці одяг не вішають"
+        ]
+      }
+    },
+    {
+      "id": "eng.lexicon.02.check.06",
+      "prompt": "The advert says «bills included». This means:",
+      "choices": [
+        "the flat has new furniture",
+        "the rent covers gas, electricity and water",
+        "you must pay the bills separately",
+        "the flat is near a bank"
+      ],
+      "answer": 1,
+      "hint": "Bills — рахунки за комунальні послуги.",
+      "explanation": {
+        "idea": "Комунальні входять в оренду.",
+        "steps": [
+          "Bills — рахунки.",
+          "Included — включено."
+        ],
+        "answer": "Правильна відповідь: the rent covers gas, electricity and water.",
+        "wrong_options": [
+          "«the flat has new furniture» — меблі позначають словом furnished",
+          "«you must pay the bills separately» — це протилежне значення",
+          "«the flat is near a bank» — bills не означає банк"
+        ]
+      }
+    }
+  ],
+  "summary": [
+    "Житло: flat, detached house, block of flats.",
+    "Кімнати: hall, attic, basement; ground floor — наш перший поверх.",
+    "Меблі: wardrobe, chest of drawers; техніка: cooker, dishwasher.",
+    "Справи: do the washing-up, do the laundry, make the bed, take out the rubbish.",
+    "Оренда: landlord, tenant, furnished, bills included.",
+    "Опис: spacious, cosy, within walking distance."
+  ],
+  "cards": [
+    {
+      "front": "Landlord / tenant",
+      "back": "Орендодавець / орендар."
+    },
+    {
+      "front": "Make the bed",
+      "back": "Застелити ліжко."
+    },
+    {
+      "front": "Do the washing-up",
+      "back": "Помити посуд."
+    },
+    {
+      "front": "Basement / attic",
+      "back": "Підвал / горище."
+    },
+    {
+      "front": "Cosy",
+      "back": "Затишний."
+    },
+    {
+      "front": "Bills included",
+      "back": "Комунальні включено."
+    }
+  ],
+  "review_note": "Claude Code 28.11.2026 (задача 66): урок написано за планом курсу; статус draft — потребує перевірки вчителем.",
+  "prerequisites": [
+    "eng.lexicon.01"
+  ],
+  "course_quality": "claude_written"
+}

@@ -1,0 +1,13 @@
+item_type,item_id,verdict,comment
+lesson,math.linear_equations,,
+lesson,math.functions,,
+lesson,math.geometry,,
+lesson,math.solids,,
+lesson,math.numbers,,
+lesson,math.quadratic_equations,,
+lesson,math.progressions,,
+lesson,math.probability,,
+lesson,math.inequalities,,
+lesson,math.powers_roots,,
+lesson,math.trigonometry,,
+skill_graph,math-skill-graph-v1,,

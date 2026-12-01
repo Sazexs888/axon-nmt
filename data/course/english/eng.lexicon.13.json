@@ -1,0 +1,269 @@
+{
+  "id": "eng.lexicon.13",
+  "subject_id": "english",
+  "module_id": "lexicon",
+  "title": "Молодь, суспільство й наука",
+  "status": "draft",
+  "source_refs": [
+    "eng.program.lexicon"
+  ],
+  "estimated_minutes": 30,
+  "goal": "Ти зможеш читати про молодіжне життя, винаходи й вплив технологій.",
+  "why_this_matters": "Тексти про молодь, винаходи й технології на НМТ поєднують суспільну тему й наукову лексику; треба розуміти аргументи «за» й «проти».",
+  "theory": [
+    {
+      "heading": "Молодіжне життя",
+      "text": "Teenager, generation, peer pressure (тиск однолітків), volunteer, independence, part-time job, pocket money (кишенькові гроші)."
+    },
+    {
+      "heading": "Суспільство",
+      "text": "Community (громада), citizen, equality (рівність), rights, responsibility, tolerance, charity (благодійність). Тексти про громаду часто розповідають, як молодь допомагає старшим сусідам чи прибирає парки."
+    },
+    {
+      "heading": "Наука",
+      "text": "Research (дослідження), experiment, scientist, discovery (відкриття), invention (винахід), inventor, laboratory."
+    },
+    {
+      "heading": "Discovery і invention",
+      "text": "Discovery — відкриття того, що вже існувало (discovery of penicillin). Invention — створення нового (invention of the telephone)."
+    },
+    {
+      "heading": "Технології",
+      "text": "Artificial intelligence (штучний інтелект), robot, device, innovation, software, data, gadget. «Smart devices collect data about our habits», — так у текстах пояснюють, чому важлива приватність."
+    },
+    {
+      "heading": "Вплив технологій",
+      "text": "Advantage (перевага), disadvantage, benefit, drawback (недолік), addiction (залежність), screen time, digital skills."
+    },
+    {
+      "heading": "Аргументи",
+      "text": "On the one hand… on the other hand…, however, in my opinion, it is widely believed that… — ці фрази вводять аргументи й контраргументи."
+    },
+    {
+      "heading": "Колокації",
+      "text": "Carry out research, make a discovery, do an experiment, raise money for charity."
+    }
+  ],
+  "worked_examples": [
+    {
+      "prompt": "Чим discovery відрізняється від invention?",
+      "solution": "Discovery — відкриття наявного; invention — створення нового.",
+      "explanation": "Америку відкрили (discovery), телефон винайшли (invention)."
+    },
+    {
+      "prompt": "Що таке «peer pressure»?",
+      "solution": "Тиск однолітків.",
+      "explanation": "Коли друзі змушують поводитися певним чином."
+    },
+    {
+      "prompt": "Як сказати «проводити дослідження»?",
+      "solution": "Carry out research.",
+      "explanation": "Колокація carry out research."
+    }
+  ],
+  "common_traps": [
+    {
+      "trap": "Плутати discovery і invention",
+      "fix": "Discovery — відкриття; invention — винахід."
+    },
+    {
+      "trap": "Казати «make research»",
+      "fix": "Carry out / do research."
+    },
+    {
+      "trap": "Вважати drawback перевагою",
+      "fix": "Drawback — недолік."
+    }
+  ],
+  "mini_test": [
+    {
+      "id": "eng.lexicon.13.check.01",
+      "prompt": "The ___ of the light bulb changed people’s lives.",
+      "choices": [
+        "discovery",
+        "invention",
+        "drawback",
+        "charity"
+      ],
+      "answer": 1,
+      "hint": "Лампочку створили люди.",
+      "explanation": {
+        "idea": "Створення нового — invention.",
+        "steps": [
+          "Лампочки не існувало до винаходу.",
+          "Invention."
+        ],
+        "answer": "Правильна відповідь: invention.",
+        "wrong_options": [
+          "«discovery» — відкриття того, що вже існувало",
+          "«drawback» — недолік",
+          "«charity» — благодійність"
+        ]
+      }
+    },
+    {
+      "id": "eng.lexicon.13.check.02",
+      "prompt": "Many teenagers start smoking because of ___ from their friends.",
+      "choices": [
+        "pocket money",
+        "peer pressure",
+        "equality",
+        "research"
+      ],
+      "answer": 1,
+      "hint": "Вплив друзів.",
+      "explanation": {
+        "idea": "Тиск однолітків.",
+        "steps": [
+          "From their friends.",
+          "Peer pressure."
+        ],
+        "answer": "Правильна відповідь: peer pressure.",
+        "wrong_options": [
+          "«pocket money» — кишенькові гроші не змушують курити",
+          "«equality» — рівність не є тиском друзів",
+          "«research» — дослідження не стосується впливу друзів"
+        ]
+      }
+    },
+    {
+      "id": "eng.lexicon.13.check.03",
+      "prompt": "Scientists ___ research on the new vaccine for three years.",
+      "choices": [
+        "carried out",
+        "made up",
+        "gave up",
+        "took after"
+      ],
+      "answer": 0,
+      "hint": "Проводили дослідження.",
+      "explanation": {
+        "idea": "Carry out research.",
+        "steps": [
+          "Колокація з research.",
+          "Carried out."
+        ],
+        "answer": "Правильна відповідь: carried out.",
+        "wrong_options": [
+          "«made up» — make up — вигадати",
+          "«gave up» — give up — кинути",
+          "«took after» — take after — бути схожим на родича"
+        ]
+      }
+    },
+    {
+      "id": "eng.lexicon.13.check.04",
+      "prompt": "One ___ of social media is that it can be addictive.",
+      "choices": [
+        "benefit",
+        "advantage",
+        "drawback",
+        "invention"
+      ],
+      "answer": 2,
+      "hint": "Залежність — недолік.",
+      "explanation": {
+        "idea": "Drawback — недолік.",
+        "steps": [
+          "Addictive — погано.",
+          "Drawback."
+        ],
+        "answer": "Правильна відповідь: drawback.",
+        "wrong_options": [
+          "«benefit» — користь",
+          "«advantage» — перевага",
+          "«invention» — винахід"
+        ]
+      }
+    },
+    {
+      "id": "eng.lexicon.13.check.05",
+      "prompt": "Our class organised a concert to raise money for ___.",
+      "choices": [
+        "laboratory",
+        "addiction",
+        "software",
+        "charity"
+      ],
+      "answer": 3,
+      "hint": "Збір коштів на добру справу.",
+      "explanation": {
+        "idea": "Charity — благодійність.",
+        "steps": [
+          "Raise money for…",
+          "Charity."
+        ],
+        "answer": "Правильна відповідь: charity.",
+        "wrong_options": [
+          "«laboratory» — лабораторія — місце досліджень",
+          "«addiction» — залежність",
+          "«software» — програмне забезпечення"
+        ]
+      }
+    },
+    {
+      "id": "eng.lexicon.13.check.06",
+      "prompt": "___, the internet helps us learn; on the other hand, it can distract us.",
+      "choices": [
+        "On the one hand",
+        "In conclusion",
+        "For instance",
+        "As a result"
+      ],
+      "answer": 0,
+      "hint": "Пара з on the other hand.",
+      "explanation": {
+        "idea": "On the one hand… on the other hand.",
+        "steps": [
+          "Друга частина — on the other hand.",
+          "Перша — on the one hand."
+        ],
+        "answer": "Правильна відповідь: On the one hand.",
+        "wrong_options": [
+          "«In conclusion» — вводить висновок",
+          "«For instance» — вводить приклад",
+          "«As a result» — вводить наслідок"
+        ]
+      }
+    }
+  ],
+  "summary": [
+    "Молодь: generation, peer pressure, volunteer, pocket money.",
+    "Суспільство: community, equality, rights, charity.",
+    "Discovery — відкриття; invention — винахід.",
+    "Carry out research, make a discovery, do an experiment.",
+    "Advantage / benefit — плюси; disadvantage / drawback — мінуси.",
+    "On the one hand… on the other hand."
+  ],
+  "cards": [
+    {
+      "front": "Invention",
+      "back": "Винахід."
+    },
+    {
+      "front": "Discovery",
+      "back": "Відкриття."
+    },
+    {
+      "front": "Peer pressure",
+      "back": "Тиск однолітків."
+    },
+    {
+      "front": "Carry out research",
+      "back": "Проводити дослідження."
+    },
+    {
+      "front": "Drawback",
+      "back": "Недолік."
+    },
+    {
+      "front": "Charity",
+      "back": "Благодійність."
+    }
+  ],
+  "review_note": "Claude Code 28.11.2026 (задача 66): урок написано за планом курсу; статус draft — потребує перевірки вчителем.",
+  "prerequisites": [
+    "eng.lexicon.12"
+  ],
+  "course_quality": "claude_written"
+}

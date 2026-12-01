@@ -1,0 +1,269 @@
+{
+  "id": "eng.lexicon.12",
+  "subject_id": "english",
+  "module_id": "lexicon",
+  "title": "Медіа, інтернет і спілкування",
+  "status": "draft",
+  "source_refs": [
+    "eng.program.lexicon"
+  ],
+  "estimated_minutes": 30,
+  "goal": "Ти зможеш розуміти повідомлення про пресу, телебачення та онлайн-комунікацію.",
+  "why_this_matters": "Медіа й онлайн-комунікація — сучасна тема текстів НМТ: новини, соцмережі, безпека в інтернеті.",
+  "theory": [
+    {
+      "heading": "Преса й телебачення",
+      "text": "Newspaper, magazine, headline (заголовок), article, journalist, reporter, broadcast (транслювати), channel, the news (новини)."
+    },
+    {
+      "heading": "Інтернет",
+      "text": "Website, search engine (пошукова система), browser, download (завантажити з мережі), upload (завантажити в мережу), online, offline. «I searched online for the timetable» — шукав розклад в інтернеті."
+    },
+    {
+      "heading": "Соцмережі",
+      "text": "Post (публікація; публікувати), share, like, comment, follower, account, profile, go viral (стати вірусним)."
+    },
+    {
+      "heading": "Безпека",
+      "text": "Password, privacy (приватність), fake news (фейки), scam (шахрайство), cyberbullying, block a user, report (поскаржитися)."
+    },
+    {
+      "heading": "Download і upload",
+      "text": "Download — отримати файл з інтернету на пристрій; upload — розмістити свій файл в інтернеті."
+    },
+    {
+      "heading": "Перевірка інформації",
+      "text": "Fact-check (перевіряти факти), reliable source (надійне джерело), biased (упереджений), headline може бути clickbait (приманка)."
+    },
+    {
+      "heading": "Пристрої",
+      "text": "Smartphone, laptop, tablet, charger (зарядний пристрій), screen, app (застосунок), notification (сповіщення). «Turn off notifications while you study» — порада, яку часто дають у текстах про екранний час."
+    },
+    {
+      "heading": "Колокації",
+      "text": "Read the news, watch the news, post a photo, send a message, follow an account, go online."
+    }
+  ],
+  "worked_examples": [
+    {
+      "prompt": "Чим download відрізняється від upload?",
+      "solution": "Download — з мережі на пристрій; upload — з пристрою в мережу.",
+      "explanation": "Upload a photo to Instagram; download an app."
+    },
+    {
+      "prompt": "Що таке «fake news»?",
+      "solution": "Неправдиві новини.",
+      "explanation": "Їх перевіряють за надійними джерелами."
+    },
+    {
+      "prompt": "Що означає «the video went viral»?",
+      "solution": "Відео стало вірусним, швидко поширилося.",
+      "explanation": "Go viral — стати дуже популярним в інтернеті."
+    }
+  ],
+  "common_traps": [
+    {
+      "trap": "Плутати download і upload",
+      "fix": "Download — отримати; upload — розмістити."
+    },
+    {
+      "trap": "Казати «a news»",
+      "fix": "The news / a piece of news."
+    },
+    {
+      "trap": "Довіряти заголовку без статті",
+      "fix": "Clickbait-заголовок може перебільшувати."
+    }
+  ],
+  "mini_test": [
+    {
+      "id": "eng.lexicon.12.check.01",
+      "prompt": "I ___ my holiday photos to my profile so my friends can see them.",
+      "choices": [
+        "uploaded",
+        "downloaded",
+        "broadcast",
+        "blocked"
+      ],
+      "answer": 0,
+      "hint": "Фото з телефону в мережу.",
+      "explanation": {
+        "idea": "Upload — розмістити в мережі.",
+        "steps": [
+          "Друзі побачать фото в профілі.",
+          "Uploaded."
+        ],
+        "answer": "Правильна відповідь: uploaded.",
+        "wrong_options": [
+          "«downloaded» — download — отримати з мережі, а фото мої",
+          "«broadcast» — транслювати на телебаченні",
+          "«blocked» — block — заблокувати користувача"
+        ]
+      }
+    },
+    {
+      "id": "eng.lexicon.12.check.02",
+      "prompt": "Before sharing a story, check it in a ___ source.",
+      "choices": [
+        "biased",
+        "reliable",
+        "viral",
+        "fake"
+      ],
+      "answer": 1,
+      "hint": "Джерелу можна довіряти.",
+      "explanation": {
+        "idea": "Reliable — надійне.",
+        "steps": [
+          "Перевіряємо інформацію.",
+          "Reliable source."
+        ],
+        "answer": "Правильна відповідь: reliable.",
+        "wrong_options": [
+          "«biased» — упереджене джерело не підходить для перевірки",
+          "«viral» — популярність не робить джерело надійним",
+          "«fake» — фейкове джерело поширює неправду"
+        ]
+      }
+    },
+    {
+      "id": "eng.lexicon.12.check.03",
+      "prompt": "The ___ of the article was «Ten Tips for Better Sleep».",
+      "choices": [
+        "channel",
+        "password",
+        "follower",
+        "headline"
+      ],
+      "answer": 3,
+      "hint": "Заголовок статті.",
+      "explanation": {
+        "idea": "Headline.",
+        "steps": [
+          "Назва статті.",
+          "Headline."
+        ],
+        "answer": "Правильна відповідь: headline.",
+        "wrong_options": [
+          "«channel» — телеканал",
+          "«password» — пароль",
+          "«follower» — підписник"
+        ]
+      }
+    },
+    {
+      "id": "eng.lexicon.12.check.04",
+      "prompt": "Never tell anyone your ___, even your best friend.",
+      "choices": [
+        "profile",
+        "headline",
+        "password",
+        "browser"
+      ],
+      "answer": 2,
+      "hint": "Секретний код до акаунта.",
+      "explanation": {
+        "idea": "Password.",
+        "steps": [
+          "Never tell anyone — секрет.",
+          "Password."
+        ],
+        "answer": "Правильна відповідь: password.",
+        "wrong_options": [
+          "«profile» — профіль бачать усі підписники",
+          "«headline» — заголовок — частина статті",
+          "«browser» — браузер — програма, а не секрет"
+        ]
+      }
+    },
+    {
+      "id": "eng.lexicon.12.check.05",
+      "prompt": "He received a message saying he had won a phone, but it was a ___.",
+      "choices": [
+        "scam",
+        "follower",
+        "charger",
+        "headline"
+      ],
+      "answer": 0,
+      "hint": "Шахрайство.",
+      "explanation": {
+        "idea": "Scam — шахрайство.",
+        "steps": [
+          "Неочікуваний «виграш».",
+          "Scam."
+        ],
+        "answer": "Правильна відповідь: scam.",
+        "wrong_options": [
+          "«follower» — підписник",
+          "«charger» — зарядка",
+          "«headline» — заголовок"
+        ]
+      }
+    },
+    {
+      "id": "eng.lexicon.12.check.06",
+      "prompt": "Watch the ___ at 9 p.m. to find out what happened today.",
+      "choices": [
+        "notification",
+        "news",
+        "app",
+        "password"
+      ],
+      "answer": 1,
+      "hint": "Новини о 21:00.",
+      "explanation": {
+        "idea": "Watch the news.",
+        "steps": [
+          "What happened today.",
+          "The news."
+        ],
+        "answer": "Правильна відповідь: news.",
+        "wrong_options": [
+          "«notification» — сповіщення не дивляться о певній годині",
+          "«app» — застосунок не транслюють о 21:00",
+          "«password» — пароль не дивляться"
+        ]
+      }
+    }
+  ],
+  "summary": [
+    "Преса: headline, article, journalist, broadcast, the news.",
+    "Інтернет: website, search engine, browser, download, upload.",
+    "Соцмережі: post, share, follower, account, go viral.",
+    "Безпека: password, privacy, fake news, scam, cyberbullying.",
+    "Fact-check, reliable source, biased, clickbait.",
+    "The news — незлічуване, з дієсловом в однині."
+  ],
+  "cards": [
+    {
+      "front": "Upload / download",
+      "back": "Розмістити / отримати з мережі."
+    },
+    {
+      "front": "Headline",
+      "back": "Заголовок."
+    },
+    {
+      "front": "Scam",
+      "back": "Шахрайство."
+    },
+    {
+      "front": "Reliable source",
+      "back": "Надійне джерело."
+    },
+    {
+      "front": "Go viral",
+      "back": "Стати вірусним."
+    },
+    {
+      "front": "Password",
+      "back": "Пароль."
+    }
+  ],
+  "review_note": "Claude Code 28.11.2026 (задача 66): урок написано за планом курсу; статус draft — потребує перевірки вчителем.",
+  "prerequisites": [
+    "eng.lexicon.11"
+  ],
+  "course_quality": "claude_written"
+}

@@ -1,0 +1,27 @@
+{
+  "format": "vektor-official-english-index",
+  "version": 1,
+  "banks": [
+    {
+      "file": "nmt-2023-demo.json",
+      "source": "ucocyao-nmt-2023-english-demo",
+      "subject": "english",
+      "year": 2023,
+      "questions": 24
+    },
+    {
+      "file": "nmt-2024-demo.json",
+      "source": "ucocyao-nmt-2024-english-demo",
+      "subject": "english",
+      "year": 2024,
+      "questions": 24
+    },
+    {
+      "file": "nmt-2026-demo.json",
+      "source": "ucocyao-nmt-2026-english-demo",
+      "subject": "english",
+      "year": 2026,
+      "questions": 20
+    }
+  ]
+}

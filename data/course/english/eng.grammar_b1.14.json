@@ -1,0 +1,269 @@
+{
+  "id": "eng.grammar_b1.14",
+  "subject_id": "english",
+  "module_id": "grammar_b1",
+  "title": "Прийменники місця й часу",
+  "status": "draft",
+  "source_refs": [
+    "eng.program.grammar_b1"
+  ],
+  "estimated_minutes": 30,
+  "goal": "Ти зможеш обрати поширений прийменник у часовому та просторовому контексті.",
+  "why_this_matters": "Прийменники at, on, in майже не перекладаються дослівно; НМТ перевіряє їх у часових і просторових виразах.",
+  "theory": [
+    {
+      "heading": "At для точного часу",
+      "text": "At — точний час і окремі вирази: at 7 o’clock, at noon, at night, at the weekend (британський варіант)."
+    },
+    {
+      "heading": "On для днів і дат",
+      "text": "On — дні тижня й дати: on Monday, on 5 May, on my birthday, on New Year’s Day."
+    },
+    {
+      "heading": "In для довших періодів",
+      "text": "In — місяці, роки, пори року, століття й частини дня: in June, in 2024, in winter, in the morning."
+    },
+    {
+      "heading": "At для місця-точки",
+      "text": "At — місце як точка чи подія: at the bus stop, at school, at the concert, at home."
+    },
+    {
+      "heading": "On для поверхні",
+      "text": "On — на поверхні чи в громадському транспорті: on the wall, on the table, on the bus, on the train."
+    },
+    {
+      "heading": "In для простору",
+      "text": "In — усередині обмеженого простору чи місцевості: in the room, in the car, in Lviv, in Ukraine."
+    },
+    {
+      "heading": "Рух",
+      "text": "To — напрямок: go to school. Into — всередину: walk into the room. Arrive in (місто, країна), arrive at (будівля, станція), але ніколи не «arrive to»."
+    },
+    {
+      "heading": "Транспорт",
+      "text": "By — спосіб пересування: by bus, by train, by car. Пішки — on foot."
+    }
+  ],
+  "worked_examples": [
+    {
+      "prompt": "Оберіть: The lesson starts ___ 9:00 ___ Monday.",
+      "solution": "at 9:00 on Monday.",
+      "explanation": "Точний час — at; день — on."
+    },
+    {
+      "prompt": "Чому кажемо «on the bus», але «in the car»?",
+      "solution": "У громадський транспорт заходимо, як на платформу; у машині сидимо всередині.",
+      "explanation": "Так закріпилося в англійській: on the bus/train, in the car/taxi."
+    },
+    {
+      "prompt": "Виправте: «We arrived to London at night».",
+      "solution": "We arrived in London at night.",
+      "explanation": "Arrive in для міста; to з arrive не вживаємо."
+    }
+  ],
+  "common_traps": [
+    {
+      "trap": "Казати «arrive to»",
+      "fix": "Arrive in (місто), arrive at (станція)."
+    },
+    {
+      "trap": "Казати «in Monday»",
+      "fix": "On Monday."
+    },
+    {
+      "trap": "Казати «at the morning»",
+      "fix": "In the morning, але at night."
+    }
+  ],
+  "mini_test": [
+    {
+      "id": "eng.grammar_b1.14.check.01",
+      "prompt": "My birthday is ___ 12 October.",
+      "choices": [
+        "on",
+        "in",
+        "at",
+        "by"
+      ],
+      "answer": 0,
+      "hint": "Конкретна дата.",
+      "explanation": {
+        "idea": "Дата — on.",
+        "steps": [
+          "12 October — дата.",
+          "Перед датою — on."
+        ],
+        "answer": "Правильна відповідь: on.",
+        "wrong_options": [
+          "«in» — для місяця без числа",
+          "«at» — для точного часу",
+          "«by» — означає «до певного часу», а не дату"
+        ]
+      }
+    },
+    {
+      "id": "eng.grammar_b1.14.check.02",
+      "prompt": "We usually go skiing ___ winter.",
+      "choices": [
+        "on",
+        "at",
+        "in",
+        "to"
+      ],
+      "answer": 2,
+      "hint": "Пора року.",
+      "explanation": {
+        "idea": "Пори року — in.",
+        "steps": [
+          "Winter — пора року.",
+          "In winter."
+        ],
+        "answer": "Правильна відповідь: in.",
+        "wrong_options": [
+          "«on» — для днів і дат",
+          "«at» — для точного часу",
+          "«to» — позначає напрямок, а не час"
+        ]
+      }
+    },
+    {
+      "id": "eng.grammar_b1.14.check.03",
+      "prompt": "I’ll wait for you ___ the bus stop.",
+      "choices": [
+        "in",
+        "on",
+        "into",
+        "at"
+      ],
+      "answer": 3,
+      "hint": "Місце-точка.",
+      "explanation": {
+        "idea": "Зупинка як точка — at.",
+        "steps": [
+          "Зупинка — точка зустрічі.",
+          "At the bus stop."
+        ],
+        "answer": "Правильна відповідь: at.",
+        "wrong_options": [
+          "«in» — усередині простору, а в зупинці не стоять",
+          "«on» — на поверхні",
+          "«into» — рух усередину"
+        ]
+      }
+    },
+    {
+      "id": "eng.grammar_b1.14.check.04",
+      "prompt": "The train arrived ___ Kharkiv late at night.",
+      "choices": [
+        "to",
+        "in",
+        "at",
+        "on"
+      ],
+      "answer": 1,
+      "hint": "Arrive з назвою міста.",
+      "explanation": {
+        "idea": "Arrive in + місто.",
+        "steps": [
+          "Kharkiv — місто.",
+          "Arrive in Kharkiv."
+        ],
+        "answer": "Правильна відповідь: in.",
+        "wrong_options": [
+          "«to» — після arrive to не вживаємо",
+          "«at» — для будівлі чи станції, а не міста",
+          "«on» — не поєднуємо з arrive і містом"
+        ]
+      }
+    },
+    {
+      "id": "eng.grammar_b1.14.check.05",
+      "prompt": "She goes to school ___ foot.",
+      "choices": [
+        "on",
+        "by",
+        "in",
+        "at"
+      ],
+      "answer": 0,
+      "hint": "Сталий вираз про ходьбу пішки.",
+      "explanation": {
+        "idea": "Пішки — on foot.",
+        "steps": [
+          "Вираз on foot сталий.",
+          "On."
+        ],
+        "answer": "Правильна відповідь: on.",
+        "wrong_options": [
+          "«by» — вживаємо з транспортом: by bus",
+          "«in» — не утворює цього виразу",
+          "«at» — не утворює цього виразу"
+        ]
+      }
+    },
+    {
+      "id": "eng.grammar_b1.14.check.06",
+      "prompt": "There is a beautiful picture ___ the wall.",
+      "choices": [
+        "in",
+        "on",
+        "at",
+        "into"
+      ],
+      "answer": 1,
+      "hint": "Картина висить на поверхні.",
+      "explanation": {
+        "idea": "Поверхня — on.",
+        "steps": [
+          "Стіна — поверхня.",
+          "On the wall."
+        ],
+        "answer": "Правильна відповідь: on.",
+        "wrong_options": [
+          "«in» — всередині чогось, а не на поверхні",
+          "«at» — точка, а не поверхня",
+          "«into» — рух усередину"
+        ]
+      }
+    }
+  ],
+  "summary": [
+    "At — точний час (at 7), on — дні й дати (on Monday), in — місяці, роки, пори (in June).",
+    "In the morning, але at night.",
+    "At — точка (at the bus stop), on — поверхня й транспорт (on the bus), in — простір (in the room).",
+    "Arrive in (місто), arrive at (станція); не «arrive to».",
+    "By bus, by train; on foot.",
+    "Прийменник обирай за типом часу чи місця, а не за перекладом."
+  ],
+  "cards": [
+    {
+      "front": "___ Monday",
+      "back": "on."
+    },
+    {
+      "front": "___ 2024",
+      "back": "in."
+    },
+    {
+      "front": "___ 7 o’clock",
+      "back": "at."
+    },
+    {
+      "front": "Arrive ___ London",
+      "back": "in."
+    },
+    {
+      "front": "___ foot",
+      "back": "on."
+    },
+    {
+      "front": "___ the bus",
+      "back": "on."
+    }
+  ],
+  "review_note": "Claude Code 28.11.2026 (задача 66): урок написано за планом курсу; статус draft — потребує перевірки вчителем.",
+  "prerequisites": [
+    "eng.grammar_b1.13"
+  ],
+  "course_quality": "claude_written"
+}

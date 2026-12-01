@@ -1,0 +1,263 @@
+{
+  "id": "eng.grammar_b1.11",
+  "subject_id": "english",
+  "module_id": "grammar_b1",
+  "title": "Умовні речення й час у підрядних частинах",
+  "status": "draft",
+  "source_refs": [
+    "eng.program.grammar_b1"
+  ],
+  "estimated_minutes": 30,
+  "goal": "Ти зможеш розпізнавати базові умовні конструкції та узгоджувати час після when/as soon as.",
+  "why_this_matters": "Умовні речення перевіряють і в граматиці, і в розумінні текстів: від типу умови залежить, реальна ситуація чи уявна.",
+  "theory": [
+    {
+      "heading": "Нульовий тип",
+      "text": "Загальні істини й закономірності: If you heat ice, it melts. В обох частинах — Present Simple."
+    },
+    {
+      "heading": "Перший тип",
+      "text": "Реальна умова в майбутньому: If it rains, we will stay at home. У частині з if — Present Simple, у головній — will + дієслово."
+    },
+    {
+      "heading": "Головне правило",
+      "text": "Після if, when, as soon as, before, until у значенні майбутнього не вживаємо will: When I get home, I will call you, а не When I will get home."
+    },
+    {
+      "heading": "Другий тип",
+      "text": "Уявна ситуація в теперішньому чи майбутньому: If I had more time, I would learn Spanish. У частині з if — Past Simple, у головній — would + дієслово."
+    },
+    {
+      "heading": "Were для всіх осіб",
+      "text": "У другому типі часто вживаємо were для всіх осіб: If I were you, I would apologise. Це стандартна порада."
+    },
+    {
+      "heading": "Unless",
+      "text": "Unless означає if … not: Unless you hurry, you will miss the bus = If you don’t hurry…"
+    }
+  ],
+  "visualization": {
+    "asset": "/data/course/english/visuals/eng.grammar_b1.11.svg",
+    "alt": "Умовні речення й час у підрядних частинах",
+    "caption": "Схема для швидкого повторення."
+  },
+  "worked_examples": [
+    {
+      "prompt": "Доповніть: «If you mix red and white, you ___ pink».",
+      "solution": "get",
+      "explanation": "Це закономірність — нульовий тип, Present Simple."
+    },
+    {
+      "prompt": "Доповніть: «If she studies hard, she ___ the exam».",
+      "solution": "will pass",
+      "explanation": "Реальна умова в майбутньому — перший тип."
+    },
+    {
+      "prompt": "Доповніть: «If I ___ a car, I would drive to the sea».",
+      "solution": "had",
+      "explanation": "Уявна ситуація — другий тип, Past Simple після if."
+    }
+  ],
+  "common_traps": [
+    {
+      "trap": "Писати will після if",
+      "fix": "Після if у реальній умові — Present Simple."
+    },
+    {
+      "trap": "Писати If I was you у пораді",
+      "fix": "Стандартна форма: If I were you."
+    },
+    {
+      "trap": "Плутати перший і другий тип",
+      "fix": "Реально можливо — will, уявно — would."
+    }
+  ],
+  "mini_test": [
+    {
+      "id": "eng.grammar_b1.11.check.01",
+      "prompt": "Choose the correct form: «If it ___ tomorrow, we will cancel the picnic».",
+      "choices": [
+        "will rain",
+        "rained",
+        "would rain",
+        "rains"
+      ],
+      "answer": 3,
+      "hint": "Реальна умова в майбутньому.",
+      "explanation": {
+        "idea": "Перший тип: після if — Present Simple.",
+        "steps": [
+          "If + Present Simple.",
+          "Головна — will."
+        ],
+        "answer": "Правильна відповідь: rains.",
+        "wrong_options": [
+          "«will rain» — після if у реальній умові майбутнє через will не вживаємо",
+          "«rained» — минулий час після if означав би уявну ситуацію",
+          "«would rain» — would ставимо в головну частину другого типу, а не після if"
+        ]
+      }
+    },
+    {
+      "id": "eng.grammar_b1.11.check.02",
+      "prompt": "Choose the correct form: «If I ___ you, I would talk to the teacher».",
+      "choices": [
+        "were",
+        "am",
+        "will be",
+        "be"
+      ],
+      "answer": 0,
+      "hint": "Стандартна порада.",
+      "explanation": {
+        "idea": "У пораді другого типу вживаємо If I were you.",
+        "steps": [
+          "Уявна ситуація.",
+          "Were для всіх осіб."
+        ],
+        "answer": "Правильна відповідь: were.",
+        "wrong_options": [
+          "«am» — теперішній час не пасує до уявної поради",
+          "«will be» — will не вживаємо в частині з if",
+          "«be» — основна форма дієслова не утворює присудка після if"
+        ]
+      }
+    },
+    {
+      "id": "eng.grammar_b1.11.check.03",
+      "prompt": "Choose the correct form: «When I ___ the results, I will text you».",
+      "choices": [
+        "will get",
+        "get",
+        "got",
+        "would get"
+      ],
+      "answer": 1,
+      "hint": "When тут — як if.",
+      "explanation": {
+        "idea": "Після when у підрядній частині часу майбутнє передаємо Present Simple.",
+        "steps": [
+          "When + Present Simple."
+        ],
+        "answer": "Правильна відповідь: get.",
+        "wrong_options": [
+          "«will get» — після when у значенні майбутнього will не ставимо",
+          "«got» — минулий час не відповідає майбутній дії",
+          "«would get» — would тут не пасує: дія реальна"
+        ]
+      }
+    },
+    {
+      "id": "eng.grammar_b1.11.check.04",
+      "prompt": "Which sentence describes an imaginary situation?",
+      "choices": [
+        "If I had wings, I would fly.",
+        "If I have time, I will help.",
+        "If you heat water, it boils.",
+        "If it snows, schools close."
+      ],
+      "answer": 0,
+      "hint": "Шукай Past Simple і would.",
+      "explanation": {
+        "idea": "Другий тип із would описує уявну ситуацію.",
+        "steps": [
+          "Крил немає — ситуація уявна."
+        ],
+        "answer": "Правильна відповідь: If I had wings, I would fly.",
+        "wrong_options": [
+          "«If I have time, I will help.» — це перший тип — реальна можливість",
+          "«If you heat water, it boils.» — це нульовий тип — закономірність",
+          "«If it snows, schools close.» — це нульовий тип — звична ситуація"
+        ]
+      }
+    },
+    {
+      "id": "eng.grammar_b1.11.check.05",
+      "prompt": "Choose the word: «___ you leave now, you will be late».",
+      "choices": [
+        "If",
+        "When",
+        "Unless",
+        "Because"
+      ],
+      "answer": 2,
+      "hint": "Сенс: якщо не підеш зараз.",
+      "explanation": {
+        "idea": "Unless = if … not.",
+        "steps": [
+          "Unless you leave = if you don’t leave."
+        ],
+        "answer": "Правильна відповідь: Unless.",
+        "wrong_options": [
+          "«If» — if без заперечення змінює зміст на протилежний",
+          "«When» — when означає момент, а не умову з запереченням",
+          "«Because» — because вводить причину, а не умову"
+        ]
+      }
+    },
+    {
+      "id": "eng.grammar_b1.11.check.06",
+      "prompt": "Choose the correct form: «If she ___ more, she would feel better».",
+      "choices": [
+        "slept",
+        "sleeps",
+        "will sleep",
+        "has slept"
+      ],
+      "answer": 0,
+      "hint": "У головній частині — would.",
+      "explanation": {
+        "idea": "Другий тип: після if — Past Simple.",
+        "steps": [
+          "Would feel → тип 2.",
+          "Sleep → slept."
+        ],
+        "answer": "Правильна відповідь: slept.",
+        "wrong_options": [
+          "«sleeps» — теперішній простий у частині з if дав би перший тип, а в головній частині стоїть would",
+          "«will sleep» — will не вживаємо після if",
+          "«has slept» — Present Perfect не утворює другого типу"
+        ]
+      }
+    }
+  ],
+  "summary": [
+    "Тип 0: Present + Present — закономірності.",
+    "Тип 1: if + Present, will + V — реальне майбутнє.",
+    "Після if/when у майбутньому — без will.",
+    "Тип 2: if + Past, would + V — уявне.",
+    "If I were you — порада.",
+    "Unless = if not."
+  ],
+  "cards": [
+    {
+      "front": "Тип 0",
+      "back": "If you heat ice, it melts."
+    },
+    {
+      "front": "Тип 1",
+      "back": "If it rains, we will stay home."
+    },
+    {
+      "front": "Тип 2",
+      "back": "If I had time, I would learn it."
+    },
+    {
+      "front": "Без will",
+      "back": "When I get home, I will call."
+    },
+    {
+      "front": "Порада",
+      "back": "If I were you…"
+    },
+    {
+      "front": "Unless",
+      "back": "Unless you hurry = if you don’t hurry."
+    }
+  ],
+  "review_note": "Claude 25.11.2026: урок написано з нуля за планом курсу; статус draft — потребує перевірки вчителем.",
+  "prerequisites": [
+    "eng.grammar_b1.10"
+  ],
+  "course_quality": "claude_written"
+}

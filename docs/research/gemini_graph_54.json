@@ -1,0 +1,66 @@
+{
+  "format": "vektor-gemini-graph-research-v1",
+  "synthetic_only": true,
+  "status": "draft",
+  "graph_format": "vektor-gemini-skill-graph-v2",
+  "nodes": 64,
+  "questions": 1440,
+  "config": {
+    "seeds": 10,
+    "learners_per_seed": 100,
+    "follow": 0.6,
+    "params": {
+      "slip": 0.1,
+      "guess": 0.2,
+      "learn": 0.16,
+      "p_init": 0.55
+    }
+  },
+  "baseline": {
+    "precision": 0.04466666666666666,
+    "mastery30": 0.139,
+    "first_hit": 11.142
+  },
+  "sensitivity_q_matrix": [
+    {
+      "rate": 0.05,
+      "metrics": {
+        "precision": 0.04581111111111111,
+        "mastery30": 0.14500000000000002,
+        "first_hit": 11.288
+      },
+      "delta": {
+        "precision": 0.001144444444444448,
+        "mastery30": 0.006000000000000005,
+        "first_hit": 0.1460000000000008
+      }
+    },
+    {
+      "rate": 0.1,
+      "metrics": {
+        "precision": 0.04418888888888888,
+        "mastery30": 0.129,
+        "first_hit": 11.173
+      },
+      "delta": {
+        "precision": -0.00047777777777777836,
+        "mastery30": -0.010000000000000009,
+        "first_hit": 0.031000000000000583
+      }
+    },
+    {
+      "rate": 0.25,
+      "metrics": {
+        "precision": 0.05203333333333333,
+        "mastery30": 0.17,
+        "first_hit": 11.106
+      },
+      "delta": {
+        "precision": 0.007366666666666667,
+        "mastery30": 0.031,
+        "first_hit": -0.03599999999999959
+      }
+    }
+  ],
+  "method": "Each corrupted row has its primary skill replaced by a random existing skill with fixed seeds; no tuning."
+}

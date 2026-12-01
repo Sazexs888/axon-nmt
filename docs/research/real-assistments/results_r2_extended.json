@@ -1,0 +1,263 @@
+{
+  "banner": "РЕАЛЬНІ ВІДКРИТІ ДАНІ УЧНІВ — ASSISTments 2009–2010 (АГРЕГАТИ, БЕЗ СИРИХ ЗАПИСІВ)",
+  "protocol": "docs/research/real-assistments/PROTOCOL_R2_EXT.md",
+  "input_csv_sha256": "162ef8d2d28bcbfea6591a282994062bd8d5eaa00636544292a0d268dca6e5da",
+  "dataset_meta": {
+    "filtered_rows": 251405,
+    "filtered_users": 4151
+  },
+  "config": {
+    "min_attempts": 3,
+    "min_group": 30,
+    "mastered_threshold": 0.8,
+    "unmastered_threshold": 0.5,
+    "bootstrap_iters": 2000,
+    "perm_iters": 2000,
+    "seed": 42
+  },
+  "summary": {
+    "n_prereg_edges_total": 20,
+    "n_prereg_edges_eligible": 6,
+    "n_significant_holm_005": 6,
+    "n_above_placebo_median": 5,
+    "prereq_delta_mean": 0.26103915845854286,
+    "prereq_delta_median": 0.2826991104795362,
+    "prereq_delta_iqr": [
+      0.24649942194494642,
+      0.33136008585128396
+    ],
+    "prereq_mean_placebo_percentile": 65.87301587301587,
+    "prereq_median_placebo_percentile": 77.38095238095238,
+    "placebo_n_pairs": 42,
+    "placebo_delta_mean": 0.2145776699562458,
+    "placebo_delta_median": 0.20780088442999756,
+    "placebo_delta_iqr": [
+      0.14421962350284856,
+      0.2680546220429768
+    ],
+    "placebo_delta_p10_p90": [
+      0.09043548050443218,
+      0.3770904064846738
+    ],
+    "mann_whitney_prereq_gt_placebo": {
+      "u": 166.0,
+      "z": 1.2469593727770991,
+      "p_one_sided": 0.10620619734482238,
+      "cliffs_delta": 0.31746031746031744
+    },
+    "bidirectional_n": 0,
+    "bidirectional_asymmetry_mean": null,
+    "bidirectional_asymmetry_median": null,
+    "hypotheses": {
+      "H2_ext_1_half_significant_holm": true,
+      "H2_ext_2_prereq_gt_placebo_mw_005": false
+    }
+  },
+  "edges": [
+    {
+      "prereq": "Addition and Subtraction Integers",
+      "dependent": "Equation Solving Two or Fewer Steps",
+      "eligible": true,
+      "n_mastered": 90,
+      "n_unmastered": 44,
+      "mean_acc_mastered": 0.6324909211591471,
+      "mean_acc_unmastered": 0.5644948839976305,
+      "delta": 0.06799603716151659,
+      "ci95": [
+        -0.004342370450418964,
+        0.1447243154362977
+      ],
+      "p_one_sided": 0.035982008995502246,
+      "reverse_eligible": false,
+      "p_holm": 0.035982008995502246,
+      "placebo_percentile": 4.761904761904762
+    },
+    {
+      "prereq": "Multiplication and Division Integers",
+      "dependent": "Equation Solving Two or Fewer Steps",
+      "eligible": false,
+      "reverse_eligible": false
+    },
+    {
+      "prereq": "Equation Solving Two or Fewer Steps",
+      "dependent": "Equation Solving More Than Two Steps",
+      "eligible": true,
+      "n_mastered": 109,
+      "n_unmastered": 43,
+      "mean_acc_mastered": 0.7377245823062243,
+      "mean_acc_unmastered": 0.4765063427531745,
+      "delta": 0.2612182395530498,
+      "ci95": [
+        0.1667094870439596,
+        0.3602042942217299
+      ],
+      "p_one_sided": 0.0004997501249375312,
+      "reverse_eligible": false,
+      "p_holm": 0.0029985007496251873,
+      "placebo_percentile": 71.42857142857143
+    },
+    {
+      "prereq": "Equation Solving Two or Fewer Steps",
+      "dependent": "Solving for a variable",
+      "eligible": false,
+      "reverse_eligible": false
+    },
+    {
+      "prereq": "Addition and Subtraction Integers",
+      "dependent": "Order of Operations All",
+      "eligible": false,
+      "reverse_eligible": false
+    },
+    {
+      "prereq": "Multiplication and Division Integers",
+      "dependent": "Order of Operations All",
+      "eligible": false,
+      "reverse_eligible": false
+    },
+    {
+      "prereq": "Exponents",
+      "dependent": "Order of Operations All",
+      "eligible": false,
+      "reverse_eligible": false
+    },
+    {
+      "prereq": "Ordering Fractions",
+      "dependent": "Addition and Subtraction Fractions",
+      "eligible": false,
+      "reverse_eligible": false
+    },
+    {
+      "prereq": "Equivalent Fractions",
+      "dependent": "Addition and Subtraction Fractions",
+      "eligible": false,
+      "reverse_eligible": false
+    },
+    {
+      "prereq": "Addition and Subtraction Fractions",
+      "dependent": "Multiplication Fractions",
+      "eligible": true,
+      "n_mastered": 124,
+      "n_unmastered": 40,
+      "mean_acc_mastered": 0.7902714297968131,
+      "mean_acc_unmastered": 0.4860914483907905,
+      "delta": 0.3041799814060226,
+      "ci95": [
+        0.21462593652395412,
+        0.38939683948639175
+      ],
+      "p_one_sided": 0.0004997501249375312,
+      "reverse_eligible": false,
+      "p_holm": 0.0029985007496251873,
+      "placebo_percentile": 83.33333333333333
+    },
+    {
+      "prereq": "Multiplication Fractions",
+      "dependent": "Division Fractions",
+      "eligible": true,
+      "n_mastered": 43,
+      "n_unmastered": 39,
+      "mean_acc_mastered": 0.8590531561461795,
+      "mean_acc_unmastered": 0.5082257335907943,
+      "delta": 0.35082742255538524,
+      "ci95": [
+        0.24002107181892507,
+        0.4606277763916296
+      ],
+      "p_one_sided": 0.0004997501249375312,
+      "reverse_eligible": false,
+      "p_holm": 0.0029985007496251873,
+      "placebo_percentile": 85.71428571428571
+    },
+    {
+      "prereq": "Conversion of Fraction Decimals Percents",
+      "dependent": "Finding Percents",
+      "eligible": true,
+      "n_mastered": 154,
+      "n_unmastered": 44,
+      "mean_acc_mastered": 0.7321313661220733,
+      "mean_acc_unmastered": 0.39171124545570224,
+      "delta": 0.34042012066637106,
+      "ci95": [
+        0.23819364395330922,
+        0.4426142816601759
+      ],
+      "p_one_sided": 0.0004997501249375312,
+      "reverse_eligible": false,
+      "p_holm": 0.0029985007496251873,
+      "placebo_percentile": 85.71428571428571
+    },
+    {
+      "prereq": "Conversion of Fraction Decimals Percents",
+      "dependent": "Percent Of",
+      "eligible": true,
+      "n_mastered": 155,
+      "n_unmastered": 39,
+      "mean_acc_mastered": 0.7065859913248308,
+      "mean_acc_unmastered": 0.46499284191591883,
+      "delta": 0.24159314940891197,
+      "ci95": [
+        0.1518034978895091,
+        0.33452692411688023
+      ],
+      "p_one_sided": 0.0004997501249375312,
+      "reverse_eligible": false,
+      "p_holm": 0.0029985007496251873,
+      "placebo_percentile": 64.28571428571429
+    },
+    {
+      "prereq": "Percent Of",
+      "dependent": "Percent Discount",
+      "eligible": false,
+      "reverse_eligible": false
+    },
+    {
+      "prereq": "Unit Rate",
+      "dependent": "Proportion",
+      "eligible": false,
+      "reverse_eligible": false
+    },
+    {
+      "prereq": "Proportion",
+      "dependent": "Calculations with Similar Figures",
+      "eligible": false,
+      "reverse_eligible": false
+    },
+    {
+      "prereq": "Exponents",
+      "dependent": "Scientific Notation",
+      "eligible": false,
+      "reverse_eligible": false
+    },
+    {
+      "prereq": "Exponents",
+      "dependent": "Square Root",
+      "eligible": false,
+      "reverse_eligible": false
+    },
+    {
+      "prereq": "Square Root",
+      "dependent": "Pythagorean Theorem",
+      "eligible": false,
+      "reverse_eligible": false
+    },
+    {
+      "prereq": "Probability of a Single Event",
+      "dependent": "Probability of Two Distinct Events",
+      "eligible": false,
+      "reverse_eligible": false
+    }
+  ],
+  "placebo_histogram_deciles": [
+    0.0428,
+    0.0904,
+    0.1327,
+    0.1635,
+    0.1838,
+    0.2078,
+    0.2269,
+    0.2549,
+    0.2811,
+    0.3771,
+    0.4444
+  ]
+}

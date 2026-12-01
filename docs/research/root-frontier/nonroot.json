@@ -1,0 +1,940 @@
+{
+  "banner": "СИНТЕТИЧНА ІМІТАЦІЯ — НЕ ДАНІ УЧНІВ",
+  "protocol": "docs/research/root-frontier/NONROOT_PREREG.md",
+  "scenario": "gaps drawn from all skills",
+  "seeds": [
+    301,
+    320
+  ],
+  "learners_per_seed": 200,
+  "frozen": {
+    "weight": 0.0,
+    "exponent": 2.0,
+    "chosen_on": "dev seeds 101-110",
+    "rule": "max mastery after 30 with Precision@3 >= bkt_skill_graph (PREREGISTRATION.md)",
+    "data": "published commit 625781c (git show 625781c:data/seed_content.json, 625781c:data/generated/math_items.json)",
+    "date": "2026-11-28"
+  },
+  "input_sha256": {
+    "data/seed_content.json": "88ab45dbaa10253a9c6828924d2db57f5e21b44e5ebe35135aaa652c6da4bbaf",
+    "data/generated/math_items.json": "c5dc6210dde3946be17d3a7faa9bf77c99e0e38f6a56520f688fca71821ff60c"
+  },
+  "summary": {
+    "fixed": {
+      "root_precision_at_3_mean": {
+        "mean": 0.04483333333333333,
+        "ci95": [
+          0.041416666666666664,
+          0.04825
+        ]
+      },
+      "mastery_15": {
+        "mean": 0.03775,
+        "ci95": [
+          0.032125,
+          0.04325
+        ]
+      },
+      "mastery_30": {
+        "mean": 0.061625,
+        "ci95": [
+          0.05445833333333333,
+          0.06887499999999999
+        ]
+      },
+      "tasks_to_first_root_mastery": {
+        "mean": 28.831,
+        "ci95": [
+          28.56225,
+          29.098750000000003
+        ]
+      }
+    },
+    "bkt": {
+      "root_precision_at_3_mean": {
+        "mean": 0.0635361111111111,
+        "ci95": [
+          0.06058333333333332,
+          0.06666666666666667
+        ]
+      },
+      "mastery_15": {
+        "mean": 0.055874999999999994,
+        "ci95": [
+          0.05166666666666666,
+          0.060375
+        ]
+      },
+      "mastery_30": {
+        "mean": 0.11341666666666668,
+        "ci95": [
+          0.10554166666666667,
+          0.12137500000000001
+        ]
+      },
+      "tasks_to_first_root_mastery": {
+        "mean": 27.6265,
+        "ci95": [
+          27.4185,
+          27.8165
+        ]
+      }
+    },
+    "bkt_skill_graph": {
+      "root_precision_at_3_mean": {
+        "mean": 0.06660833333333332,
+        "ci95": [
+          0.06410277777777777,
+          0.06941388888888887
+        ]
+      },
+      "mastery_15": {
+        "mean": 0.059291666666666666,
+        "ci95": [
+          0.05337499999999999,
+          0.06591666666666667
+        ]
+      },
+      "mastery_30": {
+        "mean": 0.12575,
+        "ci95": [
+          0.11629166666666665,
+          0.13583333333333333
+        ]
+      },
+      "tasks_to_first_root_mastery": {
+        "mean": 27.36825,
+        "ci95": [
+          27.096249999999998,
+          27.63775
+        ]
+      }
+    },
+    "bkt_roots_only": {
+      "root_precision_at_3_mean": {
+        "mean": 0.06163333333333332,
+        "ci95": [
+          0.05905277777777777,
+          0.06426666666666665
+        ]
+      },
+      "mastery_15": {
+        "mean": 0.062625,
+        "ci95": [
+          0.05525,
+          0.070125
+        ]
+      },
+      "mastery_30": {
+        "mean": 0.12362500000000001,
+        "ci95": [
+          0.11412499999999999,
+          0.13354166666666667
+        ]
+      },
+      "tasks_to_first_root_mastery": {
+        "mean": 27.332,
+        "ci95": [
+          27.05025,
+          27.613
+        ]
+      }
+    },
+    "root_frontier": {
+      "root_precision_at_3_mean": {
+        "mean": 0.06409722222222222,
+        "ci95": [
+          0.061272222222222214,
+          0.06706666666666665
+        ]
+      },
+      "mastery_15": {
+        "mean": 0.06433333333333333,
+        "ci95": [
+          0.057374999999999995,
+          0.07116666666666667
+        ]
+      },
+      "mastery_30": {
+        "mean": 0.1305,
+        "ci95": [
+          0.12175,
+          0.13899999999999998
+        ]
+      },
+      "tasks_to_first_root_mastery": {
+        "mean": 27.2,
+        "ci95": [
+          26.944,
+          27.447750000000003
+        ]
+      }
+    }
+  },
+  "paired_differences_root_frontier_minus": {
+    "bkt_roots_only": {
+      "root_precision_at_3_mean": {
+        "mean": 0.0024638888888888896,
+        "ci95": [
+          0.001133333333333333,
+          0.0038972222222222234
+        ]
+      },
+      "mastery_15": {
+        "mean": 0.001708333333333333,
+        "ci95": [
+          0.0002916666666666675,
+          0.0032083333333333313
+        ]
+      },
+      "mastery_30": {
+        "mean": 0.006874999999999997,
+        "ci95": [
+          0.0029999999999999957,
+          0.010791666666666661
+        ]
+      },
+      "tasks_to_first_root_mastery": {
+        "mean": -0.1320000000000002,
+        "ci95": [
+          -0.21075000000000052,
+          -0.050750000000000385
+        ]
+      }
+    },
+    "bkt_skill_graph": {
+      "root_precision_at_3_mean": {
+        "mean": -0.002511111111111114,
+        "ci95": [
+          -0.006555555555555556,
+          0.0009805555555555522
+        ]
+      },
+      "mastery_15": {
+        "mean": 0.005041666666666668,
+        "ci95": [
+          -0.001875,
+          0.012208333333333333
+        ]
+      },
+      "mastery_30": {
+        "mean": 0.0047499999999999955,
+        "ci95": [
+          -0.005833333333333338,
+          0.016333333333333328
+        ]
+      },
+      "tasks_to_first_root_mastery": {
+        "mean": -0.16824999999999973,
+        "ci95": [
+          -0.5287499999999998,
+          0.18550000000000022
+        ]
+      }
+    },
+    "fixed": {
+      "root_precision_at_3_mean": {
+        "mean": 0.01926388888888888,
+        "ci95": [
+          0.015661111111111105,
+          0.022702777777777766
+        ]
+      },
+      "mastery_15": {
+        "mean": 0.02658333333333333,
+        "ci95": [
+          0.021875,
+          0.03104166666666667
+        ]
+      },
+      "mastery_30": {
+        "mean": 0.06887499999999999,
+        "ci95": [
+          0.06429166666666666,
+          0.07420833333333333
+        ]
+      },
+      "tasks_to_first_root_mastery": {
+        "mean": -1.6309999999999996,
+        "ci95": [
+          -1.7587499999999998,
+          -1.4872499999999993
+        ]
+      }
+    },
+    "bkt": {
+      "root_precision_at_3_mean": {
+        "mean": 0.0005611111111111091,
+        "ci95": [
+          -0.003741666666666671,
+          0.004863888888888888
+        ]
+      },
+      "mastery_15": {
+        "mean": 0.008458333333333335,
+        "ci95": [
+          0.0019583333333333354,
+          0.01479166666666667
+        ]
+      },
+      "mastery_30": {
+        "mean": 0.01708333333333333,
+        "ci95": [
+          0.007333333333333322,
+          0.026791666666666665
+        ]
+      },
+      "tasks_to_first_root_mastery": {
+        "mean": -0.4264999999999999,
+        "ci95": [
+          -0.73675,
+          -0.12074999999999995
+        ]
+      }
+    }
+  },
+  "post_hoc_not_preregistered": {
+    "bkt_skill_graph_minus_bkt": {
+      "root_precision_at_3_mean": {
+        "mean": 0.003072222222222223,
+        "ci95": [
+          0.0012972222222222233,
+          0.004716666666666665
+        ]
+      },
+      "mastery_15": {
+        "mean": 0.0034166666666666664,
+        "ci95": [
+          -0.00045833333333333387,
+          0.007333333333333332
+        ]
+      },
+      "mastery_30": {
+        "mean": 0.012333333333333332,
+        "ci95": [
+          0.004750000000000001,
+          0.020999999999999998
+        ]
+      },
+      "tasks_to_first_root_mastery": {
+        "mean": -0.25825000000000015,
+        "ci95": [
+          -0.4585000000000001,
+          -0.049750000000000225
+        ]
+      }
+    }
+  },
+  "per_seed": {
+    "fixed": [
+      {
+        "root_precision_at_3_mean": 0.05,
+        "mastery_15": 0.05,
+        "mastery_30": 0.08916666666666666,
+        "tasks_to_first_root_mastery": 28.165
+      },
+      {
+        "root_precision_at_3_mean": 0.04,
+        "mastery_15": 0.02583333333333333,
+        "mastery_30": 0.0575,
+        "tasks_to_first_root_mastery": 29.185
+      },
+      {
+        "root_precision_at_3_mean": 0.05,
+        "mastery_15": 0.05583333333333333,
+        "mastery_30": 0.08666666666666666,
+        "tasks_to_first_root_mastery": 28.59
+      },
+      {
+        "root_precision_at_3_mean": 0.05166666666666666,
+        "mastery_15": 0.0175,
+        "mastery_30": 0.0325,
+        "tasks_to_first_root_mastery": 29.8
+      },
+      {
+        "root_precision_at_3_mean": 0.05,
+        "mastery_15": 0.05916666666666667,
+        "mastery_30": 0.08916666666666666,
+        "tasks_to_first_root_mastery": 28.09
+      },
+      {
+        "root_precision_at_3_mean": 0.056666666666666664,
+        "mastery_15": 0.051666666666666666,
+        "mastery_30": 0.07916666666666666,
+        "tasks_to_first_root_mastery": 28.355
+      },
+      {
+        "root_precision_at_3_mean": 0.03166666666666666,
+        "mastery_15": 0.025,
+        "mastery_30": 0.04,
+        "tasks_to_first_root_mastery": 29.22
+      },
+      {
+        "root_precision_at_3_mean": 0.04333333333333333,
+        "mastery_15": 0.04333333333333333,
+        "mastery_30": 0.05666666666666667,
+        "tasks_to_first_root_mastery": 28.71
+      },
+      {
+        "root_precision_at_3_mean": 0.035,
+        "mastery_15": 0.019166666666666665,
+        "mastery_30": 0.04,
+        "tasks_to_first_root_mastery": 29.87
+      },
+      {
+        "root_precision_at_3_mean": 0.04,
+        "mastery_15": 0.0225,
+        "mastery_30": 0.05083333333333333,
+        "tasks_to_first_root_mastery": 29.16
+      },
+      {
+        "root_precision_at_3_mean": 0.04333333333333333,
+        "mastery_15": 0.0425,
+        "mastery_30": 0.05916666666666666,
+        "tasks_to_first_root_mastery": 28.52
+      },
+      {
+        "root_precision_at_3_mean": 0.05833333333333333,
+        "mastery_15": 0.03583333333333333,
+        "mastery_30": 0.05416666666666666,
+        "tasks_to_first_root_mastery": 28.77
+      },
+      {
+        "root_precision_at_3_mean": 0.05833333333333333,
+        "mastery_15": 0.04333333333333333,
+        "mastery_30": 0.07083333333333333,
+        "tasks_to_first_root_mastery": 27.995
+      },
+      {
+        "root_precision_at_3_mean": 0.03833333333333333,
+        "mastery_15": 0.04666666666666667,
+        "mastery_30": 0.06333333333333332,
+        "tasks_to_first_root_mastery": 28.6
+      },
+      {
+        "root_precision_at_3_mean": 0.045,
+        "mastery_15": 0.04583333333333333,
+        "mastery_30": 0.06916666666666665,
+        "tasks_to_first_root_mastery": 28.22
+      },
+      {
+        "root_precision_at_3_mean": 0.04166666666666666,
+        "mastery_15": 0.0325,
+        "mastery_30": 0.08083333333333334,
+        "tasks_to_first_root_mastery": 28.755
+      },
+      {
+        "root_precision_at_3_mean": 0.05166666666666666,
+        "mastery_15": 0.0425,
+        "mastery_30": 0.0625,
+        "tasks_to_first_root_mastery": 28.255
+      },
+      {
+        "root_precision_at_3_mean": 0.045,
+        "mastery_15": 0.04416666666666667,
+        "mastery_30": 0.05916666666666667,
+        "tasks_to_first_root_mastery": 28.9
+      },
+      {
+        "root_precision_at_3_mean": 0.028333333333333332,
+        "mastery_15": 0.02,
+        "mastery_30": 0.04416666666666667,
+        "tasks_to_first_root_mastery": 29.925
+      },
+      {
+        "root_precision_at_3_mean": 0.03833333333333333,
+        "mastery_15": 0.03166666666666666,
+        "mastery_30": 0.0475,
+        "tasks_to_first_root_mastery": 29.535
+      }
+    ],
+    "bkt": [
+      {
+        "root_precision_at_3_mean": 0.07027777777777777,
+        "mastery_15": 0.05333333333333333,
+        "mastery_30": 0.13166666666666665,
+        "tasks_to_first_root_mastery": 27.805
+      },
+      {
+        "root_precision_at_3_mean": 0.0706111111111111,
+        "mastery_15": 0.045,
+        "mastery_30": 0.11583333333333334,
+        "tasks_to_first_root_mastery": 27.955
+      },
+      {
+        "root_precision_at_3_mean": 0.06172222222222221,
+        "mastery_15": 0.07416666666666667,
+        "mastery_30": 0.11583333333333334,
+        "tasks_to_first_root_mastery": 27.17
+      },
+      {
+        "root_precision_at_3_mean": 0.04988888888888888,
+        "mastery_15": 0.05416666666666666,
+        "mastery_30": 0.08666666666666666,
+        "tasks_to_first_root_mastery": 27.895
+      },
+      {
+        "root_precision_at_3_mean": 0.056777777777777774,
+        "mastery_15": 0.05833333333333333,
+        "mastery_30": 0.1075,
+        "tasks_to_first_root_mastery": 28.1
+      },
+      {
+        "root_precision_at_3_mean": 0.07033333333333332,
+        "mastery_15": 0.045,
+        "mastery_30": 0.09916666666666667,
+        "tasks_to_first_root_mastery": 27.97
+      },
+      {
+        "root_precision_at_3_mean": 0.05394444444444444,
+        "mastery_15": 0.03833333333333333,
+        "mastery_30": 0.08166666666666667,
+        "tasks_to_first_root_mastery": 28.08
+      },
+      {
+        "root_precision_at_3_mean": 0.07183333333333333,
+        "mastery_15": 0.06,
+        "mastery_30": 0.1025,
+        "tasks_to_first_root_mastery": 27.87
+      },
+      {
+        "root_precision_at_3_mean": 0.0606111111111111,
+        "mastery_15": 0.05333333333333333,
+        "mastery_30": 0.10166666666666666,
+        "tasks_to_first_root_mastery": 27.745
+      },
+      {
+        "root_precision_at_3_mean": 0.06016666666666666,
+        "mastery_15": 0.05,
+        "mastery_30": 0.10083333333333334,
+        "tasks_to_first_root_mastery": 27.635
+      },
+      {
+        "root_precision_at_3_mean": 0.06705555555555555,
+        "mastery_15": 0.05666666666666667,
+        "mastery_30": 0.095,
+        "tasks_to_first_root_mastery": 27.64
+      },
+      {
+        "root_precision_at_3_mean": 0.0581111111111111,
+        "mastery_15": 0.051666666666666666,
+        "mastery_30": 0.12,
+        "tasks_to_first_root_mastery": 27.545
+      },
+      {
+        "root_precision_at_3_mean": 0.06155555555555555,
+        "mastery_15": 0.06833333333333333,
+        "mastery_30": 0.1375,
+        "tasks_to_first_root_mastery": 26.65
+      },
+      {
+        "root_precision_at_3_mean": 0.062444444444444434,
+        "mastery_15": 0.04416666666666667,
+        "mastery_30": 0.11083333333333334,
+        "tasks_to_first_root_mastery": 27.615
+      },
+      {
+        "root_precision_at_3_mean": 0.06344444444444443,
+        "mastery_15": 0.0475,
+        "mastery_30": 0.105,
+        "tasks_to_first_root_mastery": 28.445
+      },
+      {
+        "root_precision_at_3_mean": 0.06327777777777777,
+        "mastery_15": 0.06333333333333332,
+        "mastery_30": 0.14583333333333334,
+        "tasks_to_first_root_mastery": 27.25
+      },
+      {
+        "root_precision_at_3_mean": 0.06633333333333333,
+        "mastery_15": 0.07333333333333333,
+        "mastery_30": 0.135,
+        "tasks_to_first_root_mastery": 26.645
+      },
+      {
+        "root_precision_at_3_mean": 0.07988888888888888,
+        "mastery_15": 0.07083333333333333,
+        "mastery_30": 0.12833333333333333,
+        "tasks_to_first_root_mastery": 27.275
+      },
+      {
+        "root_precision_at_3_mean": 0.06633333333333331,
+        "mastery_15": 0.04916666666666667,
+        "mastery_30": 0.13833333333333334,
+        "tasks_to_first_root_mastery": 27.495
+      },
+      {
+        "root_precision_at_3_mean": 0.056111111111111105,
+        "mastery_15": 0.06083333333333333,
+        "mastery_30": 0.10916666666666666,
+        "tasks_to_first_root_mastery": 27.745
+      }
+    ],
+    "bkt_skill_graph": [
+      {
+        "root_precision_at_3_mean": 0.07749999999999999,
+        "mastery_15": 0.06083333333333333,
+        "mastery_30": 0.1725,
+        "tasks_to_first_root_mastery": 26.94
+      },
+      {
+        "root_precision_at_3_mean": 0.06927777777777777,
+        "mastery_15": 0.05416666666666667,
+        "mastery_30": 0.12333333333333334,
+        "tasks_to_first_root_mastery": 27.475
+      },
+      {
+        "root_precision_at_3_mean": 0.06388888888888888,
+        "mastery_15": 0.09416666666666666,
+        "mastery_30": 0.1625,
+        "tasks_to_first_root_mastery": 25.935
+      },
+      {
+        "root_precision_at_3_mean": 0.0586111111111111,
+        "mastery_15": 0.0525,
+        "mastery_30": 0.12833333333333333,
+        "tasks_to_first_root_mastery": 27.25
+      },
+      {
+        "root_precision_at_3_mean": 0.061388888888888875,
+        "mastery_15": 0.051666666666666666,
+        "mastery_30": 0.12,
+        "tasks_to_first_root_mastery": 28.08
+      },
+      {
+        "root_precision_at_3_mean": 0.06338888888888888,
+        "mastery_15": 0.03833333333333333,
+        "mastery_30": 0.09666666666666666,
+        "tasks_to_first_root_mastery": 28.185
+      },
+      {
+        "root_precision_at_3_mean": 0.06049999999999999,
+        "mastery_15": 0.04833333333333333,
+        "mastery_30": 0.10583333333333333,
+        "tasks_to_first_root_mastery": 27.575
+      },
+      {
+        "root_precision_at_3_mean": 0.06938888888888889,
+        "mastery_15": 0.07083333333333333,
+        "mastery_30": 0.09416666666666666,
+        "tasks_to_first_root_mastery": 27.935
+      },
+      {
+        "root_precision_at_3_mean": 0.06277777777777777,
+        "mastery_15": 0.03916666666666666,
+        "mastery_30": 0.08833333333333333,
+        "tasks_to_first_root_mastery": 28.18
+      },
+      {
+        "root_precision_at_3_mean": 0.06333333333333332,
+        "mastery_15": 0.06583333333333333,
+        "mastery_30": 0.12,
+        "tasks_to_first_root_mastery": 27.475
+      },
+      {
+        "root_precision_at_3_mean": 0.07194444444444444,
+        "mastery_15": 0.0675,
+        "mastery_30": 0.13916666666666666,
+        "tasks_to_first_root_mastery": 26.83
+      },
+      {
+        "root_precision_at_3_mean": 0.06583333333333333,
+        "mastery_15": 0.05333333333333333,
+        "mastery_30": 0.13916666666666666,
+        "tasks_to_first_root_mastery": 27.71
+      },
+      {
+        "root_precision_at_3_mean": 0.06683333333333333,
+        "mastery_15": 0.0825,
+        "mastery_30": 0.15416666666666667,
+        "tasks_to_first_root_mastery": 26.04
+      },
+      {
+        "root_precision_at_3_mean": 0.06677777777777777,
+        "mastery_15": 0.045,
+        "mastery_30": 0.11416666666666667,
+        "tasks_to_first_root_mastery": 27.56
+      },
+      {
+        "root_precision_at_3_mean": 0.06911111111111111,
+        "mastery_15": 0.04416666666666667,
+        "mastery_30": 0.10416666666666666,
+        "tasks_to_first_root_mastery": 28.085
+      },
+      {
+        "root_precision_at_3_mean": 0.06688888888888889,
+        "mastery_15": 0.05583333333333333,
+        "mastery_30": 0.14,
+        "tasks_to_first_root_mastery": 27.59
+      },
+      {
+        "root_precision_at_3_mean": 0.06283333333333332,
+        "mastery_15": 0.06833333333333333,
+        "mastery_30": 0.12083333333333333,
+        "tasks_to_first_root_mastery": 27.155
+      },
+      {
+        "root_precision_at_3_mean": 0.08344444444444443,
+        "mastery_15": 0.075,
+        "mastery_30": 0.1325,
+        "tasks_to_first_root_mastery": 26.945
+      },
+      {
+        "root_precision_at_3_mean": 0.0721111111111111,
+        "mastery_15": 0.06,
+        "mastery_30": 0.14916666666666667,
+        "tasks_to_first_root_mastery": 26.925
+      },
+      {
+        "root_precision_at_3_mean": 0.056333333333333326,
+        "mastery_15": 0.05833333333333333,
+        "mastery_30": 0.11,
+        "tasks_to_first_root_mastery": 27.495
+      }
+    ],
+    "bkt_roots_only": [
+      {
+        "root_precision_at_3_mean": 0.06816666666666665,
+        "mastery_15": 0.09333333333333334,
+        "mastery_30": 0.16583333333333333,
+        "tasks_to_first_root_mastery": 26.085
+      },
+      {
+        "root_precision_at_3_mean": 0.055222222222222214,
+        "mastery_15": 0.035,
+        "mastery_30": 0.1225,
+        "tasks_to_first_root_mastery": 28.145
+      },
+      {
+        "root_precision_at_3_mean": 0.06188888888888888,
+        "mastery_15": 0.08416666666666667,
+        "mastery_30": 0.14583333333333334,
+        "tasks_to_first_root_mastery": 26.505
+      },
+      {
+        "root_precision_at_3_mean": 0.053499999999999985,
+        "mastery_15": 0.04333333333333333,
+        "mastery_30": 0.08833333333333333,
+        "tasks_to_first_root_mastery": 28.21
+      },
+      {
+        "root_precision_at_3_mean": 0.07194444444444444,
+        "mastery_15": 0.09583333333333334,
+        "mastery_30": 0.13666666666666666,
+        "tasks_to_first_root_mastery": 26.91
+      },
+      {
+        "root_precision_at_3_mean": 0.0646111111111111,
+        "mastery_15": 0.065,
+        "mastery_30": 0.17,
+        "tasks_to_first_root_mastery": 26.845
+      },
+      {
+        "root_precision_at_3_mean": 0.06294444444444443,
+        "mastery_15": 0.04583333333333333,
+        "mastery_30": 0.09166666666666666,
+        "tasks_to_first_root_mastery": 27.8
+      },
+      {
+        "root_precision_at_3_mean": 0.05394444444444444,
+        "mastery_15": 0.07666666666666667,
+        "mastery_30": 0.11916666666666666,
+        "tasks_to_first_root_mastery": 26.92
+      },
+      {
+        "root_precision_at_3_mean": 0.06394444444444443,
+        "mastery_15": 0.04666666666666667,
+        "mastery_30": 0.095,
+        "tasks_to_first_root_mastery": 28.14
+      },
+      {
+        "root_precision_at_3_mean": 0.05833333333333332,
+        "mastery_15": 0.06416666666666666,
+        "mastery_30": 0.12166666666666666,
+        "tasks_to_first_root_mastery": 27.385
+      },
+      {
+        "root_precision_at_3_mean": 0.05949999999999999,
+        "mastery_15": 0.06583333333333333,
+        "mastery_30": 0.1408333333333333,
+        "tasks_to_first_root_mastery": 26.975
+      },
+      {
+        "root_precision_at_3_mean": 0.06994444444444442,
+        "mastery_15": 0.07166666666666666,
+        "mastery_30": 0.10916666666666666,
+        "tasks_to_first_root_mastery": 27.25
+      },
+      {
+        "root_precision_at_3_mean": 0.07294444444444444,
+        "mastery_15": 0.07666666666666666,
+        "mastery_30": 0.1175,
+        "tasks_to_first_root_mastery": 26.625
+      },
+      {
+        "root_precision_at_3_mean": 0.05988888888888888,
+        "mastery_15": 0.04416666666666667,
+        "mastery_30": 0.11416666666666667,
+        "tasks_to_first_root_mastery": 27.73
+      },
+      {
+        "root_precision_at_3_mean": 0.06544444444444443,
+        "mastery_15": 0.06583333333333333,
+        "mastery_30": 0.125,
+        "tasks_to_first_root_mastery": 26.97
+      },
+      {
+        "root_precision_at_3_mean": 0.06044444444444443,
+        "mastery_15": 0.05083333333333333,
+        "mastery_30": 0.14083333333333334,
+        "tasks_to_first_root_mastery": 27.565
+      },
+      {
+        "root_precision_at_3_mean": 0.057222222222222216,
+        "mastery_15": 0.0675,
+        "mastery_30": 0.11083333333333334,
+        "tasks_to_first_root_mastery": 26.76
+      },
+      {
+        "root_precision_at_3_mean": 0.061555555555555544,
+        "mastery_15": 0.06083333333333333,
+        "mastery_30": 0.14666666666666667,
+        "tasks_to_first_root_mastery": 27.5
+      },
+      {
+        "root_precision_at_3_mean": 0.0501111111111111,
+        "mastery_15": 0.04,
+        "mastery_30": 0.11166666666666666,
+        "tasks_to_first_root_mastery": 28.415
+      },
+      {
+        "root_precision_at_3_mean": 0.061111111111111095,
+        "mastery_15": 0.05916666666666667,
+        "mastery_30": 0.09916666666666667,
+        "tasks_to_first_root_mastery": 27.905
+      }
+    ],
+    "root_frontier": [
+      {
+        "root_precision_at_3_mean": 0.06866666666666665,
+        "mastery_15": 0.09333333333333334,
+        "mastery_30": 0.16333333333333333,
+        "tasks_to_first_root_mastery": 26.215
+      },
+      {
+        "root_precision_at_3_mean": 0.06005555555555555,
+        "mastery_15": 0.034166666666666665,
+        "mastery_30": 0.11416666666666667,
+        "tasks_to_first_root_mastery": 27.975
+      },
+      {
+        "root_precision_at_3_mean": 0.06438888888888888,
+        "mastery_15": 0.08416666666666667,
+        "mastery_30": 0.14666666666666667,
+        "tasks_to_first_root_mastery": 26.74
+      },
+      {
+        "root_precision_at_3_mean": 0.05205555555555555,
+        "mastery_15": 0.04833333333333333,
+        "mastery_30": 0.09166666666666666,
+        "tasks_to_first_root_mastery": 27.795
+      },
+      {
+        "root_precision_at_3_mean": 0.07194444444444444,
+        "mastery_15": 0.09583333333333334,
+        "mastery_30": 0.1475,
+        "tasks_to_first_root_mastery": 26.76
+      },
+      {
+        "root_precision_at_3_mean": 0.06388888888888887,
+        "mastery_15": 0.06916666666666667,
+        "mastery_30": 0.16583333333333333,
+        "tasks_to_first_root_mastery": 26.7
+      },
+      {
+        "root_precision_at_3_mean": 0.06594444444444443,
+        "mastery_15": 0.05583333333333333,
+        "mastery_30": 0.11083333333333333,
+        "tasks_to_first_root_mastery": 27.285
+      },
+      {
+        "root_precision_at_3_mean": 0.05833333333333332,
+        "mastery_15": 0.07916666666666666,
+        "mastery_30": 0.13083333333333333,
+        "tasks_to_first_root_mastery": 26.595
+      },
+      {
+        "root_precision_at_3_mean": 0.06494444444444443,
+        "mastery_15": 0.04833333333333333,
+        "mastery_30": 0.10166666666666666,
+        "tasks_to_first_root_mastery": 27.97
+      },
+      {
+        "root_precision_at_3_mean": 0.06277777777777777,
+        "mastery_15": 0.06333333333333332,
+        "mastery_30": 0.13916666666666666,
+        "tasks_to_first_root_mastery": 27.18
+      },
+      {
+        "root_precision_at_3_mean": 0.062333333333333324,
+        "mastery_15": 0.065,
+        "mastery_30": 0.1325,
+        "tasks_to_first_root_mastery": 27.03
+      },
+      {
+        "root_precision_at_3_mean": 0.07288888888888888,
+        "mastery_15": 0.06666666666666667,
+        "mastery_30": 0.1175,
+        "tasks_to_first_root_mastery": 27.055
+      },
+      {
+        "root_precision_at_3_mean": 0.07388888888888888,
+        "mastery_15": 0.07583333333333334,
+        "mastery_30": 0.12666666666666665,
+        "tasks_to_first_root_mastery": 26.545
+      },
+      {
+        "root_precision_at_3_mean": 0.06816666666666665,
+        "mastery_15": 0.04583333333333333,
+        "mastery_30": 0.12833333333333333,
+        "tasks_to_first_root_mastery": 27.57
+      },
+      {
+        "root_precision_at_3_mean": 0.0766111111111111,
+        "mastery_15": 0.06916666666666665,
+        "mastery_30": 0.14333333333333334,
+        "tasks_to_first_root_mastery": 26.66
+      },
+      {
+        "root_precision_at_3_mean": 0.061555555555555544,
+        "mastery_15": 0.0475,
+        "mastery_30": 0.13916666666666666,
+        "tasks_to_first_root_mastery": 27.695
+      },
+      {
+        "root_precision_at_3_mean": 0.06072222222222222,
+        "mastery_15": 0.0725,
+        "mastery_30": 0.13416666666666666,
+        "tasks_to_first_root_mastery": 26.555
+      },
+      {
+        "root_precision_at_3_mean": 0.06249999999999998,
+        "mastery_15": 0.065,
+        "mastery_30": 0.15666666666666665,
+        "tasks_to_first_root_mastery": 27.49
+      },
+      {
+        "root_precision_at_3_mean": 0.0515,
+        "mastery_15": 0.04166666666666667,
+        "mastery_30": 0.1125,
+        "tasks_to_first_root_mastery": 28.39
+      },
+      {
+        "root_precision_at_3_mean": 0.05877777777777776,
+        "mastery_15": 0.06583333333333333,
+        "mastery_30": 0.1075,
+        "tasks_to_first_root_mastery": 27.795
+      }
+    ]
+  }
+}

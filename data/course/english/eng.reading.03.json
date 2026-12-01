@@ -1,0 +1,281 @@
+{
+  "id": "eng.reading.03",
+  "subject_id": "english",
+  "module_id": "reading",
+  "title": "Читання: висновок із тексту",
+  "status": "draft",
+  "source_refs": [],
+  "estimated_minutes": 30,
+  "goal": "Розпізнавати inference у коротких англійських текстах і пояснювати вибір.",
+  "why_this_matters": "Ця навичка допомагає читати умову уважно, знаходити доказ і не вгадувати за одним словом.",
+  "theory": [
+    {
+      "heading": "Факт і висновок",
+      "text": "A fact is directly stated; an inference is a conclusion supported by several clues. Reading questions often ask what can be concluded even when the author never uses the exact answer words. Separate what the text says from what it reasonably implies. An inference connects clues, but it must remain smaller than a biography. If someone refills a bottle and declines a disposable cup, we can infer a waste-reducing choice in this situation. We cannot infer their job, political identity, or lifelong habits unless the passage supplies more evidence. Underline the sentence that states the fact and a second sentence that gives context. An inference should connect both, not repeat one isolated detail."
+    },
+    {
+      "heading": "Сила висновку",
+      "text": "Choose the weakest conclusion that is fully supported. Avoid absolute words such as always, never, and everyone unless the passage proves them. A careful inference stays within the people, time, and situation described. Use neutral verbs such as suggests, indicates, and is likely to show. They remind you that an inference is supported rather than directly quoted. Avoid certainly, proves, and everyone when the text contains only one scene. Rank options by strength. Prefer a limited conclusion supported by the text over a dramatic claim that needs information from outside."
+    },
+    {
+      "heading": "Докази",
+      "text": "Underline two or more clues before selecting an inference. One clue can be accidental; a repeated choice, contrast, or result is stronger. Connect the clues with because and test whether the sentence still makes sense. Contrast words are evidence. If a character chooses a train although a car would be faster, the text may imply a preference for public transport, but only if the passage links the choice to a reason. Without that link, state only what happened. Use a because-chain: clue one plus clue two, therefore conclusion. If the chain has a missing step, the option is too strong."
+    },
+    {
+      "heading": "Емоції",
+      "text": "A character’s action may reveal an attitude, but do not invent a diagnosis or biography. “She thanked the worker and carried a reusable bottle” supports “she follows an environmentally friendly habit,” not “she leads a national campaign.” Actions, speech, and results can work together. A person who arrives early, checks a list, and asks for clarification may be prepared. One action alone might have another explanation. Count the clues and ask whether they point in the same direction. Describe observable behaviour before naming an attitude. A thank-you and a practical action may support consideration, but not a complete personality profile."
+    },
+    {
+      "heading": "Причина й наслідок",
+      "text": "If a text says an event followed another, that does not prove causation. Look for because, therefore, or a clear result. Otherwise phrase the conclusion as sequence, not cause. An inference about an emotion requires more than a label. A character who smiles after receiving news may be pleased, but the smile could be nervous. Look for surrounding words, dialogue, or consequences before choosing an emotional interpretation. Keep sequence and cause separate. “After the rain” gives an order; “because of the rain” gives a reason."
+    },
+    {
+      "heading": "Контекст слова",
+      "text": "Meaning can be inferred from contrast and examples. If a writer calls a route “steep but rewarding,” rewarding is likely positive. Use nearby clues rather than a dictionary meaning that does not fit the sentence. Watch the time frame. “Today she carries a bottle” supports a conclusion about today, not necessarily every day. Words such as usually, often, and since last year widen the frame; without them, keep the inference local. Guess a word’s meaning from the sentence before and after it, then test the guess in the answer option. Reject a meaning that breaks the contrast."
+    },
+    {
+      "heading": "Порівняння",
+      "text": "Words like however, unlike, and although signal a contrast. An inference should preserve who is being compared and which quality differs. Do not transfer one person’s description to another. Cause and sequence are easy to confuse. “He missed the bus after helping a neighbour” proves the order of events. It suggests a choice caused the delay only if the text says he stayed to help or otherwise connects the events. When two people are compared, make a two-column note. This prevents moving a quality from one character to the other."
+    },
+    {
+      "heading": "Невисловлений намір",
+      "text": "A notice may imply a recommendation through a rule or example. Distinguish “the writer wants readers to consider…” from “the writer orders everyone…” The first can be a fair inference; the second may be too strong. For an author’s implied opinion, examine repeated descriptions and outcomes. One adjective may be incidental. Several positive descriptions plus a successful result can support that the author views a project favourably, but not that the author rejects every alternative. An implied recommendation must fit the writer’s examples and tone. Do not turn a suggestion into an order."
+    },
+    {
+      "heading": "Негативні висновки",
+      "text": "To reject an option, identify the missing link. If the text says a person carried a bottle once, it does not prove a permanent lifestyle. If it gives no reason, an option beginning “because” is suspicious. Eliminate options that import stereotypes. A quiet student is not necessarily shy; a person with a reusable bottle is not automatically an activist. Textual evidence beats a familiar story about what people “usually” do. Absence of evidence is not evidence of the opposite. Reject an option only when the text contradicts it or lacks the necessary link for the asked conclusion."
+    },
+    {
+      "heading": "Пастки й фінальна перевірка",
+      "text": "List the clues, combine them in one neutral sentence, compare each option, and remove additions. Then ask whether a reader with only this text could defend the choice. Write a clue chain: “refilled bottle → avoided disposable cup → consistent waste-reducing choice.” If an option needs a missing arrow, reject it. This visual chain makes hidden assumptions easy to see. Tests use dramatic options, moral judgments, or details from general knowledge. The correct inference is usually modest and text-bound. “Likely” can be supported; “certainly” needs explicit proof. When the question asks what is most likely, rank options by evidence. The best option may be modest rather than dramatic. A modest statement that fits two clues is stronger than a dramatic statement that fits only one. State the answer and two clues aloud. If either clue does not relate to the claim, revise it. This final check separates a logical inference from a guess based on experience. Explain the inference in two parts: name the conclusion and cite the clues. This makes your answer auditable. If you cannot name both, you may be guessing from the answer choices instead of reading the passage. Write the final inference in neutral language and remove every adjective the passage does not justify. That is the safest final check."
+    }
+  ],
+  "visualization": {
+    "type": "svg",
+    "asset": "/data/course/english/visuals/eng.reading.03.svg",
+    "alt": "Схема читання: текст, ключові слова, доказ і висновок."
+  },
+  "worked_examples": [
+    {
+      "prompt": "Marta refills a bottle and refuses a disposable cup. What can we infer?",
+      "solution": "On this trip she chose to avoid disposable items.",
+      "explanation": "Two choices on one trip support a modest conclusion about this trip; they do not prove a habit or a public role."
+    },
+    {
+      "prompt": "A notice says “Bring a coat; the hall is not heated.” What is implied?",
+      "solution": "Visitors may feel cold inside.",
+      "explanation": "The advice and reason support the inference."
+    },
+    {
+      "prompt": "A character misses a bus because she stopped to help. What does this show?",
+      "solution": "Helping someone mattered more to her at that moment.",
+      "explanation": "The text supports a priority in that situation, not a permanent personality label."
+    }
+  ],
+  "common_traps": [
+    {
+      "trap": "Плутати деталь із головною думкою.",
+      "fix": "Перевір, чи варіант описує кожен абзац, а не один приклад."
+    },
+    {
+      "trap": "Додавати до тексту власні факти.",
+      "fix": "Обирай лише те, що прямо підтверджує текст."
+    },
+    {
+      "trap": "Ігнорувати умови та слова-зв’язки.",
+      "fix": "Звертай увагу на only, not, because, however — вони змінюють зміст."
+    }
+  ],
+  "mini_test": [
+    {
+      "id": "eng.reading.03.check.01",
+      "prompt": "Which conclusion is best supported by Marta’s choices?",
+      "choices": [
+        "She leads a national environmental campaign.",
+        "She never uses disposable products.",
+        "On this trip, she made several choices that reduced disposable waste.",
+        "Marta bought disposable bottles throughout the journey."
+      ],
+      "answer": 2,
+      "hint": "Яка спільна риса об'єднує всі вчинки Марти в тексті?",
+      "explanation": {
+        "idea": "Під час поїздки Марта кількома рішеннями зменшила одноразові відходи.",
+        "steps": [
+          "Приклади з пляшкою, фонтаном і власною чашкою показують поведінку в цій поїздці.",
+          "Текст не робить із Марти національну лідерку.",
+          "Висновок має бути обмежений описаними діями."
+        ],
+        "answer": "Правильна відповідь: On this trip, she made several choices that reduced disposable waste.",
+        "wrong_options": [
+          "«She leads a national environmental campaign.» — кампанія національного рівня не згадується.",
+          "«She never uses disposable products.» — слово never перебільшує кілька наведених прикладів.",
+          "«Marta bought disposable bottles throughout the journey.» — текст не каже, що вона купувала одноразові пляшки постійно."
+        ],
+        "typical_error": "Узагальнення за межі доказів"
+      }
+    },
+    {
+      "id": "eng.reading.03.check.02",
+      "prompt": "Why did Marta refill her bottle at the station?",
+      "choices": [
+        "The passage says she used a public fountain instead of buying a plastic bottle.",
+        "The café refused to sell her a drink.",
+        "The train had no water service.",
+        "The station had no drinking water."
+      ],
+      "answer": 0,
+      "hint": "Знайди речення про пляшку: що Марта використала замість купівлі води?",
+      "explanation": {
+        "idea": "Вона скористалася громадським фонтаном замість купівлі пляшки.",
+        "steps": [
+          "На станції Марта набрала воду з public fountain.",
+          "Це пояснює, чому вона не купила пластикову пляшку.",
+          "Кафе й відсутність води у варіантах не є причиною в тексті."
+        ],
+        "answer": "Правильна відповідь: The passage says she used a public fountain instead of buying a plastic bottle.",
+        "wrong_options": [
+          "«The café refused to sell her a drink.» — кафе не відмовляло їй у напої.",
+          "«The train had no water service.» — поїзд не названий причиною.",
+          "«The station had no drinking water.» — фонтан означає наявність води, а не її відсутність."
+        ],
+        "typical_error": "Заміна причини події"
+      }
+    },
+    {
+      "id": "eng.reading.03.check.03",
+      "prompt": "What did the café worker tell Marta?",
+      "choices": [
+        "All drinks are free after noon.",
+        "The café does not allow reusable cups.",
+        "The café refused to serve her.",
+        "Customers bringing their own cup receive a small discount."
+      ],
+      "answer": 3,
+      "hint": "Знайди репліку працівника кав'ярні: що отримують клієнти зі своєю чашкою?",
+      "explanation": {
+        "idea": "Власна чашка дає невелику знижку.",
+        "steps": [
+          "Працівник кафе повідомив про знижку клієнтам із власною чашкою.",
+          "Текст не каже, що напої безкоштовні чи обслуговування заборонене.",
+          "Отже, правильна відповідь передає умову знижки."
+        ],
+        "answer": "Правильна відповідь: Customers bringing their own cup receive a small discount.",
+        "wrong_options": [
+          "«All drinks are free after noon.» — безкоштовні напої після полудня не згадуються.",
+          "«The café does not allow reusable cups.» — власні чашки кафе не забороняє.",
+          "«The café refused to serve her.» — Марту не відмовлялися обслуговувати."
+        ],
+        "typical_error": "Підміна знижки вигаданою забороною"
+      }
+    },
+    {
+      "id": "eng.reading.03.check.04",
+      "prompt": "What can we say about Marta’s actions in the article?",
+      "choices": [
+        "They prove what she does every day.",
+        "They happened during one train journey.",
+        "They took place over several years.",
+        "They happened over several months."
+      ],
+      "answer": 1,
+      "hint": "Зверни увагу на межі розповіді в часі: скільки подорожей описано?",
+      "explanation": {
+        "idea": "Усі описані дії сталися під час однієї поїздки потягом.",
+        "steps": [
+          "Опис обмежений однією train journey.",
+          "Текст не переносить дії Марти на роки чи місяці.",
+          "Тому висновок має зберегти часові межі статті."
+        ],
+        "answer": "Правильна відповідь: They happened during one train journey.",
+        "wrong_options": [
+          "«They prove what she does every day.» — дії не доводять її поведінку щодня.",
+          "«They took place over several years.» — події не тривали кілька років.",
+          "«They happened over several months.» — кілька місяців у тексті не названо."
+        ],
+        "typical_error": "Розширення часових меж джерела"
+      }
+    },
+    {
+      "id": "eng.reading.03.check.05",
+      "prompt": "Where did Marta put her ticket?",
+      "choices": [
+        "In the plastic bottle bin.",
+        "She kept it on the train.",
+        "In the paper recycling bin.",
+        "In a reusable metal box."
+      ],
+      "answer": 2,
+      "hint": "Знайди речення, де згадано квиток і контейнер для нього.",
+      "explanation": {
+        "idea": "Квиток Марта поклала в контейнер для паперу.",
+        "steps": [
+          "Абзац про сортування каже, що ticket потрапив у paper recycling bin.",
+          "Пляшка й металева коробка стосуються інших предметів.",
+          "Отже, слід розрізняти матеріали в кожному реченні."
+        ],
+        "answer": "Правильна відповідь: In the paper recycling bin.",
+        "wrong_options": [
+          "«In the plastic bottle bin.» — квиток не клали в контейнер для пластику.",
+          "«She kept it on the train.» — його не залишили в потязі.",
+          "«In a reusable metal box.» — металева коробка не названа місцем для квитка."
+        ],
+        "typical_error": "Плутанина різних контейнерів"
+      }
+    },
+    {
+      "id": "eng.reading.03.check.06",
+      "prompt": "Which statement goes beyond the evidence?",
+      "choices": [
+        "Marta is an environmental activist.",
+        "Marta refilled a reusable bottle.",
+        "Marta asked for tea in her own cup.",
+        "Marta placed her ticket in the paper bin."
+      ],
+      "answer": 0,
+      "hint": "Шукай твердження, якого не можна довести жодним реченням тексту.",
+      "explanation": {
+        "idea": "Текст не називає Марту активісткою — це вихід за межі доказів.",
+        "steps": [
+          "Три інші твердження прямо описані в статті.",
+          "Стаття окремо зазначає, що не називає Марту активісткою.",
+          "Отже, лише перше твердження не підтверджене текстом."
+        ],
+        "answer": "Правильна відповідь: Marta is an environmental activist.",
+        "wrong_options": [
+          "«Marta refilled a reusable bottle.» — прямо сказано в тексті.",
+          "«Marta asked for tea in her own cup.» — прямо сказано в тексті.",
+          "«Marta placed her ticket in the paper bin.» — прямо сказано в тексті."
+        ]
+      }
+    }
+  ],
+  "summary": [
+    "визначте тип питання",
+    "знайдіть ключові слова",
+    "підтвердіть відповідь цитатою або парафразом",
+    "перевірте обсяг і умови",
+    "відкиньте варіанти з доданими фактами"
+  ],
+  "cards": [
+    {
+      "front": "Факт і висновок",
+      "back": "A fact is directly stated; an inference is a conclusion supported by several clues. Reading questions often ask what can be concluded even when the author never uses the exact answer words. Separate what the text says from what it reasonably implies."
+    },
+    {
+      "front": "Сила висновку",
+      "back": "Choose the weakest conclusion that is fully supported. Avoid absolute words such as always, never, and everyone unless the passage proves them. A careful inference stays within the people, time, and situation described."
+    },
+    {
+      "front": "Докази",
+      "back": "Underline two or more clues before selecting an inference. One clue can be accidental; a repeated choice, contrast, or result is stronger. Connect the clues with because and test whether the sentence still makes sense."
+    }
+  ],
+  "review_note": "E batch: answer positions are intentionally varied across lessons; explanations updated; draft. Додано четвертий дистрактор і розподілено ключі по позиціях А–Г.",
+  "prerequisites": [],
+  "course_quality": "topic_draft",
+  "stimulus": {
+    "title": "Текст для читання",
+    "text": "Marta was travelling by train to visit her cousin. Before leaving home, she put a reusable bottle in her bag. At the station, she filled it at a public fountain instead of buying a plastic bottle. Later, she asked the café worker to serve her tea in her own cup. The worker explained that customers who bring a cup receive a small discount, and Marta thanked her. During the journey, Marta noticed a recycling sign and placed her ticket in the paper bin. The article does not call Marta an activist or describe her usual lifestyle. It presents several small choices made on one trip.",
+    "attribution": "Авторський навчальний текст, створений для цього уроку."
+  }
+}

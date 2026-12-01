@@ -1,0 +1,664 @@
+{
+  "synthetic_only": true,
+  "method": "empirical calibration P(correct) -> monotone relative guess_i/slip_i heuristic",
+  "config": {
+    "format": "item-difficulty-synthetic-config-v1",
+    "synthetic_only": true,
+    "seed_start": 1,
+    "seed_count": 20,
+    "learners_per_seed": 200,
+    "calibration_learners": 2000,
+    "items_per_skill": 3,
+    "learning_tasks": 30,
+    "root_gaps_min": 1,
+    "root_gaps_max": 3,
+    "q_leak": 0.1,
+    "prior_mastery": 0.7,
+    "prior_mastery_child": 0.85,
+    "baseline_p_init": 0.53937143,
+    "true_parameters": {
+      "guess": 0.2,
+      "slip": 0.1,
+      "learn": 0.16
+    },
+    "follow_rates": [
+      0.3,
+      0.6,
+      0.9
+    ],
+    "bootstrap_seed": 30001,
+    "bootstrap_iterations": 1000
+  },
+  "skills": 42,
+  "items": 126,
+  "per_seed": [
+    {
+      "seed": 1,
+      "variant": "bkt_skill_graph",
+      "brier": 0.23481988525765948,
+      "auc_roc": 0.6310129840861349,
+      "root_gap_mastery_after_30": 0.16906474820143885,
+      "n_responses": 6000
+    },
+    {
+      "seed": 1,
+      "variant": "bkt_skill_graph_item",
+      "brier": 0.2339439294592595,
+      "auc_roc": 0.6386149593721786,
+      "root_gap_mastery_after_30": 0.10771992818671454,
+      "n_responses": 6000
+    },
+    {
+      "seed": 2,
+      "variant": "bkt_skill_graph",
+      "brier": 0.23160424495468063,
+      "auc_roc": 0.6422240747756867,
+      "root_gap_mastery_after_30": 0.14944649446494465,
+      "n_responses": 6000
+    },
+    {
+      "seed": 2,
+      "variant": "bkt_skill_graph_item",
+      "brier": 0.22738341636389447,
+      "auc_roc": 0.6761706726228178,
+      "root_gap_mastery_after_30": 0.09884238646482636,
+      "n_responses": 6000
+    },
+    {
+      "seed": 3,
+      "variant": "bkt_skill_graph",
+      "brier": 0.2341672454745332,
+      "auc_roc": 0.6326525623361038,
+      "root_gap_mastery_after_30": 0.15293040293040294,
+      "n_responses": 6000
+    },
+    {
+      "seed": 3,
+      "variant": "bkt_skill_graph_item",
+      "brier": 0.2304954827524767,
+      "auc_roc": 0.6589084109025559,
+      "root_gap_mastery_after_30": 0.09648331830477908,
+      "n_responses": 6000
+    },
+    {
+      "seed": 4,
+      "variant": "bkt_skill_graph",
+      "brier": 0.23339783022437371,
+      "auc_roc": 0.631056214202399,
+      "root_gap_mastery_after_30": 0.13432835820895522,
+      "n_responses": 6000
+    },
+    {
+      "seed": 4,
+      "variant": "bkt_skill_graph_item",
+      "brier": 0.23068695819258914,
+      "auc_roc": 0.6617613836321856,
+      "root_gap_mastery_after_30": 0.10099188458070334,
+      "n_responses": 6000
+    },
+    {
+      "seed": 5,
+      "variant": "bkt_skill_graph",
+      "brier": 0.23563371705211056,
+      "auc_roc": 0.6269220388299525,
+      "root_gap_mastery_after_30": 0.144136078782453,
+      "n_responses": 6000
+    },
+    {
+      "seed": 5,
+      "variant": "bkt_skill_graph_item",
+      "brier": 0.2331366223176041,
+      "auc_roc": 0.6481797608082797,
+      "root_gap_mastery_after_30": 0.09573542210617929,
+      "n_responses": 6000
+    },
+    {
+      "seed": 6,
+      "variant": "bkt_skill_graph",
+      "brier": 0.2329258113365458,
+      "auc_roc": 0.6399192440763729,
+      "root_gap_mastery_after_30": 0.1550946798917944,
+      "n_responses": 6000
+    },
+    {
+      "seed": 6,
+      "variant": "bkt_skill_graph_item",
+      "brier": 0.23259667368628104,
+      "auc_roc": 0.6463596869060256,
+      "root_gap_mastery_after_30": 0.11120996441281139,
+      "n_responses": 6000
+    },
+    {
+      "seed": 7,
+      "variant": "bkt_skill_graph",
+      "brier": 0.23361469213171637,
+      "auc_roc": 0.6298435858984807,
+      "root_gap_mastery_after_30": 0.14499121265377857,
+      "n_responses": 6000
+    },
+    {
+      "seed": 7,
+      "variant": "bkt_skill_graph_item",
+      "brier": 0.23155028671832326,
+      "auc_roc": 0.6547681366761581,
+      "root_gap_mastery_after_30": 0.08699551569506726,
+      "n_responses": 6000
+    },
+    {
+      "seed": 8,
+      "variant": "bkt_skill_graph",
+      "brier": 0.23235191350773574,
+      "auc_roc": 0.6400914022701544,
+      "root_gap_mastery_after_30": 0.13537906137184116,
+      "n_responses": 6000
+    },
+    {
+      "seed": 8,
+      "variant": "bkt_skill_graph_item",
+      "brier": 0.23025139470110503,
+      "auc_roc": 0.6619544761975877,
+      "root_gap_mastery_after_30": 0.09444444444444444,
+      "n_responses": 6000
+    },
+    {
+      "seed": 9,
+      "variant": "bkt_skill_graph",
+      "brier": 0.23240623664049773,
+      "auc_roc": 0.6423481975580374,
+      "root_gap_mastery_after_30": 0.14729370008873113,
+      "n_responses": 6000
+    },
+    {
+      "seed": 9,
+      "variant": "bkt_skill_graph_item",
+      "brier": 0.23111690732602294,
+      "auc_roc": 0.6604592555618178,
+      "root_gap_mastery_after_30": 0.11091234347048301,
+      "n_responses": 6000
+    },
+    {
+      "seed": 10,
+      "variant": "bkt_skill_graph",
+      "brier": 0.2331703596970325,
+      "auc_roc": 0.634425898372675,
+      "root_gap_mastery_after_30": 0.1372719374456994,
+      "n_responses": 6000
+    },
+    {
+      "seed": 10,
+      "variant": "bkt_skill_graph_item",
+      "brier": 0.2329755722928729,
+      "auc_roc": 0.6475729193137636,
+      "root_gap_mastery_after_30": 0.09287646528403967,
+      "n_responses": 6000
+    },
+    {
+      "seed": 11,
+      "variant": "bkt_skill_graph",
+      "brier": 0.23689838463367044,
+      "auc_roc": 0.6181495103839804,
+      "root_gap_mastery_after_30": 0.12824956672443674,
+      "n_responses": 6000
+    },
+    {
+      "seed": 11,
+      "variant": "bkt_skill_graph_item",
+      "brier": 0.23091439762348556,
+      "auc_roc": 0.6572605441962822,
+      "root_gap_mastery_after_30": 0.08504923903312445,
+      "n_responses": 6000
+    },
+    {
+      "seed": 12,
+      "variant": "bkt_skill_graph",
+      "brier": 0.23352390014563743,
+      "auc_roc": 0.6326935027058095,
+      "root_gap_mastery_after_30": 0.1266261925411969,
+      "n_responses": 6000
+    },
+    {
+      "seed": 12,
+      "variant": "bkt_skill_graph_item",
+      "brier": 0.23163664196965303,
+      "auc_roc": 0.6544723858551373,
+      "root_gap_mastery_after_30": 0.09785407725321889,
+      "n_responses": 6000
+    },
+    {
+      "seed": 13,
+      "variant": "bkt_skill_graph",
+      "brier": 0.233054869113361,
+      "auc_roc": 0.6354392844366212,
+      "root_gap_mastery_after_30": 0.1455026455026455,
+      "n_responses": 6000
+    },
+    {
+      "seed": 13,
+      "variant": "bkt_skill_graph_item",
+      "brier": 0.23571939747694257,
+      "auc_roc": 0.6326319112721682,
+      "root_gap_mastery_after_30": 0.10803571428571429,
+      "n_responses": 6000
+    },
+    {
+      "seed": 14,
+      "variant": "bkt_skill_graph",
+      "brier": 0.23199802413417417,
+      "auc_roc": 0.6420652065868517,
+      "root_gap_mastery_after_30": 0.1412180052956752,
+      "n_responses": 6000
+    },
+    {
+      "seed": 14,
+      "variant": "bkt_skill_graph_item",
+      "brier": 0.22976287429863018,
+      "auc_roc": 0.6632211649668337,
+      "root_gap_mastery_after_30": 0.08166969147005444,
+      "n_responses": 6000
+    },
+    {
+      "seed": 15,
+      "variant": "bkt_skill_graph",
+      "brier": 0.23673533507490904,
+      "auc_roc": 0.6224862871193494,
+      "root_gap_mastery_after_30": 0.14372294372294372,
+      "n_responses": 6000
+    },
+    {
+      "seed": 15,
+      "variant": "bkt_skill_graph_item",
+      "brier": 0.22990407856726017,
+      "auc_roc": 0.6619730331589164,
+      "root_gap_mastery_after_30": 0.08467023172905526,
+      "n_responses": 6000
+    },
+    {
+      "seed": 16,
+      "variant": "bkt_skill_graph",
+      "brier": 0.23365996528810148,
+      "auc_roc": 0.6364385228979355,
+      "root_gap_mastery_after_30": 0.1405312767780634,
+      "n_responses": 6000
+    },
+    {
+      "seed": 16,
+      "variant": "bkt_skill_graph_item",
+      "brier": 0.23219629661207886,
+      "auc_roc": 0.6470011448056073,
+      "root_gap_mastery_after_30": 0.09380530973451327,
+      "n_responses": 6000
+    },
+    {
+      "seed": 17,
+      "variant": "bkt_skill_graph",
+      "brier": 0.23275438947716692,
+      "auc_roc": 0.6367459055361735,
+      "root_gap_mastery_after_30": 0.1374113475177305,
+      "n_responses": 6000
+    },
+    {
+      "seed": 17,
+      "variant": "bkt_skill_graph_item",
+      "brier": 0.23282557416771707,
+      "auc_roc": 0.6529225579120537,
+      "root_gap_mastery_after_30": 0.08063102541630149,
+      "n_responses": 6000
+    },
+    {
+      "seed": 18,
+      "variant": "bkt_skill_graph",
+      "brier": 0.23338322958177155,
+      "auc_roc": 0.6366625160730865,
+      "root_gap_mastery_after_30": 0.14751131221719457,
+      "n_responses": 6000
+    },
+    {
+      "seed": 18,
+      "variant": "bkt_skill_graph_item",
+      "brier": 0.23086471430569466,
+      "auc_roc": 0.6606930413863407,
+      "root_gap_mastery_after_30": 0.10235507246376811,
+      "n_responses": 6000
+    },
+    {
+      "seed": 19,
+      "variant": "bkt_skill_graph",
+      "brier": 0.23448829751728548,
+      "auc_roc": 0.6298695536279344,
+      "root_gap_mastery_after_30": 0.14783347493627869,
+      "n_responses": 6000
+    },
+    {
+      "seed": 19,
+      "variant": "bkt_skill_graph_item",
+      "brier": 0.2303179761290462,
+      "auc_roc": 0.661461908030199,
+      "root_gap_mastery_after_30": 0.09497716894977169,
+      "n_responses": 6000
+    },
+    {
+      "seed": 20,
+      "variant": "bkt_skill_graph",
+      "brier": 0.23411742018257536,
+      "auc_roc": 0.6292852551393278,
+      "root_gap_mastery_after_30": 0.13255184851217314,
+      "n_responses": 6000
+    },
+    {
+      "seed": 20,
+      "variant": "bkt_skill_graph_item",
+      "brier": 0.2318653426141376,
+      "auc_roc": 0.6547148937588905,
+      "root_gap_mastery_after_30": 0.09911504424778761,
+      "n_responses": 6000
+    }
+  ],
+  "summary": {
+    "bkt_skill_graph": {
+      "brier": {
+        "mean": 0.23373528757127696,
+        "ci95": [
+          0.23314423397459788,
+          0.2343255442068783
+        ]
+      },
+      "auc_roc": {
+        "mean": 0.6335165873456534,
+        "ci95": [
+          0.6307704181006996,
+          0.6362122422317883
+        ]
+      },
+      "root_gap_mastery_after_30": {
+        "mean": 0.1430547643894189,
+        "ci95": [
+          0.1389695707910763,
+          0.14736908557554992
+        ]
+      }
+    },
+    "bkt_skill_graph_item": {
+      "brier": {
+        "mean": 0.23150722687875375,
+        "ci95": [
+          0.2307591981326324,
+          0.23224535996574844
+        ]
+      },
+      "auc_roc": {
+        "mean": 0.6550551123667899,
+        "ci95": [
+          0.6506582287746466,
+          0.6592005661060314
+        ]
+      },
+      "root_gap_mastery_after_30": {
+        "mean": 0.09621871237666789,
+        "ci95": [
+          0.09247633386996103,
+          0.1001358516436683
+        ]
+      }
+    }
+  },
+  "paired_differences": {
+    "brier": {
+      "item_minus_base": -0.0022280606925231816,
+      "paired_seed_bootstrap_ci95": [
+        -0.0031606646191165945,
+        -0.0012881200160600556
+      ]
+    },
+    "auc_roc": {
+      "item_minus_base": 0.021538525021136623,
+      "paired_seed_bootstrap_ci95": [
+        0.016737510252292292,
+        0.026095219705512984
+      ]
+    },
+    "root_gap_mastery_after_30": {
+      "item_minus_base": -0.04683605201275099,
+      "paired_seed_bootstrap_ci95": [
+        -0.05085049133675427,
+        -0.04241015036799754
+      ]
+    }
+  },
+  "calibration_order_spearman": {
+    "mean": 0.9637856844490278,
+    "bootstrap_ci95": [
+      0.9617958793478667,
+      0.965514608087249
+    ]
+  },
+  "limitations": [
+    "Згенеровані item-параметри відомі за конструкцією; це не реальні відповіді НМТ чи пілоту.",
+    "Для оцінки параметрів використано окрему синтетичну когорту; відповіді тестових учнів незалежні.",
+    "Однонавичкові синтетичні завдання спрощують реальні питання з кількома навичками.",
+    "22 офіційні P-value НМТ-2025 не використовуються одночасно як джерело параметрів і ціль оцінювання.",
+    "Експеримент запозичує ідею item-conditioned guess/slip із KT-IDEM, але не є реалізацією чи реплікацією KT-IDEM."
+  ],
+  "official_pvalue_parameter_proposals_not_evaluated": [
+    {
+      "id": "official-nmt25-math-1-01",
+      "original_number": 1,
+      "pdf_page": 1,
+      "p_correct_percent": 67.4,
+      "relative_difficulty": -0.846477041387663,
+      "guess_i": 0.30537968988264563,
+      "slip_i": 0.06549224019346474,
+      "used_in_synthetic_evaluation": false
+    },
+    {
+      "id": "official-nmt25-math-1-02",
+      "original_number": 2,
+      "pdf_page": 1,
+      "p_correct_percent": 84.9,
+      "relative_difficulty": -1.846923661338487,
+      "guess_i": 0.45,
+      "slip_i": 0.03971418208728087,
+      "used_in_synthetic_evaluation": false
+    },
+    {
+      "id": "official-nmt25-math-1-03",
+      "original_number": 3,
+      "pdf_page": 1,
+      "p_correct_percent": 72.2,
+      "relative_difficulty": -1.0745483370442526,
+      "guess_i": 0.34226713719510804,
+      "slip_i": 0.05843388928280041,
+      "used_in_synthetic_evaluation": false
+    },
+    {
+      "id": "official-nmt25-math-1-04",
+      "original_number": 4,
+      "pdf_page": 2,
+      "p_correct_percent": 72.7,
+      "relative_difficulty": -1.099598994190623,
+      "guess_i": 0.34658110608800724,
+      "slip_i": 0.05770655020912019,
+      "used_in_synthetic_evaluation": false
+    },
+    {
+      "id": "official-nmt25-math-1-05",
+      "original_number": 5,
+      "pdf_page": 2,
+      "p_correct_percent": 47.0,
+      "relative_difficulty": 0.0,
+      "guess_i": 0.2,
+      "slip_i": 0.1,
+      "used_in_synthetic_evaluation": false
+    },
+    {
+      "id": "official-nmt25-math-1-06",
+      "original_number": 6,
+      "pdf_page": 2,
+      "p_correct_percent": 43.9,
+      "relative_difficulty": 0.12507718060546155,
+      "guess_i": 0.1878753622556952,
+      "slip_i": 0.10645355388739233,
+      "used_in_synthetic_evaluation": false
+    },
+    {
+      "id": "official-nmt25-math-1-07",
+      "original_number": 7,
+      "pdf_page": 3,
+      "p_correct_percent": 77.7,
+      "relative_difficulty": -1.368412890749592,
+      "guess_i": 0.3964396457351601,
+      "slip_i": 0.050449041147012125,
+      "used_in_synthetic_evaluation": false
+    },
+    {
+      "id": "official-nmt25-math-1-08",
+      "original_number": 8,
+      "pdf_page": 3,
+      "p_correct_percent": 20.3,
+      "relative_difficulty": 1.247504387906364,
+      "guess_i": 0.10718594956917156,
+      "slip_i": 0.1865916202672923,
+      "used_in_synthetic_evaluation": false
+    },
+    {
+      "id": "official-nmt25-math-1-09",
+      "original_number": 9,
+      "pdf_page": 3,
+      "p_correct_percent": 71.8,
+      "relative_difficulty": -1.054706809952174,
+      "guess_i": 0.3388883735270143,
+      "slip_i": 0.05901648319134711,
+      "used_in_synthetic_evaluation": false
+    },
+    {
+      "id": "official-nmt25-math-1-10",
+      "original_number": 10,
+      "pdf_page": 3,
+      "p_correct_percent": 57.8,
+      "relative_difficulty": -0.4347128664784289,
+      "guess_i": 0.24855739875925464,
+      "slip_i": 0.08046431166336517,
+      "used_in_synthetic_evaluation": false
+    },
+    {
+      "id": "official-nmt25-math-1-11",
+      "original_number": 11,
+      "pdf_page": 4,
+      "p_correct_percent": 52.1,
+      "relative_difficulty": -0.20419375618451518,
+      "guess_i": 0.22149815162456774,
+      "slip_i": 0.0902942072126153,
+      "used_in_synthetic_evaluation": false
+    },
+    {
+      "id": "official-nmt25-math-1-12",
+      "original_number": 12,
+      "pdf_page": 4,
+      "p_correct_percent": 27.6,
+      "relative_difficulty": 0.844246214826503,
+      "guess_i": 0.13113066372816692,
+      "slip_i": 0.1525196276094498,
+      "used_in_synthetic_evaluation": false
+    },
+    {
+      "id": "official-nmt25-math-1-13",
+      "original_number": 13,
+      "pdf_page": 4,
+      "p_correct_percent": 37.5,
+      "relative_difficulty": 0.3906813119239274,
+      "guess_i": 0.164510880452431,
+      "slip_i": 0.12157250599472103,
+      "used_in_synthetic_evaluation": false
+    },
+    {
+      "id": "official-nmt25-math-1-14",
+      "original_number": 14,
+      "pdf_page": 5,
+      "p_correct_percent": 33.3,
+      "relative_difficulty": 0.5745032440931168,
+      "guess_i": 0.15006458145934387,
+      "slip_i": 0.13327595229670158,
+      "used_in_synthetic_evaluation": false
+    },
+    {
+      "id": "official-nmt25-math-1-15",
+      "original_number": 15,
+      "pdf_page": 5,
+      "p_correct_percent": 26.9,
+      "relative_difficulty": 0.8795577683058763,
+      "guess_i": 0.12883576869745458,
+      "slip_i": 0.1552363928294328,
+      "used_in_synthetic_evaluation": false
+    },
+    {
+      "id": "official-nmt25-math-1-16",
+      "original_number": 16,
+      "pdf_page": 5,
+      "p_correct_percent": 41.7,
+      "relative_difficulty": 0.2149566527096274,
+      "guess_i": 0.17961919745072724,
+      "slip_i": 0.11134667276022298,
+      "used_in_synthetic_evaluation": false
+    },
+    {
+      "id": "official-nmt25-math-1-17",
+      "original_number": 17,
+      "pdf_page": 6,
+      "p_correct_percent": 59.9,
+      "relative_difficulty": -0.5214444826509435,
+      "guess_i": 0.2595734243025044,
+      "slip_i": 0.0770494901538618,
+      "used_in_synthetic_evaluation": false
+    },
+    {
+      "id": "official-nmt25-math-1-18",
+      "original_number": 18,
+      "pdf_page": 6,
+      "p_correct_percent": 66.2,
+      "relative_difficulty": -0.7923639722960528,
+      "guess_i": 0.2972279499583352,
+      "slip_i": 0.06728842291851611,
+      "used_in_synthetic_evaluation": false
+    },
+    {
+      "id": "official-nmt25-math-1-19",
+      "original_number": 19,
+      "pdf_page": 6,
+      "p_correct_percent": 9.6,
+      "relative_difficulty": 2.122336857082277,
+      "guess_i": 0.06921024757521067,
+      "slip_i": 0.2889745478553018,
+      "used_in_synthetic_evaluation": false
+    },
+    {
+      "id": "official-nmt25-math-1-20",
+      "original_number": 20,
+      "pdf_page": 7,
+      "p_correct_percent": 15.0,
+      "relative_difficulty": 1.614456743546043,
+      "guess_i": 0.08921855153174019,
+      "slip_i": 0.22416862476056731,
+      "used_in_synthetic_evaluation": false
+    },
+    {
+      "id": "official-nmt25-math-1-21",
+      "original_number": 21,
+      "pdf_page": 7,
+      "p_correct_percent": 22.8,
+      "relative_difficulty": 1.099494609228272,
+      "guess_i": 0.11541912427150994,
+      "slip_i": 0.17328150881609838,
+      "used_in_synthetic_evaluation": false
+    },
+    {
+      "id": "official-nmt25-math-1-22",
+      "original_number": 22,
+      "pdf_page": 7,
+      "p_correct_percent": 5.0,
+      "relative_difficulty": 2.8242946673243767,
+      "guess_i": 0.04872391770757886,
+      "slip_i": 0.410476023706301,
+      "used_in_synthetic_evaluation": false
+    }
+  ],
+  "source": "Pardos & Heffernan (2011), https://people.csail.mit.edu/zp/papers/UMAP2011_IDEM.pdf"
+}

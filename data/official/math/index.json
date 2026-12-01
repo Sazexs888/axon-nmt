@@ -1,0 +1,46 @@
+{
+  "format": "vektor-official-math-index",
+  "version": 1,
+  "banks": [
+    {
+      "file": "zno-2019-math-main.json",
+      "source": "zno-2019-math-main",
+      "year": 2019
+    },
+    {
+      "file": "zno-2020-math-main.json",
+      "source": "zno-2020-math-main",
+      "year": 2020
+    },
+    {
+      "file": "zno-2021-math-main.json",
+      "source": "zno-2021-math-main",
+      "year": 2021
+    },
+    {
+      "file": "nmt-2023-demo.json",
+      "source": "ucocyao-nmt-2023-math-demo",
+      "year": 2023
+    },
+    {
+      "file": "nmt-2024-demo.json",
+      "source": "ucocyao-nmt-2024-math-demo",
+      "year": 2024
+    },
+    {
+      "file": "nmt-2025-lrc-math-1.json",
+      "source": "lrczno-nmt2025-math-1",
+      "year": 2025
+    },
+    {
+      "file": "nmt-2025-lrc-math-2.json",
+      "source": "lrczno-nmt2025-math-2",
+      "year": 2025
+    },
+    {
+      "file": "nmt-2026-demo.json",
+      "source": "ucocyao-nmt-2026-math-demo",
+      "year": 2026
+    }
+  ]
+}

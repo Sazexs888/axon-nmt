@@ -1,0 +1,28 @@
+{
+  "format": "item-difficulty-synthetic-config-v1",
+  "synthetic_only": true,
+  "seed_start": 1,
+  "seed_count": 20,
+  "learners_per_seed": 200,
+  "calibration_learners": 2000,
+  "items_per_skill": 3,
+  "learning_tasks": 30,
+  "root_gaps_min": 1,
+  "root_gaps_max": 3,
+  "q_leak": 0.1,
+  "prior_mastery": 0.7,
+  "prior_mastery_child": 0.85,
+  "baseline_p_init": 0.53808085,
+  "true_parameters": {
+    "guess": 0.2,
+    "slip": 0.1,
+    "learn": 0.16
+  },
+  "follow_rates": [
+    0.3,
+    0.6,
+    0.9
+  ],
+  "bootstrap_seed": 30001,
+  "bootstrap_iterations": 1000
+}

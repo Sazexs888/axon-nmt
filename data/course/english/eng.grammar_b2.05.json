@@ -1,0 +1,269 @@
+{
+  "id": "eng.grammar_b2.05",
+  "subject_id": "english",
+  "module_id": "grammar_b2",
+  "title": "Точність слова та граматичної форми",
+  "status": "draft",
+  "source_refs": [
+    "eng.program.grammar_b2"
+  ],
+  "estimated_minutes": 30,
+  "goal": "Ти зможеш перевіряти колокацію, частину мови й граматичну форму за змістом усього абзацу.",
+  "why_this_matters": "У завданнях НМТ на рівні B2 перевіряють не лише граматику, а й колокації: make a decision, do homework, pay attention.",
+  "theory": [
+    {
+      "heading": "Що таке колокація",
+      "text": "Колокація — слова, які звично вживаються разом: make a decision, heavy rain, strong coffee. Їх не перекладаємо дослівно, а запам’ятовуємо парами."
+    },
+    {
+      "heading": "Make і do",
+      "text": "Make — створення й рішення: make a mistake, make a decision, make progress, make an effort. Do — дія, робота, обов’язок: do homework, do the shopping, do your best, do a favour."
+    },
+    {
+      "heading": "Take, pay, keep",
+      "text": "Take a photo, take part, take a break; pay attention, pay a visit; keep a promise, keep calm."
+    },
+    {
+      "heading": "Прикметник + іменник",
+      "text": "Heavy rain (не strong rain), strong wind, high temperature, deep sleep, close friend, fast food."
+    },
+    {
+      "heading": "Дієслово + прийменник",
+      "text": "Depend on, consist of, apologise for, succeed in, interested in, good at, afraid of."
+    },
+    {
+      "heading": "Частина мови й форма",
+      "text": "Слово має бути потрібною частиною мови й формою: «She gave a clear ___ (explain)» → explanation; «They ___ (succeed) last year» → succeeded."
+    },
+    {
+      "heading": "Контекст абзацу",
+      "text": "Перевіряй слово не лише в реченні, а й в абзаці: якщо попереднє речення говорить про успіх, слово failure у наступному може суперечити змісту."
+    },
+    {
+      "heading": "Як перевіряти",
+      "text": "Прочитай речення з кожним варіантом, перевір колокацію, частину мови й зміст абзацу. Правильне слово проходить усі три перевірки."
+    }
+  ],
+  "worked_examples": [
+    {
+      "prompt": "Оберіть: Everybody ___ mistakes. (does / makes)",
+      "solution": "makes.",
+      "explanation": "Make a mistake — стала колокація."
+    },
+    {
+      "prompt": "Оберіть: There was ___ rain last night. (strong / heavy)",
+      "solution": "heavy.",
+      "explanation": "Про дощ кажемо heavy rain."
+    },
+    {
+      "prompt": "Оберіть: It depends ___ the weather. (of / on)",
+      "solution": "on.",
+      "explanation": "Depend on — стала сполука."
+    }
+  ],
+  "common_traps": [
+    {
+      "trap": "Казати «do a mistake»",
+      "fix": "Make a mistake."
+    },
+    {
+      "trap": "Казати «strong rain»",
+      "fix": "Heavy rain."
+    },
+    {
+      "trap": "Казати «depend from/of»",
+      "fix": "Depend on."
+    }
+  ],
+  "mini_test": [
+    {
+      "id": "eng.grammar_b2.05.check.01",
+      "prompt": "I always try to ___ my best in exams.",
+      "choices": [
+        "make",
+        "do",
+        "take",
+        "get"
+      ],
+      "answer": 1,
+      "hint": "Стала колокація зі словом best.",
+      "explanation": {
+        "idea": "Do your best.",
+        "steps": [
+          "Колокація do one’s best.",
+          "Do."
+        ],
+        "answer": "Правильна відповідь: do.",
+        "wrong_options": [
+          "«make» — поєднуємо з mistake, decision, а не з best",
+          "«take» — не утворює цієї колокації",
+          "«get» — не утворює цієї колокації"
+        ]
+      }
+    },
+    {
+      "id": "eng.grammar_b2.05.check.02",
+      "prompt": "Please ___ attention to the instructions.",
+      "choices": [
+        "give",
+        "make",
+        "pay",
+        "do"
+      ],
+      "answer": 2,
+      "hint": "Стала колокація з attention.",
+      "explanation": {
+        "idea": "Pay attention.",
+        "steps": [
+          "Attention поєднуємо з pay.",
+          "Pay attention."
+        ],
+        "answer": "Правильна відповідь: pay.",
+        "wrong_options": [
+          "«give» — attention звучить неприродно в цьому значенні",
+          "«make» — не поєднуємо з attention",
+          "«do» — не поєднуємо з attention"
+        ]
+      }
+    },
+    {
+      "id": "eng.grammar_b2.05.check.03",
+      "prompt": "The storm brought ___ winds and flooding.",
+      "choices": [
+        "strong",
+        "heavy",
+        "fast",
+        "large"
+      ],
+      "answer": 0,
+      "hint": "Про вітер кажемо інакше, ніж про дощ.",
+      "explanation": {
+        "idea": "Strong wind.",
+        "steps": [
+          "Колокація strong wind.",
+          "Strong winds."
+        ],
+        "answer": "Правильна відповідь: strong.",
+        "wrong_options": [
+          "«heavy» — поєднуємо з rain чи traffic",
+          "«fast» — описує швидкість руху, але не силу вітру в колокації",
+          "«large» — описує розмір предметів"
+        ]
+      }
+    },
+    {
+      "id": "eng.grammar_b2.05.check.04",
+      "prompt": "She has ___ a lot of progress in English this year.",
+      "choices": [
+        "done",
+        "made",
+        "taken",
+        "got"
+      ],
+      "answer": 1,
+      "hint": "Колокація з progress.",
+      "explanation": {
+        "idea": "Make progress.",
+        "steps": [
+          "Progress поєднуємо з make.",
+          "Has made progress."
+        ],
+        "answer": "Правильна відповідь: made.",
+        "wrong_options": [
+          "«done» — do поєднуємо з homework, shopping, але не з progress",
+          "«taken» — take не утворює цієї колокації",
+          "«got» — get progress звучить ненормативно"
+        ]
+      }
+    },
+    {
+      "id": "eng.grammar_b2.05.check.05",
+      "prompt": "The team consists ___ eleven players.",
+      "choices": [
+        "from",
+        "in",
+        "on",
+        "of"
+      ],
+      "answer": 3,
+      "hint": "Стала сполука дієслова з прийменником.",
+      "explanation": {
+        "idea": "Consist of.",
+        "steps": [
+          "Дієслово consist вимагає of.",
+          "Consists of."
+        ],
+        "answer": "Правильна відповідь: of.",
+        "wrong_options": [
+          "«from» — не поєднуємо з consist",
+          "«in» — consist in має інше, абстрактне значення «полягати в»",
+          "«on» — не поєднуємо з consist"
+        ]
+      }
+    },
+    {
+      "id": "eng.grammar_b2.05.check.06",
+      "prompt": "The task was hard, but she ___ in solving it.",
+      "choices": [
+        "succeeded",
+        "success",
+        "successful",
+        "successfully"
+      ],
+      "answer": 0,
+      "hint": "Потрібне дієслово в минулому часі.",
+      "explanation": {
+        "idea": "Succeed in — succeeded.",
+        "steps": [
+          "Після she потрібен присудок.",
+          "Succeeded in solving."
+        ],
+        "answer": "Правильна відповідь: succeeded.",
+        "wrong_options": [
+          "«success» — іменник не може бути присудком",
+          "«successful» — прикметник без was не утворює присудка",
+          "«successfully» — прислівник не може бути присудком"
+        ]
+      }
+    }
+  ],
+  "summary": [
+    "Колокації запам’ятовуємо парами: make a decision, heavy rain.",
+    "Make — створення, рішення; do — дія, робота.",
+    "Take part, pay attention, keep a promise.",
+    "Heavy rain, strong wind, close friend.",
+    "Depend on, consist of, succeed in, good at.",
+    "Перевірка: колокація, частина мови, зміст абзацу."
+  ],
+  "cards": [
+    {
+      "front": "___ a mistake",
+      "back": "make."
+    },
+    {
+      "front": "___ homework",
+      "back": "do."
+    },
+    {
+      "front": "___ attention",
+      "back": "pay."
+    },
+    {
+      "front": "___ rain",
+      "back": "heavy."
+    },
+    {
+      "front": "Depend ___",
+      "back": "on."
+    },
+    {
+      "front": "Consist ___",
+      "back": "of."
+    }
+  ],
+  "review_note": "Claude Code 28.11.2026 (задача 66): урок написано за планом курсу; статус draft — потребує перевірки вчителем.",
+  "prerequisites": [
+    "eng.grammar_b2.04"
+  ],
+  "course_quality": "claude_written"
+}

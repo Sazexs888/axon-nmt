@@ -1,0 +1,223 @@
+{
+  "id": "eng.foundation.05",
+  "subject_id": "english",
+  "module_id": "foundation_a1_a2",
+  "title": "Артиклі (a / an / the), there is / are та базові прийменники",
+  "status": "draft",
+  "source_refs": [
+    "eng.program.grammar_b1"
+  ],
+  "estimated_minutes": 25,
+  "goal": "Ти навчишся без помилок ставити a/an/the, будувати речення з there is/there are та розрізняти in / on / at.",
+  "why_this_matters": "Артиклі й прийменники in/on/at — найпоширеніші втрати балів на рівнях A2–B2.",
+  "theory": [
+    {
+      "heading": "Артиклі a, an та the",
+      "text": "a / an — один будь-який злічуваний предмет в однині, згаданий уперше (an перед голосним звуком: an hour, an umbrella, але a university). the — конкретний, уже відомий співрозмовнику предмет або єдиний у своєму роді (the sun, the airport we used). Множина й незлічувані речі в загальному значенні — без артикля («I love music», «Books are useful»)."
+    },
+    {
+      "heading": "Нульовий артикль",
+      "text": "Коли кажемо, що десь щось існує чи знаходиться, починаємо з There is (однина/незлічуване) або There are (множина): «There is a pharmacy near the hotel», «There are two beds in the room»."
+    },
+    {
+      "heading": "Прийменники часу at, on, in",
+      "text": "AT — точна точка/час (at 7 p.m., at the station, at home). ON — поверхня або конкретний день/дата (on Monday, on May 5, on the table, on the bus). IN — всередині простору або довший період (in Kyiv, in May, in 2026, in the morning)."
+    },
+    {
+      "heading": "Прийменники місця at, on, in",
+      "text": "A/an ставимо перед злічуваним іменником в однині при першій згадці (a ticket, an umbrella — за звуком, а не буквою: an hour, a university). The — коли предмет конкретний або вже відомий («Close the door»). Перед множиною й незлічуваними в загальному значенні артикль не ставимо («I like coffee»)."
+    },
+    {
+      "heading": "Злічувані та незлічувані іменники",
+      "text": "Для часу: AT — точний час і свята (at 7:30, at night, at the weekend); ON — дні й дати (on Monday, on May 12); IN — місяці, роки, пори року, частини дня (in July, in 2026, in the morning). Для місця: AT — точка (at the station), ON — поверхня (on the table), IN — всередині/місто/країна (in Kyiv)."
+    },
+    {
+      "heading": "Квантифікатори much, many, a few",
+      "text": "Зі злічуваними вживаємо many, a few (кілька), fewer. З незлічуваними (money, luggage, information, advice, water, time) — much, a little (трохи), less. У ствердних реченнях універсально працює a lot of."
+    }
+  ],
+  "worked_examples": [
+    {
+      "prompt": "I saw ___ dog. ___ dog was very friendly.",
+      "solution": "a / The",
+      "explanation": "Уперше згадуємо будь-якого пса (a), удруге — вже конкретного того самого (The)."
+    },
+    {
+      "prompt": "Заповни пропуски: «Our train leaves ___ 8:15 ___ Friday morning ___ June».",
+      "solution": "at 8:15 on Friday morning in June",
+      "explanation": "Точний час → at; конкретний день тижня (навіть із morning) → on; місяць → in."
+    },
+    {
+      "prompt": "Обери: «We don’t have ___ luggage» (much / many).",
+      "solution": "much",
+      "explanation": "Luggage (багаж) в англійській — незлічуваний іменник, тому much."
+    }
+  ],
+  "common_traps": [
+    {
+      "trap": "«an university» або «in Monday» або «Have a bank near here?».",
+      "fix": "a university (звук [j]), on Monday, Is there a bank near here?."
+    },
+    {
+      "trap": "«a useful advice» або «many advices».",
+      "fix": "Advice — незлічуване: «some useful advice»."
+    }
+  ],
+  "summary": [
+    "a/an — уперше (один із багатьох); the — конкретний; Ø — узагальнення у множині.",
+    "There is (одн.) / There are (мн.) — «є/знаходиться».",
+    "AT (точка/година) · ON (день/поверхня) · IN (місто/місяць/рік).",
+    "Перед незлічуваними (advice, luggage, information) артикль a/an не ставиться.",
+    "Точний час → at; день/дата → on; місяць/рік/місто → in."
+  ],
+  "cards": [
+    {
+      "front": "Чому «an hour», але «a university»?",
+      "back": "Вибір a/an залежить від першого ЗВУКА, а не літери."
+    },
+    {
+      "front": "at / on / in для часу",
+      "back": "at 5 p.m. · on Monday · in July / 2026"
+    },
+    {
+      "front": "Багато багажу",
+      "back": "much luggage / a lot of luggage (не many)."
+    },
+    {
+      "front": "О 8:00 у понеділок у червні",
+      "back": "at 8:00 on Monday in June."
+    }
+  ],
+  "prerequisites": [
+    "eng.foundation.01"
+  ],
+  "course_quality": "claude_written",
+  "mini_test": [
+    {
+      "id": "eng.foundation.05.check.01",
+      "prompt": "Excuse me, ___ a pharmacy near the train station?",
+      "choices": [
+        "is",
+        "are there",
+        "is there",
+        "has"
+      ],
+      "answer": 2,
+      "hint": "Питання про наявність місця: Is there...?",
+      "explanation": {
+        "idea": "Однина (a pharmacy) → Is there.",
+        "steps": [
+          "Питаємо, чи є аптека.",
+          "Однина → Is there."
+        ],
+        "answer": "Правильна відповідь: is there.",
+        "wrong_options": [
+          "«is» — без there неповне",
+          "«are there» — для множини",
+          "«has» — у значенні «існує» не вживається"
+        ]
+      }
+    },
+    {
+      "id": "eng.foundation.05.check.02",
+      "prompt": "Our flight departs ___ Friday ___ 6:45 a.m.",
+      "choices": [
+        "on / at",
+        "in / at",
+        "at / on",
+        "on / in"
+      ],
+      "answer": 0,
+      "hint": "День тижня — on; точний час — at.",
+      "explanation": {
+        "idea": "Дні = on, години = at.",
+        "steps": [
+          "Friday — конкретний день → on.",
+          "6:45 a.m. — точний час → at."
+        ],
+        "answer": "Правильна відповідь: on / at.",
+        "wrong_options": [
+          "«in / at» — in ставимо перед місяцями й роками, а не перед днем тижня",
+          "«at / on» — переплутані прийменники: точний час потребує at, а день — on",
+          "«on / in» — in не використовується для точної години на кшталт 8:30"
+        ]
+      }
+    },
+    {
+      "id": "eng.foundation.05.check.03",
+      "prompt": "She waited for ___ hour at ___ airport.",
+      "choices": [
+        "a / an",
+        "the / a",
+        "a / the",
+        "an / the"
+      ],
+      "answer": 3,
+      "hint": "Hour починається з німого h (звук [aʊ]).",
+      "explanation": {
+        "idea": "Перед голосним звуком — an; конкретний аеропорт — the.",
+        "steps": [
+          "an hour (h не читається).",
+          "the airport (конкретне місце, де вона чекала)."
+        ],
+        "answer": "Правильна відповідь: an / the.",
+        "wrong_options": [
+          "«a / an» — перед приголосним звуком вживаємо a, а перед голосним — an",
+          "«the / a» — означений артикль не потрібен при першій згадці невідомого предмета",
+          "«a / the» — парасольку згадано вперше, тому вона ще не визначена"
+        ]
+      }
+    },
+    {
+      "id": "eng.foundation.05.check.04",
+      "prompt": "She gave me ___ useful advice before my trip.",
+      "choices": [
+        "a",
+        "some",
+        "an",
+        "many"
+      ],
+      "answer": 1,
+      "hint": "Advice (порада) в англійській — незлічуваний іменник.",
+      "explanation": {
+        "idea": "Перед незлічуваними не можна ставити a/an чи many — підходить some.",
+        "steps": [
+          "Advice не має множини й не поєднується з a/an.",
+          "У ствердному реченні використовуємо some."
+        ],
+        "answer": "Правильна відповідь: some.",
+        "wrong_options": [
+          "«a» — вживається лише зі злічуваними іменниками в однині",
+          "«an» — ставиться перед голосним звуком тільки в однині злічуваних слів",
+          "«many» — поєднується лише зі злічуваними іменниками у множині"
+        ]
+      }
+    },
+    {
+      "id": "eng.foundation.05.check.05",
+      "prompt": "The flight arrives ___ London ___ 9 p.m. ___ Monday.",
+      "choices": [
+        "in / on / at",
+        "at / in / on",
+        "in / at / on",
+        "on / at / in"
+      ],
+      "answer": 2,
+      "hint": "Місто → in, точний час → at, день тижня → on.",
+      "explanation": {
+        "idea": "Комбінація in + місто, at + година, on + день.",
+        "steps": [
+          "London (місто) → in.",
+          "9 p.m. (година) → at.",
+          "Monday (день) → on."
+        ],
+        "answer": "Правильна відповідь: in / at / on.",
+        "wrong_options": [
+          "«in / on / at» — перед годиною потрібен at, а перед днем тижня — on",
+          "«at / in / on» — назва великого міста вимагає in, а не точкового at",
+          "«on / at / in» — місто не поєднується з on, а день тижня — з in"
+        ]
+      }
+    }
+  ]
+}

@@ -1,0 +1,269 @@
+{
+  "id": "eng.grammar_b2.04",
+  "subject_id": "english",
+  "module_id": "grammar_b2",
+  "title": "Складні зв’язки між частинами речення",
+  "status": "draft",
+  "source_refs": [
+    "eng.program.grammar_b2"
+  ],
+  "estimated_minutes": 30,
+  "goal": "Ти зможеш прочитати довше речення й встановити логічну роль його частин.",
+  "why_this_matters": "Довгі речення в текстах НМТ поєднують кілька частин; треба бачити, до чого відносяться who, which, whose і звороти з -ing.",
+  "theory": [
+    {
+      "heading": "Означальні підрядні",
+      "text": "Who — для людей, which — для предметів, that — для обох в обмежувальних реченнях: «The girl who won the prize is my sister»."
+    },
+    {
+      "heading": "Whose і where",
+      "text": "Whose — належність: «the man whose car was stolen». Where — місце: «the town where I was born»."
+    },
+    {
+      "heading": "Обмежувальні й описові",
+      "text": "Обмежувальне підрядне визначає, про кого мова, і комами не виділяється. Описове додає інформацію й виділяється комами: «My brother, who lives in Lviv, is a doctor». У описових that не вживаємо."
+    },
+    {
+      "heading": "Пропуск займенника",
+      "text": "Якщо займенник — додаток в обмежувальному реченні, його можна пропустити: «The book (that) I read was great»."
+    },
+    {
+      "heading": "Дієприслівникові звороти",
+      "text": "Зворот із -ing замінює підрядне з тим самим підметом: «Walking home, I met Olena» (= When I was walking home…)."
+    },
+    {
+      "heading": "Звороти з -ed",
+      "text": "Зворот із V3 має пасивне значення: «Built in 1890, the house needs repair» (будинок, який збудували)."
+    },
+    {
+      "heading": "Сполучники складних речень",
+      "text": "Whereas протиставляє, while — одночасність або протиставлення, so that — мету, in order to — мету з інфінітивом."
+    },
+    {
+      "heading": "Як розібрати речення",
+      "text": "Знайди головне підмет і присудок, потім познач підрядні й звороти та визнач, до якого слова кожна частина відноситься."
+    }
+  ],
+  "worked_examples": [
+    {
+      "prompt": "Оберіть: The scientist ___ discovered the vaccine received an award. (who / which)",
+      "solution": "who.",
+      "explanation": "Йдеться про людину."
+    },
+    {
+      "prompt": "Чому в «My mother, who is a nurse, works nights» стоять коми?",
+      "solution": "Бо підрядне описове: мама одна, підрядне лише додає інформацію.",
+      "explanation": "Описові підрядні виділяють комами й не вводяться словом that."
+    },
+    {
+      "prompt": "Розгорніть зворот: «Feeling tired, she went to bed».",
+      "solution": "Because she felt tired, she went to bed.",
+      "explanation": "-ing-зворот має той самий підмет, що й головне речення."
+    }
+  ],
+  "common_traps": [
+    {
+      "trap": "Вживати which для людей",
+      "fix": "The man who…"
+    },
+    {
+      "trap": "Вживати that в описовому підрядному з комами",
+      "fix": "My brother, who lives…"
+    },
+    {
+      "trap": "Будувати -ing-зворот з іншим підметом",
+      "fix": "Walking home, I met… — іде той, хто зустрів."
+    }
+  ],
+  "mini_test": [
+    {
+      "id": "eng.grammar_b2.04.check.01",
+      "prompt": "This is the house ___ I grew up.",
+      "choices": [
+        "which",
+        "where",
+        "who",
+        "whose"
+      ],
+      "answer": 1,
+      "hint": "Йдеться про місце.",
+      "explanation": {
+        "idea": "Місце — where.",
+        "steps": [
+          "Я виріс у цьому будинку.",
+          "Where I grew up."
+        ],
+        "answer": "Правильна відповідь: where.",
+        "wrong_options": [
+          "«which» — потребувало б прийменника: in which",
+          "«who» — лише для людей",
+          "«whose» — означає належність"
+        ]
+      }
+    },
+    {
+      "id": "eng.grammar_b2.04.check.02",
+      "prompt": "The woman ___ bag was stolen called the police.",
+      "choices": [
+        "whose",
+        "who",
+        "which",
+        "that"
+      ],
+      "answer": 0,
+      "hint": "Сумка належить жінці.",
+      "explanation": {
+        "idea": "Належність — whose.",
+        "steps": [
+          "Чия сумка? — жінки.",
+          "Whose bag."
+        ],
+        "answer": "Правильна відповідь: whose.",
+        "wrong_options": [
+          "«who» — не передає належності",
+          "«which» — вживаємо для предметів, і він не означає «чия»",
+          "«that» — не передає належності"
+        ]
+      }
+    },
+    {
+      "id": "eng.grammar_b2.04.check.03",
+      "prompt": "Choose the correct sentence.",
+      "choices": [
+        "Kyiv, that is the capital of Ukraine, stands on the Dnipro.",
+        "Lviv which has many old churches attracts tourists.",
+        "Odesa, who is a port city, lies on the Black Sea.",
+        "Kyiv, which is the capital of Ukraine, stands on the Dnipro."
+      ],
+      "answer": 3,
+      "hint": "Описове підрядне про місто.",
+      "explanation": {
+        "idea": "Описове підрядне — which і коми.",
+        "steps": [
+          "Київ один, підрядне лише додає інформацію.",
+          "Which з комами."
+        ],
+        "answer": "Правильна відповідь: Kyiv, which is the capital of Ukraine, stands on the Dnipro.",
+        "wrong_options": [
+          "«Kyiv, that is the capital of Ukraine, stands on the Dnipro.» — that в описовому підрядному з комами не вживаємо",
+          "«Lviv which has many old churches attracts tourists.» — описове підрядне треба виділити комами",
+          "«Odesa, who is a port city, lies on the Black Sea.» — who — лише для людей"
+        ]
+      }
+    },
+    {
+      "id": "eng.grammar_b2.04.check.04",
+      "prompt": "___ in 1902, the bridge is still in use.",
+      "choices": [
+        "Building",
+        "Built",
+        "Having building",
+        "Builds"
+      ],
+      "answer": 1,
+      "hint": "Міст збудували — пасивне значення.",
+      "explanation": {
+        "idea": "Пасивний зворот — V3.",
+        "steps": [
+          "Міст не будував сам себе.",
+          "Built in 1902."
+        ],
+        "answer": "Правильна відповідь: Built.",
+        "wrong_options": [
+          "«Building» — -ing означало б, що міст сам будував",
+          "«Having building» — такої форми не існує",
+          "«Builds» — особова форма не утворює звороту"
+        ]
+      }
+    },
+    {
+      "id": "eng.grammar_b2.04.check.05",
+      "prompt": "___ the street, I saw an old friend.",
+      "choices": [
+        "Crossing",
+        "Crossed",
+        "Cross",
+        "To crossed"
+      ],
+      "answer": 0,
+      "hint": "Я переходив вулицю й побачив друга.",
+      "explanation": {
+        "idea": "Одночасна дія того самого підмета — -ing.",
+        "steps": [
+          "Хто переходив? — я.",
+          "Crossing the street."
+        ],
+        "answer": "Правильна відповідь: Crossing.",
+        "wrong_options": [
+          "«Crossed» — V3 надає пасивного значення: вулицю перейшли",
+          "«Cross» — початкова форма не утворює звороту",
+          "«To crossed» — після to не ставимо форму на -ed"
+        ]
+      }
+    },
+    {
+      "id": "eng.grammar_b2.04.check.06",
+      "prompt": "I saved money ___ buy a new bike.",
+      "choices": [
+        "so that to",
+        "whereas",
+        "in order to",
+        "because"
+      ],
+      "answer": 2,
+      "hint": "Мета з інфінітивом.",
+      "explanation": {
+        "idea": "Мета — in order to + V.",
+        "steps": [
+          "Навіщо заощаджував? — щоб купити.",
+          "In order to buy."
+        ],
+        "answer": "Правильна відповідь: in order to.",
+        "wrong_options": [
+          "«so that to» — so that вимагає після себе речення, а не інфінітива",
+          "«whereas» — протиставляє дві ситуації",
+          "«because» — вводить причину й вимагає речення"
+        ]
+      }
+    }
+  ],
+  "summary": [
+    "Who — люди, which — предмети, that — обидва (лише обмежувальні).",
+    "Whose — належність, where — місце.",
+    "Описові підрядні — з комами й без that.",
+    "Займенник-додаток в обмежувальному можна пропустити.",
+    "-ing-зворот — той самий підмет; V3-зворот — пасивне значення.",
+    "In order to + V — мета; whereas — протиставлення."
+  ],
+  "cards": [
+    {
+      "front": "The man ___ car was stolen",
+      "back": "whose."
+    },
+    {
+      "front": "The town ___ I was born",
+      "back": "where."
+    },
+    {
+      "front": "Описове підрядне",
+      "back": "З комами, which/who, без that."
+    },
+    {
+      "front": "Built in 1902, the bridge…",
+      "back": "Пасивний зворот."
+    },
+    {
+      "front": "Crossing the street, I…",
+      "back": "Активний зворот, той самий підмет."
+    },
+    {
+      "front": "In order to",
+      "back": "Мета + інфінітив."
+    }
+  ],
+  "review_note": "Claude Code 28.11.2026 (задача 66): урок написано за планом курсу; статус draft — потребує перевірки вчителем.",
+  "prerequisites": [
+    "eng.grammar_b2.03"
+  ],
+  "course_quality": "claude_written"
+}

@@ -1,0 +1,269 @@
+{
+  "id": "eng.lexicon.04",
+  "subject_id": "english",
+  "module_id": "lexicon",
+  "title": "Їжа, приготування та харчові звички",
+  "status": "draft",
+  "source_refs": [
+    "eng.program.lexicon"
+  ],
+  "estimated_minutes": 30,
+  "goal": "Ти зможеш читати меню й описувати продукти, страви та спосіб приготування.",
+  "why_this_matters": "Меню, рецепти й розповіді про харчування — часті тексти НМТ; треба знати способи приготування й назви страв.",
+  "theory": [
+    {
+      "heading": "Продукти",
+      "text": "Dairy products (молочні: milk, cheese, yoghurt), vegetables (cabbage, cucumber, beetroot — буряк), fruit, cereals (крупи), meat (beef, pork), seafood."
+    },
+    {
+      "heading": "Способи приготування",
+      "text": "Boil (варити), fry (смажити), bake (пекти), roast (запікати), grill (готувати на грилі), steam (готувати на пару), stir (помішувати), chop (дрібно нарізати)."
+    },
+    {
+      "heading": "Смаки",
+      "text": "Sweet, sour (кислий), salty, bitter (гіркий), spicy (гострий), bland (прісний), delicious, tasty."
+    },
+    {
+      "heading": "Меню",
+      "text": "Starter (закуска), main course (основна страва), dessert, side dish (гарнір), vegetarian (вегетаріанський), the bill (рахунок)."
+    },
+    {
+      "heading": "Харчові звички",
+      "text": "Healthy diet, balanced meal, skip breakfast (пропускати сніданок), snack (перекус), junk food (шкідлива їжа), be on a diet."
+    },
+    {
+      "heading": "Лічильні одиниці",
+      "text": "A slice of bread, a loaf of bread, a bar of chocolate, a cup of tea, a glass of water, a pinch of salt."
+    },
+    {
+      "heading": "Cook і cooker",
+      "text": "Cook — кухар або «готувати», cooker — плита. «My dad is a good cook», «Put the pan on the cooker»."
+    },
+    {
+      "heading": "У ресторані",
+      "text": "Can I have the menu, please? I’d like… Could we have the bill, please? — стандартні фрази."
+    }
+  ],
+  "worked_examples": [
+    {
+      "prompt": "Як сказати «скибка хліба»?",
+      "solution": "A slice of bread.",
+      "explanation": "Bread незлічуваний, тому — a slice of."
+    },
+    {
+      "prompt": "Оберіть: My grandma is a great ___. (cook / cooker)",
+      "solution": "cook.",
+      "explanation": "Людина, яка готує, — cook."
+    },
+    {
+      "prompt": "Що таке «main course»?",
+      "solution": "Основна страва.",
+      "explanation": "Йде після starter і перед dessert."
+    }
+  ],
+  "common_traps": [
+    {
+      "trap": "Плутати cook і cooker",
+      "fix": "Cook — кухар; cooker — плита."
+    },
+    {
+      "trap": "Казати «a bread»",
+      "fix": "A slice / a loaf of bread."
+    },
+    {
+      "trap": "Плутати spicy і sweet",
+      "fix": "Spicy — гострий, sweet — солодкий."
+    }
+  ],
+  "mini_test": [
+    {
+      "id": "eng.lexicon.04.check.01",
+      "prompt": "Lemons taste very ___.",
+      "choices": [
+        "sour",
+        "sweet",
+        "bland",
+        "salty"
+      ],
+      "answer": 0,
+      "hint": "Смак лимона.",
+      "explanation": {
+        "idea": "Лимон кислий — sour.",
+        "steps": [
+          "Лимон має кислий смак.",
+          "Sour."
+        ],
+        "answer": "Правильна відповідь: sour.",
+        "wrong_options": [
+          "«sweet» — солодкий, лимон не такий",
+          "«bland» — прісний, без смаку",
+          "«salty» — солоний"
+        ]
+      }
+    },
+    {
+      "id": "eng.lexicon.04.check.02",
+      "prompt": "___ the potatoes in boiling water for twenty minutes.",
+      "choices": [
+        "Fry",
+        "Bake",
+        "Grill",
+        "Boil"
+      ],
+      "answer": 3,
+      "hint": "Готують у киплячій воді.",
+      "explanation": {
+        "idea": "У воді — варити, boil.",
+        "steps": [
+          "Boiling water — кипляча вода.",
+          "Boil."
+        ],
+        "answer": "Правильна відповідь: Boil.",
+        "wrong_options": [
+          "«Fry» — смажать на олії, а не у воді",
+          "«Bake» — печуть у духовці",
+          "«Grill» — на грилі готують без води"
+        ]
+      }
+    },
+    {
+      "id": "eng.lexicon.04.check.03",
+      "prompt": "Could I have a ___ of water, please?",
+      "choices": [
+        "loaf",
+        "glass",
+        "slice",
+        "bar"
+      ],
+      "answer": 1,
+      "hint": "У що наливають воду?",
+      "explanation": {
+        "idea": "A glass of water.",
+        "steps": [
+          "Воду п’ють зі склянки.",
+          "A glass."
+        ],
+        "answer": "Правильна відповідь: glass.",
+        "wrong_options": [
+          "«loaf» — буханка хліба",
+          "«slice» — скибка",
+          "«bar» — плитка шоколаду"
+        ]
+      }
+    },
+    {
+      "id": "eng.lexicon.04.check.04",
+      "prompt": "I usually eat soup as a ___, before the main course.",
+      "choices": [
+        "dessert",
+        "bill",
+        "starter",
+        "snack"
+      ],
+      "answer": 2,
+      "hint": "Перша страва перед основною.",
+      "explanation": {
+        "idea": "Перед основною — starter.",
+        "steps": [
+          "Before the main course.",
+          "Starter."
+        ],
+        "answer": "Правильна відповідь: starter.",
+        "wrong_options": [
+          "«dessert» — десерт подають після основної страви",
+          "«bill» — рахунок не є стравою",
+          "«snack» — перекус їдять між прийомами їжі"
+        ]
+      }
+    },
+    {
+      "id": "eng.lexicon.04.check.05",
+      "prompt": "Burgers and chips every day are typical ___ food.",
+      "choices": [
+        "junk",
+        "healthy",
+        "balanced",
+        "vegetarian"
+      ],
+      "answer": 0,
+      "hint": "Шкідлива їжа.",
+      "explanation": {
+        "idea": "Junk food — шкідлива їжа.",
+        "steps": [
+          "Бургери щодня шкодять здоров’ю.",
+          "Junk food."
+        ],
+        "answer": "Правильна відповідь: junk.",
+        "wrong_options": [
+          "«healthy» — означає корисну їжу",
+          "«balanced» — збалансовану",
+          "«vegetarian» — бургери з м’ясом не є вегетаріанськими"
+        ]
+      }
+    },
+    {
+      "id": "eng.lexicon.04.check.06",
+      "prompt": "This curry is too ___ for me — my mouth is on fire!",
+      "choices": [
+        "sweet",
+        "spicy",
+        "bland",
+        "sour"
+      ],
+      "answer": 1,
+      "hint": "Рот палає.",
+      "explanation": {
+        "idea": "Гостре — spicy.",
+        "steps": [
+          "My mouth is on fire — пече.",
+          "Spicy."
+        ],
+        "answer": "Правильна відповідь: spicy.",
+        "wrong_options": [
+          "«sweet» — солодке не пече в роті",
+          "«bland» — прісне без смаку",
+          "«sour» — кисле не пече"
+        ]
+      }
+    }
+  ],
+  "summary": [
+    "Продукти: dairy, vegetables, cereals, seafood.",
+    "Приготування: boil, fry, bake, roast, grill, steam, chop.",
+    "Смаки: sweet, sour, bitter, salty, spicy, bland.",
+    "Меню: starter, main course, side dish, dessert, the bill.",
+    "A slice / loaf of bread, a bar of chocolate, a glass of water.",
+    "Cook — кухар; cooker — плита."
+  ],
+  "cards": [
+    {
+      "front": "Boil / fry",
+      "back": "Варити / смажити."
+    },
+    {
+      "front": "Sour",
+      "back": "Кислий."
+    },
+    {
+      "front": "Spicy",
+      "back": "Гострий."
+    },
+    {
+      "front": "Starter",
+      "back": "Закуска."
+    },
+    {
+      "front": "A loaf of bread",
+      "back": "Буханка хліба."
+    },
+    {
+      "front": "Cooker",
+      "back": "Плита."
+    }
+  ],
+  "review_note": "Claude Code 28.11.2026 (задача 66): урок написано за планом курсу; статус draft — потребує перевірки вчителем.",
+  "prerequisites": [
+    "eng.lexicon.03"
+  ],
+  "course_quality": "claude_written"
+}

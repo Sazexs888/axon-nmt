@@ -1,0 +1,269 @@
+{
+  "id": "eng.lexicon.06",
+  "subject_id": "english",
+  "module_id": "lexicon",
+  "title": "Відпочинок, хобі й свята",
+  "status": "draft",
+  "source_refs": [
+    "eng.program.lexicon"
+  ],
+  "estimated_minutes": 30,
+  "goal": "Ти зможеш зрозуміти розповідь про дозвілля, традиції та святкування.",
+  "why_this_matters": "Розповіді про відпочинок і свята — типові тексти НМТ; лексика свят і дозвілля допомагає зрозуміти деталі.",
+  "theory": [
+    {
+      "heading": "Дозвілля",
+      "text": "Spare time / free time, hobby, hang out with friends (проводити час із друзями), go camping, go hiking (піші походи), collect stamps, play board games."
+    },
+    {
+      "heading": "Свята",
+      "text": "Celebrate (святкувати), festival, holiday (свято або відпустка), public holiday (державне свято), tradition, custom (звичай)."
+    },
+    {
+      "heading": "Як святкують",
+      "text": "Decorate (прикрашати), exchange presents (обмінюватися подарунками), have a party, invite guests, fireworks (феєрверк), parade."
+    },
+    {
+      "heading": "Українські свята англійською",
+      "text": "Christmas Eve (Святвечір), Easter (Великдень), Independence Day (День Незалежності), New Year’s Eve (переддень Нового року)."
+    },
+    {
+      "heading": "Канікули й відпочинок",
+      "text": "Holidays (канікули, британський варіант), vacation (американський), go on holiday, book a trip, sightseeing (огляд пам’яток)."
+    },
+    {
+      "heading": "Celebrate і congratulate",
+      "text": "Celebrate — святкувати подію; congratulate — вітати людину: «We congratulated her on her birthday»."
+    },
+    {
+      "heading": "Фразові дієслова",
+      "text": "Take up (почати займатися хобі), look forward to (з нетерпінням чекати), put up decorations (вішати прикраси)."
+    },
+    {
+      "heading": "Look forward to + -ing",
+      "text": "Після look forward to вживаємо іменник або -ing: «I’m looking forward to seeing you»."
+    }
+  ],
+  "worked_examples": [
+    {
+      "prompt": "Оберіть: We ___ her on winning the competition. (celebrated / congratulated)",
+      "solution": "congratulated.",
+      "explanation": "Вітаємо людину — congratulate."
+    },
+    {
+      "prompt": "Як сказати «почати займатися фотографією»?",
+      "solution": "Take up photography.",
+      "explanation": "Take up — розпочати хобі."
+    },
+    {
+      "prompt": "Виправте: «I look forward to see you».",
+      "solution": "I look forward to seeing you.",
+      "explanation": "Після look forward to — -ing."
+    }
+  ],
+  "common_traps": [
+    {
+      "trap": "Плутати celebrate і congratulate",
+      "fix": "Celebrate — подію; congratulate — людину."
+    },
+    {
+      "trap": "Казати «look forward to see»",
+      "fix": "Look forward to seeing."
+    },
+    {
+      "trap": "Плутати holiday і holidays",
+      "fix": "Holiday — свято чи відпустка; holidays — канікули (BrE)."
+    }
+  ],
+  "mini_test": [
+    {
+      "id": "eng.lexicon.06.check.01",
+      "prompt": "On Independence Day, there is a big ___ in the city centre with music and flags.",
+      "choices": [
+        "prescription",
+        "parade",
+        "receipt",
+        "landlord"
+      ],
+      "answer": 1,
+      "hint": "Святкова хода.",
+      "explanation": {
+        "idea": "Parade — паради.",
+        "steps": [
+          "Музика й прапори.",
+          "Parade."
+        ],
+        "answer": "Правильна відповідь: parade.",
+        "wrong_options": [
+          "«prescription» — рецепт від лікаря",
+          "«receipt» — чек із магазину",
+          "«landlord» — орендодавець"
+        ]
+      }
+    },
+    {
+      "id": "eng.lexicon.06.check.02",
+      "prompt": "I’m really looking forward to ___ my cousins at Christmas.",
+      "choices": [
+        "seeing",
+        "see",
+        "saw",
+        "be seen"
+      ],
+      "answer": 0,
+      "hint": "Після look forward to — -ing.",
+      "explanation": {
+        "idea": "Look forward to seeing.",
+        "steps": [
+          "To тут прийменник.",
+          "Seeing."
+        ],
+        "answer": "Правильна відповідь: seeing.",
+        "wrong_options": [
+          "«see» — після прийменника to не ставимо початкову форму",
+          "«saw» — минулий час після to неможливий",
+          "«be seen» — пасив змінює зміст: «бути побаченим»"
+        ]
+      }
+    },
+    {
+      "id": "eng.lexicon.06.check.03",
+      "prompt": "Last year my brother ___ the guitar, and now he plays in a band.",
+      "choices": [
+        "took up",
+        "gave up",
+        "put up",
+        "looked up"
+      ],
+      "answer": 0,
+      "hint": "Почав займатися.",
+      "explanation": {
+        "idea": "Take up — почати хобі.",
+        "steps": [
+          "Тепер грає в гурті.",
+          "Отже, почав — took up."
+        ],
+        "answer": "Правильна відповідь: took up.",
+        "wrong_options": [
+          "«gave up» — кинув, а він грає",
+          "«put up» — повісити, поставити",
+          "«looked up» — look up — шукати в довіднику"
+        ]
+      }
+    },
+    {
+      "id": "eng.lexicon.06.check.04",
+      "prompt": "We ___ the house with lights and flowers for the holiday.",
+      "choices": [
+        "celebrated",
+        "decorated",
+        "congratulated",
+        "invited"
+      ],
+      "answer": 1,
+      "hint": "Прикрашали будинок.",
+      "explanation": {
+        "idea": "Decorate — прикрашати.",
+        "steps": [
+          "Lights and flowers — прикраси.",
+          "Decorated."
+        ],
+        "answer": "Правильна відповідь: decorated.",
+        "wrong_options": [
+          "«celebrated» — celebrate — святкувати подію, а не прикрашати",
+          "«congratulated» — congratulate — вітати людей",
+          "«invited» — invite — запрошувати людей"
+        ]
+      }
+    },
+    {
+      "id": "eng.lexicon.06.check.05",
+      "prompt": "At the weekend I like to ___ with my friends in the park.",
+      "choices": [
+        "hang up",
+        "hold on",
+        "hang out",
+        "make up"
+      ],
+      "answer": 2,
+      "hint": "Проводити час разом.",
+      "explanation": {
+        "idea": "Hang out — проводити час.",
+        "steps": [
+          "З друзями в парку.",
+          "Hang out."
+        ],
+        "answer": "Правильна відповідь: hang out.",
+        "wrong_options": [
+          "«hang up» — покласти слухавку",
+          "«hold on» — зачекати",
+          "«make up» — помиритися"
+        ]
+      }
+    },
+    {
+      "id": "eng.lexicon.06.check.06",
+      "prompt": "In Ukraine, many families paint eggs for ___.",
+      "choices": [
+        "Independence Day",
+        "New Year’s Eve",
+        "Halloween",
+        "Easter"
+      ],
+      "answer": 3,
+      "hint": "Писанки.",
+      "explanation": {
+        "idea": "Писанки — Великдень.",
+        "steps": [
+          "Фарбують яйця.",
+          "Easter."
+        ],
+        "answer": "Правильна відповідь: Easter.",
+        "wrong_options": [
+          "«Independence Day» — у День Незалежності яйця не фарбують",
+          "«New Year’s Eve» — на Новий рік писанок не роблять",
+          "«Halloween» — на Гелловін вирізають гарбузи"
+        ]
+      }
+    }
+  ],
+  "summary": [
+    "Дозвілля: hang out, go hiking, go camping, board games.",
+    "Свята: celebrate, festival, public holiday, custom, parade.",
+    "Celebrate — подію; congratulate — людину.",
+    "Take up — почати хобі; give up — кинути.",
+    "Look forward to + -ing.",
+    "Easter, Christmas Eve, Independence Day."
+  ],
+  "cards": [
+    {
+      "front": "Hang out",
+      "back": "Проводити час із друзями."
+    },
+    {
+      "front": "Take up",
+      "back": "Почати займатися."
+    },
+    {
+      "front": "Look forward to",
+      "back": "+ -ing: seeing."
+    },
+    {
+      "front": "Congratulate",
+      "back": "Вітати людину."
+    },
+    {
+      "front": "Decorate",
+      "back": "Прикрашати."
+    },
+    {
+      "front": "Easter",
+      "back": "Великдень."
+    }
+  ],
+  "review_note": "Claude Code 28.11.2026 (задача 66): урок написано за планом курсу; статус draft — потребує перевірки вчителем.",
+  "prerequisites": [
+    "eng.lexicon.05"
+  ],
+  "course_quality": "claude_written"
+}

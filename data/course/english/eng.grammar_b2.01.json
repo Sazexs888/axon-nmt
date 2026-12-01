@@ -1,0 +1,267 @@
+{
+  "id": "eng.grammar_b2.01",
+  "subject_id": "english",
+  "module_id": "grammar_b2",
+  "title": "Як розпізнавати складніші часові форми",
+  "status": "draft",
+  "source_refs": [
+    "eng.program.grammar_b2"
+  ],
+  "estimated_minutes": 30,
+  "goal": "Ти зможеш зіставляти часові форми в контексті кількох пов’язаних подій.",
+  "why_this_matters": "На рівні B2 НМТ поєднує кілька подій у тексті: треба бачити, яка дія сталася раніше, а яка триває досі.",
+  "theory": [
+    {
+      "heading": "Present Perfect",
+      "text": "Present Perfect (have/has + V3) пов’язує минуле з теперішнім: досвід, результат, дія без указаного часу: «I have visited Rome», «She has lost her keys»."
+    },
+    {
+      "heading": "Present Perfect чи Past Simple",
+      "text": "Якщо названо завершений час (yesterday, in 2020, ago), — Past Simple. Якщо час не названо або період триває (today, this week, ever), — Present Perfect."
+    },
+    {
+      "heading": "For і since",
+      "text": "For — тривалість (for three years), since — початкова точка (since 2020). Обидва часто з Present Perfect."
+    },
+    {
+      "heading": "Present Perfect Continuous",
+      "text": "Have/has been + -ing підкреслює тривалість дії до теперішнього моменту: «I have been waiting for an hour»."
+    },
+    {
+      "heading": "Past Perfect",
+      "text": "Past Perfect (had + V3) показує дію, що сталася раніше за іншу минулу: «When I arrived, the train had left»."
+    },
+    {
+      "heading": "Past Perfect чи Past Simple",
+      "text": "Якщо дії йдуть одна за одною, достатньо Past Simple. Past Perfect потрібен, коли треба підкреслити, що одна дія сталася раніше."
+    },
+    {
+      "heading": "Сигнальні слова",
+      "text": "Already, yet, just, ever, never — часто з Present Perfect. By the time, before, after, when — можуть потребувати Past Perfect."
+    },
+    {
+      "heading": "Як читати текст",
+      "text": "Розклади події на часовій осі: що відбулося раніше, що потім, що триває досі. Форма дієслова має відповідати місцю на осі."
+    }
+  ],
+  "worked_examples": [
+    {
+      "prompt": "Оберіть: I ___ (lose) my phone, so I can’t call you.",
+      "solution": "have lost.",
+      "explanation": "Результат у теперішньому — Present Perfect."
+    },
+    {
+      "prompt": "Оберіть: When we got to the cinema, the film ___ (already/start).",
+      "solution": "had already started.",
+      "explanation": "Фільм почався раніше за наш прихід."
+    },
+    {
+      "prompt": "Чим відрізняються «I lived in Kyiv for five years» і «I have lived in Kyiv for five years»?",
+      "solution": "Перше — уже не живу, друге — живу досі.",
+      "explanation": "Past Simple — завершений період; Present Perfect — період триває."
+    }
+  ],
+  "common_traps": [
+    {
+      "trap": "Вживати Present Perfect із yesterday",
+      "fix": "I saw him yesterday, а не «have seen»."
+    },
+    {
+      "trap": "Плутати for і since",
+      "fix": "For two years; since 2022."
+    },
+    {
+      "trap": "Ставити Past Simple для ранішої з двох дій",
+      "fix": "The train had left before I arrived."
+    }
+  ],
+  "mini_test": [
+    {
+      "id": "eng.grammar_b2.01.check.01",
+      "prompt": "I ___ this film three times already.",
+      "choices": [
+        "saw",
+        "have seen",
+        "had seen",
+        "see"
+      ],
+      "answer": 1,
+      "hint": "Досвід без указаного часу, already.",
+      "explanation": {
+        "idea": "Досвід до тепер — Present Perfect.",
+        "steps": [
+          "Already й без конкретного часу.",
+          "Have seen."
+        ],
+        "answer": "Правильна відповідь: have seen.",
+        "wrong_options": [
+          "«saw» — Past Simple вимагав би названого минулого часу",
+          "«had seen» — Past Perfect потребує іншої минулої події як орієнтира",
+          "«see» — теперішній час не передає досвіду трьох переглядів"
+        ]
+      }
+    },
+    {
+      "id": "eng.grammar_b2.01.check.02",
+      "prompt": "She ___ in this company since 2019.",
+      "choices": [
+        "has worked",
+        "works",
+        "worked",
+        "is working"
+      ],
+      "answer": 0,
+      "hint": "Since + період, що триває досі.",
+      "explanation": {
+        "idea": "Since 2019 — Present Perfect.",
+        "steps": [
+          "Почала 2019 року й працює досі.",
+          "Has worked."
+        ],
+        "answer": "Правильна відповідь: has worked.",
+        "wrong_options": [
+          "«works» — Present Simple не поєднуємо зі since",
+          "«worked» — Past Simple означав би, що вона вже не працює",
+          "«is working» — Present Continuous не вживаємо зі since для тривалості"
+        ]
+      }
+    },
+    {
+      "id": "eng.grammar_b2.01.check.03",
+      "prompt": "By the time the police arrived, the thief ___ .",
+      "choices": [
+        "escaped",
+        "has escaped",
+        "was escaping",
+        "had escaped"
+      ],
+      "answer": 3,
+      "hint": "Утеча сталася раніше за прибуття поліції.",
+      "explanation": {
+        "idea": "Раніша з двох минулих дій — Past Perfect.",
+        "steps": [
+          "By the time вказує на раніший момент.",
+          "Had escaped."
+        ],
+        "answer": "Правильна відповідь: had escaped.",
+        "wrong_options": [
+          "«escaped» — Past Simple не підкреслює, що втеча була раніше",
+          "«has escaped» — Present Perfect не узгоджується з arrived",
+          "«was escaping» — Continuous означав би, що втеча тривала саме тоді"
+        ]
+      }
+    },
+    {
+      "id": "eng.grammar_b2.01.check.04",
+      "prompt": "We ___ for the bus for forty minutes, and it still hasn’t come.",
+      "choices": [
+        "have been waiting",
+        "waited",
+        "had waited",
+        "are waiting since"
+      ],
+      "answer": 0,
+      "hint": "Тривалість до теперішнього моменту.",
+      "explanation": {
+        "idea": "Тривала дія до тепер — Present Perfect Continuous.",
+        "steps": [
+          "Чекаємо й досі.",
+          "Have been waiting for forty minutes."
+        ],
+        "answer": "Правильна відповідь: have been waiting.",
+        "wrong_options": [
+          "«waited» — Past Simple означав би, що чекання закінчилося",
+          "«had waited» — Past Perfect потребує минулого орієнтира",
+          "«are waiting since» — since не поєднуємо з тривалістю forty minutes, і форма неправильна"
+        ]
+      }
+    },
+    {
+      "id": "eng.grammar_b2.01.check.05",
+      "prompt": "He ___ to London in 2018.",
+      "choices": [
+        "has moved",
+        "had moved",
+        "moved",
+        "has been moving"
+      ],
+      "answer": 2,
+      "hint": "Названо конкретний рік.",
+      "explanation": {
+        "idea": "Завершений час — Past Simple.",
+        "steps": [
+          "In 2018 — конкретний минулий час.",
+          "Moved."
+        ],
+        "answer": "Правильна відповідь: moved.",
+        "wrong_options": [
+          "«has moved» — Present Perfect не поєднуємо з конкретним роком",
+          "«had moved» — Past Perfect потребує ще однієї минулої дії",
+          "«has been moving» — Continuous не підходить до одноразового переїзду в 2018 році"
+        ]
+      }
+    },
+    {
+      "id": "eng.grammar_b2.01.check.06",
+      "prompt": "I’ve lived here ___ ten years.",
+      "choices": [
+        "since",
+        "for",
+        "ago",
+        "during"
+      ],
+      "answer": 1,
+      "hint": "Тривалість, а не початкова точка.",
+      "explanation": {
+        "idea": "Тривалість — for.",
+        "steps": [
+          "Ten years — тривалість.",
+          "For ten years."
+        ],
+        "answer": "Правильна відповідь: for.",
+        "wrong_options": [
+          "«since» — потребує початкової точки: since 2015",
+          "«ago» — вживаємо з Past Simple",
+          "«during» — поєднуємо з назвою періоду: during the holidays"
+        ]
+      }
+    }
+  ],
+  "summary": [
+    "Present Perfect — досвід, результат, період, що триває.",
+    "Названий завершений час — Past Simple.",
+    "For — тривалість, since — початкова точка.",
+    "Present Perfect Continuous — тривалість до тепер.",
+    "Past Perfect — раніша з двох минулих дій.",
+    "Розкладай події на часовій осі."
+  ],
+  "cards": [
+    {
+      "front": "I ___ (lose) my keys — тепер не можу ввійти",
+      "back": "have lost."
+    },
+    {
+      "front": "Since чи for: ___ 2019",
+      "back": "since."
+    },
+    {
+      "front": "By the time we arrived, the film ___",
+      "back": "had started."
+    },
+    {
+      "front": "I ___ (wait) for an hour (досі)",
+      "back": "have been waiting."
+    },
+    {
+      "front": "In 2018 — який час?",
+      "back": "Past Simple."
+    },
+    {
+      "front": "Ago — який час?",
+      "back": "Past Simple."
+    }
+  ],
+  "review_note": "Claude Code 28.11.2026 (задача 66): урок написано за планом курсу; статус draft — потребує перевірки вчителем.",
+  "prerequisites": [],
+  "course_quality": "claude_written"
+}

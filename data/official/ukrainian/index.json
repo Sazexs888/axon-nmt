@@ -1,0 +1,20 @@
+{
+  "format": "vektor-official-language-index",
+  "version": 1,
+  "banks": [
+    {
+      "file": "nmt-2024-demo.json",
+      "source": "ucocyao-nmt-2024-ukrainian-demo",
+      "subject": "ukrainian",
+      "year": 2024,
+      "questions": 30
+    },
+    {
+      "file": "nmt-2026-demo.json",
+      "source": "ucocyao-nmt-2026-ukrainian-demo",
+      "subject": "ukrainian",
+      "year": 2026,
+      "questions": 30
+    }
+  ]
+}

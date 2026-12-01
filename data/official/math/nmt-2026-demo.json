@@ -1,0 +1,1342 @@
+{
+  "format": "vektor-official-math",
+  "version": 1,
+  "source": {
+    "id": "ucocyao-nmt-2026-math-demo",
+    "title": "НМТ-2026: демонстраційний варіант з математики",
+    "org": "Український центр оцінювання якості освіти",
+    "exam": "НМТ",
+    "year": 2026,
+    "session": "демонстраційний варіант",
+    "variant": "основний",
+    "url": "https://testportal.gov.ua/wp-content/uploads/2026/01/NMT-2026_matematyka_demo.pdf",
+    "rights": "© УЦОЯО. Наведено з атрибуцією в некомерційному навчальному прототипі; дозвіл на подальше розповсюдження окремо погодити з керівником. Пояснення авторські.",
+    "status": "draft",
+    "reviewed_at": null
+  },
+  "omitted": [],
+  "questions": [
+    {
+      "id": "official-nmt26-math-01",
+      "original_number": 1,
+      "format_year": 2026,
+      "points": 1,
+      "verified": "computed",
+      "topic": "math.probability",
+      "skills": [
+        "math.skill.mean"
+      ],
+      "skills_source": "codex_estimate",
+      "difficulty": {
+        "level": "базовий",
+        "source": "codex_estimate"
+      },
+      "type": "single_choice",
+      "prompt": "За діаграмою визначте різницю між кількістю глядачів у білої та зеленої зали.",
+      "choices": [
+        "20",
+        "25",
+        "30",
+        "35",
+        "55"
+      ],
+      "answer": 3,
+      "hint": "Зчитай висоту потрібних стовпчиків за шкалою та відніми менше значення від більшого.",
+      "explanation": "Діаграма показує 55 глядачів у білій залі та 20 у зеленій. Різниця: $55-20=35$.",
+      "detailed_explanation": {
+        "given": "Дані та запитання наведені в умові. [завдання №1]",
+        "idea": "Зчитай висоту потрібних стовпчиків за шкалою та відніми менше значення від більшого.",
+        "steps": [
+          "Зчитуємо з діаграми: біла зала — 55, зелена — 20.",
+          "Знаходимо різницю: $55-20=35$.",
+          "Отже, різниця становить 35 глядачів."
+        ],
+        "answer": "35",
+        "check": "Відповідь узгоджується з діаграмою: $20+35=55$; це різниця між білою та зеленою залами.",
+        "common_mistake": "Переплутати шукану величину з проміжним значенням.",
+        "distractor_notes": {
+          "0": "20 — кількість у зеленій залі, а не різниця.",
+          "1": "$25=45-20$ — різниця між чорною та зеленою залами, а не між білою та зеленою.",
+          "2": "$30=50-20$: так вийде, якщо зчитати стовпчик білої зали як 50 замість 55.",
+          "4": "55 — кількість відвідувачів білої зали, не різниця."
+        }
+      },
+      "error": "Помилка в обчисленні чи читанні умови",
+      "error_type": "math.number_reasoning",
+      "purposes": [
+        "practice"
+      ],
+      "source": "ucocyao-nmt-2026-math-demo",
+      "status": "draft",
+      "reviewed_at": null,
+      "illustration_alt": "Стовпчикова діаграма: біла 55, синя 40, жовта 35, зелена 20, чорна 45 глядачів.",
+      "illustration_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 540 220\" role=\"img\" aria-label=\"Стовпчикова діаграма: біла 55, синя 40, жовта 35, зелена 20, чорна 45 глядачів\"><rect width=\"540\" height=\"220\" fill=\"white\"/><g stroke=\"#ddd\"><path d=\"M45 30H530\"/><path d=\"M45 55H530\"/><path d=\"M45 80H530\"/><path d=\"M45 105H530\"/><path d=\"M45 130H530\"/><path d=\"M45 155H530\"/><path d=\"M45 180H530\"/></g><path d=\"M45 25V180H530\" stroke=\"#333\" fill=\"none\"/><g fill=\"#333\" font-size=\"12\"><text x=\"12\" y=\"34\">60</text><text x=\"12\" y=\"59\">50</text><text x=\"12\" y=\"84\">40</text><text x=\"12\" y=\"109\">30</text><text x=\"12\" y=\"134\">20</text><text x=\"12\" y=\"159\">10</text><text x=\"12\" y=\"184\">0</text><text x=\"60\" y=\"205\">біла</text><text x=\"150\" y=\"205\">синя</text><text x=\"240\" y=\"205\">жовта</text><text x=\"330\" y=\"205\">зелена</text><text x=\"420\" y=\"205\">чорна</text></g><g stroke=\"#333\"><rect x=\"65\" y=\"42.5\" width=\"42\" height=\"137.5\" fill=\"white\"/><rect x=\"155\" y=\"80.0\" width=\"42\" height=\"100.0\" fill=\"#37acd0\"/><rect x=\"245\" y=\"92.5\" width=\"42\" height=\"87.5\" fill=\"#edc52e\"/><rect x=\"335\" y=\"130.0\" width=\"42\" height=\"50.0\" fill=\"#31a44b\"/><rect x=\"425\" y=\"67.5\" width=\"42\" height=\"112.5\" fill=\"#222\"/></g><g fill=\"#111\" font-size=\"12\"><text x=\"75\" y=\"38.5\">55</text><text x=\"165\" y=\"76.0\">40</text><text x=\"255\" y=\"88.5\">35</text><text x=\"345\" y=\"126.0\">20</text><text x=\"435\" y=\"63.5\">45</text></g></svg>",
+      "transcription": {
+        "pdf_page": 2,
+        "checked_by": "codex",
+        "method": "page_image"
+      }
+    },
+    {
+      "id": "official-nmt26-math-02",
+      "original_number": 2,
+      "format_year": 2026,
+      "points": 1,
+      "verified": "computed",
+      "topic": "math.geometry",
+      "skills": [
+        "math.skill.triangle_angles",
+        "math.skill.geometry_model"
+      ],
+      "skills_source": "codex_estimate",
+      "difficulty": {
+        "level": "базовий",
+        "source": "codex_estimate"
+      },
+      "type": "single_choice",
+      "prompt": "Драбина BC приставлена до вертикальної стіни AB й спирається на горизонтальну поверхню AC (див. рисунок). За наведеними на рисунку даними визначте градусну міру кута BCA нахилу драбини до поверхні AC.",
+      "choices": [
+        "$18^\\circ$",
+        "$82^\\circ$",
+        "$72^\\circ$",
+        "$12^\\circ$",
+        "$78^\\circ$"
+      ],
+      "answer": 2,
+      "hint": "Зовнішній і прилеглий внутрішній кути утворюють розгорнутий кут; потім використай суму кутів трикутника.",
+      "explanation": "Зовнішній кут при B дорівнює 162°, тому внутрішній кут B дорівнює $180°-162°=18°$. Оскільки A прямий, $C=180°-90°-18°=72°$.",
+      "detailed_explanation": {
+        "given": "Дані та запитання наведені в умові. [завдання №2]",
+        "idea": "Зовнішній і прилеглий внутрішній кути утворюють розгорнутий кут; потім використай суму кутів трикутника.",
+        "steps": [
+          "Внутрішній кут B: $180^\\circ-162^\\circ=18^\\circ$.",
+          "Кут A прямий і дорівнює $90^\\circ$.",
+          "Кут C: $180^\\circ-90^\\circ-18^\\circ=72^\\circ$."
+        ],
+        "answer": "$72^\\circ$",
+        "check": "Сума кутів трикутника дорівнює 180°: $90°+18°+72°=180°$.",
+        "common_mistake": "Переплутати шукану величину з проміжним значенням.",
+        "distractor_notes": {
+          "0": "18° — внутрішній кут B, а шукають кут C.",
+          "1": "Якби $\\angle C=82^\\circ$, то $\\angle B=8^\\circ$, а зовнішній кут при B дорівнював би $172^\\circ$, а не $162^\\circ$.",
+          "3": "Якби $\\angle C=12^\\circ$, то $\\angle B=78^\\circ$, а зовнішній кут при B — $102^\\circ$.",
+          "4": "Якби $\\angle C=78^\\circ$, то $\\angle B=12^\\circ$, а зовнішній кут при B — $168^\\circ$, не $162^\\circ$."
+        }
+      },
+      "error": "Помилка в обчисленні чи читанні умови",
+      "error_type": "math.geometry_model",
+      "purposes": [
+        "practice"
+      ],
+      "source": "ucocyao-nmt-2026-math-demo",
+      "status": "draft",
+      "reviewed_at": null,
+      "illustration_alt": "Драбина BC спирається на вертикальну стіну AB і горизонтальну поверхню AC; кут A прямий, кут між продовженням стіни за точку B і драбиною дорівнює 162°.",
+      "illustration_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 220 230\" role=\"img\" font-family=\"Arial,sans-serif\" aria-label=\"Вертикальна стіна AB, горизонтальна поверхня AC, кут A прямий; драбина BC; кут між продовженням стіни за точку B і драбиною дорівнює 162°.\"><rect width=\"220\" height=\"230\" fill=\"white\"/><path d=\"M70 200V8\" stroke=\"#26334a\" stroke-width=\"2.5\"/><path d=\"M70 8V30\" stroke=\"#26334a\" stroke-width=\"1\" stroke-dasharray=\"4 3\"/><path d=\"M30 200H210\" stroke=\"#26334a\" stroke-width=\"2.5\"/><path d=\"M70 30L125.2 200\" stroke=\"#8a6d3b\" stroke-width=\"4\"/><path d=\"M70 190h10v10\" fill=\"none\" stroke=\"#26334a\"/><path d=\"M70 14 A16 16 0 1 1 74.9 45.2\" fill=\"none\" stroke=\"#6b46c1\" stroke-width=\"1.5\"/><text x=\"48\" y=\"36\" font-size=\"15\" font-style=\"italic\">B</text><text x=\"62\" y=\"220\" font-size=\"15\" font-style=\"italic\">A</text><text x=\"121.2\" y=\"220\" font-size=\"15\" font-style=\"italic\">C</text><text x=\"90\" y=\"26\" font-size=\"14\">162°</text></svg>",
+      "transcription": {
+        "pdf_page": 2,
+        "checked_by": "codex",
+        "method": "page_image"
+      }
+    },
+    {
+      "id": "official-nmt26-math-03",
+      "original_number": 3,
+      "format_year": 2026,
+      "points": 1,
+      "verified": "computed",
+      "topic": "math.numbers",
+      "skills": [
+        "math.skill.number_representation",
+        "math.skill.fraction_operations"
+      ],
+      "skills_source": "codex_estimate",
+      "difficulty": {
+        "level": "базовий",
+        "source": "codex_estimate"
+      },
+      "type": "single_choice",
+      "prompt": "Кількість виготовлених столів відноситься до кількості стільців як $3:4$. Якою може бути їхня сумарна кількість за рік?",
+      "choices": [
+        "72",
+        "87",
+        "91",
+        "95",
+        "101"
+      ],
+      "answer": 2,
+      "hint": "Сума частин відношення $3:4$ визначає, на яке число має ділитися загальна кількість.",
+      "explanation": "Нехай кількості столів і стільців дорівнюють $3k$ і $4k$. Їхня сума — $7k$, тож вона має ділитися на 7. Із варіантів лише $91=7\\cdot13$ є кратним 7.",
+      "detailed_explanation": {
+        "given": "Кількості столів і стільців відносяться як $3:4$; потрібно вибрати можливу суму.",
+        "idea": "Якщо на один спільний множник припадає 3 частини столів і 4 частини стільців, разом виходить 7 однакових частин.",
+        "steps": [
+          "Нехай столів $3k$, а стільців $4k$, де $k$ — ціле додатне число.",
+          "Їхня сумарна кількість дорівнює $3k+4k=7k$, отже, має ділитися на 7.",
+          "Серед варіантів лише $91$ ділиться на 7: $91=7\\cdot13$."
+        ],
+        "answer": "В) 91",
+        "check": "Для 91 кількість столів може бути $3\\cdot13=39$, а стільців — $4\\cdot13=52$; $39+52=91$ і $39:52=3:4$.",
+        "common_mistake": "Перевірити лише, чи є число парним, замість того, щоб перевірити суму семи рівних частин.",
+        "distractor_notes": {
+          "0": "$72$ не ділиться на 7 (остача 2), тому його не можна подати як $7k$.",
+          "1": "$87$ не ділиться на 7 (остача 3).",
+          "3": "$95$ не ділиться на 7 (остача 4).",
+          "4": "$101$ не ділиться на 7 (остача 3)."
+        }
+      },
+      "error": "Типова помилка під час застосування правила.",
+      "error_type": "math.number_reasoning",
+      "purposes": [
+        "practice"
+      ],
+      "source": "ucocyao-nmt-2026-math-demo",
+      "status": "draft",
+      "reviewed_at": null,
+      "transcription": {
+        "pdf_page": 2,
+        "checked_by": "codex",
+        "method": "page_image"
+      }
+    },
+    {
+      "id": "official-nmt26-math-04",
+      "original_number": 4,
+      "format_year": 2026,
+      "points": 1,
+      "verified": "computed",
+      "topic": "math.functions",
+      "skills": [
+        "math.skill.function_evaluation"
+      ],
+      "skills_source": "codex_estimate",
+      "difficulty": {
+        "level": "базовий",
+        "source": "codex_estimate"
+      },
+      "type": "single_choice",
+      "prompt": "Визначте корінь рівняння $\\log_3 x=2$.",
+      "choices": [
+        "$\\sqrt3$",
+        "5",
+        "6",
+        "8",
+        "9"
+      ],
+      "answer": 4,
+      "hint": "Логарифм дорівнює показнику степеня, до якого треба піднести основу 3, щоб отримати x.",
+      "explanation": "З рівності $\\log_3x=2$ випливає $x=3^2=9$.",
+      "detailed_explanation": {
+        "given": "Умова й запитання наведені в завданні. [завдання №4]",
+        "idea": "Логарифм дорівнює показнику степеня, до якого треба піднести основу 3, щоб отримати x.",
+        "steps": [
+          "За означенням логарифма $\\log_3x=2$ означає $x=3^2$.",
+          "Обчислюємо $3^2=9$."
+        ],
+        "answer": "9",
+        "check": "Підстановка дає $\\log_3 9=2$, отже 9 є коренем.",
+        "common_mistake": "Логарифм дорівнює показнику степеня, до якого підносять основу.",
+        "distractor_notes": {
+          "0": "Корінь квадратний тут не потрібен: основу 3 підносять до степеня 2.",
+          "1": "Підстановка 5 дає $\\log_3 5\\ne2$.",
+          "2": "Підстановка 6 не задовольняє рівність $3^2=x$.",
+          "3": "Число 8 не дорівнює $3^2$."
+        }
+      },
+      "error": "Типова помилка під час застосування правила.",
+      "error_type": "math.function_representation",
+      "purposes": [
+        "practice"
+      ],
+      "source": "ucocyao-nmt-2026-math-demo",
+      "status": "draft",
+      "reviewed_at": null,
+      "transcription": {
+        "pdf_page": 3,
+        "checked_by": "codex",
+        "method": "page_image"
+      }
+    },
+    {
+      "id": "official-nmt26-math-05",
+      "original_number": 5,
+      "format_year": 2026,
+      "points": 1,
+      "verified": "computed",
+      "topic": "math.solids",
+      "skills": [
+        "math.skill.solid_units",
+        "math.skill.cube_volume"
+      ],
+      "skills_source": "codex_estimate",
+      "difficulty": {
+        "level": "базовий",
+        "source": "codex_estimate"
+      },
+      "type": "single_choice",
+      "prompt": "Висота конуса та його твірна лежать на прямих, що…",
+      "choices": [
+        "паралельні",
+        "не мають спільних точок",
+        "перпендикулярні",
+        "мимобіжні",
+        "належать одній площині"
+      ],
+      "answer": 4,
+      "hint": "Згадай, які пари прямих у просторі можуть не мати спільної площини.",
+      "explanation": "Висота й твірна конуса проходять через його вершину, отже перетинаються. Дві прямі, що перетинаються, лежать в одній площині.",
+      "detailed_explanation": {
+        "given": "Умова й запитання наведені в завданні. [завдання №5]",
+        "idea": "Використай просторову властивість: будь-які дві прямі, що перетинаються, належать одній площині.",
+        "steps": [
+          "Висота і твірна конуса проходять через вершину конуса.",
+          "Дві прямі, що перетинаються, належать одній площині."
+        ],
+        "answer": "належать одній площині",
+        "check": "Обидві прямі містять вершину конуса; тому вони мають спільну точку й не можуть бути паралельними чи мимобіжними.",
+        "common_mistake": "Прямі мають спільну вершину, тож не можуть бути мимобіжними.",
+        "distractor_notes": {
+          "0": "Паралельні прямі не перетинаються, а ці дві прямі мають спільну вершину.",
+          "1": "Прямі з однією спільною точкою не є паралельними чи мимобіжними.",
+          "2": "Перпендикулярність не випливає з означення висоти та твірної.",
+          "3": "Мимобіжні прямі не перетинаються, проте висота і твірна зустрічаються у вершині."
+        }
+      },
+      "error": "Типова помилка під час застосування правила.",
+      "error_type": "math.geometry_model",
+      "purposes": [
+        "practice"
+      ],
+      "source": "ucocyao-nmt-2026-math-demo",
+      "status": "draft",
+      "reviewed_at": null,
+      "transcription": {
+        "pdf_page": 3,
+        "checked_by": "codex",
+        "method": "page_image"
+      }
+    },
+    {
+      "id": "official-nmt26-math-06",
+      "original_number": 6,
+      "format_year": 2026,
+      "points": 1,
+      "verified": "computed",
+      "topic": "math.functions",
+      "skills": [
+        "math.skill.function_evaluation"
+      ],
+      "skills_source": "codex_estimate",
+      "difficulty": {
+        "level": "базовий",
+        "source": "codex_estimate"
+      },
+      "type": "single_choice",
+      "prompt": "На якому рисунку графік квадратичної функції набуває лише додатних значень на всій області визначення?",
+      "choices": [
+        "А",
+        "Б",
+        "В",
+        "Г",
+        "Д"
+      ],
+      "answer": 4,
+      "hint": "Для додатності на всій області графік квадратичної функції має відкриватися вгору, а вершина має бути вище осі x.",
+      "explanation": "Лише ескіз Д показує параболу, гілки якої спрямовані вгору, а вершина лежить вище осі x. Отже, всі значення функції додатні.",
+      "detailed_explanation": {
+        "given": "Дані та запитання наведені в умові. [завдання №6]",
+        "idea": "Для додатності на всій області графік квадратичної функції має відкриватися вгору, а вершина має бути вище осі x.",
+        "steps": [
+          "Для додатних значень на всій області парабола має відкриватися вгору.",
+          "Її найменше значення, тобто ордината вершини, має бути строго більшим за нуль.",
+          "Цим умовам відповідає ескіз Д."
+        ],
+        "answer": "Д",
+        "check": "У варіанті Д мінімум функції — ордината вершини — додатний; графік ніде не торкається і не перетинає вісь x.",
+        "common_mistake": "Переплутати шукану величину з проміжним значенням.",
+        "distractor_notes": {
+          "0": "На ескізі А вершина параболи лежить на осі $x$: у цій точці значення функції дорівнює 0, тобто не додатне.",
+          "1": "На ескізі Б гілки напрямлені вниз і парабола перетинає вісь $x$: праворуч і ліворуч значення від’ємні.",
+          "2": "На ескізі В гілки вгору, але вершина нижче осі $x$, тож біля вершини значення від’ємні.",
+          "3": "Ескіз Г має гілки вниз, отже при великих за модулем x функція набуває від’ємних значень."
+        }
+      },
+      "error": "Помилка в обчисленні чи читанні умови",
+      "error_type": "math.function_representation",
+      "purposes": [
+        "practice"
+      ],
+      "source": "ucocyao-nmt-2026-math-demo",
+      "status": "draft",
+      "reviewed_at": null,
+      "choice_svg": [
+        "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 120 110\" role=\"img\" font-family=\"Arial,sans-serif\" aria-label=\"Ескіз А: гілки вгору, вершина в точці (−2;0) — парабола дотикається до осі x\"><rect width=\"120\" height=\"110\" fill=\"white\"/><path d=\"M0 0V110M12 0V110M24 0V110M36 0V110M48 0V110M60 0V110M72 0V110M84 0V110M96 0V110M108 0V110M120 0V110M0 8H120M0 20H120M0 32H120M0 44H120M0 56H120M0 68H120M0 80H120M0 92H120M0 104H120\" stroke=\"#dde2ea\" stroke-width=\"1\"/><path d=\"M0 80H120M84 110V0\" stroke=\"#52606d\" stroke-width=\"1.3\"/><text x=\"75\" y=\"91\" font-size=\"9\">0</text><text x=\"93\" y=\"91\" font-size=\"9\">1</text><text x=\"76\" y=\"72\" font-size=\"9\">1</text><text x=\"112\" y=\"77\" font-size=\"9\" font-style=\"italic\">x</text><text x=\"87\" y=\"9\" font-size=\"9\" font-style=\"italic\">y</text><path d=\"M12 8 Q60 152 108 8\" fill=\"none\" stroke=\"#4b2d8b\" stroke-width=\"2.5\"/></svg>",
+        "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 120 110\" role=\"img\" font-family=\"Arial,sans-serif\" aria-label=\"Ескіз Б: гілки вниз, вершина над віссю x, парабола перетинає вісь x у двох точках\"><rect width=\"120\" height=\"110\" fill=\"white\"/><path d=\"M0 0V110M12 0V110M24 0V110M36 0V110M48 0V110M60 0V110M72 0V110M84 0V110M96 0V110M108 0V110M120 0V110M0 8H120M0 20H120M0 32H120M0 44H120M0 56H120M0 68H120M0 80H120M0 92H120M0 104H120\" stroke=\"#dde2ea\" stroke-width=\"1\"/><path d=\"M0 80H120M48 110V0\" stroke=\"#52606d\" stroke-width=\"1.3\"/><text x=\"39\" y=\"91\" font-size=\"9\">0</text><text x=\"57\" y=\"91\" font-size=\"9\">1</text><text x=\"40\" y=\"72\" font-size=\"9\">1</text><text x=\"112\" y=\"77\" font-size=\"9\" font-style=\"italic\">x</text><text x=\"51\" y=\"9\" font-size=\"9\" font-style=\"italic\">y</text><path d=\"M12 104 Q60 -40 108 104\" fill=\"none\" stroke=\"#4b2d8b\" stroke-width=\"2.5\"/></svg>",
+        "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 120 110\" role=\"img\" font-family=\"Arial,sans-serif\" aria-label=\"Ескіз В: гілки вгору, вершина нижче осі x, парабола перетинає вісь x у двох точках\"><rect width=\"120\" height=\"110\" fill=\"white\"/><path d=\"M0 0V110M12 0V110M24 0V110M36 0V110M48 0V110M60 0V110M72 0V110M84 0V110M96 0V110M108 0V110M120 0V110M0 10H120M0 22H120M0 34H120M0 46H120M0 58H120M0 70H120M0 82H120M0 94H120M0 106H120\" stroke=\"#dde2ea\" stroke-width=\"1\"/><path d=\"M0 70H120M72 110V0\" stroke=\"#52606d\" stroke-width=\"1.3\"/><text x=\"63\" y=\"81\" font-size=\"9\">0</text><text x=\"81\" y=\"81\" font-size=\"9\">1</text><text x=\"64\" y=\"62\" font-size=\"9\">1</text><text x=\"112\" y=\"67\" font-size=\"9\" font-style=\"italic\">x</text><text x=\"75\" y=\"9\" font-size=\"9\" font-style=\"italic\">y</text><path d=\"M12 8 Q60 156 108 8\" fill=\"none\" stroke=\"#4b2d8b\" stroke-width=\"2.5\"/></svg>",
+        "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 120 110\" role=\"img\" font-family=\"Arial,sans-serif\" aria-label=\"Ескіз Г: гілки вниз, вершина над віссю x, парабола перетинає вісь x у двох точках\"><rect width=\"120\" height=\"110\" fill=\"white\"/><path d=\"M6 0V110M18 0V110M30 0V110M42 0V110M54 0V110M66 0V110M78 0V110M90 0V110M102 0V110M114 0V110M0 4H120M0 16H120M0 28H120M0 40H120M0 52H120M0 64H120M0 76H120M0 88H120M0 100H120\" stroke=\"#dde2ea\" stroke-width=\"1\"/><path d=\"M0 40H120M42 110V0\" stroke=\"#52606d\" stroke-width=\"1.3\"/><text x=\"33\" y=\"51\" font-size=\"9\">0</text><text x=\"51\" y=\"51\" font-size=\"9\">1</text><text x=\"34\" y=\"32\" font-size=\"9\">1</text><text x=\"112\" y=\"37\" font-size=\"9\" font-style=\"italic\">x</text><text x=\"45\" y=\"9\" font-size=\"9\" font-style=\"italic\">y</text><path d=\"M12 104 Q60 -48 108 104\" fill=\"none\" stroke=\"#4b2d8b\" stroke-width=\"2.5\"/></svg>",
+        "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 120 110\" role=\"img\" font-family=\"Arial,sans-serif\" aria-label=\"Ескіз Д: гілки вгору, вершина в точці (1;2) — вершина над віссю x, графік не має спільних точок з віссю x\"><rect width=\"120\" height=\"110\" fill=\"white\"/><path d=\"M0 0V110M12 0V110M24 0V110M36 0V110M48 0V110M60 0V110M72 0V110M84 0V110M96 0V110M108 0V110M120 0V110M0 6H120M0 18H120M0 30H120M0 42H120M0 54H120M0 66H120M0 78H120M0 90H120M0 102H120\" stroke=\"#dde2ea\" stroke-width=\"1\"/><path d=\"M0 90H120M48 110V0\" stroke=\"#52606d\" stroke-width=\"1.3\"/><text x=\"39\" y=\"101\" font-size=\"9\">0</text><text x=\"57\" y=\"101\" font-size=\"9\">1</text><text x=\"40\" y=\"82\" font-size=\"9\">1</text><text x=\"112\" y=\"87\" font-size=\"9\" font-style=\"italic\">x</text><text x=\"51\" y=\"9\" font-size=\"9\" font-style=\"italic\">y</text><path d=\"M12 8 Q60 124 108 8\" fill=\"none\" stroke=\"#4b2d8b\" stroke-width=\"2.5\"/></svg>"
+      ],
+      "transcription": {
+        "pdf_page": 3,
+        "checked_by": "codex",
+        "method": "page_image"
+      },
+      "illustration_alt": "П’ять ескізів парабол на сітці: А — гілки вгору, дотик до осі x; Б і Г — гілки вниз; В — гілки вгору, вершина нижче осі x; Д — гілки вгору, вершина над віссю x."
+    },
+    {
+      "id": "official-nmt26-math-07",
+      "original_number": 7,
+      "format_year": 2026,
+      "points": 1,
+      "verified": "computed",
+      "topic": "math.numbers",
+      "skills": [
+        "math.skill.number_representation",
+        "math.skill.fraction_operations"
+      ],
+      "skills_source": "codex_estimate",
+      "difficulty": {
+        "level": "базовий",
+        "source": "codex_estimate"
+      },
+      "type": "single_choice",
+      "prompt": "Першого разу з картки зняли $40\\%$ усіх грошей, а другого — $500$ грн. Залишилася половина початкової суми. Скільки гривень залишилося?",
+      "choices": [
+        "2500",
+        "2000",
+        "5000",
+        "4000",
+        "1500"
+      ],
+      "answer": 0,
+      "hint": "Нехай початкова сума — x. Порівняй залишок після двох знять із половиною початкової суми.",
+      "explanation": "Після першого зняття лишилося $0{,}6x$. Рівняння $0{,}6x-500=0{,}5x$ дає початкову суму 5000 грн, отже залишилося 2500 грн.",
+      "detailed_explanation": {
+        "given": "Умова й запитання наведені в завданні. [завдання №7]",
+        "idea": "Нехай початкова сума — x. Порівняй залишок після двох знять із половиною початкової суми.",
+        "steps": [
+          "Нехай спочатку було $x$ грн. Після першого зняття залишилося $0{,}6x$.",
+          "За умовою $0{,}6x-500=0{,}5x$, звідси $x=5000$.",
+          "Після обох знять лишилося $0{,}5x=2500$ грн."
+        ],
+        "answer": "2500",
+        "check": "Перевірка: з 5000 грн після першого зняття 40% лишається 3000; після зняття 500 грн — 2500, тобто половина початкової суми.",
+        "common_mistake": "Не плутай початкову суму із залишком після двох знять.",
+        "distractor_notes": {
+          "1": "Залишок 2000 грн означав би початкову суму 4000 грн. Перевірка: після зняття 40 % лишається 2400 грн, після зняття ще 500 — 1900 грн, а не 2000.",
+          "2": "5000 грн — початкова сума, а запитано залишок.",
+          "3": "4000 грн — це половина від 8000 грн; але з 8000 грн після двох знять лишилося б $4800-500=4300$ грн.",
+          "4": "1500 грн — надто мало: тоді спочатку було 3000 грн, 60 % від них — 1800, а $1800-500=1300\\ne1500$."
+        }
+      },
+      "error": "Типова помилка під час застосування правила.",
+      "error_type": "math.number_reasoning",
+      "purposes": [
+        "practice"
+      ],
+      "source": "ucocyao-nmt-2026-math-demo",
+      "status": "draft",
+      "reviewed_at": null,
+      "transcription": {
+        "pdf_page": 3,
+        "checked_by": "codex",
+        "method": "page_image"
+      }
+    },
+    {
+      "id": "official-nmt26-math-08",
+      "original_number": 8,
+      "format_year": 2026,
+      "points": 1,
+      "verified": "computed",
+      "topic": "math.vectors",
+      "skills": [
+        "math.skill.vector_coordinates"
+      ],
+      "skills_source": "codex_estimate",
+      "difficulty": {
+        "level": "базовий",
+        "source": "codex_estimate"
+      },
+      "type": "single_choice",
+      "prompt": "Визначте координати вектора $\\overrightarrow{KL}$, якщо $K(3;2;4)$, $L(-1;2;0)$.",
+      "choices": [
+        "$(4;0;4)$",
+        "$(2;4;4)$",
+        "$(2;0;-2)$",
+        "$(1;2;2)$",
+        "$(-4;0;-4)$"
+      ],
+      "answer": 4,
+      "hint": "Щоб знайти координати вектора від K до L, відніми координати початку K від відповідних координат кінця L.",
+      "explanation": "Вектор від K до L дорівнює координатам кінця мінус координати початку: $(-1-3;2-2;0-4)=(-4;0;-4)$.",
+      "detailed_explanation": {
+        "given": "Визначте координати вектора $\\overrightarrow{KL}$, якщо $K(3;2;4)$, $L(-1;2;0)$.",
+        "idea": "Для вектора $\\overrightarrow{KL}$ від кожної координати L відніми відповідну координату K.",
+        "steps": [
+          "Координати $\\overrightarrow{KL}$ дорівнюють $L-K$.",
+          "Обчислюємо $(-1-3;\\ 2-2;\\ 0-4)=(-4;0;-4)$."
+        ],
+        "answer": "$(-4;0;-4)$",
+        "check": "Додавання вектора $(-4;0;-4)$ до $K(3;2;4)$ приводить до $L(-1;2;0)$.",
+        "common_mistake": "Віднімати координати кінця від початку й отримати вектор протилежного напрямку.",
+        "distractor_notes": {
+          "0": "$(4;0;4)$ — це вектор $K-L$, тобто протилежний напрямок; потрібен $L-K$.",
+          "1": "$(2;4;4)$ — це сума координат $K+L=(3-1;2+2;4+0)$, а для вектора потрібна різниця $L-K$.",
+          "2": "$(2;0;-2)$ не дорівнює покоординатним різницям: перша координата має бути $-1-3=-4$, друга — 0.",
+          "3": "$(1;2;2)$ — координати середини відрізка $KL$: $\\left(\\dfrac{3-1}{2};\\dfrac{2+2}{2};\\dfrac{4+0}{2}\\right)$, а не вектора $\\overrightarrow{KL}$."
+        }
+      },
+      "error": "Типова помилка під час застосування правила.",
+      "error_type": "math.geometry_model",
+      "purposes": [
+        "practice"
+      ],
+      "source": "ucocyao-nmt-2026-math-demo",
+      "status": "draft",
+      "reviewed_at": null,
+      "transcription": {
+        "pdf_page": 3,
+        "checked_by": "codex",
+        "method": "page_image"
+      }
+    },
+    {
+      "id": "official-nmt26-math-09",
+      "original_number": 9,
+      "format_year": 2026,
+      "points": 1,
+      "verified": "computed",
+      "topic": "math.powers_roots",
+      "skills": [
+        "math.skill.cube_root",
+        "math.skill.principal_square_root"
+      ],
+      "skills_source": "author_review",
+      "difficulty": {
+        "level": "базовий",
+        "source": "codex_estimate"
+      },
+      "type": "single_choice",
+      "prompt": "Обчисліть $\\sqrt[3]{2^3}\\cdot\\sqrt{36}$.",
+      "choices": [
+        "12",
+        "$6\\sqrt[9]{2}$",
+        "$6\\sqrt[6]{2}$",
+        "72",
+        "$6\\sqrt2$"
+      ],
+      "answer": 0,
+      "hint": "Обчисли кожен корінь окремо, перш ніж множити результати.",
+      "explanation": "Кубічний корінь із $2^3$ дорівнює 2, а $\\sqrt{36}=6$. Їхній добуток дорівнює 12.",
+      "detailed_explanation": {
+        "given": "Умова й запитання наведені в завданні. [завдання №9]",
+        "idea": "Обчисли кожен корінь окремо, перш ніж множити результати.",
+        "steps": [
+          "$\\sqrt[3]{2^3}=2$, бо кубічний корінь і куб взаємно обернені.",
+          "Обчислимо квадратний корінь: $\\sqrt{36}=6$.",
+          "Добуток дорівнює $2\\cdot6=12$."
+        ],
+        "answer": "12",
+        "check": "Перевірка: $2\\cdot6=12$.",
+        "common_mistake": "Перевір окремо кожен корінь і не множ показники підкореневих виразів.",
+        "distractor_notes": {
+          "1": "Перший множник раціональний: $\\sqrt[3]{2^3}=2$. Тому в добутку не може залишитися корінь $\\sqrt[9]{2}$, що виникає при множенні показників $3\\cdot3$.",
+          "2": "$\\sqrt[6]{2}$ з’являється, якщо об’єднати корені різних степенів, не обчисливши їх. Але $\\sqrt[3]{2^3}=2$ і $\\sqrt{36}=6$ — цілі числа.",
+          "3": "72 виникає, якщо помилково перемножити підкореневі числа без добування коренів.",
+          "4": "$6\\sqrt2$ залишає зайвий множник кореня після обчислення кубічного кореня."
+        }
+      },
+      "error": "Типова помилка під час застосування правила.",
+      "error_type": "math.number_reasoning",
+      "purposes": [
+        "practice"
+      ],
+      "source": "ucocyao-nmt-2026-math-demo",
+      "status": "draft",
+      "reviewed_at": null,
+      "transcription": {
+        "pdf_page": 3,
+        "checked_by": "codex",
+        "method": "page_image"
+      }
+    },
+    {
+      "id": "official-nmt26-math-10",
+      "original_number": 10,
+      "format_year": 2026,
+      "points": 1,
+      "verified": "computed",
+      "topic": "math.geometry",
+      "skills": [
+        "math.skill.triangle_angles",
+        "math.skill.geometry_model"
+      ],
+      "skills_source": "codex_estimate",
+      "difficulty": {
+        "level": "середній",
+        "source": "codex_estimate"
+      },
+      "type": "single_choice",
+      "prompt": "У трикутнику $ABC$ проведено медіану $AM$. Які твердження правильні? I. $BM=MC$. II. $AM$ ділить кут $A$ навпіл. III. Площі $ABM$ і $ACM$ рівні.",
+      "choices": [
+        "лише I",
+        "лише I та II",
+        "лише I та III",
+        "лише II та III",
+        "I, II та III"
+      ],
+      "answer": 2,
+      "hint": "Застосуй означення медіани до I, формулу площі двох трикутників до III, а для II перевір, чи медіана завжди є бісектрисою.",
+      "explanation": "Медіана ділить протилежну сторону навпіл, тому I правильне. Трикутники ABM і ACM мають рівні основи й спільну висоту, тому III теж правильне. Медіана не обов’язково є бісектрисою; відповідь — лише I та III.",
+      "detailed_explanation": {
+        "given": "Умова й запитання наведені в завданні. [завдання №10]",
+        "idea": "Застосуй означення медіани до I, формулу площі двох трикутників до III, а для II перевір, чи медіана завжди є бісектрисою.",
+        "steps": [
+          "За означенням медіани $M$ — середина $BC$, отже I істинне.",
+          "Трикутники $ABM$ та $ACM$ мають рівні основи й спільну висоту, тому їхні площі рівні: III істинне.",
+          "Медіана не обов’язково є бісектрисою, тому II не випливає."
+        ],
+        "answer": "лише I та III",
+        "check": "Площі дорівнюють половині добутку однакової основи BM=MC на спільну висоту з A. Рівність кутів без додаткової умови не випливає.",
+        "common_mistake": "Не ототожнюй медіану з бісектрисою.",
+        "distractor_notes": {
+          "0": "Твердження I істинне, але варіант не враховує рівність площ у III.",
+          "1": "Медіана визначається серединою протилежної сторони; рівність кутів не є частиною означення.",
+          "3": "Варіант включає II, яке не випливає з означення медіани.",
+          "4": "Варіант також включає хибне твердження II."
+        }
+      },
+      "error": "Типова помилка під час застосування правила.",
+      "error_type": "math.geometry_model",
+      "purposes": [
+        "practice"
+      ],
+      "source": "ucocyao-nmt-2026-math-demo",
+      "status": "draft",
+      "reviewed_at": null,
+      "transcription": {
+        "pdf_page": 4,
+        "checked_by": "codex",
+        "method": "page_image"
+      }
+    },
+    {
+      "id": "official-nmt26-math-11",
+      "original_number": 11,
+      "format_year": 2026,
+      "points": 1,
+      "verified": "computed",
+      "topic": "math.trigonometry",
+      "skills": [
+        "math.skill.trig_periodic_roots",
+        "math.skill.trig_special_angles"
+      ],
+      "skills_source": "codex_estimate",
+      "difficulty": {
+        "level": "середній",
+        "source": "codex_estimate"
+      },
+      "type": "single_choice",
+      "prompt": "Скільки коренів рівняння $\\cos x=0$ належать проміжку $[0;2\\pi]$?",
+      "choices": [
+        "жодного",
+        "один",
+        "два",
+        "три",
+        "більше за три"
+      ],
+      "answer": 2,
+      "hint": "Косинус дорівнює нулю в точках $x=\\frac{\\pi}{2}+k\\pi$, де $k$ — ціле число. Потрібно перелічити лише такі точки, що належать заданому відрізку.",
+      "explanation": "Розв’язки рівняння мають вигляд $x=\\dfrac{\\pi}{2}+k\\pi$. На відрізку $[0;2\\pi]$ лежать лише $\\dfrac{\\pi}{2}$ і $\\dfrac{3\\pi}{2}$, отже коренів два.",
+      "detailed_explanation": {
+        "given": "Умова й запитання наведені в завданні. [завдання №11]",
+        "idea": "Косинус дорівнює нулю в точках $x=\\frac{\\pi}{2}+k\\pi$, де $k$ — ціле число. Потрібно перелічити лише такі точки, що належать заданому відрізку.",
+        "steps": [
+          "Розв’язки мають вигляд $x=\\frac\\pi2+k\\pi$.",
+          "На відрізку $[0;2\\pi]$ це $\\frac\\pi2$ та $\\dfrac{3\\pi}2$.",
+          "Отже, коренів два."
+        ],
+        "answer": "два",
+        "check": "Підставляємо обидва знайдені значення: $\\cos(\\frac{\\pi}{2})=0$ і $\\cos(\\frac{3\\pi}{2})=0$. Значення $0$ та $2\\pi$ коренями не є, бо їхній косинус дорівнює 1.",
+        "common_mistake": "Перевір обидві межі проміжку та всі точки розв’язку всередині нього.",
+        "distractor_notes": {
+          "0": "На відрізку є дві точки, у яких косинус дорівнює нулю.",
+          "1": "Одна точка пропускає другий корінь на відрізку.",
+          "3": "Три корені — зайва точка: розв’язки мають крок $\\pi$.",
+          "4": "Періодичність не означає більше трьох коренів на відрізку довжини $2\\pi$."
+        }
+      },
+      "error": "Типова помилка під час застосування правила.",
+      "error_type": "math.function_representation",
+      "purposes": [
+        "practice"
+      ],
+      "source": "ucocyao-nmt-2026-math-demo",
+      "status": "draft",
+      "reviewed_at": null,
+      "transcription": {
+        "pdf_page": 4,
+        "checked_by": "codex",
+        "method": "page_image"
+      }
+    },
+    {
+      "id": "official-nmt26-math-12",
+      "original_number": 12,
+      "format_year": 2026,
+      "points": 1,
+      "verified": "computed",
+      "topic": "math.functions",
+      "skills": [
+        "math.skill.function_evaluation"
+      ],
+      "skills_source": "codex_estimate",
+      "difficulty": {
+        "level": "середній",
+        "source": "codex_estimate"
+      },
+      "type": "single_choice",
+      "prompt": "Фігура обмежена графіками $y=2^x$, $y=2$ та прямою $x=0$. Яка формула задає її площу?",
+      "choices": [
+        "$S=\\int_0^2 2^x\\,dx$",
+        "$S=\\int_0^1 2^x\\,dx$",
+        "$S=\\int_0^1(2^x-2)\\,dx$",
+        "$S=\\int_0^1(2-2^x)\\,dx$",
+        "$S=\\int_0^2(2-2^x)\\,dx$"
+      ],
+      "answer": 3,
+      "hint": "Площа між двома графіками на відрізку дорівнює інтегралу «верхня функція мінус нижня». Спершу знайди межі фігури з умов $x=0$ і $2^x=2$.",
+      "explanation": "Площа дорівнює інтегралу різниці верхньої та нижньої функцій: $\\int_0^1(2-2^x)\\,dx$.",
+      "detailed_explanation": {
+        "given": "Умова й запитання наведені в завданні. [завдання №12]",
+        "idea": "Площа між двома графіками на відрізку дорівнює інтегралу «верхня функція мінус нижня». Спершу знайди межі фігури з умов $x=0$ і $2^x=2$.",
+        "steps": [
+          "Графіки $y=2$ і $y=2^x$ перетинаються при $x=1$.",
+          "На $[0;1]$ верхня функція — $2$, нижня — $2^x$.",
+          "Площа дорівнює інтегралу різниці верхньої та нижньої функцій: $\\int_0^1(2-2^x)\\,dx$."
+        ],
+        "answer": "$S=\\int_0^1(2-2^x)\\,dx$",
+        "check": "Перевірка меж: при $x=0$ висоти графіків дорівнюють 1 і 2, а при $x=1$ обидві дорівнюють 2. На всьому $[0;1]$ пряма лежить вище за експоненту, тому підінтегральна різниця невід’ємна.",
+        "common_mistake": "Площа між графіками — інтеграл «верхня мінус нижня» на відрізку перетину.",
+        "distractor_notes": {
+          "0": "Верхня межа інтегрування має бути абсцисою перетину графіків, тобто 1.",
+          "1": "Інтегрується різниця функцій, а не лише $2^x$.",
+          "2": "Порядок функцій обернений: на $[0;1]$ пряма $y=2$ лежить вище.",
+          "4": "До перетину функції утворюють обмежену фігуру лише на $[0;1]$, а не до 2."
+        }
+      },
+      "error": "Типова помилка під час застосування правила.",
+      "error_type": "math.function_representation",
+      "purposes": [
+        "practice"
+      ],
+      "source": "ucocyao-nmt-2026-math-demo",
+      "status": "draft",
+      "reviewed_at": null,
+      "transcription": {
+        "pdf_page": 4,
+        "checked_by": "codex",
+        "method": "page_image"
+      },
+      "illustration_alt": "Графіки y=2^x та y=2 обмежують за x від 0 до 1 криволінійну фігуру; ліва межа x=0.",
+      "illustration_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 360 230\" role=\"img\" aria-label=\"Область між y дорівнює 2 та y дорівнює 2 у степені x від x рівного 0 до 1\"><rect width=\"360\" height=\"230\" fill=\"white\"/><path d=\"M90 70H270 C250 100 220 116 190 128 C155 143 120 153 90 160Z\" fill=\"#d9e5ff\" stroke=\"none\"/><g stroke=\"#ddd\"><path d=\"M90 30V190M135 30V190M180 30V190M225 30V190M270 30V190M60 70H300M60 115H300M60 160H300\"/></g><path d=\"M70 190H310M90 200V35\" stroke=\"#222\" stroke-width=\"2\"/><path d=\"M90 160 C130 150 180 130 220 105 C242 92 258 78 270 70\" fill=\"none\" stroke=\"#2457a6\" stroke-width=\"3\"/><path d=\"M90 70H270\" stroke=\"#b34435\" stroke-width=\"3\"/><path d=\"M90 70V160\" stroke=\"#222\" stroke-dasharray=\"4 4\"/><g font-size=\"14\" fill=\"#222\"><text x=\"278\" y=\"75\">y=2</text><text x=\"232\" y=\"104\">y=2ˣ</text><text x=\"84\" y=\"215\">0</text><text x=\"266\" y=\"215\">1</text><text x=\"310\" y=\"196\">x</text><text x=\"78\" y=\"28\">y</text></g></svg>"
+    },
+    {
+      "id": "official-nmt26-math-13",
+      "original_number": 13,
+      "format_year": 2026,
+      "points": 1,
+      "verified": "computed",
+      "topic": "math.inequalities",
+      "skills": [
+        "math.skill.linear_inequality"
+      ],
+      "skills_source": "author_review",
+      "difficulty": {
+        "level": "середній",
+        "source": "codex_estimate"
+      },
+      "type": "single_choice",
+      "prompt": "Розв’яжіть систему $\\begin{cases}x^2+4\\ge0,\\\\2(3x-5)-6<x+8.\\end{cases}$:",
+      "choices": [
+        "$\\varnothing$",
+        "$[-4;4{,}8)$",
+        "$[2;4{,}8)$",
+        "$(-\\infty;4{,}8)$",
+        "$(-\\infty;-2]\\cup[2;4{,}8)$"
+      ],
+      "answer": 3,
+      "hint": "У системі треба знайти спільні розв’язки нерівностей. Перевір, чи обмежує перша нерівність змінну, а потім розв’яжи другу.",
+      "explanation": "Перша нерівність виконується для всіх $x$, бо $x^2+4\\ge4>0$. Друга: $6x-16<x+8$, звідси $5x<24$ і $x<4{,}8$. Перетин — $(-\\infty;4{,}8)$.",
+      "detailed_explanation": {
+        "given": "Умова й запитання наведені в завданні. [завдання №13]",
+        "idea": "У системі треба знайти спільні розв’язки нерівностей. Перевір, чи обмежує перша нерівність змінну, а потім розв’яжи другу.",
+        "steps": [
+          "Нерівність $x^2+4\\ge0$ виконується для всіх дійсних $x$.",
+          "Друга нерівність: $6x-16<x+8$, тому $5x<24$ і $x<4{,}8$.",
+          "Перетин умов — $(-\\infty;4{,}8)$."
+        ],
+        "answer": "$(-\\infty;4{,}8)$",
+        "check": "Для будь-якого $x$ маємо $x^2+4\\ge4>0$. Друга нерівність рівносильна $5x<24$, тобто $x<4{,}8$; вибране число, наприклад $x=0$, задовольняє обидві умови.",
+        "common_mistake": "Перша нерівність не обмежує x; розв’яжи окремо другу.",
+        "distractor_notes": {
+          "0": "Перший вираз невід’ємний для всіх x, тож розв’язок системи не порожній.",
+          "1": "Межа $-4$ не випливає з жодної нерівності: перша виконується для всіх $x$, а друга дає лише $x<4{,}8$.",
+          "2": "$[2;4{,}8)$ — так вийде, якщо розв’язувати першу нерівність як $x^2-4\\ge0$ і ще й відкинути від’ємні $x$.",
+          "4": "$(-\\infty;-2]\\cup[2;4{,}8)$ — результат, якщо замість $x^2+4\\ge0$ розв’язати $x^2-4\\ge0$. Але $x^2+4>0$ для всіх $x$, тож проміжок $(-2;2)$ теж входить."
+        }
+      },
+      "error": "Типова помилка під час застосування правила.",
+      "error_type": "math.equation_steps",
+      "purposes": [
+        "practice"
+      ],
+      "source": "ucocyao-nmt-2026-math-demo",
+      "status": "draft",
+      "reviewed_at": null,
+      "transcription": {
+        "pdf_page": 5,
+        "checked_by": "codex",
+        "method": "page_image"
+      }
+    },
+    {
+      "id": "official-nmt26-math-14",
+      "original_number": 14,
+      "format_year": 2026,
+      "points": 1,
+      "verified": "computed",
+      "topic": "math.linear_equations",
+      "skills": [
+        "math.skill.linear_transposition",
+        "math.skill.linear_distributive"
+      ],
+      "skills_source": "codex_estimate",
+      "difficulty": {
+        "level": "середній",
+        "source": "codex_estimate"
+      },
+      "type": "single_choice",
+      "prompt": "Спростіть дріб $\\dfrac{4x^2-25}{(2x-5)^2}$ за умови, що вираз визначений.",
+      "choices": [
+        "$\\dfrac{2x+5}{2x-5}$",
+        "1",
+        "$2x+5$",
+        "$\\frac1{2x-5}$",
+        "−1"
+      ],
+      "answer": 0,
+      "hint": "Розклади чисельник як різницю квадратів і скороти спільний множник. Перед скороченням зафіксуй значення, за якого початковий знаменник дорівнює нулю.",
+      "explanation": "За формулою різниці квадратів $4x^2-25=(2x-5)(2x+5)$. Скорочуємо на $2x-5$ (при $x\\ne2{,}5$) і отримуємо $\\dfrac{2x+5}{2x-5}$.",
+      "detailed_explanation": {
+        "given": "Умова й запитання наведені в завданні. [завдання №14]",
+        "idea": "Розклади чисельник як різницю квадратів і скороти спільний множник. Перед скороченням зафіксуй значення, за якого початковий знаменник дорівнює нулю.",
+        "steps": [
+          "Розкладаємо чисельник за формулою різниці квадратів: $4x^2-25=(2x-5)(2x+5)$.",
+          "Скорочуємо один множник $2x-5$, пам’ятаючи, що $x\\ne2{,}5$.",
+          "Отримуємо $\\dfrac{2x+5}{2x-5}$."
+        ],
+        "answer": "$\\dfrac{2x+5}{2x-5}$",
+        "check": "Для допустимого прикладу $x=3$ початковий і спрощений дроби дорівнюють 11. Значення $x=2{,}5$ виключене ще в початковому виразі, тому область визначення не розширюємо.",
+        "common_mistake": "При скороченні однакових множників у чисельнику й знаменнику врахуй область визначення.",
+        "distractor_notes": {
+          "1": "При $x=3$ дріб дорівнює $\\dfrac{11}{1}=11$, а не 1: множники $2x+5$ і $2x-5$ різні й не скорочуються.",
+          "2": "$2x+5$ вийде, якщо скоротити обидва множники $2x-5$ знаменника, але чисельник містить $2x-5$ лише один раз.",
+          "3": "$\\dfrac{1}{2x-5}$ втрачає множник $2x+5$ чисельника; при $x=3$ це 1, а дріб дорівнює 11.",
+          "4": "$-1$ отримали б, якби чисельник дорівнював $-(2x-5)^2$; насправді при $x=3$ дріб дорівнює 11."
+        }
+      },
+      "error": "Типова помилка під час застосування правила.",
+      "error_type": "math.equation_steps",
+      "purposes": [
+        "practice"
+      ],
+      "source": "ucocyao-nmt-2026-math-demo",
+      "status": "draft",
+      "reviewed_at": null,
+      "transcription": {
+        "pdf_page": 5,
+        "checked_by": "codex",
+        "method": "page_image"
+      }
+    },
+    {
+      "id": "official-nmt26-math-15",
+      "original_number": 15,
+      "format_year": 2026,
+      "points": 1,
+      "verified": "computed",
+      "topic": "math.geometry",
+      "skills": [
+        "math.skill.triangle_angles",
+        "math.skill.geometry_model"
+      ],
+      "skills_source": "codex_estimate",
+      "difficulty": {
+        "level": "середній",
+        "source": "codex_estimate"
+      },
+      "type": "single_choice",
+      "prompt": "Вписаний кут $\\angle ACB=30^\\circ$ спирається на меншу дугу $AB$ завдовжки $25$ см. Визначте довжину кола.",
+      "choices": [
+        "150",
+        "300",
+        "250",
+        "200",
+        "360"
+      ],
+      "answer": 0,
+      "hint": "Вписаний кут дорівнює половині центрального кута, що спирається на ту саму дугу. Частка дуги від усього кола дорівнює частці її градусної міри від $360^\\circ$.",
+      "explanation": "Центральний кут, що спирається на дугу $AB$, удвічі більший за вписаний: $60^\\circ$. Така дуга становить $\\dfrac{60^\\circ}{360^\\circ}=\\dfrac16$ кола, тому довжина кола дорівнює $25\\cdot6=150$ см.",
+      "detailed_explanation": {
+        "given": "Умова й запитання наведені в завданні. [завдання №15]",
+        "idea": "Вписаний кут дорівнює половині центрального кута, що спирається на ту саму дугу. Частка дуги від усього кола дорівнює частці її градусної міри від $360^\\circ$.",
+        "steps": [
+          "Центральний кут, що спирається на ту саму дугу, удвічі більший: $60^\\circ$.",
+          "Дуга $60^\\circ$ становить $\\dfrac{1}{6}$ кола.",
+          "Довжина кола дорівнює $25\\cdot6=150$ см."
+        ],
+        "answer": "150",
+        "check": "Дуга становить $\\dfrac{60^\\circ}{360^\\circ}=\\dfrac16$ кола, тому повна довжина має бути у шість разів більшою за 25 см: $150$ см.",
+        "common_mistake": "Вписаний кут удвічі менший за центральний кут, що спирається на ту саму дугу.",
+        "distractor_notes": {
+          "1": "$300=25\\cdot12$: так буде, якщо вважати дугу $AB$ рівною $30^\\circ$, як вписаний кут, а вона вдвічі більша — $60^\\circ$.",
+          "2": "$250=25\\cdot10$ відповідало б дузі $36^\\circ$, а дуга $AB$ дорівнює $60^\\circ$.",
+          "3": "$200=25\\cdot8$ відповідало б дузі $45^\\circ$, а не $60^\\circ$.",
+          "4": "360 — кількість градусів повного кола, а не його довжина в сантиметрах."
+        }
+      },
+      "error": "Типова помилка під час застосування правила.",
+      "error_type": "math.geometry_model",
+      "purposes": [
+        "practice"
+      ],
+      "source": "ucocyao-nmt-2026-math-demo",
+      "status": "draft",
+      "reviewed_at": null,
+      "transcription": {
+        "pdf_page": 5,
+        "checked_by": "codex",
+        "method": "page_image"
+      }
+    },
+    {
+      "id": "official-nmt26-math-16",
+      "original_number": 16,
+      "format_year": 2026,
+      "points": 3,
+      "verified": "key_only",
+      "topic": "math.functions",
+      "skills": [
+        "math.skill.function_evaluation"
+      ],
+      "skills_source": "codex_estimate",
+      "difficulty": {
+        "level": "середній",
+        "source": "codex_estimate"
+      },
+      "type": "matching",
+      "prompt": "Доберіть до функції її властивість.",
+      "left": [
+        "$y=\\log_{0{,}5}x$",
+        "$y=\\sin x$",
+        "$y=\\frac1{2x-2}$"
+      ],
+      "right": [
+        "не визначена при $x=1$",
+        "набуває від’ємного значення при $x=2$",
+        "є непарною",
+        "має лише одну точку екстремуму",
+        "зростає на $(0;+\\infty)$"
+      ],
+      "answer": {
+        "0": 1,
+        "1": 2,
+        "2": 0
+      },
+      "hint": "Перевір область визначення, знак значення та парність окремо.",
+      "explanation": "1) $\\log_{0{,}5}2=-1<0$ — Б. 2) $\\sin(-x)=-\\sin x$, тобто синус непарний — В. 3) Знаменник $2x-2$ дорівнює нулю при $x=1$, тож функція там не визначена — А. Відповідність: 1–Б, 2–В, 3–А.",
+      "detailed_explanation": {
+        "given": "Три функції та п’ять властивостей. [завдання №16]",
+        "idea": "Перевір кожну властивість безпосередньо за означенням.",
+        "steps": [
+          "$\\log_{0{,}5}2=-1<0$, тому першій функції відповідає Б.",
+          "Синус є непарною функцією, тому другій відповідає В.",
+          "У дробі знаменник $2x-2$ дорівнює нулю при $x=1$, тому третій відповідає А."
+        ],
+        "answer": "1–Б, 2–В, 3–А",
+        "check": "Для $y=\\log_{0{,}5}x$ при $x=2$ маємо $y=-1$, синус задовольняє $\\sin(-x)=-\\sin x$, а третя функція не визначена при $2x-2=0$, тобто при $x=1$. Це підтверджує відповідності 1–Б, 2–В, 3–А.",
+        "common_mistake": "Не плутай властивість функції з її областю визначення.",
+        "distractor_notes": {
+          "0": "Логарифм з основою $0{,}5<1$ спадає, тому Д не підходить; при $x=2$ він дорівнює $-1$ — це Б.",
+          "1": "Синус має безліч точок екстремуму, тому Г не підходить; $\\sin(-x)=-\\sin x$ — це В.",
+          "2": "При $x=2$ дріб дорівнює $\\dfrac12>0$, тому Б не підходить; знаменник $2x-2=0$ при $x=1$ — це А."
+        }
+      },
+      "error": "Неправильне зіставлення властивостей",
+      "error_type": "math.function_representation",
+      "purposes": [
+        "practice"
+      ],
+      "source": "ucocyao-nmt-2026-math-demo",
+      "status": "draft",
+      "reviewed_at": null,
+      "transcription": {
+        "pdf_page": 5,
+        "checked_by": "codex",
+        "method": "page_image"
+      }
+    },
+    {
+      "id": "official-nmt26-math-17",
+      "original_number": 17,
+      "format_year": 2026,
+      "points": 3,
+      "verified": "computed",
+      "topic": "math.numbers",
+      "skills": [
+        "math.skill.number_representation",
+        "math.skill.fraction_operations"
+      ],
+      "skills_source": "codex_estimate",
+      "difficulty": {
+        "level": "середній",
+        "source": "codex_estimate"
+      },
+      "type": "matching",
+      "prompt": "Узгодьте вираз із його значенням, якщо $m=-\\frac43$.",
+      "left": [
+        "$|m-4|$",
+        "$4m^{-1}$",
+        "$(3m+1)^0$"
+      ],
+      "right": [
+        "$-3$",
+        "$1$",
+        "$0$",
+        "$3$",
+        "$\\dfrac{16}{3}$"
+      ],
+      "answer": {
+        "0": 4,
+        "1": 0,
+        "2": 1
+      },
+      "hint": "Підстав $m$ у кожен вираз і спрощуй окремо.",
+      "explanation": "1) $\\left|-\\dfrac43-4\\right|=\\dfrac{16}{3}$ — Д. 2) $4m^{-1}=\\dfrac{4}{m}=4\\cdot\\left(-\\dfrac34\\right)=-3$ — А. 3) $3m+1=-3\\ne0$, тому $(-3)^0=1$ — Б. Відповідність: 1–Д, 2–А, 3–Б.",
+      "detailed_explanation": {
+        "given": "$m=-\\frac43$; потрібно обчислити три вирази. [завдання №17]",
+        "idea": "Підстав значення змінної й застосуй модуль, обернений степінь та нульовий степінь.",
+        "steps": [
+          "Для першого виразу: $|m-4|=|-\\frac43-\\dfrac{12}3|=\\dfrac{16}3$.",
+          "Для другого виразу: $4m^{-1}=4\\cdot(-\\frac34)=-3$.",
+          "Для третього виразу: $3m+1=-3$, тому $(-3)^0=1$."
+        ],
+        "answer": "1–Д, 2–А, 3–Б",
+        "check": "Повторна підстановка дає $|{-\\frac43}-4|=\\frac{16}3$, $4\\cdot\\left(-\\dfrac34\\right)=-3$ та $(-3)^0=1$; усі три значення є в переліку й використовуються по одному разу.",
+        "common_mistake": "Не трактуй $4m^{-1}$ як $4m-1$.",
+        "distractor_notes": {
+          "0": "Модуль невід’ємний, тож $-3$ не підходить; $\\left|-\\dfrac{16}{3}\\right|=\\dfrac{16}{3}$.",
+          "1": "$m^{-1}=\\dfrac1m=-\\dfrac34$, тому $4m^{-1}=-3$, а не $4m-1$.",
+          "2": "Нульовий степінь ненульового числа дорівнює 1, а не 0: основа $3m+1=-3\\ne0$."
+        }
+      },
+      "error": "Помилка під час підстановки або роботи зі степенем",
+      "error_type": "math.number_reasoning",
+      "purposes": [
+        "practice"
+      ],
+      "source": "ucocyao-nmt-2026-math-demo",
+      "status": "draft",
+      "reviewed_at": null,
+      "transcription": {
+        "pdf_page": 5,
+        "checked_by": "codex",
+        "method": "page_image"
+      }
+    },
+    {
+      "id": "official-nmt26-math-18",
+      "original_number": 18,
+      "format_year": 2026,
+      "points": 3,
+      "verified": "computed",
+      "topic": "math.geometry",
+      "skills": [
+        "math.skill.triangle_angles",
+        "math.skill.geometry_model"
+      ],
+      "skills_source": "codex_estimate",
+      "difficulty": {
+        "level": "середній",
+        "source": "codex_estimate"
+      },
+      "type": "matching",
+      "prompt": "У прямокутній трапеції $ABCD$ ($AD \\parallel BC$, $\\angle D=90^\\circ$) точка $O$ — середина діагоналі $AC$, $AB=BC$, $AC=40$ см, $CD=24$ см. Узгодьте відрізок із довжиною.",
+      "left": [
+        "$AO$",
+        "$AD$",
+        "$AB$"
+      ],
+      "right": [
+        "20",
+        "16",
+        "25",
+        "27",
+        "32"
+      ],
+      "answer": {
+        "0": 0,
+        "1": 4,
+        "2": 2
+      },
+      "hint": "Знайди $AD$ з прямокутного трикутника $ACD$, потім використай $AB=BC$.",
+      "explanation": "1) $AO=\\dfrac{AC}{2}=20$ см — А. 2) У прямокутному трикутнику $ACD$: $AD=\\sqrt{40^2-24^2}=32$ см — Д. 3) Якщо проєкція $AB$ на $AD$ дорівнює $u$, то $BC=32-u$ і $AB=\\sqrt{u^2+24^2}$; з $AB=BC$ маємо $u=7$, $AB=25$ см — В.",
+      "detailed_explanation": {
+        "given": "$AC=40$, $CD=24$, $AB=BC$, $O$ — середина $AC$. [завдання №18]",
+        "idea": "Застосуй теорему Піфагора та рівність бічних сторін.",
+        "steps": [
+          "Оскільки $O$ — середина діагоналі, то $AO=\\dfrac{AC}{2}=20$ см.",
+          "У прямокутному трикутнику $ACD$: $AD=\\sqrt{40^2-24^2}=\\sqrt{1024}=32$ см.",
+          "Нехай проєкція сторони $AB$ на основу $AD$ дорівнює $u$. Тоді $BC=32-u$, а $AB=\\sqrt{u^2+24^2}$. З $(32-u)^2=u^2+576$ маємо $1024-64u=576$, $u=7$, тому $AB=25$ см."
+        ],
+        "answer": "1–А, 2–Д, 3–В",
+        "check": "За координатами $A(0;0)$, $D(32;0)$, $C(32;24)$ маємо $AC=40$. Умова $AB=BC$ дає горизонтальну координату $B=7$, тому $AB=\\sqrt{7^2+24^2}=25$; також $AO=20$ і $AD=32$.",
+        "common_mistake": "Не переплутай основу $AD$ з висотою $CD$.",
+        "distractor_notes": {
+          "0": "$AO$ — половина діагоналі $AC=40$ см, тобто 20 см, а не 16 чи 25.",
+          "1": "$AD$ — катет трикутника $ACD$ з гіпотенузою 40 см і катетом 24 см: $\\sqrt{1600-576}=32$ см.",
+          "2": "27 см чи 32 см не підходять: з $AB=BC=32-u$ і $AB^2=u^2+24^2$ однозначно $u=7$, $AB=25$ см."
+        }
+      },
+      "error": "Плутання основи, висоти та бічної сторони трапеції",
+      "error_type": "math.geometry_model",
+      "purposes": [
+        "practice"
+      ],
+      "source": "ucocyao-nmt-2026-math-demo",
+      "status": "draft",
+      "reviewed_at": null,
+      "transcription": {
+        "pdf_page": 6,
+        "checked_by": "codex",
+        "method": "page_image"
+      }
+    },
+    {
+      "id": "official-nmt26-math-19",
+      "original_number": 19,
+      "format_year": 2026,
+      "points": 2,
+      "verified": "computed",
+      "topic": "math.functions",
+      "skills": [
+        "math.skill.function_evaluation"
+      ],
+      "skills_source": "codex_estimate",
+      "difficulty": {
+        "level": "поглиблений",
+        "source": "codex_estimate"
+      },
+      "type": "short_answer",
+      "prompt": "Задано $f(x)=\\begin{cases}30,&x<-2,\\\\2x^4+x,&x\\ge-2.\\end{cases}$ Обчисліть $f(-3)-f\\prime(2)$.",
+      "answer": "-35",
+      "hint": "Спочатку вибери гілку функції за аргументом −3; похідну обчислюй лише для гілки, що містить x=2.",
+      "explanation": "Оскільки $-3<-2$, $f(-3)=30$. Для $x\\ge-2$ маємо $f\\prime(x)=8x^3+1$, тож $f\\prime(2)=65$. Різниця дорівнює $30-65=-35$.",
+      "detailed_explanation": {
+        "given": "Умова наведена в завданні. [завдання №19]",
+        "idea": "Значення в точці $-3$ береться з першої гілки, а похідна в точці 2 — з другої гілки $2x^4+x$.",
+        "steps": [
+          "Оскільки $-3<-2$, $f(-3)=30$.",
+          "Для другої гілки $f\\prime(x)=8x^3+1$, тому $f\\prime(2)=65$.",
+          "Різниця дорівнює $30-65=-35$."
+        ],
+        "answer": "-35",
+        "check": "Обчислюємо окремо: $f(-3)=30$, бо $-3<-2$, і $f'(2)=8\\cdot2^3+1=65$. Тому $30-65=-35$.",
+        "common_mistake": "Підставити $-3$ у формулу $2x^4+x$ (отримати 159) або обчислити $f(2)=34$ замість похідної $f\\prime(2)=65$.",
+        "distractor_notes": {
+          "common_errors": "Типові помилки: узяти для $x=-3$ другу гілку; знайти значення $f(2)=34$ замість похідної; продиференціювати $2x^4$ як $8x^4$."
+        }
+      },
+      "error": "Помилка у розрахунках",
+      "error_type": "math.function_representation",
+      "purposes": [
+        "practice"
+      ],
+      "source": "ucocyao-nmt-2026-math-demo",
+      "status": "draft",
+      "reviewed_at": null,
+      "transcription": {
+        "pdf_page": 6,
+        "checked_by": "codex",
+        "method": "page_image"
+      },
+      "accepted_answers": [
+        "-35"
+      ]
+    },
+    {
+      "id": "official-nmt26-math-20",
+      "original_number": 20,
+      "format_year": 2026,
+      "points": 2,
+      "verified": "computed",
+      "topic": "math.probability",
+      "skills": [
+        "math.skill.probability_basics",
+        "math.skill.mean"
+      ],
+      "skills_source": "codex_estimate",
+      "difficulty": {
+        "level": "поглиблений",
+        "source": "codex_estimate"
+      },
+      "type": "short_answer",
+      "prompt": "У магазині є 12 білих і 25 червоних троянд. Скільки букетів можна скласти з двох білих та однієї червоної троянди?",
+      "answer": "1650",
+      "hint": "Дві білі троянди обирай як пару без урахування порядку; після цього окремо вибери одну з червоних.",
+      "explanation": "Дві білі троянди з 12 можна вибрати $C_{12}^2=\\dfrac{12\\cdot11}{2}=66$ способами, одну червону — 25 способами. За правилом добутку $66\\cdot25=1650$.",
+      "detailed_explanation": {
+        "given": "Умова наведена в завданні. [завдання №20]",
+        "idea": "Порядок троянд у букеті не важливий, тому пару білих вибираємо як сполучення, а потім множимо на кількість способів вибрати червону.",
+        "steps": [
+          "Дві білі троянди можна вибрати $C_{12}^2=\\dfrac{12\\cdot11}{2}=66$ способами.",
+          "Червону троянду можна вибрати 25 способами.",
+          "За правилом добутку: $66\\cdot25=1650$."
+        ],
+        "answer": "1650",
+        "check": "У кожному виборі троянди різні: $\\binom{12}{2}=66$ пар білих і 25 варіантів червоної. Отже, $66\\cdot25=1650$ букетів.",
+        "common_mistake": "Рахувати впорядковані пари білих ($12\\cdot11=132$, тоді 3300) або додати кількості замість множення.",
+        "distractor_notes": {
+          "common_errors": "Типові помилки: $12\\cdot11\\cdot25=3300$ — пари білих пораховано з урахуванням порядку; $66+25=91$ — додавання замість правила добутку."
+        }
+      },
+      "error": "Помилка у розрахунках",
+      "error_type": "math.number_reasoning",
+      "purposes": [
+        "practice"
+      ],
+      "source": "ucocyao-nmt-2026-math-demo",
+      "status": "draft",
+      "reviewed_at": null,
+      "transcription": {
+        "pdf_page": 6,
+        "checked_by": "codex",
+        "method": "page_image"
+      },
+      "accepted_answers": [
+        "1650",
+        "1 650"
+      ]
+    },
+    {
+      "id": "official-nmt26-math-21",
+      "original_number": 21,
+      "format_year": 2026,
+      "points": 2,
+      "verified": "computed",
+      "topic": "math.solids",
+      "skills": [
+        "math.skill.solid_units",
+        "math.skill.cube_volume"
+      ],
+      "skills_source": "codex_estimate",
+      "difficulty": {
+        "level": "поглиблений",
+        "source": "codex_estimate"
+      },
+      "type": "short_answer",
+      "prompt": "Основа прямої призми — ромб із гострим кутом $60^\\circ$. Площа більшого діагонального перерізу — $240\\sqrt3$, висота призми — $8\\sqrt3$. Обчисліть об’єм.",
+      "answer": "3600",
+      "hint": "Пов’яжи більшу діагональ ромба з площею діагонального перерізу, а далі віднови площу основи.",
+      "explanation": "Більший діагональний переріз — прямокутник $d\\cdot8\\sqrt3=240\\sqrt3$, тож більша діагональ ромба $d=30$. Для кута $60^\\circ$ сторона $a=\\dfrac{d}{\\sqrt3}=10\\sqrt3$, площа основи $a^2\\sin60^\\circ=150\\sqrt3$. Об’єм $V=150\\sqrt3\\cdot8\\sqrt3=3600$.",
+      "detailed_explanation": {
+        "given": "Умова наведена в завданні. [завдання №21]",
+        "idea": "Діагональний переріз прямої призми — прямокутник зі сторонами «діагональ основи» і «висота»; більша діагональ ромба лежить навпроти тупого кута $120^\\circ$.",
+        "steps": [
+          "Більша діагональ ромба з діагональним перерізом дає $d\\cdot8\\sqrt3=240\\sqrt3$, звідси $d=30$.",
+          "Для ромба з кутом $60^\\circ$ більша діагональ $d=a\\sqrt3$, отже $a=10\\sqrt3$.",
+          "Площа основи $a^2\\sin60^\\circ=150\\sqrt3$.",
+          "Об’єм $V=150\\sqrt3\\cdot8\\sqrt3=3600$."
+        ],
+        "answer": "3600",
+        "check": "Перевіримо розміри: більша діагональ основи 30, менша — $10\\sqrt3$, тому площа ромба $\\frac{30\\cdot10\\sqrt3}{2}=150\\sqrt3$. Множення на висоту $8\\sqrt3$ дає $3600$.",
+        "common_mistake": "Узяти меншу діагональ (вона дорівнює стороні ромба при куті $60^\\circ$) або забути множник $\\sin60^\\circ$ у площі ромба.",
+        "distractor_notes": {
+          "common_errors": "Типові помилки: вважати 30 меншою діагоналлю (тоді $a=30$ і об’єм 10800); обчислити площу ромба як $a^2$ без $\\sin60^\\circ$ (тоді $2400\\sqrt3$)."
+        }
+      },
+      "error": "Помилка у розрахунках",
+      "error_type": "math.geometry_model",
+      "purposes": [
+        "practice"
+      ],
+      "source": "ucocyao-nmt-2026-math-demo",
+      "status": "draft",
+      "reviewed_at": null,
+      "transcription": {
+        "pdf_page": 6,
+        "checked_by": "codex",
+        "method": "page_image"
+      },
+      "accepted_answers": [
+        "3600",
+        "3 600"
+      ]
+    },
+    {
+      "id": "official-nmt26-math-22",
+      "original_number": 22,
+      "format_year": 2026,
+      "points": 2,
+      "verified": "computed",
+      "topic": "math.functions",
+      "skills": [
+        "math.skill.function_evaluation"
+      ],
+      "skills_source": "codex_estimate",
+      "difficulty": {
+        "level": "поглиблений",
+        "source": "codex_estimate"
+      },
+      "type": "short_answer",
+      "prompt": "За якого найбільшого значення $a$ рівняння $3^x+(4a^2+10a)3^{-x}=4a+5$ не має коренів?",
+      "answer": "−2,5",
+      "hint": "Заміни 3^x додатною змінною t; саме умова t>0 визначає, коли початкове рівняння має корінь.",
+      "explanation": "Після заміни $t=3^x>0$ маємо корені $t=2a$ і $t=2a+5$. Для найбільшого значення без додатного кореня $2a+5=0$, тому $a=-2{,}5$; тоді обидва корені недодатні.",
+      "detailed_explanation": {
+        "given": "Умова наведена в завданні. [завдання №22]",
+        "idea": "Після заміни $t=3^x$ рівняння стає квадратним; початкове рівняння має корінь тоді й лише тоді, коли квадратне має хоча б один додатний корінь.",
+        "steps": [
+          "Позначимо $t=3^x$, тоді $t>0$. Після множення на $t$ маємо $t^2-(4a+5)t+4a^2+10a=0$.",
+          "Дискримінант дорівнює $25$, а корені — $t_1=2a$ і $t_2=2a+5$.",
+          "Рівняння не має допустимого кореня, коли обидва значення не є додатними. Для найбільшого такого $a$ виконується $2a+5=0$.",
+          "Отже, $a=-2{,}5$."
+        ],
+        "answer": "−2,5",
+        "check": "При $a=-2{,}5$ корені квадратного рівняння для $t$ дорівнюють $-5$ і $0$. Жоден не задовольняє умову $t=3^x>0$, тому початкове рівняння справді не має розв’язків. Для $a>-2{,}5$ корінь $2a+5$ додатний, отже це найбільше допустиме значення.",
+        "common_mistake": "Шукати, коли дискримінант від’ємний (тут він завжди 25), і забути про обмеження $t>0$.",
+        "distractor_notes": {
+          "common_errors": "Типові помилки: вимагати $D<0$ (такого $a$ немає); вважати, що корінь $t=0$ допустимий; узяти найменше значення замість найбільшого."
+        }
+      },
+      "error": "Помилка у розрахунках",
+      "error_type": "math.function_representation",
+      "purposes": [
+        "practice"
+      ],
+      "source": "ucocyao-nmt-2026-math-demo",
+      "status": "draft",
+      "reviewed_at": null,
+      "transcription": {
+        "pdf_page": 6,
+        "checked_by": "codex",
+        "method": "page_image"
+      },
+      "accepted_answers": [
+        "−2,5"
+      ]
+    }
+  ]
+}

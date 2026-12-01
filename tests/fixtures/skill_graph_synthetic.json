@@ -1,0 +1,20 @@
+{
+  "synthetic": true,
+  "now_ms": 1700000000000,
+  "topics": [
+    {"id": "math.linear_equations"},
+    {"id": "math.quadratic_equations"}
+  ],
+  "skills": [
+    {"id": "math.skill.prerequisite", "topic": "math.linear_equations", "requires": [], "rationale_uk": {}},
+    {"id": "math.skill.root_method", "topic": "math.quadratic_equations", "requires": ["math.skill.prerequisite"], "rationale_uk": {"math.skill.prerequisite": "Складніші перетворення спираються на збереження рівносильності."}},
+    {"id": "math.skill.coefficient_reading", "topic": "math.quadratic_equations", "requires": [], "rationale_uk": {}}
+  ],
+  "misconceptions": [
+    {"id": "mc.test.root", "related_skills": ["math.skill.root_method"]}
+  ],
+  "attempts": [
+    {"id": "s1", "topic": "math.quadratic_equations", "skills": ["math.skill.root_method", "math.skill.coefficient_reading"], "correct": false, "misconceptionId": "mc.test.root", "mode": "learn", "timestamp": 1699999998000},
+    {"id": "s2", "topic": "math.quadratic_equations", "skills": ["math.skill.root_method", "math.skill.coefficient_reading"], "correct": false, "misconceptionId": "mc.test.root", "mode": "learn", "timestamp": 1699999999000}
+  ]
+}

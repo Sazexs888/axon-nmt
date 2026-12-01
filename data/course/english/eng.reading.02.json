@@ -1,0 +1,282 @@
+{
+  "id": "eng.reading.02",
+  "subject_id": "english",
+  "module_id": "reading",
+  "title": "Читання: пошук точної інформації",
+  "status": "draft",
+  "source_refs": [],
+  "estimated_minutes": 30,
+  "goal": "Розпізнавати locating information у коротких англійських текстах і пояснювати вибір.",
+  "why_this_matters": "Ця навичка допомагає читати умову уважно, знаходити доказ і не вгадувати за одним словом.",
+  "theory": [
+    {
+      "heading": "Пошук факту",
+      "text": "A locating-information question asks for a detail stated directly in the text. The answer may be a date, place, person, price, time, or rule. Do not use outside knowledge. First identify the kind of information requested, then scan for the matching signal word or its paraphrase. For a museum notice, first separate event facts from conditions. The exhibition date, opening time, workshop time, address, and registration rule may appear in neighbouring lines. Write each in a small table. Then answer only the row requested by the question. Underline the requested category before reading: date, place, person, time, price, or condition. This prevents a nearby but different fact from attracting attention."
+    },
+    {
+      "heading": "Ключові слова",
+      "text": "Circle the strongest words in the question: when, where, who, how much, or why. The text may use a synonym, so search for meaning rather than an exact copy. “At no cost” can match “free of charge”; “begin” can match “open.” A number is meaningful only with its label. “14” can be a date, room number, or price. Read the noun next to it and keep the unit: 14 June, 14 euros, or room 14 are different answers. A distractor often removes the unit so that two numbers look interchangeable. Build a synonym pair only after finding the sentence. Guessing synonyms before reading can make an option look correct without textual evidence."
+    },
+    {
+      "heading": "Сканування",
+      "text": "Read the question before the notice. Scan headings, numbers, names, and times, then read the nearby sentence carefully. A number in a different line is not automatically the answer. Check that the unit and condition match the question. Prepositions carry information. “At the museum” answers where, “on 14 June” answers when, and “for students” answers for whom. If an option changes a preposition, the fact may change even when the main noun is the same. Read the whole phrase rather than matching one keyword. Scan vertically for numbers and capital letters, then read five to ten words around the match. The surrounding grammar often supplies the required condition."
+    },
+    {
+      "heading": "Таблиці й оголошення",
+      "text": "Notices often place several facts close together: opening time, ticket rule, address, and workshop time. Separate them in a small list before choosing. A distractor may combine a correct number with the wrong event. Opening hours and event times can coexist. A museum may open at 10:00 while a workshop begins at 15:00. The question’s subject tells you which time to select. Underline the event noun before scanning the numbers. Copy each notice fact into a separate line. Never combine the opening time from one line with the price from another unless the text explicitly connects them."
+    },
+    {
+      "heading": "Умови",
+      "text": "Words like before, after, only, except, and unless change the answer. “Free before noon” does not mean free all day. Rewrite the condition in Ukrainian or English and verify every part. Conditions are often placed after a comma or in a separate sentence. “Entry is free before noon, but registration is required for the workshop” contains two rules. Do not combine them into “the workshop is free.” Each condition belongs to a specific activity. Replace a condition with a symbol in your notes: before, after, only, and except each narrows the set of valid answers."
+    },
+    {
+      "heading": "Парафраз фактів",
+      "text": "Official texts avoid repeating the question exactly. A location may appear as a street name, while the option says “the museum’s address.” Match the referent and the relation, not the surface form. In a web notice, headings can be followed by a list. Read the heading and the first item together; the item may supply the condition. If the question asks for the address, ignore a nearby date and copy the street and number exactly enough to identify the place. Check that the option refers to the same object. “The centre” and “the workshop” may occur in one notice but have different dates or rules."
+    },
+    {
+      "heading": "Негативні питання",
+      "text": "For “Which is NOT stated?” mark every fact you can locate, then choose the remaining option. Do not choose the first unfamiliar detail; it may be paraphrased in the text. Paraphrase is common in tests. “Registration is required” may appear in an option as “visitors must sign up.” “No charge” may mean “free.” Build a small synonym pair, then check whether the same person and event are involved. For NOT questions, cross out three supported options and leave the one with no textual confirmation. Do not select a statement merely because it sounds unusual."
+    },
+    {
+      "heading": "Порядок дій",
+      "text": "Classify the question, scan, read the matching sentence, compare units and conditions, and only then mark an option. This procedure is faster than rereading the whole passage after every choice. For a question asking which detail is not stated, make three ticks beside facts you can prove. Only after this elimination should you inspect the remaining option. This takes less time than arguing from memory and protects against a plausible paraphrase. Use a fixed routine under time pressure: classify, locate, quote, compare, answer. Repeating the same routine reduces careless swaps."
+    },
+    {
+      "heading": "Числа",
+      "text": "Keep dates, times, percentages, and prices distinct. 14 June is a date, 15:00 is a time, and “free” is a price condition. Copy the correct unit into your notes. Chronology matters. If a notice says registration closes on 12 June and the exhibition opens on 14 June, those dates cannot be swapped. Draw arrows for before and after whenever a question contains a deadline or a sequence. Write units beside every number. A price without a currency or a time without a.m./p.m. can change the meaning."
+    },
+    {
+      "heading": "Пастки й фінальна перевірка",
+      "text": "When a text gives a schedule, draw a tiny timeline. It prevents swapping morning entry with an afternoon workshop or confusing the day of the event with the registration deadline. Ignore outside knowledge. A museum may usually charge an entrance fee, but the notice decides this task. Likewise, do not assume that a workshop is for children unless the text says so. Text-based questions reward disciplined reading, not general experience. Point to the exact phrase that proves the answer. If you cannot point to it or its clear paraphrase, the option is an inference and may not answer a locating question. Quote a minimal proof in your notes: “free before noon” or “15:00 workshop.” A short exact phrase is enough. If your proof is a different line, the answer may be a distractor using a real detail from the wrong part of the notice. A distractor often uses a real number from the notice but pairs it with another activity. Check the noun next to every number and the condition attached to it. When two options share the same fact, compare their scope. “Free before noon” is precise; “free all day” changes the condition. “At 15:00” is precise; “in the afternoon” may be too vague if the question asks for the exact time. Before submitting, point to the exact sentence that proves the option. If you cannot point to it, reread instead of relying on memory."
+    }
+  ],
+  "visualization": {
+    "type": "svg",
+    "asset": "/data/course/english/visuals/eng.reading.02.svg",
+    "alt": "Схема читання: текст, ключові слова, доказ і висновок."
+  },
+  "worked_examples": [
+    {
+      "prompt": "When is the museum workshop?",
+      "solution": "At 15:00.",
+      "explanation": "The notice gives the workshop time separately from the free-entry period."
+    },
+    {
+      "prompt": "Which detail is free of charge?",
+      "solution": "Entry before noon.",
+      "explanation": "The condition belongs to entry, not to the afternoon workshop."
+    },
+    {
+      "prompt": "What should you do first?",
+      "solution": "Classify the requested fact.",
+      "explanation": "Knowing whether the question asks for a place, time, or rule narrows the scan."
+    }
+  ],
+  "common_traps": [
+    {
+      "trap": "Плутати деталь із головною думкою.",
+      "fix": "Перевір, чи варіант описує кожен абзац, а не один приклад."
+    },
+    {
+      "trap": "Додавати до тексту власні факти.",
+      "fix": "Обирай лише те, що прямо підтверджує текст."
+    },
+    {
+      "trap": "Ігнорувати умови та слова-зв’язки.",
+      "fix": "Звертай увагу на only, not, because, however — вони змінюють зміст."
+    }
+  ],
+  "mini_test": [
+    {
+      "id": "eng.reading.02.check.01",
+      "prompt": "On what date does the exhibition open?",
+      "choices": [
+        "16 June.",
+        "14 June.",
+        "18 June.",
+        "On 20 June."
+      ],
+      "answer": 1,
+      "hint": "Знайди в оголошенні дату поруч зі словом «open».",
+      "explanation": {
+        "idea": "Відкриття виставки відбудеться 14 червня.",
+        "steps": [
+          "У повідомленні про виставку дата відкриття — 14 June.",
+          "16 і 18 June стосуються інших подій календаря.",
+          "Варіант із 20 June не є датою відкриття."
+        ],
+        "answer": "Правильна відповідь: 14 June.",
+        "wrong_options": [
+          "«16 June.» — 16 червня не є датою відкриття.",
+          "«18 June.» — 18 червня припадає на майстерню, а не відкриття.",
+          "«On 20 June.» — 20 червня в оголошенні не назване."
+        ],
+        "typical_error": "Плутанина різних дат афіші"
+      }
+    },
+    {
+      "id": "eng.reading.02.check.02",
+      "prompt": "When is museum entry free on weekdays?",
+      "choices": [
+        "After 15:00.",
+        "All day.",
+        "After 18:00.",
+        "Before noon."
+      ],
+      "answer": 3,
+      "hint": "Шукай слова «free of charge» і обмеження часу поруч із ними.",
+      "explanation": {
+        "idea": "У будні безкоштовний вхід діє до полудня.",
+        "steps": [
+          "Правило музею вказує безкоштовний вхід до полудня.",
+          "Отже, межа — before noon.",
+          "Післяобідні проміжки не відповідають умові."
+        ],
+        "answer": "Правильна відповідь: Before noon.",
+        "wrong_options": [
+          "«After 15:00.» — після 15:00 вхід не стає безкоштовним.",
+          "«All day.» — безкоштовним є не весь день.",
+          "«After 18:00.» — після 18:00 правило не діє."
+        ],
+        "typical_error": "Неправильне читання часової межі"
+      }
+    },
+    {
+      "id": "eng.reading.02.check.03",
+      "prompt": "On which day is the museum closed?",
+      "choices": [
+        "Sunday",
+        "Monday",
+        "Tuesday",
+        "Saturday"
+      ],
+      "answer": 1,
+      "hint": "Знайди речення з днями роботи музею й подумай, якого дня в ньому бракує.",
+      "explanation": {
+        "idea": "Музей працює з вівторка до неділі, отже вихідний — понеділок.",
+        "steps": [
+          "Знаходимо в тексті: «open from Tuesday to Sunday».",
+          "У цьому проміжку немає лише понеділка.",
+          "Отже, музей зачинений у понеділок (Monday)."
+        ],
+        "answer": "Правильна відповідь: Monday — це єдиний день, який не входить у проміжок Tuesday–Sunday.",
+        "wrong_options": [
+          "«Sunday» — неділя завершує робочий тиждень музею, у цей день він відчинений.",
+          "«Tuesday» — з цього дня музей відкривається після вихідного.",
+          "«Saturday» — субота лежить усередині робочого проміжку, музей працює."
+        ],
+        "typical_error": "Обрати день, названий у тексті, не помітивши, що він входить у робочий проміжок."
+      }
+    },
+    {
+      "id": "eng.reading.02.check.04",
+      "prompt": "Who can take part in the workshop?",
+      "choices": [
+        "Only children under 12",
+        "Any visitor without registration",
+        "Visitors aged 12 and over",
+        "Only museum staff"
+      ],
+      "answer": 2,
+      "hint": "Знайди в тексті слово «workshop» і подивися, для кого її організовано.",
+      "explanation": {
+        "idea": "Майстерня призначена для відвідувачів віком від 12 років, і на неї треба зареєструватися.",
+        "steps": [
+          "Знаходимо речення: «A practical workshop for visitors aged 12 and over».",
+          "Читаємо далі: «registration is required by 16 June».",
+          "Отже, взяти участь можуть відвідувачі від 12 років (із реєстрацією)."
+        ],
+        "answer": "Правильна відповідь: Visitors aged 12 and over.",
+        "wrong_options": [
+          "«Only children under 12» — у тексті навпаки: майстерня для тих, кому 12 і більше.",
+          "«Any visitor without registration» — реєстрація обов'язкова: «registration is required by 16 June».",
+          "«Only museum staff» — про працівників музею в оголошенні не йдеться; майстерня — для відвідувачів."
+        ],
+        "typical_error": "Пропустити вікове обмеження або слово «required»."
+      }
+    },
+    {
+      "id": "eng.reading.02.check.05",
+      "prompt": "By when must visitors register for the workshop?",
+      "choices": [
+        "By 18 June.",
+        "By 14 June.",
+        "By 20 June.",
+        "By 16 June."
+      ],
+      "answer": 3,
+      "hint": "Шукай слово «registration» і дату після нього.",
+      "explanation": {
+        "idea": "Зареєструватися треба до 16 червня.",
+        "steps": [
+          "Для реєстрації вказано кінцеву дату 16 June.",
+          "18 і 20 June настають після дедлайну.",
+          "14 June — інша дата події."
+        ],
+        "answer": "Правильна відповідь: By 16 June.",
+        "wrong_options": [
+          "«By 18 June.» — 18 червня вже після дедлайну.",
+          "«By 14 June.» — 14 червня не є кінцевим строком реєстрації.",
+          "«By 20 June.» — 20 червня суперечить указаній даті."
+        ],
+        "typical_error": "Плутанина дедлайну з датою заходу"
+      }
+    },
+    {
+      "id": "eng.reading.02.check.06",
+      "prompt": "When is photography not allowed?",
+      "choices": [
+        "During the workshop.",
+        "In the exhibition hall without a flash.",
+        "At the museum before noon.",
+        "Inside the permanent gallery."
+      ],
+      "answer": 0,
+      "hint": "Знайди речення про фото: в одній частині музею можна, в іншій — ні.",
+      "explanation": {
+        "idea": "Фотографувати не можна під час майстерні.",
+        "steps": [
+          "Правила залу забороняють фотографувати під час workshop.",
+          "Заборона стосується події, а не всього музею.",
+          "Умова не говорить про постійну галерею чи ранок."
+        ],
+        "answer": "Правильна відповідь: During the workshop.",
+        "wrong_options": [
+          "«In the exhibition hall without a flash.» — заборона діє не протягом усієї виставкової зали.",
+          "«At the museum before noon.» — час до полудня не є названою причиною.",
+          "«Inside the permanent gallery.» — постійна галерея не згадана в правилі."
+        ],
+        "typical_error": "Перенесення локальної заборони на весь музей"
+      }
+    }
+  ],
+  "summary": [
+    "визначте тип питання",
+    "знайдіть ключові слова",
+    "підтвердіть відповідь цитатою або парафразом",
+    "перевірте обсяг і умови",
+    "відкиньте варіанти з доданими фактами"
+  ],
+  "cards": [
+    {
+      "front": "Пошук факту",
+      "back": "A locating-information question asks for a detail stated directly in the text. The answer may be a date, place, person, price, time, or rule. Do not use outside knowledge. First identify the kind of information requested, then scan for the matching signal word or its paraphrase."
+    },
+    {
+      "front": "Ключові слова",
+      "back": "Circle the strongest words in the question: when, where, who, how much, or why. The text may use a synonym, so search for meaning rather than an exact copy. “At no cost” can match “free of charge”; “begin” can match “open.”"
+    },
+    {
+      "front": "Сканування",
+      "back": "Read the question before the notice. Scan headings, numbers, names, and times, then read the nearby sentence carefully. A number in a different line is not automatically the answer. Check that the unit and condition match the question."
+    }
+  ],
+  "review_note": "E batch: answer positions are intentionally varied across lessons; explanations updated; draft. Додано четвертий дистрактор і розподілено ключі по позиціях А–Г.",
+  "prerequisites": [],
+  "course_quality": "topic_draft",
+  "stimulus": {
+    "title": "Текст для читання",
+    "text": "The City Museum will open its exhibition ‘Small Inventions, Big Changes’ on 14 June. The exhibition is on the ground floor and is included in the regular ticket. Visitors may enter free of charge before noon on weekdays. A practical workshop for visitors aged 12 and over begins at 15:00 on 18 June; places are limited, so registration is required by 16 June. The museum is at 8 Shevchenko Street and is open from Tuesday to Sunday, 10:00–18:00. Photography without a flash is allowed in the exhibition hall, but not during the workshop. The café closes at 17:30.",
+    "attribution": "Авторський навчальний текст, створений для цього уроку."
+  }
+}

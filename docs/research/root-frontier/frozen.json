@@ -1,0 +1,1 @@
+{"weight": 0.0, "exponent": 2.0, "chosen_on": "dev seeds 101-110", "rule": "max mastery after 30 with Precision@3 >= bkt_skill_graph (PREREGISTRATION.md)", "data": "published commit 625781c (git show 625781c:data/seed_content.json, 625781c:data/generated/math_items.json)", "date": "2026-11-28"}

@@ -1,0 +1,1296 @@
+{
+  "format": "vektor-gemini-reference",
+  "version": 1,
+  "subject": "english",
+  "sections": [
+    {
+      "id": "eng.tenses.present_simple",
+      "topic": "Часи дієслова: Present Simple",
+      "skill_tags": [
+        "tenses",
+        "present_simple",
+        "grammar"
+      ],
+      "title": "Present Simple (Теперішній простий час)",
+      "rule": "Вживається для регулярних дій, звичок, загальновідомих фактів і розкладів транспорту чи занять (навіть якщо дія відбудеться в майбутньому). У 3-й особі однини (he, she, it) до дієслова додається закінчення -s/-es, а в питаннях і запереченнях з'являється допоміжне дієслово does (після якого основне дієслово втрачає -s!).",
+      "table": [
+        [
+          "Тип речення",
+          "Формула",
+          "Маркери часу"
+        ],
+        [
+          "Ствердження (+)",
+          "I/You/We/They + V1; He/She/It + V-s/-es",
+          "always, usually, often, sometimes, seldom, rarely, never"
+        ],
+        [
+          "Заперечення (-)",
+          "I/You/We/They + do not (don't) + V1; He/She/It + does not (doesn't) + V1",
+          "every day/week/month, on Mondays, at weekends"
+        ],
+        [
+          "Питання (?)",
+          "Do + I/you/we/they + V1? Does + he/she/it + V1?",
+          "once a week, twice a month, in the morning"
+        ]
+      ],
+      "examples": [
+        "Water boils at 100 degrees Celsius.",
+        "She doesn't drink coffee in the evening.",
+        "The train to Lviv leaves at 7:15 tomorrow morning."
+      ],
+      "exceptions": [
+        "Дієслово to be має власні форми am, is, are і не потребує do/does у питаннях і запереченнях (Are you ready? She isn't at home)",
+        "Після прислівника never у 3-й особі однини закінчення -s ЗБЕРІГАЄТЬСЯ: He never gives up"
+      ],
+      "trap": "Забувають прибрати закінчення -s у дієслова після does/doesn't (пишуть Does she knows замість Does she know) або ставлять will замість Present Simple для розкладів поїздів і літаків.",
+      "memory_hint": "DOES — це грабіжник: щойно він заходить у речення, він забирає букву -S у дієслова собі!"
+    },
+    {
+      "id": "eng.tenses.present_continuous",
+      "topic": "Часи дієслова: Present Continuous і Stative Verbs",
+      "skill_tags": [
+        "tenses",
+        "present_continuous",
+        "stative_verbs"
+      ],
+      "title": "Present Continuous (Теперішній тривалий час) та дієслова стану",
+      "rule": "Вживається для дій, що відбуваються просто зараз (у момент мовлення), тимчасових ситуацій у теперішньому періоді, гарантованих особистих планів на найближче майбутнє (коли вже куплено квитки чи домовлено) та дратівливих звичок зі словом always. Дієслова стану (Stative Verbs: почуття, думки, володіння, сприйняття) у Continuous не вживаються — замість нього використовуємо Present Simple.",
+      "table": [
+        [
+          "Категорія",
+          "Формула / Дієслова",
+          "Приклади"
+        ],
+        [
+          "Формула",
+          "am / is / are + V-ing",
+          "I am studying now. Look! It is snowing."
+        ],
+        [
+          "Маркери часу",
+          "now, right now, at the moment, currently, today, this week, Look!, Listen!",
+          "They are flying to Rome tonight (особистий фіксований план)."
+        ],
+        [
+          "Stative Verbs (ТАБУ на -ing)",
+          "know, believe, understand, remember, want, need, like, love, hate, belong, own, seem, cost",
+          "I understand this rule right now (НЕ I am understanding)."
+        ],
+        [
+          "Дієслова з подвійним значенням",
+          "think (вважати = Simple / обмірковувати = Cont.), have (мати = Simple / їсти, приймати = Cont.), see (бачити = Simple / зустрічатися = Cont.)",
+          "I think it is true vs I am thinking about moving to Kyiv."
+        ]
+      ],
+      "examples": [
+        "Listen! Someone is knocking at the door.",
+        "She is having breakfast right now, so she can't answer the phone.",
+        "This backpack belongs to my brother."
+      ],
+      "exceptions": [
+        "Коли дієслова смаку, запаху чи вигляду означають свідому дію (нюхати, куштувати, мацати), вони можуть мати форму -ing: The chef is tasting the soup (кухар куштує суп), але The soup tastes great (суп смачний)"
+      ],
+      "trap": "Вживають am/is/are + V-ing із дієсловами know, belong, need, want, believe наприкінці речення зі словом now або at the moment.",
+      "memory_hint": "Якщо дієслово працює тільки в голові або серці (know, believe, want, belong) — закінчення -ING для нього під баном навіть зі словом NOW!"
+    },
+    {
+      "id": "eng.tenses.present_perfect",
+      "topic": "Часи дієслова: Present Perfect vs Past Simple",
+      "skill_tags": [
+        "tenses",
+        "present_perfect",
+        "past_simple"
+      ],
+      "title": "Present Perfect (Теперішній доконаний час) та його відмінність від Past Simple",
+      "rule": "Present Perfect (have/has + V3) з'єднує минуле з теперішнім: дія відбулася в минулому (час не вказано або період ще не закінчився: today, this week), але її результат бачимо зараз, або це життєвий досвід. Якщо вказано точний завершений час у минулому (yesterday, in 2020, two days ago, last night, when I was a child) — ставимо ТІЛЬКИ Past Simple (V2).",
+      "table": [
+        [
+          "Ознака",
+          "Present Perfect (have / has + V3)",
+          "Past Simple (V2 / did + V1)"
+        ],
+        [
+          "Час дії",
+          "Невідомий, неважливий або період триває (this year, today, recently, lately)",
+          "Точно закритий у минулому (yesterday, ago, in 1999, last week)"
+        ],
+        [
+          "Головні маркери",
+          "just, already, yet, ever, never, so far, since (відтоді як + точка старту), for (протягом + відрізок часу)",
+          "yesterday, last month, 5 years ago, when?, in 2015, then"
+        ],
+        [
+          "Питання зі словом WHEN",
+          "НІКОЛИ не вживається після When / What time!",
+          "Завжди після When / What time: When did you buy it?"
+        ]
+      ],
+      "examples": [
+        "I have already finished my essay, so I can relax now.",
+        "She has lived in Khmelnytskyi since 2018 (вона досі там живе).",
+        "She lived in Lviv for three years, and then she moved to Kyiv (дія в минулому закінчилася — Past Simple)."
+      ],
+      "exceptions": [
+        "has gone to (поїхав кудись і ще НЕ повернувся) vs has been to (бував десь і вже повернувся)"
+      ],
+      "trap": "Ставлять Present Perfect у питанні зі словом When (When have you seen him замість When did you see him) або плутають since (точка старту: since Monday, since I met you — після since у підрядній частині стоїть Past Simple!) та for (тривалість: for two hours, for a long time).",
+      "memory_hint": "Золота зв'язка для SINCE: Present Perfect (головне) + SINCE + Past Simple (підрядне): I have known him since we were kids!"
+    },
+    {
+      "id": "eng.tenses.present_perfect_continuous",
+      "topic": "Часи дієслова: Present Perfect Continuous",
+      "skill_tags": [
+        "tenses",
+        "present_perfect_continuous",
+        "grammar"
+      ],
+      "title": "Present Perfect Continuous (Теперішній доконано-тривалий час)",
+      "rule": "Вживається для дії, яка почалася в минулому, тривала певний час і все ще продовжується зараз (або щойно завершилася, а її видимий фізичний наслідок — втома, мокрий одяг, брудні руки — очевидний просто зараз). Фокус на тривалості процесу (How long?), тоді як у Present Perfect фокус на кількісному результаті (How many / How much?).",
+      "table": [
+        [
+          "Критерій",
+          "Present Perfect Continuous (have/has been + V-ing)",
+          "Present Perfect (have/has + V3)"
+        ],
+        [
+          "Головне питання",
+          "Як довго триває процес? (How long?)",
+          "Скільки зроблено? Який результат? (How many / How much?)"
+        ],
+        [
+          "Маркери",
+          "for 3 hours, since morning, all day, all week, how long",
+          "three times, 50 pages, already, just, yet"
+        ],
+        [
+          "Дієслова стану (know, be, have=мати)",
+          "Заборонені (замінюємо на Present Perfect!)",
+          "I have known her for 10 years (НЕ have been knowing!)"
+        ]
+      ],
+      "examples": [
+        "I have been preparing for the NMT for four months.",
+        "Why are your clothes so wet? — I have been walking in the rain.",
+        "He has been reading this book all evening, and he has read 80 pages so far."
+      ],
+      "exceptions": [
+        "З дієсловами стану (know, like, belong, be) навіть із маркерами for / since / how long уживається ТІЛЬКИ Present Perfect Simple: They have been married for twenty years"
+      ],
+      "trap": "Ставлять have been knowing або has been being замість have known і has been, або обирають Continuous, коли в реченні названо точну кількість (I have written three tests today).",
+      "memory_hint": "Бачиш ALL DAY / HOW LONG (процес) — бери have/has been + V-ing; бачиш число результату (3 cups of coffee, 5 messages) або Stative Verb — бери чистий have/has + V3!"
+    },
+    {
+      "id": "eng.tenses.past_tenses",
+      "topic": "Часи дієслова: Past Simple, Past Continuous, Past Perfect та Past Perfect Continuous",
+      "skill_tags": [
+        "tenses",
+        "past_simple",
+        "past_continuous",
+        "past_perfect"
+      ],
+      "title": "Система минулих часів в історіях (Narrative Tenses)",
+      "rule": "Past Simple (V2) описує завершені факти або послідовні дії в минулому. Past Continuous (was/were + V-ing) описує тривалий процес у конкретний момент минулого або фонову дію, яку перервала коротка дія в Past Simple. Past Perfect (had + V3) — це «минуле до минулого»: дія, яка завершилася РАНІШЕ за іншу минулу дію або до певного моменту в минулому (by 5 o'clock yesterday). Past Perfect Continuous (had been + V-ing) показує, як довго тривав процес у минулому перед іншою минулою дією.",
+      "table": [
+        [
+          "Час",
+          "Формула",
+          "Типова конструкція в тестах НМТ"
+        ],
+        [
+          "Past Simple",
+          "V2 / didn't + V1",
+          "Ланцюжок дій: He came in, took off his coat and sat down."
+        ],
+        [
+          "Past Continuous",
+          "was / were + V-ing",
+          "Перервана дія: I was crossing the street when I saw an old friend. Паралельні дії: While I was cooking, my brother was cleaning."
+        ],
+        [
+          "Past Perfect",
+          "had + V3",
+          "Передминуле: When we arrived at the station, the train had already left. Маркери: by the time, before, after, hardly... when, no sooner... than."
+        ],
+        [
+          "Past Perfect Continuous",
+          "had been + V-ing",
+          "Тривалість до моменту в минулому: They had been driving for six hours before they stopped for a rest."
+        ]
+      ],
+      "examples": [
+        "While Pavlo was fixing his bike, he hurt his finger.",
+        "By the time the teacher came in, the students had already opened their books.",
+        "The ground was white because it had been snowing all night."
+      ],
+      "exceptions": [
+        "Якщо події в минулому перераховуються строго в хронологічному порядку одна за одною, Past Perfect не потрібен — достатньо Past Simple"
+      ],
+      "trap": "Плутають дві схеми з when: When we arrived, they had dinner (ми прийшли, і після цього разом повечеряли — Past Simple) vs When we arrived, they had had dinner (вони вже повечеряли ДО нашого приходу — Past Perfect!).",
+      "memory_hint": "WHILE любить тривалий процес (Past Continuous), WHEN любить короткий спалах-перебивку (Past Simple), а BY THE TIME у минулому вимагає HAD + V3!",
+      "_merged_parts": [
+        "eng.tenses.past_tenses.p1",
+        "eng.tenses.past_tenses.p2"
+      ]
+    },
+    {
+      "id": "eng.tenses.future_forms",
+      "topic": "Часи дієслова: засоби вираження майбутнього часу (Future Forms)",
+      "skill_tags": [
+        "tenses",
+        "future_simple",
+        "going_to",
+        "future_continuous",
+        "future_perfect"
+      ],
+      "title": "Способи вираження майбутнього: Will, Be going to, Future Continuous і Future Perfect",
+      "rule": "Will + V1 вживаємо для спонтанних рішень (прийнятих у момент розмови), обіцянок, погроз, пропозицій та прогнозів-припущень (I think, probably, perhaps). Be going to + V1 вживаємо для заздалегідь обміркованих намірів і прогнозів, що спираються на очевидні докази просто перед очима (Look at those black clouds!). Future Continuous (will be + V-ing) показує процес у точний момент майбутнього, а Future Perfect (will have + V3) — дію, що завершиться ДО певного моменту в майбутньому (by tomorrow, by 2030).",
+      "table": [
+        [
+          "Форма",
+          "Формула",
+          "Коли обирати на НМТ"
+        ],
+        [
+          "Future Simple",
+          "will + V1",
+          "Спонтанне рішення (The phone is ringing — I'll answer it), обіцянки (I promise), думка (I think, I hope, I'm sure, probably)"
+        ],
+        [
+          "Be going to",
+          "am/is/are going to + V1",
+          "Намір/план (I'm going to study IT) АБО очевидний доказ (Watch out! You are going to drop the plates!)"
+        ],
+        [
+          "Future Continuous",
+          "will be + V-ing",
+          "Процес у конкретний час у майбутньому: This time tomorrow I will be sitting on the train."
+        ],
+        [
+          "Future Perfect",
+          "will have + V3",
+          "Результат до дедлайну з прийменником BY: By the end of this month, we will have completed the project."
+        ]
+      ],
+      "examples": [
+        "Look at the sky! It is going to rain soon.",
+        "Don't call me at 8 p.m. — I will be having my English lesson.",
+        "By Friday, she will have read all the required articles."
+      ],
+      "exceptions": [
+        "У підрядних реченнях часу та умови (після if, when, as soon as, until, before, after, unless, in case) майбутній час WILL / WOULD НЕ ставиться — замість нього пишемо Present Simple (I will call you as soon as I arrive)!"
+      ],
+      "trap": "Ставлять will після слів when, if, as soon as, until, before у підрядних реченнях часу й умови (кажуть When I will finish замість When I finish).",
+      "memory_hint": "Після WHEN, IF, AS SOON AS, UNTIL, BEFORE про майбутнє — слово WILL у суворому бані (став Present Simple)! А бачиш дедлайн BY + майбутній час — одразу бери WILL HAVE + V3!",
+      "_merged_parts": [
+        "eng.tenses.future_forms.p1",
+        "eng.tenses.future_forms.p2"
+      ]
+    },
+    {
+      "id": "eng.grammar.passive_voice",
+      "topic": "Граматика: пасивний стан дієслова (Passive Voice) та Causative (have something done)",
+      "skill_tags": [
+        "passive_voice",
+        "causative",
+        "grammar"
+      ],
+      "title": "Пасивний стан (Passive Voice) та каузативна конструкція Have something done",
+      "rule": "Пасивний стан утворюється за універсальною формулою be (у потрібному часі) + V3 (Past Participle), коли підмет не сам виконує дію, а дія виконується над ним. Виконавець дії вводиться прийменником by (ким? — живою особою чи силою), а знаряддя чи матеріал — прийменником with (чим?). Конструкція have/get + object + V3 (have something done) означає, що послугу для нас виконує інший фахівець (я підстригся в перукарні = I had my hair cut).",
+      "table": [
+        [
+          "Час (Active -> Passive)",
+          "Формула Passive",
+          "Приклад"
+        ],
+        [
+          "Present Simple",
+          "am / is / are + V3",
+          "Ukrainian is spoken by millions of people."
+        ],
+        [
+          "Past Simple",
+          "was / were + V3",
+          "This castle was built in the 14th century."
+        ],
+        [
+          "Present / Past Continuous",
+          "am/is/are/was/were + BEING + V3",
+          "Wait a minute, our room is being cleaned right now."
+        ],
+        [
+          "Present / Past Perfect",
+          "have/has/had + BEEN + V3",
+          "The new bridge has already been opened."
+        ],
+        [
+          "Future Simple & Modals",
+          "will / must / can / should + BE + V3",
+          "The results will be announced tomorrow. Rules must be followed."
+        ],
+        [
+          "Causative (послуга на замовлення)",
+          "have / get + предмет + V3",
+          "We had our roof repaired last week (нам полагодили дах)."
+        ]
+      ],
+      "examples": [
+        "The window was broken with a stone by a naughty boy.",
+        "My laptop is being fixed at the service centre at the moment.",
+        "Where did you have your bike painted?"
+      ],
+      "exceptions": [
+        "Неперехідні дієслова (arrive, happen, occur, die, sleep, exist, seem, belong) НІКОЛИ не вживаються в пасивному стані (не можна сказати was happened чи was arrived — тільки happened і arrived!)"
+      ],
+      "trap": "Обирають was happened або was died у тестах НМТ (ці дієслова завжди активні!) або гублять слово being у Present/Past Continuous Passive та been у Perfect Passive.",
+      "memory_hint": "Дієслова HAPPEN, ARRIVE, DIE, BELONG — 100% імунні до пасиву (жодних was happened!). А коли тобі роблять послугу за гроші (ремонт, стрижка) — шукай схему HAVE + предмет + V3!"
+    },
+    {
+      "id": "eng.grammar.conditionals_wishes",
+      "topic": "Граматика: умовні речення (Conditionals 0–3) та конструкції I wish / If only",
+      "skill_tags": [
+        "conditionals",
+        "wishes",
+        "grammar"
+      ],
+      "title": "Умовні речення (Zero, First, Second, Third Conditionals) та I wish / If only",
+      "rule": "В англійській мові є чотири базові типи умовних речень: 0 тип — закони природи і завжди правдиві факти; 1 тип — реальна умова в майбутньому; 2 тип — малоймовірна або уявна ситуація в теперішньому чи майбутньому (після if для всіх осіб уживається Past Simple / were); 3 тип — нереальна умова в минулому (жаль про те, що вже не можна змінити). Конструкція I wish / If only за правилом зсуву на крок назад виражає жаль щодо теперішнього (Past Simple) або минулого (Past Perfect).",
+      "table": [
+        [
+          "Тип",
+          "Умова (If-clause)",
+          "Результат (Main clause)",
+          "Приклад"
+        ],
+        [
+          "Zero Conditional (факт, закон)",
+          "If + Present Simple",
+          "Present Simple",
+          "If you heat ice, it melts."
+        ],
+        [
+          "First Conditional (реальне майбутнє)",
+          "If / Unless + Present Simple",
+          "will / can / may / Imperative + V1",
+          "If it rains tomorrow, we will stay at home."
+        ],
+        [
+          "Second Conditional (уявне теперішнє)",
+          "If + Past Simple (V2 / were)",
+          "would / could + V1",
+          "If I were you, I would start revising now."
+        ],
+        [
+          "Third Conditional (нереальне минуле)",
+          "If + Past Perfect (had + V3)",
+          "would / could + have + V3",
+          "If she had set an alarm, she wouldn't have overslept yesterday."
+        ],
+        [
+          "I wish / If only",
+          "Теперішнє -> V2 (were); Минуле -> had + V3; Роздратування -> would + V1",
+          "Крок назад у часі",
+          "I wish I knew his phone number now. I wish I hadn't said that yesterday."
+        ]
+      ],
+      "examples": [
+        "Unless you hurry up, you will miss the bus (Unless = If... not, після unless дієслово стоїть у стверджувальній формі!).",
+        "If I had more free time now, I would learn to play the drums.",
+        "I wish it would stop raining! (жаль/роздратування щодо дії іншої особи або погоди, але НЕ з підметом I!)."
+      ],
+      "exceptions": [
+        "Після сполучника unless (= якщо не) НІКОЛИ не ставиться друге заперечення don't / doesn't / didn't!"
+      ],
+      "trap": "Ставлять would у частині речення одразу після If або I wish (кажуть If I would have замість If I had; виняток лише I wish you would stop making noise — прохання/роздратування до іншої особи).",
+      "memory_hint": "Після IF умовного речення слово WOULD та WILL — це редфлаг! UNLESS вже містить у собі NOT, тож після нього дієслово тільки в плюсі (Unless he calls = If he doesn't call)."
+    },
+    {
+      "id": "eng.grammar.reported_speech",
+      "topic": "Граматика: непряма мова (Reported Speech) та непрямі питання",
+      "skill_tags": [
+        "reported_speech",
+        "indirect_questions",
+        "word_order"
+      ],
+      "title": "Непряма мова (Reported Speech), узгодження часів і прямий порядок слів у непрямих питаннях",
+      "rule": "Коли дієслово автора стоїть у минулому часі (said, told, asked), у підрядній частині спрацьовує правило зсуву часів на один крок у минуле (Backshift): Present -> Past, Past Simple / Present Perfect -> Past Perfect (had + V3), will -> would, can -> could, may -> might, must -> had to. У непрямих питаннях (після He asked..., Could you tell me..., Do you know..., I wonder...) порядок слів стає ПРЯМИМ (як у розповідному реченні: підмет перед присудком, без допоміжних do/does/did!).",
+      "table": [
+        [
+          "Пряма мова (Direct Speech)",
+          "Непряма мова (Reported Speech)",
+          "Зміна обставин часу й місця"
+        ],
+        [
+          "Present Simple -> Past Simple",
+          "«I work here» -> He said he worked there.",
+          "now -> then / at that moment; today -> that day"
+        ],
+        [
+          "Present Continuous -> Past Continuous",
+          "«I am reading» -> She said she was reading.",
+          "yesterday -> the day before / the previous day"
+        ],
+        [
+          "Past Simple / Present Perfect -> Past Perfect",
+          "«I bought a car» -> He said he had bought a car.",
+          "tomorrow -> the next day / the following day"
+        ],
+        [
+          "Future (will) -> Future-in-the-Past (would)",
+          "«I will help you» -> She told me she would help me.",
+          "ago -> before; this -> that; here -> there"
+        ],
+        [
+          "Загальне питання (Yes/No) -> if / whether",
+          "«Are you ready?» -> He asked if I was ready.",
+          "Прямий порядок слів: if + підмет + дієслово!"
+        ],
+        [
+          "Спеціальне питання (Wh-) -> те саме слово",
+          "«Where do you live?» -> She asked where I lived.",
+          "БЕЗ do/does/did! Накази: told/asked + to V1 / not to V1"
+        ]
+      ],
+      "examples": [
+        "Could you tell me where the nearest metro station is? (НЕ where is the nearest metro station!).",
+        "The doctor advised me not to drink cold water.",
+        "She told me that she had already seen that movie (після told обов'язково потрібен додаток — кому сказали: told me/him/us; після said додаток без to не ставиться!)."
+      ],
+      "exceptions": [
+        "Дієслово say вживається без додатка або з прийменником to (said to me), а дієслово tell ВИМАГАЄ прямого додатка (told me, told the truth, told a lie)"
+      ],
+      "trap": "Зберігають питальний порядок слів у непрямому питанні (обирають He asked where did I live або Do you know what time is it замість where I lived і what time it is).",
+      "memory_hint": "Усередині непрямого питання (після asked / know / tell me / wonder) інверсія ЗАБОРОНЕНА: do/does/did вилітають у смітник, а підмет стає ПЕРЕД дієсловом (where she lives, what he bought)!"
+    },
+    {
+      "id": "eng.grammar.modal_verbs",
+      "topic": "Граматика: модальні дієслова (Modal Verbs) та модальні дієслова припущення",
+      "skill_tags": [
+        "modals",
+        "deduction",
+        "grammar"
+      ],
+      "title": "Модальні дієслова обов'язку, здатності, дозволу та логічного припущення",
+      "rule": "Після модальних дієслів (can, could, may, might, must, should, ought to, needn't) основне дієслово вживається у формі голого інфінітива без частки to (крім have to, ought to, be able to, be allowed to). Для логічного припущення про теперішнє використовуємо must/may/might/can't + V1, а про минуле — must/may/might/can't/couldn't + have + V3 (і так само should have + V3 для докору чи жалю про невиконану в минулому дію).",
+      "table": [
+        [
+          "Модальне дієслово",
+          "Значення в теперішньому/майбутньому",
+          "Значення з HAVE + V3 (про минуле!)"
+        ],
+        [
+          "must / have to",
+          "must — внутрішній обов'язок, суворе правило; have to — вимушена дія через обставини",
+          "must have + V3 = напевно, щось сталося (99% упевненості в минулому): He must have forgotten."
+        ],
+        [
+          "mustn't vs don't have to (needn't)",
+          "mustn't — сувора ЗАБОРОНА; don't have to / needn't — НЕМАЄ ПОТРЕБИ (можна не робити)",
+          "needn't have + V3 = дарма зробив (зробив, хоча не треба було)"
+        ],
+        [
+          "can't / couldn't",
+          "фізична неможливість або заборона",
+          "can't / couldn't have + V3 = не може бути, щоб це сталося в минулому (She can't have said that!)"
+        ],
+        [
+          "may / might / could",
+          "дозвіл або ймовірність (50% — можливо)",
+          "may / might / could have + V3 = можливо, це сталося в минулому"
+        ],
+        [
+          "should / ought to",
+          "порада або рекомендація (слід, варто)",
+          "should have + V3 / ought to have + V3 = слід було зробити в минулому (але ти НЕ зробив — докір!)"
+        ]
+      ],
+      "examples": [
+        "You don't have to pay for this ticket — it's free! (немає потреби платити).",
+        "You mustn't touch this wire — it's dangerous! (категорична заборона).",
+        "The streets are wet. It must have rained last night (логічний висновок про минуле)."
+      ],
+      "exceptions": [
+        "Для одноразової успішно виконаної важкої дії в минулому замість could у ствердженні вживаємо was/were able to або managed to (After a long search, we were able to find the key), але в запереченні couldn't підходить завжди!"
+      ],
+      "trap": "Плутають mustn't (категорично не можна!) і don't have to (не обов'язково, нема потреби) або ставлять must + V1 замість must have + V3 для припущення про минулу подію.",
+      "memory_hint": "Бачиш модал + HAVE + V3 — це машина часу в МИНУЛЕ: must have V3 (100% точно зробив), can't have V3 (точно НЕ міг зробити), should have V3 (треба було зробити, але зафейлив)!"
+    },
+    {
+      "id": "eng.grammar.articles",
+      "topic": "Граматика: означений (the), неозначений (a/an) та нульовий артиклі",
+      "skill_tags": [
+        "articles",
+        "nouns",
+        "grammar"
+      ],
+      "title": "Уживання артиклів a/an, the та нульового артикля (Zero Article)",
+      "rule": "Неозначений артикль a (перед приголосним звуком: a university, a European country) та an (перед голосним звуком: an hour, an honest man, an MP) уживається тільки зі злічуваними іменниками в однині при першому згадуванні або у значенні «один якийсь» / з професіями. Означений артикль the вживається з конкретними предметами, унікальними об'єктами (the sun, the sky, the environment, the Internet), найвищим ступенем порівняння, порядковими числівниками, музичними інструментами (play the piano) та множинними географічними назвами. Нульовий артикль ставимо перед незлічуваними й абстрактними іменниками в загальному значенні (advice, information, news, furniture, money), видами спорту (play football), прийомами їжі (have breakfast) та окремими країнами, містами й вершинами гір.",
+      "table": [
+        [
+          "Без артикля (Zero Article)",
+          "З артиклем THE"
+        ],
+        [
+          "Континенти, країни в однині, міста, вулиці, парки: Europe, Ukraine, Kyiv, Khreshchatyk Street, Hyde Park",
+          "Країни у множині або зі словами republic, kingdom, states, union: the USA, the UK, the Netherlands, the Philippines, the Czech Republic"
+        ],
+        [
+          "Окремі острови, окремі гори, озера зі словом Lake: Cyprus, Mount Everest, Hoverla, Lake Svityaz",
+          "Групи островів, гірські хребти, пустелі, річки, моря, океани, канали: the Bahamas, the Carpathians, the Alps, the Sahara, the Dnipro, the Black Sea, the Atlantic Ocean"
+        ],
+        [
+          "Спорт, шкільні предмети, мови (без слова language), прийоми їжі: play tennis, study history, speak English, have lunch",
+          "Музичні інструменти, винаходи, сторони світу, кіно/театр, мова зі словом language: play the guitar, the radio, in the east, go to the cinema, the English language"
+        ],
+        [
+          "Абстрактні й незлічувані іменники (advice, news, luggage, weather, progress, knowledge, work, homework)",
+          "Родини у множині та прикметники у значенні групи людей (завжди множина дієслова!): the Petrenkos, the rich, the poor, the unemployed, the British"
+        ]
+      ],
+      "examples": [
+        "What nasty weather we are having today! (weather — незлічуваний іменник, артикль a після what НЕ ставиться!).",
+        "What a great idea! (idea — злічуваний іменник в однині, тому What a...).",
+        "He went to school to study (за прямим призначенням — без артикля), але His father went to the school to talk to the headmaster (як у будівлю — з the)."
+      ],
+      "exceptions": [
+        "Зі словами school, university, hospital, prison, church, bed, work, home артикль не ставиться, коли їх використовують за прямим призначенням"
+      ],
+      "trap": "Ставлять артикль a перед незлічуваними іменниками advice, news, information, furniture, weather, progress, luggage або перед словом university обирають an замість a (звук [ju:] — приголосний!).",
+      "memory_hint": "Чотири золоті незлічувані іменники НМТ: ADVICE, NEWS, INFORMATION, WEATHER (плюс furniture, luggage, money) — вони НІКОЛИ не дружать з артиклем A/AN і не мають форми множини!"
+    },
+    {
+      "id": "eng.grammar.pronouns_quantifiers",
+      "topic": "Граматика: займенники та квантифікатори (some/any, much/many, a little/a few, both/either/neither)",
+      "skill_tags": [
+        "quantifiers",
+        "pronouns",
+        "countable_uncountable"
+      ],
+      "title": "Квантифікатори та узгодження займенників (much/many, few/little, either/neither/none/every)",
+      "rule": "Зі злічуваними іменниками у множині вживаємо many, (a) few, several, a number of; з незлічуваними в однині — much, (a) little, a great deal of, an amount of; з обома групами — a lot of / lots of, plenty of, some, any, no. Для двох предметів або осіб використовуємо both (обидва + множина), either (будь-який із двох) і neither (жоден із двох); для трьох і більше — all (усі) та none (жоден).",
+      "table": [
+        [
+          "Квантифікатор",
+          "З якими іменниками та яке значення",
+          "Приклад"
+        ],
+        [
+          "a few vs few (злічувані у мн.)",
+          "a few = кілька (достатньо, позитив); few = мало (майже немає, негатив)",
+          "I have a few close friends (є кілька друзів). Few people know this secret (мало хто знає)."
+        ],
+        [
+          "a little vs little (незлічувані в одн.)",
+          "a little = трохи (достатньо, позитив); little = мало (недостатньо, негатив)",
+          "We still have a little time left. Hurry up, there is little time left!"
+        ],
+        [
+          "some vs any vs no",
+          "some — у (+) та у ввічливих пропозиціях/проханнях (Would you like some...? Can I have some...?); any — у (-), (?) та у значенні «будь-який» у (+); no = not any (дієслово у плюсі!)",
+          "There is no milk in the fridge (= There isn't any milk). You can take any bus."
+        ],
+        [
+          "both / either / neither (ТІЛЬКИ для 2!)",
+          "both... and (множина); neither / either + однина; neither... nor / either... or (дієслово узгоджується з ОСТАННІМ підметом!)",
+          "There are trees on both sides of the street (або on either side). Neither of the two answers is correct."
+        ],
+        [
+          "each / every / all / none (для 3+)",
+          "each / every + однина іменника і дієслова (each of the students has...); none of — коли предметів 3 і більше",
+          "Every student in our class wants to pass the NMT. None of my five cousins lives here."
+        ]
+      ],
+      "examples": [
+        "How much luggage have you got? — Only two suitcases.",
+        "The news is very encouraging today (news, physics, mathematics, politics, athletics, gymnastics, measles — ЗАВЖДИ однина: is/was!).",
+        "The police are investigating the case (police, clothes, stairs, goods, cattle, people — ЗАВЖДИ множина: are/were!)."
+      ],
+      "exceptions": [
+        "Слова other / another / the other: another + однина (ще один інший або ще один такий самий: another cup of tea; виняток: another five minutes — як єдиний відрізок); other + множина (other people); the other — другий із двох або решта з конкретної групи; others — без іменника після себе!"
+      ],
+      "trap": "Плутають two vs many: коли в реченні прямо сказано про ДВА предмети (two brothers, two hands, two options), не можна брати all або none — тільки both, either або neither!",
+      "memory_hint": "Рахуй предмети в реченні: якщо їх рівно 2 (two sisters, two roads, two sides) — обирай тільки з трійки BOTH / EITHER / NEITHER! А після ANOTHER завжди стоїть ОДНИНА (another book), після OTHER — МНОЖИНА (other books)!"
+    },
+    {
+      "id": "eng.grammar.adjectives_adverbs_comparison",
+      "topic": "Граматика: прикметники, прислівники та ступені порівняння",
+      "skill_tags": [
+        "adjectives",
+        "adverbs",
+        "comparison",
+        "grammar"
+      ],
+      "title": "Ступені порівняння прикметників і прислівників та підсилювачі (much, far, a bit)",
+      "rule": "Односкладові (і двоскладові на -y, -er, -ow) прикметники утворюють вищий і найвищий ступені суфіксами -er / the -est (happy — happier — the happiest), а довші слова та прислівники на -ly — словами more / the most (more carefully — the most carefully). Перед вищим ступенем порівняння для підсилення вживаються слова much, far, a lot, a bit, a little, slightly (НЕ very!): much better, far more interesting.",
+      "table": [
+        [
+          "Конструкція / Виняток",
+          "Форми або правило",
+          "Приклад"
+        ],
+        [
+          "Неправильні форми (Irregular)",
+          "good/well -> better -> the best; bad/badly -> worse -> the worst; little -> less -> the least; many/much -> more -> the most; far -> farther/further -> the farthest/furthest",
+          "Your essay is much better than mine. Do you need any further information? (further = додатковий)"
+        ],
+        [
+          "Конструкції рівності й нерівності",
+          "as + початкова форма + as (такий самий як); not so/as + початкова форма + as; twice as... as",
+          "This task is as easy as that one. My laptop isn't as expensive as yours."
+        ],
+        [
+          "Подвійне порівняння (Чим..., тим...)",
+          "The + вищий ступінь..., the + вищий ступінь...",
+          "The harder you study, the higher score you will get!"
+        ],
+        [
+          "Дієслова стану та сприйняття + ПРИКМЕТНИК",
+          "Після be, seem, appear, look (виглядати), feel, taste, smell, sound, become, get ставимо ПРИКМЕТНИК (а не прислівник на -ly!)",
+          "You look tired today. This melody sounds wonderful (НЕ wonderfully!)."
+        ],
+        [
+          "Пари прислівників зі зміною значення",
+          "hard (наполегливо, важко) vs hardly (ледве, майже не); late (пізно) vs lately (нещодавно); near (близько) vs nearly (майже); high (високо) vs highly (високо цінувати = дуже)",
+          "He works very hard vs He hardly works at all (він майже не працює)."
+        ]
+      ],
+      "examples": [
+        "The sooner we start, the earlier we will finish.",
+        "This test is much easier than the previous one (НЕ more easier і НЕ very easier!).",
+        "She speaks English fluently (прислівник після дієслова дії), але Her English sounds fluent (прикметник після дієслова сприйняття)."
+      ],
+      "exceptions": [
+        "Слова friendly, lovely, lively, lonely, silly, elderly — це ПРИКМЕТНИКИ (хоча закінчуються на -ly), тому як прислівник вживаємо in a friendly way"
+      ],
+      "trap": "Ставлять слово very або more перед вищим ступенем порівняння (very better, more faster замість much/far better, much faster) або плутають hard (старанно) і hardly (ледве, майже не).",
+      "memory_hint": "Перед вищим ступенем (-er / more) слово VERY забанене — став MUCH, FAR або A BIT (much taller, far more useful)! А бачиш «Чим..., тим...» — шукай дует THE -er..., THE -er...!"
+    },
+    {
+      "id": "eng.grammar.gerund_infinitive",
+      "topic": "Граматика: герундій (V-ing) чи інфінітив (to V / V1)",
+      "skill_tags": [
+        "gerund",
+        "infinitive",
+        "verb_patterns"
+      ],
+      "title": "Герундій (V-ing), to-Infinitive та Bare Infinitive (список дієслів НМТ)",
+      "rule": "Після прийменників, фразових дієслів та певних дієслів (enjoy, avoid, mind, suggest, finish, keep) ЗАВЖДИ вживається герундій (V-ing). Після прикметників, питальних слів (how to, what to) і дієслів волевиявлення, планів та обіцянок (want, decide, agree, promise, refuse, manage, afford, hope) вживається інфінітив із часткою to (to V1). Після модальних дієслів, let, make (в активному стані), had better і would rather вживається голий інфінітив без to (V1).",
+      "table": [
+        [
+          "Група",
+          "Слова-маркери",
+          "Приклади"
+        ],
+        [
+          "Тільки ГЕРУНДІЙ (V-ing)",
+          "enjoy, avoid, mind, suggest, finish, keep, practise, deny, admit, consider, fancy, imagine, risk, postpone, spend/waste (time), can't help, can't stand, don't mind, it's no use, be worth",
+          "She suggested going to the park (після suggest НЕ буває suggest me to go!). This book is worth reading."
+        ],
+        [
+          "Прийменники + V-ing (зокрема з to як прийменником!)",
+          "interested in, good at, fond of, keen on, tired of, instead of, without, look forward to, be/get used to, object to",
+          "I am looking forward to hearing from you soon! (НЕ to hear!)."
+        ],
+        [
+          "Тільки TO-INFINITIVE (to + V1)",
+          "want, would like, decide, agree, promise, refuse, offer, plan, hope, expect, manage, fail, afford, seem, appear, tend, pretend, learn, teach/ask/tell/advise/encourage smb to do",
+          "We managed to solve the problem. They can't afford to buy a new car."
+        ],
+        [
+          "Тільки BARE INFINITIVE (V1 без to)",
+          "make smb do, let smb do (але в пасиві: be made TO do!), had better do, would rather do",
+          "My parents let me stay out late. The teacher made him rewrite the test (але: He was made to rewrite it!)."
+        ],
+        [
+          "Різниця у значенні (V-ing vs to V1)",
+          "remember / forget / regret + V-ing (про минулу дію, яка вже відбулася) vs + to V1 (про майбутній обов'язок: не забути зробити); stop + V-ing (припинити саму дію) vs stop + to V1 (зупинитися, ЩОБ зробити щось інше); try + V-ing (спробувати як експеримент) vs try + to V1 (докладати зусиль)",
+          "I remember locking the door (пам'ятаю, як зачиняв) vs Remember to lock the door (не забудь зачинити). He stopped smoking (кинув палити) vs He stopped to smoke (зупинився, щоб запалити)."
+        ]
+      ],
+      "examples": [
+        "Would you mind opening the window, please?",
+        "You had better take an umbrella — it looks like rain.",
+        "I'd rather stay at home tonight than go to the party."
+      ],
+      "exceptions": [
+        "У висловах look forward to, be used to, get used to, object to слово to є ПРИЙМЕННИКОМ (до чого?), тому після нього ставимо V-ing (looking forward to meeting you)!"
+      ],
+      "trap": "Купуються на частку to у висловах look forward to та be/get used to і ставлять після них звичайний інфінітив замість герундія з -ing, або після suggest пишуть suggest to go замість suggest going.",
+      "memory_hint": "Три головні пастки НМТ на герундій: SUGGEST + V-ing, LOOK FORWARD TO + V-ing, BE/GET USED TO + V-ing! А після MAKE і LET, HAD BETTER і WOULD RATHER частка TO зникає!"
+    },
+    {
+      "id": "eng.grammar.relative_clauses_participles",
+      "topic": "Граматика: відносні займенники (Relative Clauses) та дієприкметники (-ing vs -ed)",
+      "skill_tags": [
+        "relative_clauses",
+        "participles",
+        "pronouns"
+      ],
+      "title": "Підрядні означальні речення (who, which, that, whose, where) та прикметники на -ing / -ed",
+      "rule": "У підрядних означальних реченнях who (і that) стосується людей, which (і that) — предметів, тварин або цілого попереднього речення (після коми ставимо ТІЛЬКИ which, ніколи не that!), whose виражає приналежність (чий? — після whose обов'язково йде іменник без артикля!), а where означає місце (де відбувається дія = in which; якщо ж після пропуску одразу стоїть дієслово без підмета — ставимо which/that, а не where!). Прикметники на -ing описують властивість предмета чи людини (який викликає емоцію: boring, exciting), а на -ed — почуття самої людини (bored, excited).",
+      "table": [
+        [
+          "Елемент",
+          "Коли вживаємо",
+          "Приклад"
+        ],
+        [
+          "who / whom / that",
+          "Для людей (who/that — підмет або додаток; whom — після прийменника: to whom)",
+          "The girl who won the competition is my classmate."
+        ],
+        [
+          "which / that (і кома + which)",
+          "Для неістот; у Non-defining clauses (виділених комами) слово THAT заборонене — ставимо тільки who або which!",
+          "He passed the exam with 200 points, which surprised everyone (після коми — тільки which!)."
+        ],
+        [
+          "whose + іменник",
+          "Приналежність (чий/чия/чиє — і для людей, і для предметів)",
+          "That's the writer whose book became a bestseller."
+        ],
+        [
+          "where vs which для місця",
+          "where + підмет + дієслово (де щось роблять); which/that + дієслово (якщо місце є підметом!)",
+          "This is the cafe where we met vs This is the cafe which/that opens at 8 a.m."
+        ],
+        [
+          "what vs that/which",
+          "what = the thing that (перед what НЕМАЄ іменника!); після іменника чи all/everything/nothing ставимо THAT (не what!)",
+          "I know what you mean vs Everything that he said was true (НЕ everything what!)."
+        ],
+        [
+          "-ing vs -ed Adjectives",
+          "-ing = джерело емоції (tiring trip); -ed = те, що відчуває жива істота (tired travellers)",
+          "The lecture was really interesting, so the students were interested."
+        ]
+      ],
+      "examples": [
+        "Lviv, which is famous for its coffee and architecture, attracts many tourists (є коми — that не можна!).",
+        "Tell me everything that happened yesterday (після everything, something, anything, nothing, all, the only — ставимо that, а не what чи which!).",
+        "We were exhausted after the exhausting hike in the Carpathians."
+      ],
+      "exceptions": [
+        "Займенники who / which / that можна пропустити, якщо після них одразу йде новий підмет із присудком (The book [that] I bought yesterday is great)"
+      ],
+      "trap": "Обирають that після коми, ставлять what після слів everything / all (замість that), або ставлять where перед дієсловом (The hotel where is located замість The hotel which is located).",
+      "memory_hint": "Три залізні заборони: 1) Після КОМИ слово THAT під баном (став which/who); 2) Після EVERYTHING / ALL слово WHAT під баном (став that); 3) Якщо після назви місця одразу йде IS / WAS / HAS — став WHICH/THAT, а не where!"
+    },
+    {
+      "id": "eng.grammar.constructions_used_so_too",
+      "topic": "Граматика: типові конструкції used to / be used to, so / such, too / enough",
+      "skill_tags": [
+        "constructions",
+        "used_to",
+        "so_such",
+        "too_enough"
+      ],
+      "title": "Типові конструкції НМТ: used to vs be/get used to, so vs such, too vs enough",
+      "rule": "Used to + V1 означає минулу звичку або стан, яких більше немає (раніше бувало робив, а тепер ні). Be used to + V-ing / noun означає «бути звичним до чогось», а get used to + V-ing / noun — «звикати до чогось». So ставиться перед прикметником або прислівником без іменника (і в конструкціях so much/many/little/few), а such — перед прикметником З ІМЕННИКОМ (such a nice day, such good news). Too стоїть ПЕРЕД прикметником/прислівником («занадто» — негативний відтінок), а enough — ПІСЛЯ прикметника/прислівника, але ПЕРЕД іменником (warm enough, enough money).",
+      "table": [
+        [
+          "Конструкція",
+          "Точна формула",
+          "Приклад"
+        ],
+        [
+          "used to vs be/get used to",
+          "used to + V1 (didn't use to V1 / Did you use to V1?) vs be/get used to + V-ing / Noun",
+          "I used to wake up late, but now I am used to getting up at 6 a.m."
+        ],
+        [
+          "so vs such",
+          "so + adj/adv (+ that); so + much/many/few/little + noun vs such + (a/an) + adj + noun (+ that); such + a lot of + noun",
+          "The book was so exciting that I read it in one night. It was such an exciting book!"
+        ],
+        [
+          "too vs enough",
+          "too + adj/adv (+ to V1) vs adj/adv + ENOUGH (+ to V1) АЛЕ ENOUGH + noun!",
+          "The coffee is too hot to drink. He isn't old enough to drive. We have enough time."
+        ]
+      ],
+      "examples": [
+        "Did she use to have long hair when she was at school?",
+        "They are making so much noise! / They are such noisy neighbours!",
+        "The box was too heavy for me to lift (= The box wasn't light enough for me to lift)."
+      ],
+      "exceptions": [
+        "Якщо перед іменником стоять слова much, many, little, few — перед ними ставимо SO (so many people, so little time), але якщо стоїть a lot of — ставимо SUCH (such a lot of people)!"
+      ],
+      "trap": "Плутають порядок слів з enough (пишуть enough tall замість tall enough) або ставлять such замість so перед словами much / many / few / little.",
+      "memory_hint": "Правило сусідів для ENOUGH: Прикметник + ENOUGH (old enough, fast enough), але ENOUGH + Іменник (enough money, enough chairs)! А бачиш далі іменник після прикметника — бери SUCH (such a cold day); нема іменника або стоїть much/many — бери SO!"
+    },
+    {
+      "id": "eng.grammar.prepositions_time_place",
+      "topic": "Граматика: прийменники часу, місця та руху (at, in, on та ін.)",
+      "skill_tags": [
+        "prepositions",
+        "time",
+        "place",
+        "grammar"
+      ],
+      "title": "Прийменники часу й місця (AT, ON, IN) та стійкі прийменникові сполуки",
+      "rule": "Для часу використовуємо піраміду від найменшого до найбільшого: AT — точні години, свята без слова Day та короткі моменти (at 5 o'clock, at night, at noon, at Christmas, at the weekend, at the moment); ON — дні тижня, конкретні дати й свята зі словом Day або частини конкретного дня (on Monday, on 24th August, on Christmas Day, on Friday morning, on time = точно за розкладом); IN — місяці, пори року, роки, століття, частини доби та через якийсь час (in May, in summer, in 2026, in the 21st century, in the morning, in 10 minutes, in time = вчасно, не запізнившись). Перед словами this, last, next, every прийменники at/on/in НЕ ставляться!",
+      "table": [
+        [
+          "Прийменник",
+          "Час (Time)",
+          "Місце й транспорт (Place & Transport)"
+        ],
+        [
+          "AT",
+          "at 7 p.m., at midnight, at noon, at night, at Easter, at the weekend, at the same time, at present, at the age of 16",
+          "at home, at school, at work, at university, at the bus stop, at the station, at the airport, at the door, at the top/bottom of, at the concert/party"
+        ],
+        [
+          "ON",
+          "on Tuesday, on Sunday evening, on my birthday, on New Year's Day, on 1st September, on a cold winter day, on time (рівно за графіком)",
+          "on a bus / train / plane / ship / bike / horse (громадський транспорт, де можна ходити, або верхи), on foot (пішки), on the 3rd floor, on the left/right, on the coast, on the way, on TV / on the radio / on the Internet / on the phone"
+        ],
+        [
+          "IN",
+          "in October, in winter, in 1991, in the 1990s, in the morning/afternoon/evening, in the past/future, in two days (через 2 дні), in time (із запасом часу)",
+          "in a car / in a taxi / in a helicopter (де тільки сидимо), in Kyiv, in Ukraine, in the world, in the sky, in bed, in hospital, in prison, in a picture/photo, in the newspaper/book, in the rain/sun"
+        ],
+        [
+          "BY / UNTIL / DURING / FOR / SINCE",
+          "by Friday (не пізніше п'ятниці — дедлайн) vs until/till Friday (аж до п'ятниці — тривалість); during + іменник (during the lesson) vs while + підмет + дієслово",
+          "by car / by bus / by train / by plane / by bike (БЕЗ артикля! Але: in my car, on the morning train!)"
+        ]
+      ],
+      "examples": [
+        "I usually go to school by bus, but today I came in my father's car.",
+        "The train arrived right on time (точно за розкладом), and we got to the station just in time to catch it (вчасно, встигли).",
+        "What are you doing on Friday evening? (є день тижня — тому on, а не in!)."
+      ],
+      "exceptions": [
+        "У британській англійській (стандарт НМТ) кажуть at the weekend, але якщо додається частина певного дня (on Sunday morning, on a warm summer evening) — перемагає прийменник ON!"
+      ],
+      "trap": "Ставлять in замість on у висловах on Monday morning / on a sunny day або ставлять by з артиклем (by a bus замість on a bus або by bus).",
+      "memory_hint": "Якщо в транспорті можна встати на ноги в повний зріст або сісти верхи (bus, train, plane, ship, bike) і є артикль/займенник — став ON (on the bus); якщо сидиш зігнувшись у легковику чи таксі — став IN (in a car, in a taxi); якщо артикля НЕМАЄ взагалі — став BY (by bus, by car), крім ON FOOT!"
+    },
+    {
+      "id": "eng.lexis.dependent_prepositions",
+      "topic": "Лексика і граматика: залежні прийменники після прикметників, дієслів та іменників",
+      "skill_tags": [
+        "prepositions",
+        "collocations",
+        "use_of_english"
+      ],
+      "title": "Стійкі комбінації з прийменниками (Dependent Prepositions для Use of English)",
+      "rule": "У частині Use of English на НМТ щороку трапляються пропуски, де вибір залежить не від перекладу українською, а від фіксованого прийменника до слова перед пропуском чи після нього. Найчастіше помиляються там, де англійський прийменник не збігається з українським (depend on, consist of, afraid of, angry with/about, arrive in/at).",
+      "table": [
+        [
+          "Група",
+          "Стійкі сполуки (вивчити напам'ять!)",
+          "Приклад"
+        ],
+        [
+          "Прикметники + OF",
+          "afraid of, proud of, fond of, full of, tired of, capable of, aware of, jealous of, envious of, ashamed of, typical of, short of",
+          "She is very proud of her exam results."
+        ],
+        [
+          "Прикметники + AT / WITH / ABOUT / TO / FOR",
+          "good/bad/brilliant/surprised/shocked/amazed AT (or BY); pleased/satisfied/disappointed/angry/fed up/bored/crowded WITH; worried/excited/crazy/curious/anxious ABOUT; married/engaged/similar/polite/kind/accustomed/addicted TO; famous/responsible/late/ready/sorry FOR",
+          "Kyiv is famous for its chestnut trees. She is married to a doctor (НЕ with!)."
+        ],
+        [
+          "Дієслова + Прийменник",
+          "depend ON, rely ON, insist ON, congratulate ON, spend (money/time) ON; consist OF, approve OF, accuse OF, remind OF; belong TO, listen TO, apologize TO smb FOR smth, object TO, prefer A TO B; wait FOR, apply FOR, blame FOR, pay FOR, search FOR; succeed IN, believe IN, result IN; suffer FROM, prevent FROM, recover FROM",
+          "Success depends on your daily effort. The test consists of four subjects."
+        ],
+        [
+          "Arrive / Enter / Discuss (пастки!)",
+          "arrive IN (країна, велике місто: arrive in London) vs arrive AT (станція, аеропорт, школа, подія: arrive at the station); БЕЗ прийменника: enter the room (увійти в кімнату), discuss a problem, marry smb, approach smth, answer a question",
+          "We arrived at the airport two hours before the flight. They discussed the project (БЕЗ about!)."
+        ]
+      ],
+      "examples": [
+        "He apologized to the teacher for being late.",
+        "I prefer green tea to coffee (після prefer у порівнянні завжди ставиться TO, а не than!).",
+        "How did you succeed in solving this difficult equation?"
+      ],
+      "exceptions": [
+        "Дієслово enter не має прийменника у значенні «входити до приміщення» (enter the building), але вживається з into у значенні «вступати в переговори чи угоду» (enter into an agreement)"
+      ],
+      "trap": "Ставлять зайві прийменники після дієслів discuss (пишуть discuss about замість discuss), enter (enter into the room замість enter the room) або marry (married with замість married to).",
+      "memory_hint": "П'ятірка антикальок: DEPEND ON (залежати від), CONSIST OF (складатися з), MARRIED TO (одружений з), PREFER A TO B (надавати перевагу А над Б), DISCUSS + без прийменника (обговорювати щось)!"
+    },
+    {
+      "id": "eng.lexis.phrasal_verbs",
+      "topic": "Лексика: 20+ найчастіших фразових дієслів рівня B1 для НМТ",
+      "skill_tags": [
+        "phrasal_verbs",
+        "vocabulary",
+        "use_of_english"
+      ],
+      "title": "Топ-25 фразових дієслів (Phrasal Verbs), які постійно тестують на НМТ",
+      "rule": "Фразове дієслово (дієслово + прийменник/прислівник) часто повністю змінює своє базове значення залежно від частки (look for — шукати, look after — доглядати, look up — шукати слово в словнику або інформацію). У тестах НМТ потрібно знати базові серії з look, take, give, put, turn, get, run, make, break, bring.",
+      "table": [
+        [
+          "Базове дієслово",
+          "Фразові дієслова та їхні значення"
+        ],
+        [
+          "LOOK",
+          "look for (шукати), look after (доглядати за кимось = take care of), look forward to + V-ing (з нетерпінням чекати), look up (шукати інформацію в довіднику/словнику), look into (розслідувати, вивчати), look out! (обережно! = watch out!)"
+        ],
+        [
+          "TAKE",
+          "take off (1. злітати — про літак; 2. знімати одяг/взуття), take up (почати займатися новим хобі чи спортом), take after (бути схожим характером/зовнішністю на старших родичів), take over (перейняти контроль/бізнес), take part in (брати участь = participate in), take place (відбуватися = happen)"
+        ],
+        [
+          "GIVE & PUT",
+          "give up (здаватися, кидати звичку), give back (повертати), give out (роздавати); put off (відкладати на потім = postpone), put on (одягати на себе; набирати вагу), put out (гасити вогонь/пожежу), put up with (миритися з чимось, терпіти = tolerate)"
+        ],
+        [
+          "TURN & GET",
+          "turn on / off (вмикати / вимикати), turn up (1. з'являтися, приходити = arrive; 2. робити гучніше), turn down (1. відхиляти пропозицію = refuse; 2. робити тихіше), turn into (перетворюватися на); get on / along with (ладити, мати дружні стосунки), get over (одужати після хвороби чи пережити стрес), get rid of (позбутися чогось)"
+        ],
+        [
+          "RUN, MAKE, BREAK, CARRY, FIND",
+          "run out of (закінчитися — про запаси часу, грошей, пального, молока), run into (випадково зустріти); make up (1. вигадувати історію; 2. миритися після сварки), make up one's mind (вирішити = decide); break down (зламатися — про авто чи техніку), break into (вламатися — про грабіжників); carry on (продовжувати = go on), find out (дізнатися, з'ясувати), bring up (виховувати дитину)"
+        ]
+      ],
+      "examples": [
+        "We have run out of milk, so I need to go to the supermarket.",
+        "The football match was put off because of the heavy rain.",
+        "She decided to take up swimming to keep fit."
+      ],
+      "exceptions": [
+        "Якщо додаток до роздільного фразового дієслова виражений особовим займенником (it, them, him), він ставиться ТІЛЬКИ ВСЕРЕДИНУ між дієсловом і часткою: Turn it off! Put them on! (НЕ Turn off it!)"
+      ],
+      "trap": "Плутають look for (шукати загублену річ) і look up (шукати невідоме слово в словнику або номер у списку), або плутають put off (відкладати на пізніше) і take off (знімати одяг / злітати).",
+      "memory_hint": "Швидкі асоціації: TAKE UP = підняти нове хобі; PUT OFF = відкласти дедлайн; PUT UP WITH = терпіти крінж; RUN OUT OF = нуль ресурсів у інвентарі; TURN DOWN = відмовити (дизлайк пропозиції)!",
+      "_merged_parts": [
+        "eng.lexis.phrasal_verbs.p1",
+        "eng.lexis.phrasal_verbs.p2"
+      ]
+    },
+    {
+      "id": "eng.lexis.confusing_words",
+      "topic": "Лексика: слова, які найчастіше плутають (Confusing Words і Collocations з make/do)",
+      "skill_tags": [
+        "vocabulary",
+        "confusing_words",
+        "make_do",
+        "use_of_english"
+      ],
+      "title": "Лексичні пари-двійники (do vs make, say vs tell, win vs beat, rob vs steal, trip vs journey)",
+      "rule": "У завданнях Use of English перевіряють розрізнення близьких за перекладом слів за їхньою граматичною сполучуваністю (collocations). Наприклад, do вживається для рутинної роботи, обов'язків і завдань загалом, а make — для створення нового продукту, їжі, звуків, планів, вибору та спілкування.",
+      "table": [
+        [
+          "Пара слів",
+          "Точна різниця та обов'язкові сполуки"
+        ],
+        [
+          "DO vs MAKE",
+          "DO: do homework, do housework, do the shopping/washing-up/ironing, do a favour, do business, do a course, do an exam/test, do exercises/sport, do one's best, do harm/good, do research. MAKE: make a mistake, make a decision/choice, make a plan/arrangement, make an effort, make progress, make noise, make a phone call, make a speech, make money/a fortune, make friends, make an excuse, make a complaint, make up one's mind, make sure, make a difference"
+        ],
+        [
+          "SAY vs TELL vs SPEAK vs TALK",
+          "SAY smth (to smb): say hello/goodbye/yes/no/a word/a prayer; TELL smb smth: tell the truth, tell a lie, tell a story/joke, tell the time, tell the difference, tell a secret; SPEAK a foreign language, speak at a conference"
+        ],
+        [
+          "WIN vs BEAT vs EARN vs GAIN",
+          "WIN a game / match / prize / medal / competition / lottery (виграти щось); BEAT an opponent / another team (перемогти когось — суперника!); EARN money / a living / a salary (заробляти працею); GAIN experience / weight / speed / independence (здобувати, набирати)"
+        ],
+        [
+          "ROB vs STEAL; BORROW vs LEND",
+          "STEAL + річ/гроші (steal a wallet, steal money from a bank) vs ROB + людину або банк/місце (rob a bank, rob an old lady); BORROW smth FROM smb (позичити — взяти собі) vs LEND smth TO smb (позичити — дати комусь)"
+        ],
+        [
+          "TRIP vs JOURNEY vs TRAVEL vs VOYAGE",
+          "TRIP — поїздка туди й назад із певною метою (a business trip, a school trip, a day trip); JOURNEY — дорога з пункту А в пункт Б суходолом (a long train journey); VOYAGE — морська або космічна подорож (by sea); TRAVEL — незлічуваний іменник або дієслово (Air travel is fast)"
+        ],
+        [
+          "OFFER vs SUGGEST; REMIND vs REMEMBER",
+          "OFFER + to V1 або іменник (He offered to help me; offer a cup of tea) vs SUGGEST + V-ing або that-clause (He suggested going out); REMEMBER (пам'ятати самому) vs REMIND smb OF smth / to do smth (нагадувати комусь про щось або бути схожим на когось)"
+        ]
+      ],
+      "examples": [
+        "Our school team beat the champions 3–1 and won the gold cup.",
+        "Can I borrow your pen for a minute? — Sure, I can lend it to you.",
+        "You always make progress when you do your best!"
+      ],
+      "exceptions": [
+        "Щодо іспиту або тесту кажуть take an exam / do an exam (складати іспит) і pass an exam (успішно скласти іспит, здати), а fail an exam (провалити іспит)"
+      ],
+      "trap": "Обирають make homework / make exercises (замість do) або do a mistake / do a decision / do progress (замість make!), або ставлять win the other team замість beat the other team.",
+      "memory_hint": "Суперника в матчі ми Б'ЄМО (BEAT the team), а медаль чи матч — ВИГРАЄМО (WIN the match/medal)! Злодій КРАДЕ гаманець (STEAL a wallet), але ГРАБУЄ банк чи людину (ROB a bank/person)!",
+      "_merged_parts": [
+        "eng.lexis.confusing_words.p1",
+        "eng.lexis.confusing_words.p2"
+      ]
+    },
+    {
+      "id": "eng.lexis.word_formation",
+      "topic": "Словотвір: префікси та суфікси іменників, прикметників, дієслів і прислівників",
+      "skill_tags": [
+        "word_formation",
+        "suffixes",
+        "prefixes",
+        "grammar"
+      ],
+      "title": "Словотвір (Word Formation): як розпізнати частину мови за суфіксом і префіксом",
+      "rule": "Коли в завданні Use of English усі 4 варіанти є спільнокореневими словами (наприклад: success, succeed, successful, successfully), спершу визначте, яка саме частина мови потрібна в пропуску за сусідніми словами: після артикля (a/the), присвійного займенника (my, their), прикметника чи прийменника потрібен ІМЕННИК; перед іменником або після дієслова-зв'язки (be, seem, become, look) — ПРИКМЕТНИК; після підмета — ДІЄСЛОВО; для опису того, як виконується дія дієслова або перед прикметником — ПРИСЛІВНИК на -ly.",
+      "table": [
+        [
+          "Частина мови",
+          "Типові суфікси та префікси",
+          "Приклади"
+        ],
+        [
+          "Іменники (абстрактні поняття й процеси)",
+          "-tion / -sion (education, decision), -ment (development, agreement), -ness (happiness, kindness), -ity (ability, security), -ance / -ence (importance, difference), -ship (friendship), -hood (childhood), -th (strength, length, warmth, growth, truth)",
+          "The government announced a new educational programme."
+        ],
+        [
+          "Іменники (люди / професії)",
+          "-er / -or (teacher, actor), -ist (scientist, tourist), -ian (musician, politician), -ant / -ent (assistant, student), -ee (employee, trainee)",
+          "All employees must attend the safety training."
+        ],
+        [
+          "Прикметники",
+          "-ful (useful, careful — з ОДНІЄЮ буквою l!), -less (useless, careless, homeless — «без»), -ous (famous, dangerous), -al (national, cultural), -able / -ible (comfortable, responsible), -ive (active, creative), -ic (scientific, energetic), -y (sunny, healthy)",
+          "It was a very careless mistake."
+        ],
+        [
+          "Дієслова",
+          "-ize / -ise (modernize, apologize), -en (widen, shorten, strengthen, brighten), -ify (simplify, clarify, identify), префікс en- (encourage, enable, enlarge, enrich)",
+          "Reading books in English will enrich your vocabulary."
+        ],
+        [
+          "Заперечні префікси",
+          "un- (unhappy, unusual), in- (inactive, incomplete), im- перед m/p (impossible, impatient, polite -> impolite), il- перед l (illegal, illogical), ir- перед r (irregular, irresponsible), dis- (disagree, dishonest, disappear), mis- («неправильно»: misunderstand, misbehave)",
+          "It is illegal to drive without a licence."
+        ]
+      ],
+      "examples": [
+        "high (високий) -> height (висота); long -> length; strong -> strength; wide -> width; deep -> depth; weigh -> weight.",
+        "succeed (дієслово: досягати успіху) -> success (іменник: успіх) -> successful (прикметник: успішний) -> successfully (прислівник: успішно).",
+        "economic (економічний — стосується економіки: economic crisis) vs economical (економний, ощадливий: an economical car)."
+      ],
+      "exceptions": [
+        "Слова fast, hard, late, early, daily, weekly, monthly, straight, far є одночасно І прикметниками, І прислівниками без додавання -ly!"
+      ],
+      "trap": "Плутають дієслово advise / practise (через S) з іменником advice / practice (через C), або плутають economic (пов'язаний з економікою країни) та economical (який заощаджує гроші чи пальне).",
+      "memory_hint": "Алгоритм для спільнокореневих варіантів ABCD: не перекладай одразу, а глянь на структуру речення навколо пропуску: Артикль + [Прикметник] + [Іменник]; Підмет + [Дієслово] + [Прислівник на -ly]!"
+    },
+    {
+      "id": "eng.grammar.conjunctions_linkers",
+      "topic": "Граматика і лексика: сполучники та слова-зв'язки (Linking Words)",
+      "skill_tags": [
+        "linkers",
+        "conjunctions",
+        "contrast",
+        "reason"
+      ],
+      "title": "Сполучники протиставлення, причини, наслідку та мети (Although vs Despite, Because vs Because of)",
+      "rule": "Найважливіше правило для сполучників на НМТ — перевіряти, що стоїть ПІСЛЯ пропуску: ціле підрядне речення (підмет + присудок) чи лише іменникова група / герундій (V-ing). Після although / even though / though та because / since / as ОДРАЗУ йде підмет + присудок; а після despite / in spite of та because of / due to / owing to / thanks to йде ІМЕННИК, займенник або V-ing (або конструкція the fact that + підмет + присудок).",
+      "table": [
+        [
+          "Значення",
+          "+ Підмет і Присудок (Subject + Verb)",
+          "+ Іменник / Займенник / V-ing (Noun / Gerund)"
+        ],
+        [
+          "Протиставлення (хоча / незважаючи на)",
+          "although, even though, though, while, whereas (Although it was raining, we went out)",
+          "despite, in spite of (Despite the rain / In spite of the rain, we went out. УВАГА: despite вживається БЕЗ of!)"
+        ],
+        [
+          "Причина (тому що / через)",
+          "because, as, since (We stayed at home because the weather was awful)",
+          "because of, due to, owing to, thanks to (We stayed at home because of the awful weather)"
+        ],
+        [
+          "Мета (щоб / для того щоб)",
+          "so that / in order that + підмет + can/could/will/would (I wrote it down so that I wouldn't forget)",
+          "to / in order (not) to / so as (not) to + V1; for + V-ing (призначення предмета: A knife is used for cutting)"
+        ],
+        [
+          "Умова та виняток",
+          "unless (= if not), provided (that), as long as, in case (про всяк випадок + підмет + дієслово)",
+          "in case of + іменник (In case of fire, use the stairs); except for / apart from"
+        ],
+        [
+          "Вставні слова на початку речення (перед комою!)",
+          "However, Nevertheless, Moreover, Furthermore, Therefore, As a result, Otherwise, Instead, Meanwhile",
+          "Стоять на початку нового речення і виділяються КОМОЮ: It was late. However, he kept working."
+        ]
+      ],
+      "examples": [
+        "Despite being very tired, she finished the project on time (= Although she was very tired...).",
+        "In spite of the heavy traffic, we arrived at the station in time.",
+        "Take a map with you in case you get lost (про всяк випадок, якщо раптом заблукаєш) vs In case of an emergency, press this button."
+      ],
+      "exceptions": [
+        "Після слова despite НІКОЛИ не ставиться прийменник of (або despite smth, або in spite of smth!)"
+      ],
+      "trap": "Ліплять of після despite (пишуть despite of the rain) або обирають although перед одиночним іменником без дієслова (Although the rain замість Despite the rain).",
+      "memory_hint": "Дивись управо за пропуск: є ПІДМЕТ + ДІЄСЛОВО — бери ALTHOUGH / BECAUSE / IN CASE; стоїть просто ІМЕННИК або V-ING — бери DESPITE / IN SPITE OF / BECAUSE OF / DUE TO / IN CASE OF!"
+    },
+    {
+      "id": "eng.grammar.subject_verb_agreement_inversion",
+      "topic": "Граматика: узгодження підмета з присудком, конструкції There is/are, Either/Neither та розділові питання (Question Tags)",
+      "skill_tags": [
+        "agreement",
+        "question_tags",
+        "syntax",
+        "grammar"
+      ],
+      "title": "Узгодження підмета з присудком (Subject–Verb Agreement) і розділові питання (Question Tags)",
+      "rule": "Неозначені займенники everyone, everybody, someone, somebody, anyone, anybody, no one, nobody, everything, something, nothing, each, every, either, neither завжди узгоджуються з дієсловом в ОДНИНІ (Everyone knows this; Neither answer is right). Вираз a number of + множина іменника («ряд, багато») вимагає дієслова у МНОЖИНІ (are/were/have), а вираз the number of + множина іменника («кількість чогось») вимагає дієслова в ОДНИНІ (is/was/has)! У розділових питаннях (Question Tags) після (+) ставимо (-), а після (-) ставимо (+).",
+      "table": [
+        [
+          "Правило / Конструкція",
+          "Форма дієслова або хвостика",
+          "Приклад"
+        ],
+        [
+          "A number of vs The number of",
+          "A number of students ARE... (багато учнів) vs The number of students IS... (кількість учнів становить...)",
+          "The number of electric cars on our roads is growing rapidly."
+        ],
+        [
+          "Everyone / Nobody / Everything",
+          "Дієслово в ОДНИНІ (knows, is, has), але в Question Tag займенник — THEY!",
+          "Everyone is ready, aren't they? Nobody called, did they? Everything is fine, isn't it?"
+        ],
+        [
+          "Винятки Question Tags",
+          "I am -> aren't I? Let's... -> shall we? Наказ (Open / Don't...) -> will you? Слова hardly / never / seldom / little / few / nothing вже роблять речення ЗАПЕРЕЧНИМ -> тому хвостик у ПЛЮСІ (+)! There is... -> isn't there?",
+          "I'm on the list, aren't I? Let's take a break, shall we? She hardly ever eats fast food, does she?"
+        ],
+        [
+          "Короткі відповіді ЗГОДИ (Я теж / І я не...)",
+          "На (+): So + допоміжне дієслово + Я (So do I / So am I / So have I / So can I). На (-): Neither / Nor + допоміжне дієслово + Я (Neither do I / Neither am I / Neither can I або I don't either)",
+          "— I love pizza. — So do I! — I haven't seen this film. — Neither have I!"
+        ]
+      ],
+      "examples": [
+        "A number of tourists have visited the castle today, and the number of visitors is still rising.",
+        "He never complains about his work, does he? (never = заперечення, тому хвостик позитивний: does he?).",
+        "Physics is my favourite school subject, and gymnastics keeps me fit."
+      ],
+      "exceptions": [
+        "Після конструкції one of the + множина іменника дієслово основного речення стоїть в ОДНИНІ: One of my friends lives in Poltava (бо підметом є слово one — один!)"
+      ],
+      "trap": "Дивляться на множину іменника перед пропуском у фразах One of my friends... або The number of participants... і помилково ставлять are/have замість is/has.",
+      "memory_hint": "Шукай СПРАВЖНІЙ підмет до прийменника OF: One (of my friends) -> IS/LIVES; The number (of cars) -> IS; але A number of (= many) -> ARE! А слова NEVER, HARDLY, SELDOM, LITTLE, FEW, NOTHING — приховані мінуси, після них Question Tag завжди в ПЛЮСІ!"
+    },
+    {
+      "id": "eng.strategy.reading_matching_headings",
+      "topic": "Стратегії НМТ: завдання на добір заголовків та пошук відповідностей (Task 1 & Task 3)",
+      "skill_tags": [
+        "strategy",
+        "reading",
+        "matching",
+        "headings"
+      ],
+      "title": "Стратегія виконання завдань на добір заголовків і встановлення відповідностей (Matching)",
+      "rule": "У першому та третьому завданнях тесту НМТ з англійської мови потрібно співвіднести короткі тексти (оголошення, абзаци статті, профілі людей) із заголовками або питаннями, де варіантів відповіді на 2–3 більше, ніж текстів. Правильний заголовок завжди передає головну ідею всього абзацу через СИНОНІМИ та перефразування (paraphrasing), а дистрактори (пастки) навмисно повторюють окремі яскраві слова з тексту, але перекручують зміст або стосуються другорядної деталі.",
+      "table": [
+        [
+          "Крок алгоритму",
+          "Що робимо",
+          "Як відсікти пастку"
+        ],
+        [
+          "1. Аналіз варіантів A–H (до читання текстів)",
+          "Виділяємо ключові змістові слова у варіантах A–H і помічаємо, чим схожі заголовки відрізняються між собою",
+          "Якщо два заголовки про транспорт, в одному може бути «економія грошей», а в іншому — «захист довкілля»"
+        ],
+        [
+          "2. Читання першого та останнього речень абзацу",
+          "У 80% навчальних текстів головна думка (Topic Sentence) сформульована на початку або в підсумку абзацу",
+          "Не обирай заголовок лише за одним словом із середини тексту — перевір, чи весь абзац про це"
+        ],
+        [
+          "3. Пошук синонімічних замін",
+          "Шукаємо відповідність ідей: наприклад, у тексті «no charge / free of charge», а в правильній відповіді — «without paying anything»",
+          "Однакове слово в тексті й у варіанті (Word Spotting Trap) найчастіше веде до пастки!"
+        ],
+        [
+          "4. Перевірка зайвих варіантів",
+          "Переконуємося, чому відкинуті варіанти суперечать тексту (занадто вузькі, занадто широкі або мають протилежне слово)",
+          "Звертай увагу на квантифікатори: all, only, never, always, the best, the first — вони часто роблять варіант хибним"
+        ]
+      ],
+      "examples": [
+        "У тексті: «You can leave your toddlers in our playroom with a trained nurse while you exercise» -> Правильний варіант: «Offers childcare facilities» (синонімічний перефраз без жодного спільного слова!).",
+        "Пастка: у тексті є фраза «Unlike my brother, who loves camping in the mountains, I prefer cosy hotels» -> Заголовок про походи в гори є НЕПРАВИЛЬНИМ, бо автор їх не любить.",
+        "Сполучники але/проте (however, but, although, instead) часто вводять головну думку автора після заперечення чужої думки."
+      ],
+      "exceptions": [
+        "Іноді власна назва, цифра чи дата є ключем до швидкого сканування, але значення речення навколо неї все одно треба прочитати повністю"
+      ],
+      "trap": "Бачать однакове слово в оголошенні та у варіанті відповіді (наприклад, bicycle або museum) і одразу обирають його, не помічаючи слова-заперечення чи іншої умови.",
+      "memory_hint": "Закон НМТ Reading: буквальний збіг слів (слово-в-слово) = на 90% БАЙТ І ПАСТКА! Правильна відповідь майже завжди замаскована через СИНОНІМИ, а головна думка сидить після слів BUT / HOWEVER!"
+    },
+    {
+      "id": "eng.strategy.reading_multiple_choice_gapped_text",
+      "topic": "Стратегії НМТ: великий текст із вибором ABCD (Task 2) та заповнення пропусків у тексті реченнями/фразами (Task 4)",
+      "skill_tags": [
+        "strategy",
+        "reading",
+        "multiple_choice",
+        "gapped_text"
+      ],
+      "title": "Стратегія для великого тексту ABCD (Task 2) та заповнення пропусків фрагментами речень (Task 4)",
+      "rule": "У завданні Task 2 (великий текст і 5 питань із варіантами A, B, C, D) питання завжди йдуть строго у хронологічному порядку абзаців тексту! У завданні Task 4 (Gapped Text — вставити пропущені частини речень A–H у 6 пропусків) головний секрет полягає в подвійній перевірці: за граматичним з'єднанням (сполучник, відносний займенник, форма дієслова) та за логіко-змістовими «гачками» (займенники he, they, it, this, such та лексичні антоніми/синоніми до сусідніх речень).",
+      "table": [
+        [
+          "Тип завдання",
+          "Техніка розв'язання",
+          "На що звертати увагу"
+        ],
+        [
+          "Task 2: Питання на деталі й факти",
+          "Знайди абзац за порядком питання -> прочитай сам абзац -> сформулюй відповідь своїми словами -> тільки потім шукай її серед A, B, C, D",
+          "Метод виключення: 3 неправильні варіанти або суперечать тексту, або не згадані, або змішують два різні факти з тексту в одне фальшиве твердження"
+        ],
+        [
+          "Task 2: Питання NOT TRUE / FALSE",
+          "Три варіанти є правдивими переказами тексту (викреслюємо їх по одному), а четвертий — суперечить тексту",
+          "Підкресли слово NOT у питанні, щоб машинально не обрати перше ж правдиве речення!"
+        ],
+        [
+          "Task 2: Питання на висновок (infer / imply / attitude)",
+          "Шукай емоційно забарвлені прикметники та дієслова автора (fascinating, unfortunately, sceptically, warn, admire)",
+          "Не додумуй власних фактів поза текстом — висновок має прямо випливати з авторських слів"
+        ],
+        [
+          "Task 4: Gapped Text (граматичний клей)",
+          "Перевір слово перед пропуском і перше слово у варіанті A–H",
+          "Кома + which/who; прийменник + V-ing; модальне дієслово + V1; парні конструкції not only... but also, both... and, either... or, the more... the more"
+        ],
+        [
+          "Task 4: Gapped Text (логічний клей)",
+          "Перевір займенники у фрагменті ТА в реченні ПІСЛЯ пропуску!",
+          "Якщо в реченні ПІСЛЯ пропуску написано «They also helped...», то у вставленому фрагменті обов'язково має з'явитися іменник у множині!"
+        ]
+      ],
+      "examples": [
+        "Перед пропуском стоїть «...decided to move to the countryside,» -> після коми чудово стає фрагмент «which turned out to be the best decision of his life».",
+        "Перед пропуском стоїть «She was not only a talented pianist» -> шукаємо фрагмент із продовженням парного сполучника «but also a brilliant composer».",
+        "У питанні Use of English (Task 5 і Task 6): завдання Task 5 перевіряє лексику і зміст (треба перекладати слова й дивитися на прийменники), а Task 6 перевіряє чисту граматику (часи, пасив, герундій/інфінітив, ступені порівняння, артиклі, займенники)."
+      ],
+      "exceptions": [
+        "Останнє 5-те питання у Task 2 часто стосується всього тексту загалом (мета автора, джерело публікації, загальний висновок)"
+      ],
+      "trap": "У завданні Task 4 читають лише речення ДО пропуску й ігнорують частину речення або наступне речення ПІСЛЯ пропуску, де зазвичай ховається головна граматична чи займенникова підказка.",
+      "memory_hint": "У Task 4 (пропуски в тексті) кожен фрагмент має пристібатися на ДВА карабіни: ЗЛІВА (до початку речення) і СПРАВА (до хвоста речення після пропуску або займенника в наступному реченні)!"
+    }
+  ],
+  "uncertain": [],
+  "provenance": {
+    "source": "incoming/gemini/content/reference/english.json",
+    "review": "incoming/gemini/content/CLAUDE_REVIEW.md",
+    "merged_parts": 8,
+    "history_coverage_note": null
+  }
+}

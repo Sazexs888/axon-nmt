@@ -1,0 +1,55 @@
+{
+  "synthetic_only": true,
+  "paired_seeds": 20,
+  "learners_per_seed": 200,
+  "selection": "both choose questions using propagated p_eff",
+  "ranking": "p_eff rank: propagated state; p_own rank: unpropagated BKT posterior",
+  "results": {
+    "p_eff_rank": {
+      "precision_at_3": {
+        "mean": 0.042666666666666665,
+        "ci95": {
+          "low": 0.03824999999999999,
+          "high": 0.04725208333333333
+        }
+      },
+      "recall_at_3": {
+        "mean": 0.031261111111111115,
+        "ci95": {
+          "low": 0.027620414186507937,
+          "high": 0.035263998015873016
+        }
+      },
+      "questions_to_first_root_hit": {
+        "mean": 13.095500000000001,
+        "ci95": {
+          "low": 12.97375,
+          "high": 13.22154375
+        }
+      }
+    },
+    "p_own_rank": {
+      "precision_at_3": {
+        "mean": 0.29091666666666666,
+        "ci95": {
+          "low": 0.28491666666666665,
+          "high": 0.29641666666666666
+        }
+      },
+      "recall_at_3": {
+        "mean": 0.17164103535353537,
+        "ci95": {
+          "low": 0.16715401537698416,
+          "high": 0.1754639752435065
+        }
+      },
+      "questions_to_first_root_hit": {
+        "mean": 4.682,
+        "ci95": {
+          "low": 4.586987499999999,
+          "high": 4.7950125
+        }
+      }
+    }
+  }
+}

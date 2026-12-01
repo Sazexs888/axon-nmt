@@ -1,0 +1,269 @@
+{
+  "id": "eng.reading.06",
+  "subject_id": "english",
+  "module_id": "reading",
+  "title": "Добір заголовка й відповідності",
+  "status": "draft",
+  "source_refs": [
+    "eng.program.communication"
+  ],
+  "estimated_minutes": 30,
+  "goal": "Ти зможеш зіставляти короткі тексти з тезами, не підмінюючи зміст тематично схожими словами.",
+  "why_this_matters": "У завданнях НМТ на відповідність тексти й заголовки мають спільні слова; треба зіставляти зміст, а не збіг лексики.",
+  "theory": [
+    {
+      "heading": "Що перевіряє завдання",
+      "text": "Треба поєднати короткі тексти із заголовками чи твердженнями. Один заголовок зазвичай зайвий, і він часто містить слова з кількох текстів."
+    },
+    {
+      "heading": "Головна думка абзацу",
+      "text": "Заголовок відповідає головній думці всього абзацу, а не одній деталі. Перечитай перше й останнє речення — там часто головна думка."
+    },
+    {
+      "heading": "Пастка спільних слів",
+      "text": "Заголовок «Cheap travel tips» може містити слово travel, яке є в кількох текстах. Важливо, про що текст насправді: поради, історія чи скарга."
+    },
+    {
+      "heading": "Синоніми й парафраз",
+      "text": "Заголовок рідко повторює слова тексту. «Saving money on trips» може відповідати тексту, де говориться про hostels and discount tickets."
+    },
+    {
+      "heading": "Порядок роботи",
+      "text": "Спершу прочитай усі заголовки й підкресли ключові слова. Потім прочитай перший текст і сформулюй його думку своїми словами, лише тоді шукай заголовок."
+    },
+    {
+      "heading": "Метод виключення",
+      "text": "Почни з найочевидніших пар. Що менше залишається варіантів, то легше розв’язати складні випадки."
+    },
+    {
+      "heading": "Перевірка всієї відповідності",
+      "text": "Заголовок має підходити до всього тексту. Якщо він описує лише один приклад, це, імовірно, пастка."
+    },
+    {
+      "heading": "Твердження й тексти",
+      "text": "У варіанті з твердженнями («Who … ?») шукай речення, яке передає ту саму думку іншими словами, і перевір, що текст не каже протилежного."
+    }
+  ],
+  "worked_examples": [
+    {
+      "prompt": "Текст: «I used to spend hours on my phone. Now I leave it in another room while I study, and my grades have improved». Який заголовок: «A new phone», «Studying without distractions», «Phones are dangerous»?",
+      "solution": "«Studying without distractions».",
+      "explanation": "Головна думка — навчання без телефона; інші заголовки чіпляються за слово phone."
+    },
+    {
+      "prompt": "Чому заголовок «Phones are dangerous» хибний для цього тексту?",
+      "solution": "Бо текст не говорить про небезпеку, лише про відволікання.",
+      "explanation": "Заголовок узагальнює надто сильно й додає непідтверджену думку."
+    },
+    {
+      "prompt": "Текст: «We camped near the lake, swam every morning and cooked fish on the fire». Синонім для заголовка?",
+      "solution": "«A holiday close to nature».",
+      "explanation": "Табір, озеро й багаття — відпочинок на природі, хоча слова nature в тексті немає."
+    }
+  ],
+  "common_traps": [
+    {
+      "trap": "Обирати заголовок за спільним словом",
+      "fix": "Порівнюй головну думку, а не окремі слова."
+    },
+    {
+      "trap": "Узагальнювати сильніше, ніж текст",
+      "fix": "«Dangerous», «always», «never» часто додають непідтверджене."
+    },
+    {
+      "trap": "Не перечитати весь абзац",
+      "fix": "Заголовок має підходити до всього тексту, а не до прикладу."
+    }
+  ],
+  "mini_test": [
+    {
+      "id": "eng.reading.06.check.01",
+      "prompt": "Text: «Every Saturday our neighbours meet to plant trees and clean the river bank. Even small children help». Choose the best heading.",
+      "choices": [
+        "Working together for the town",
+        "Children love playing by rivers",
+        "Saturday shopping in the centre",
+        "Why trees grow so slowly"
+      ],
+      "answer": 0,
+      "hint": "Що робить уся громада?",
+      "explanation": {
+        "idea": "Сусіди разом дбають про місто.",
+        "steps": [
+          "Головна дія — спільна праця.",
+          "Заголовок про спільну справу."
+        ],
+        "answer": "Правильна відповідь: Working together for the town.",
+        "wrong_options": [
+          "«Children love playing by rivers» — діти лише допомагають, текст не про їхні вподобання",
+          "«Saturday shopping in the centre» — про покупки в тексті нічого немає",
+          "«Why trees grow so slowly» — про швидкість росту дерев текст не говорить"
+        ]
+      }
+    },
+    {
+      "id": "eng.reading.06.check.02",
+      "prompt": "Text: «The café has only six tables, so book early. The cakes are home-made and the coffee is excellent». The text is mainly:",
+      "choices": [
+        "a complaint about bad service",
+        "a recipe for home-made cakes",
+        "a recommendation of a small café",
+        "an advert for a large restaurant chain"
+      ],
+      "answer": 2,
+      "hint": "Яке ставлення автора й мета тексту?",
+      "explanation": {
+        "idea": "Автор хвалить кафе й радить бронювати.",
+        "steps": [
+          "Поради й похвала.",
+          "Отже, рекомендація."
+        ],
+        "answer": "Правильна відповідь: a recommendation of a small café.",
+        "wrong_options": [
+          "«a complaint about bad service» — у тексті немає жодної скарги",
+          "«a recipe for home-made cakes» — рецепта в тексті немає, лише згадка про домашню випічку",
+          "«an advert for a large restaurant chain» — шість столиків — це маленьке кафе, а не мережа"
+        ]
+      }
+    },
+    {
+      "id": "eng.reading.06.check.03",
+      "prompt": "Text: «When I moved to a new school, I felt lonely. Then I joined the drama club, and soon I had many friends». Which heading fits?",
+      "choices": [
+        "Why I hate my new school",
+        "The history of the drama club",
+        "Moving house is expensive",
+        "How a hobby helped me make friends"
+      ],
+      "answer": 3,
+      "hint": "Як змінилася ситуація?",
+      "explanation": {
+        "idea": "Гурток допоміг знайти друзів.",
+        "steps": [
+          "Спершу самотність, потім гурток.",
+          "Результат — друзі."
+        ],
+        "answer": "Правильна відповідь: How a hobby helped me make friends.",
+        "wrong_options": [
+          "«Why I hate my new school» — автор не каже, що ненавидить школу",
+          "«The history of the drama club» — історії гуртка в тексті немає",
+          "«Moving house is expensive» — про вартість переїзду не йдеться"
+        ]
+      }
+    },
+    {
+      "id": "eng.reading.06.check.04",
+      "prompt": "Which heading is most likely a trap for a text about saving energy at home?",
+      "choices": [
+        "Small steps to lower your bills",
+        "Energy drinks for students",
+        "Switch off what you don’t use",
+        "A greener home"
+      ],
+      "answer": 1,
+      "hint": "Пастка має спільне слово, але інший зміст.",
+      "explanation": {
+        "idea": "Energy drinks — спільне слово, інша тема.",
+        "steps": [
+          "Слово energy є і в заголовку, і в тексті.",
+          "Але йдеться про напої, а не про економію."
+        ],
+        "answer": "Правильна відповідь: Energy drinks for students.",
+        "wrong_options": [
+          "«Small steps to lower your bills» — цей заголовок передає думку про економію коштів",
+          "«Switch off what you don’t use» — цей заголовок дає пораду економити енергію",
+          "«A greener home» — цей заголовок відповідає темі екологічного дому"
+        ]
+      }
+    },
+    {
+      "id": "eng.reading.06.check.05",
+      "prompt": "Text: «Some people think libraries are old-fashioned. But ours offers free Wi-Fi, film nights and coding classes». The main idea is:",
+      "choices": [
+        "libraries are old-fashioned places",
+        "modern libraries offer more than books",
+        "coding is too difficult for children",
+        "free Wi-Fi is expensive for libraries"
+      ],
+      "answer": 1,
+      "hint": "Зверни увагу на but.",
+      "explanation": {
+        "idea": "But спростовує думку про застарілість.",
+        "steps": [
+          "Перше речення — чужа думка.",
+          "Після but — думка автора."
+        ],
+        "answer": "Правильна відповідь: modern libraries offer more than books.",
+        "wrong_options": [
+          "«libraries are old-fashioned places» — це чужа думка, яку автор спростовує",
+          "«coding is too difficult for children» — складність програмування в тексті не оцінено",
+          "«free Wi-Fi is expensive for libraries» — Wi-Fi у бібліотеці, навпаки, безкоштовний"
+        ]
+      }
+    },
+    {
+      "id": "eng.reading.06.check.06",
+      "prompt": "What should you do first in a matching task?",
+      "choices": [
+        "read all the headings and mark key words",
+        "match the first heading to the first text",
+        "choose headings by repeated words",
+        "skip the texts and guess"
+      ],
+      "answer": 0,
+      "hint": "Згадай порядок роботи.",
+      "explanation": {
+        "idea": "Спершу — усі заголовки з ключовими словами.",
+        "steps": [
+          "Огляд заголовків дає орієнтири.",
+          "Потім читаємо тексти."
+        ],
+        "answer": "Правильна відповідь: read all the headings and mark key words.",
+        "wrong_options": [
+          "«match the first heading to the first text» — порядок заголовків не збігається з порядком текстів",
+          "«choose headings by repeated words» — спільні слова часто є пасткою",
+          "«skip the texts and guess» — без читання тексту відповідь випадкова"
+        ]
+      }
+    }
+  ],
+  "summary": [
+    "Заголовок відповідає головній думці всього тексту.",
+    "Спільні слова — часта пастка.",
+    "Заголовок переказує текст синонімами.",
+    "Спершу прочитай усі заголовки, потім тексти.",
+    "Метод виключення: від очевидних пар до складних.",
+    "Не обирай надто сильних узагальнень."
+  ],
+  "cards": [
+    {
+      "front": "Пастка спільного слова",
+      "back": "Слово збігається, зміст — ні."
+    },
+    {
+      "front": "Головна думка абзацу",
+      "back": "Часто в першому чи останньому реченні."
+    },
+    {
+      "front": "Метод виключення",
+      "back": "Почати з найпевніших пар."
+    },
+    {
+      "front": "Сигнал but",
+      "back": "Після нього — думка автора."
+    },
+    {
+      "front": "Перший крок",
+      "back": "Прочитати всі заголовки."
+    },
+    {
+      "front": "Надто сильний заголовок",
+      "back": "Always, never, dangerous — перевір, чи це є в тексті."
+    }
+  ],
+  "review_note": "Claude Code 28.11.2026 (задача 66): урок написано за планом курсу; статус draft — потребує перевірки вчителем.",
+  "prerequisites": [
+    "eng.reading.05"
+  ],
+  "course_quality": "claude_written"
+}

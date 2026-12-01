@@ -1,0 +1,11 @@
+[build]
+  command = "python3 scripts/build_pages.py --out dist/pages"
+  publish = "dist/pages"
+
+[build.environment]
+  PYTHON_VERSION = "3.12"
+
+[[headers]]
+  for = "/app/sw.js"
+  [headers.values]
+    Cache-Control = "no-cache"

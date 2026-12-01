@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="450" viewBox="0 0 900 450">
+<rect width="100%" height="100%" fill="white"/>
+<style>text{font-family:Arial,sans-serif;fill:#111}.axis{stroke:#555;stroke-width:1}.grid{stroke:#bbb;stroke-width:1;stroke-dasharray:3 4}</style>
+<text x="32" y="34" font-size="21" font-weight="bold">Імовірнісні метрики моделей із 95% ДІ</text>
+<text x="32" y="60" font-size="15" font-weight="bold">СИНТЕТИЧНІ ДАНІ — НЕ РЕЗУЛЬТАТ ПІЛОТУ</text>
+<line class="grid" x1="190.0" x2="190.0" y1="100" y2="390"/>
+<text x="181.0" y="415" font-size="12">0.0</text>
+<line class="grid" x1="318.0" x2="318.0" y1="100" y2="390"/>
+<text x="309.0" y="415" font-size="12">0.2</text>
+<line class="grid" x1="446.0" x2="446.0" y1="100" y2="390"/>
+<text x="437.0" y="415" font-size="12">0.4</text>
+<line class="grid" x1="574.0" x2="574.0" y1="100" y2="390"/>
+<text x="565.0" y="415" font-size="12">0.6</text>
+<line class="grid" x1="702.0" x2="702.0" y1="100" y2="390"/>
+<text x="693.0" y="415" font-size="12">0.8</text>
+<line class="grid" x1="830.0" x2="830.0" y1="100" y2="390"/>
+<text x="821.0" y="415" font-size="12">1.0</text>
+<line x1="204.1" x2="277.5" y1="130" y2="130" stroke="#111" stroke-width="3"/>
+<line x1="204.1" x2="204.1" y1="125" y2="135" stroke="#111"/>
+<line x1="277.5" x2="277.5" y1="125" y2="135" stroke="#111"/>
+<circle cx="256.8" cy="130" r="5" fill="white" stroke="#111" stroke-width="3"><title>frequency auc_roc=0.104</title></circle>
+<line x1="333.9" x2="347.9" y1="142" y2="142" stroke="#666" stroke-width="3"/>
+<line x1="333.9" x2="333.9" y1="137" y2="147" stroke="#666"/>
+<line x1="347.9" x2="347.9" y1="137" y2="147" stroke="#666"/>
+<circle cx="343.2" cy="142" r="5" fill="white" stroke="#666" stroke-width="3"><title>frequency brier=0.239</title></circle>
+<text x="28" y="141" font-size="14">frequency</text>
+<line x1="254.9" x2="291.0" y1="212" y2="212" stroke="#111" stroke-width="3"/>
+<line x1="254.9" x2="254.9" y1="207" y2="217" stroke="#111"/>
+<line x1="291.0" x2="291.0" y1="207" y2="217" stroke="#111"/>
+<circle cx="283.2" cy="212" r="5" fill="white" stroke="#111" stroke-width="3"><title>bkt auc_roc=0.146</title></circle>
+<line x1="350.0" x2="388.4" y1="224" y2="224" stroke="#666" stroke-width="3"/>
+<line x1="350.0" x2="350.0" y1="219" y2="229" stroke="#666"/>
+<line x1="388.4" x2="388.4" y1="219" y2="229" stroke="#666"/>
+<circle cx="375.6" cy="224" r="5" fill="white" stroke="#666" stroke-width="3"><title>bkt brier=0.290</title></circle>
+<text x="28" y="223" font-size="14">bkt</text>
+<line x1="254.9" x2="291.0" y1="294" y2="294" stroke="#111" stroke-width="3"/>
+<line x1="254.9" x2="254.9" y1="289" y2="299" stroke="#111"/>
+<line x1="291.0" x2="291.0" y1="289" y2="299" stroke="#111"/>
+<circle cx="283.2" cy="294" r="5" fill="white" stroke="#111" stroke-width="3"><title>bkt_graph auc_roc=0.146</title></circle>
+<line x1="350.0" x2="388.4" y1="306" y2="306" stroke="#666" stroke-width="3"/>
+<line x1="350.0" x2="350.0" y1="301" y2="311" stroke="#666"/>
+<line x1="388.4" x2="388.4" y1="301" y2="311" stroke="#666"/>
+<circle cx="375.6" cy="306" r="5" fill="white" stroke="#666" stroke-width="3"><title>bkt_graph brier=0.290</title></circle>
+<text x="28" y="305" font-size="14">bkt_graph</text>
+<circle cx="640" cy="70" r="5" fill="white" stroke="#111" stroke-width="3"/>
+<text x="652" y="75" font-size="12">ROC-AUC</text>
+<circle cx="750" cy="70" r="5" fill="white" stroke="#666" stroke-width="3"/>
+<text x="762" y="75" font-size="12">Brier</text>
+<text x="190" y="438" font-size="12">Значення (шкала 0–1); інтервали bootstrap за учасниками</text>
+</svg>

@@ -1,0 +1,269 @@
+{
+  "id": "eng.reading.08",
+  "subject_id": "english",
+  "module_id": "reading",
+  "title": "Cloze: граматика в контексті",
+  "status": "draft",
+  "source_refs": [
+    "eng.program.communication"
+  ],
+  "estimated_minutes": 30,
+  "goal": "Ти зможеш обирати слово у пропуску, враховуючи значення, граматичну форму та зв’язок із сусідніми реченнями.",
+  "why_this_matters": "Cloze — текст із пропусками: слово має пасувати і граматично, і за змістом, і до сусідніх речень.",
+  "theory": [
+    {
+      "heading": "Що таке cloze",
+      "text": "Cloze — текст із пропусками, у кожен треба вставити одне слово з варіантів. Перевіряють граматику, лексику й логіку тексту одночасно."
+    },
+    {
+      "heading": "Прочитай текст повністю",
+      "text": "Спершу прочитай увесь текст, щоб зрозуміти тему й час подій. Пропуск у першому реченні часто пояснюється в другому."
+    },
+    {
+      "heading": "Граматична підказка",
+      "text": "Слова поруч підказують форму: після артикля — іменник, після to — інфінітив, після has — V3, після -s у підмета — дієслово з -s."
+    },
+    {
+      "heading": "Колокації",
+      "text": "Багато пропусків — частини сталих сполук: take part in, make a decision, depend on, interested in."
+    },
+    {
+      "heading": "Зв’язки між реченнями",
+      "text": "Пропуск на початку речення часто потребує сполучника: however, therefore, also. Визнач, чи друге речення протиставлене, чи є наслідком."
+    },
+    {
+      "heading": "Артиклі й прийменники",
+      "text": "Короткі слова теж перевіряють: a/an/the, in/on/at. Згадай правила: a university (звук [ju]), an hour (німе h)."
+    },
+    {
+      "heading": "Метод виключення",
+      "text": "Відкинь варіанти з неправильною граматикою, потім — ті, що не пасують за змістом. Зазвичай лишається один."
+    },
+    {
+      "heading": "Перечитай з відповіддю",
+      "text": "Після заповнення прочитай речення й абзац ще раз: правильне слово звучить природно й не ламає логіки."
+    }
+  ],
+  "worked_examples": [
+    {
+      "prompt": "«She is interested ___ photography». Оберіть: in / on / at.",
+      "solution": "in.",
+      "explanation": "Interested in — стала сполука."
+    },
+    {
+      "prompt": "«It was raining. ___, we went for a walk». Оберіть: However / Because / So.",
+      "solution": "However.",
+      "explanation": "Прогулянка всупереч дощу — протиставлення."
+    },
+    {
+      "prompt": "«He has ___ (write) three books». Яка форма?",
+      "solution": "written.",
+      "explanation": "Після has — V3."
+    }
+  ],
+  "common_traps": [
+    {
+      "trap": "Обирати слово лише за значенням",
+      "fix": "Перевір граматичну форму."
+    },
+    {
+      "trap": "Не читати наступне речення",
+      "fix": "Пояснення пропуску може бути далі."
+    },
+    {
+      "trap": "Забувати про артикль перед голосним звуком",
+      "fix": "An hour, але a university."
+    }
+  ],
+  "mini_test": [
+    {
+      "id": "eng.reading.08.check.01",
+      "prompt": "Text: «Every year our school takes ___ in a city marathon. This year 40 students ran». Choose the word.",
+      "choices": [
+        "place",
+        "part",
+        "care",
+        "turns"
+      ],
+      "answer": 1,
+      "hint": "Стала сполука take … in.",
+      "explanation": {
+        "idea": "Take part in — брати участь.",
+        "steps": [
+          "Учні бігли марафон.",
+          "Take part in."
+        ],
+        "answer": "Правильна відповідь: part.",
+        "wrong_options": [
+          "«place» — take place означає «відбуватися», і без in",
+          "«care» — take care потребує of і має інше значення",
+          "«turns» — take turns означає «по черзі»"
+        ]
+      }
+    },
+    {
+      "id": "eng.reading.08.check.02",
+      "prompt": "Text: «Olena wanted to become a doctor. ___, she studied biology every day». Choose the linker.",
+      "choices": [
+        "However",
+        "Therefore",
+        "Although",
+        "Unless"
+      ],
+      "answer": 1,
+      "hint": "Навчання — наслідок мети.",
+      "explanation": {
+        "idea": "Наслідок — therefore.",
+        "steps": [
+          "Мета — стати лікаркою.",
+          "Тому вчила біологію — therefore."
+        ],
+        "answer": "Правильна відповідь: Therefore.",
+        "wrong_options": [
+          "«However» — означав би протиставлення",
+          "«Although» — вводить поступку й не стоїть з комою на початку такого речення",
+          "«Unless» — означає «якщо не» й вводить умову, а не наслідок"
+        ]
+      }
+    },
+    {
+      "id": "eng.reading.08.check.03",
+      "prompt": "Text: «The concert lasted ___ hour and a half». Choose the article.",
+      "choices": [
+        "a",
+        "the",
+        "an",
+        "—"
+      ],
+      "answer": 2,
+      "hint": "Hour починається з голосного звука.",
+      "explanation": {
+        "idea": "Німе h — an hour.",
+        "steps": [
+          "У hour h не вимовляється.",
+          "Перед голосним звуком — an."
+        ],
+        "answer": "Правильна відповідь: an.",
+        "wrong_options": [
+          "«a» — ставимо перед приголосним звуком",
+          "«the» — означав би конкретну, уже відому годину",
+          "«—» — перед злічуваним іменником в однині потрібен артикль"
+        ]
+      }
+    },
+    {
+      "id": "eng.reading.08.check.04",
+      "prompt": "Text: «My brother ___ in Canada since 2021, and he likes it there». Choose the form.",
+      "choices": [
+        "has lived",
+        "lives",
+        "lived",
+        "is living"
+      ],
+      "answer": 0,
+      "hint": "Since + триває досі.",
+      "explanation": {
+        "idea": "Present Perfect зі since.",
+        "steps": [
+          "З 2021 року й досі.",
+          "Has lived."
+        ],
+        "answer": "Правильна відповідь: has lived.",
+        "wrong_options": [
+          "«lives» — Present Simple не поєднуємо зі since",
+          "«lived» — Past Simple означав би, що вже не живе",
+          "«is living» — Continuous не вживаємо зі since для тривалості стану"
+        ]
+      }
+    },
+    {
+      "id": "eng.reading.08.check.05",
+      "prompt": "Text: «The final decision depends ___ the weather». Choose the preposition.",
+      "choices": [
+        "of",
+        "from",
+        "at",
+        "on"
+      ],
+      "answer": 3,
+      "hint": "Стала сполука з depend.",
+      "explanation": {
+        "idea": "Depend on.",
+        "steps": [
+          "Дієслово depend вимагає on.",
+          "Depends on."
+        ],
+        "answer": "Правильна відповідь: on.",
+        "wrong_options": [
+          "«of» — не поєднуємо з depend",
+          "«from» — калька з української «залежати від»",
+          "«at» — не поєднуємо з depend"
+        ]
+      }
+    },
+    {
+      "id": "eng.reading.08.check.06",
+      "prompt": "Text: «The streets were empty because everyone ___ watching the football final». Choose the form.",
+      "choices": [
+        "was",
+        "were",
+        "is",
+        "be"
+      ],
+      "answer": 0,
+      "hint": "Everyone вимагає однини; текст у минулому.",
+      "explanation": {
+        "idea": "Everyone + was.",
+        "steps": [
+          "Everyone — однина.",
+          "Минулий час — was watching."
+        ],
+        "answer": "Правильна відповідь: was.",
+        "wrong_options": [
+          "«were» — множина, а everyone вимагає однини",
+          "«is» — теперішній час суперечить минулому часу першої частини речення",
+          "«be» — початкова форма не утворює присудка"
+        ]
+      }
+    }
+  ],
+  "summary": [
+    "Cloze перевіряє граматику, лексику й логіку разом.",
+    "Спершу прочитай увесь текст.",
+    "Сусідні слова підказують форму.",
+    "Колокації: take part in, depend on, interested in.",
+    "Сполучники між реченнями: however, therefore.",
+    "Перечитай заповнений текст."
+  ],
+  "cards": [
+    {
+      "front": "Take ___ in",
+      "back": "part."
+    },
+    {
+      "front": "Depend ___",
+      "back": "on."
+    },
+    {
+      "front": "___ hour",
+      "back": "an."
+    },
+    {
+      "front": "Interested ___",
+      "back": "in."
+    },
+    {
+      "front": "Everyone ___ (was/were)",
+      "back": "was."
+    },
+    {
+      "front": "Therefore",
+      "back": "Наслідок."
+    }
+  ],
+  "review_note": "Claude Code 28.11.2026 (задача 66): урок написано за планом курсу; статус draft — потребує перевірки вчителем.",
+  "prerequisites": [
+    "eng.reading.07"
+  ],
+  "course_quality": "claude_written"
+}

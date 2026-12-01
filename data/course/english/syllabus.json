@@ -1,0 +1,821 @@
+{
+  "schema_version": 1,
+  "subject_id": "english",
+  "title": "Англійська мова з нуля",
+  "status": "draft",
+  "source": {
+    "title": "Програма зовнішнього незалежного оцінювання з англійської мови",
+    "organization": "УЦОЯО / МОН України",
+    "url": "https://testportal.gov.ua/wp-content/uploads/2016/12/Programa_2020_inozemni.pdf",
+    "program_page": "https://testportal.gov.ua/progeng/",
+    "nmt_alignment_url": "https://testportal.gov.ua/inozemni-movy-2026/",
+    "nmt_structure_note": "Для прямої підготовки до НМТ-2026 пріоритетні частини «Читання» та «Використання мови»; офіційний опис визначає 32 завдання: 5 з вибором відповіді, 11 на відповідність і 16 на заповнення пропусків. Аудіювання й письмо належать до ширшої програми ЗНО, але не є окремими частинами блоку іноземної мови НМТ-2026.",
+    "note": "Структуру B1/B2 та додатки 1–2 звірено з PDF. План курсу є авторським; потрібно розгорнути всі лексичні теми й граматичні структури у точну матрицю. Для оцінки покриття НМТ слід окремо позначати прямі навички читання й використання мови та ширші мовні навички з програми ЗНО."
+  },
+  "program_refs": {
+    "eng.program.communication": {
+      "label": "Очікувані результати з комунікативної компетентності (аудіювання, читання, письмо)",
+      "pdf_pages": [
+        1,
+        3
+      ]
+    },
+    "eng.program.lexicon": {
+      "label": "Додаток 1. Орієнтовний мовний інвентар — лексика",
+      "pdf_pages": [
+        4,
+        9
+      ]
+    },
+    "eng.program.grammar_b1": {
+      "label": "Додаток 2. Мовний інвентар — граматика (англійська мова), рівень B1",
+      "pdf_pages": [
+        10,
+        12
+      ]
+    },
+    "eng.program.grammar_b2": {
+      "label": "Додаток 2. Мовний інвентар — граматика (англійська мова), рівень B2",
+      "pdf_pages": [
+        13,
+        13
+      ]
+    }
+  },
+  "modules": [
+    {
+      "id": "foundation_a1_a2",
+      "title": "Англійська з нуля: часи й речення (A1–A2)",
+      "lessons": [
+        "eng.foundation.01",
+        "eng.foundation.02",
+        "eng.foundation.03",
+        "eng.foundation.04",
+        "eng.foundation.05",
+        "eng.foundation.06"
+      ]
+    },
+    {
+      "id": "reading",
+      "title": "Читання й робота з текстом",
+      "lessons": [
+        "eng.reading.01",
+        "eng.reading.02",
+        "eng.reading.03",
+        "eng.reading.04",
+        "eng.reading.05",
+        "eng.reading.06",
+        "eng.reading.07",
+        "eng.reading.08"
+      ]
+    },
+    {
+      "id": "grammar_b1",
+      "title": "Граматична основа B1",
+      "lessons": [
+        "eng.grammar_b1.01",
+        "eng.grammar_b1.02",
+        "eng.grammar_b1.03",
+        "eng.grammar_b1.04",
+        "eng.grammar_b1.05",
+        "eng.grammar_b1.06",
+        "eng.grammar_b1.07",
+        "eng.grammar_b1.08",
+        "eng.grammar_b1.09",
+        "eng.grammar_b1.10",
+        "eng.grammar_b1.11",
+        "eng.grammar_b1.12",
+        "eng.grammar_b1.13",
+        "eng.grammar_b1.14",
+        "eng.grammar_b1.15",
+        "eng.grammar_b1.16"
+      ]
+    },
+    {
+      "id": "lexicon",
+      "title": "Лексичні теми програми",
+      "lessons": [
+        "eng.lexicon.01",
+        "eng.lexicon.02",
+        "eng.lexicon.03",
+        "eng.lexicon.04",
+        "eng.lexicon.05",
+        "eng.lexicon.06",
+        "eng.lexicon.07",
+        "eng.lexicon.08",
+        "eng.lexicon.09",
+        "eng.lexicon.10",
+        "eng.lexicon.11",
+        "eng.lexicon.12",
+        "eng.lexicon.13",
+        "eng.lexicon.14",
+        "eng.lexicon.15"
+      ]
+    },
+    {
+      "id": "grammar_b2",
+      "title": "Розширені граматичні структури B2",
+      "lessons": [
+        "eng.grammar_b2.01",
+        "eng.grammar_b2.02",
+        "eng.grammar_b2.03",
+        "eng.grammar_b2.04",
+        "eng.grammar_b2.05",
+        "eng.grammar_b2.06"
+      ]
+    },
+    {
+      "id": "travel",
+      "title": "Англійська для подорожей (Travel)",
+      "lessons": [
+        "eng.travel.01",
+        "eng.travel.02"
+      ]
+    }
+  ],
+  "lessons": [
+    {
+      "id": "eng.reading.01",
+      "title": "Як зрозуміти тему й головну думку",
+      "goal": "Ти зможеш визначати тему короткого тексту та відрізняти головну думку від прикладів.",
+      "prerequisites": [],
+      "program_refs": [
+        "eng.program.communication"
+      ],
+      "estimated_minutes": 30,
+      "status": "draft"
+    },
+    {
+      "id": "eng.reading.02",
+      "title": "Пошук конкретної інформації",
+      "goal": "Ти зможеш знаходити в тексті імена, числа, місця, причини й потрібні деталі.",
+      "prerequisites": [
+        "eng.reading.01"
+      ],
+      "program_refs": [
+        "eng.program.communication"
+      ],
+      "estimated_minutes": 30,
+      "status": "draft"
+    },
+    {
+      "id": "eng.reading.03",
+      "title": "Висновок із контексту",
+      "goal": "Ти зможеш робити обережний висновок, спираючись на кілька речень, а не на одне знайоме слово.",
+      "prerequisites": [
+        "eng.reading.02"
+      ],
+      "program_refs": [
+        "eng.program.communication"
+      ],
+      "estimated_minutes": 30,
+      "status": "draft"
+    },
+    {
+      "id": "eng.reading.04",
+      "title": "Значення незнайомого слова",
+      "goal": "Ти зможеш здогадатися про значення слова за контекстом і перевірити, чи підходить воно до речення.",
+      "prerequisites": [
+        "eng.reading.03"
+      ],
+      "program_refs": [
+        "eng.program.communication"
+      ],
+      "estimated_minutes": 30,
+      "status": "draft"
+    },
+    {
+      "id": "eng.reading.05",
+      "title": "Займенники й зв’язки між реченнями",
+      "goal": "Ти зможеш визначити, до якого слова або думки відсилає займенник чи сполучник.",
+      "prerequisites": [
+        "eng.reading.04"
+      ],
+      "program_refs": [
+        "eng.program.communication"
+      ],
+      "estimated_minutes": 30,
+      "status": "draft"
+    },
+    {
+      "id": "eng.reading.06",
+      "title": "Добір заголовка й відповідності",
+      "goal": "Ти зможеш зіставляти короткі тексти з тезами, не підмінюючи зміст тематично схожими словами.",
+      "prerequisites": [
+        "eng.reading.05"
+      ],
+      "program_refs": [
+        "eng.program.communication"
+      ],
+      "estimated_minutes": 30,
+      "status": "draft"
+    },
+    {
+      "id": "eng.reading.07",
+      "title": "Multiple choice без пасток",
+      "goal": "Ти зможеш відкидати варіанти, які суперечать тексту, надто широкі або містять непідтверджену деталь.",
+      "prerequisites": [
+        "eng.reading.06"
+      ],
+      "program_refs": [
+        "eng.program.communication"
+      ],
+      "estimated_minutes": 30,
+      "status": "draft"
+    },
+    {
+      "id": "eng.reading.08",
+      "title": "Cloze: граматика в контексті",
+      "goal": "Ти зможеш обирати слово у пропуску, враховуючи значення, граматичну форму та зв’язок із сусідніми реченнями.",
+      "prerequisites": [
+        "eng.reading.07"
+      ],
+      "program_refs": [
+        "eng.program.communication"
+      ],
+      "estimated_minutes": 30,
+      "status": "draft"
+    },
+    {
+      "id": "eng.grammar_b1.01",
+      "title": "Порядок слів у ствердженні й запитанні",
+      "goal": "Ти зможеш будувати просте англійське речення та запитання з допоміжним дієсловом.",
+      "prerequisites": [],
+      "program_refs": [
+        "eng.program.grammar_b1"
+      ],
+      "estimated_minutes": 30,
+      "status": "draft"
+    },
+    {
+      "id": "eng.grammar_b1.02",
+      "title": "Present Simple і Present Continuous",
+      "goal": "Ти зможеш розрізняти звичну дію та дію, що відбувається зараз або тимчасово.",
+      "prerequisites": [
+        "eng.grammar_b1.01"
+      ],
+      "program_refs": [
+        "eng.program.grammar_b1"
+      ],
+      "estimated_minutes": 30,
+      "status": "draft"
+    },
+    {
+      "id": "eng.grammar_b1.03",
+      "title": "Past Simple і Past Continuous",
+      "goal": "Ти зможеш говорити про завершену минулу дію та її тло.",
+      "prerequisites": [
+        "eng.grammar_b1.02"
+      ],
+      "program_refs": [
+        "eng.program.grammar_b1"
+      ],
+      "estimated_minutes": 30,
+      "status": "draft"
+    },
+    {
+      "id": "eng.grammar_b1.04",
+      "title": "Present Perfect: досвід і результат",
+      "goal": "Ти зможеш обирати Present Perfect, коли важливий досвід або теперішній результат.",
+      "prerequisites": [
+        "eng.grammar_b1.03"
+      ],
+      "program_refs": [
+        "eng.program.grammar_b1"
+      ],
+      "estimated_minutes": 30,
+      "status": "draft"
+    },
+    {
+      "id": "eng.grammar_b1.05",
+      "title": "Майбутні плани й передбачення",
+      "goal": "Ти зможеш розрізняти базові способи говорити про рішення, плани й передбачення.",
+      "prerequisites": [
+        "eng.grammar_b1.04"
+      ],
+      "program_refs": [
+        "eng.program.grammar_b1"
+      ],
+      "estimated_minutes": 30,
+      "status": "draft"
+    },
+    {
+      "id": "eng.grammar_b1.06",
+      "title": "Артиклі a, an, the та нульовий артикль",
+      "goal": "Ти зможеш обирати артикль з огляду на те, чи предмет новий, відомий або загальний.",
+      "prerequisites": [
+        "eng.grammar_b1.05"
+      ],
+      "program_refs": [
+        "eng.program.grammar_b1"
+      ],
+      "estimated_minutes": 30,
+      "status": "draft"
+    },
+    {
+      "id": "eng.grammar_b1.07",
+      "title": "Злічувані й незлічувані іменники",
+      "goal": "Ти зможеш правильно узгоджувати іменник із many/much, a few/a little та формою дієслова.",
+      "prerequisites": [
+        "eng.grammar_b1.06"
+      ],
+      "program_refs": [
+        "eng.program.grammar_b1"
+      ],
+      "estimated_minutes": 30,
+      "status": "draft"
+    },
+    {
+      "id": "eng.grammar_b1.08",
+      "title": "Займенники й присвійні форми",
+      "goal": "Ти зможеш обирати особовий, об’єктний і присвійний займенник за його роллю в реченні.",
+      "prerequisites": [
+        "eng.grammar_b1.07"
+      ],
+      "program_refs": [
+        "eng.program.grammar_b1"
+      ],
+      "estimated_minutes": 30,
+      "status": "draft"
+    },
+    {
+      "id": "eng.grammar_b1.09",
+      "title": "Прикметники, прислівники й порівняння",
+      "goal": "Ти зможеш утворювати базові ступені порівняння та відрізняти прикметник від прислівника.",
+      "prerequisites": [
+        "eng.grammar_b1.08"
+      ],
+      "program_refs": [
+        "eng.program.grammar_b1"
+      ],
+      "estimated_minutes": 30,
+      "status": "draft"
+    },
+    {
+      "id": "eng.grammar_b1.10",
+      "title": "Модальні дієслова",
+      "goal": "Ти зможеш виражати вміння, дозвіл, пораду, обов’язок і ймовірність базовими модальними формами.",
+      "prerequisites": [
+        "eng.grammar_b1.09"
+      ],
+      "program_refs": [
+        "eng.program.grammar_b1"
+      ],
+      "estimated_minutes": 30,
+      "status": "draft"
+    },
+    {
+      "id": "eng.grammar_b1.11",
+      "title": "Умовні речення й час у підрядних частинах",
+      "goal": "Ти зможеш розпізнавати базові умовні конструкції та узгоджувати час після when/as soon as.",
+      "prerequisites": [
+        "eng.grammar_b1.10"
+      ],
+      "program_refs": [
+        "eng.program.grammar_b1"
+      ],
+      "estimated_minutes": 30,
+      "status": "draft"
+    },
+    {
+      "id": "eng.grammar_b1.12",
+      "title": "Пасивний стан",
+      "goal": "Ти зможеш побудувати базове пасивне речення й визначити, коли важливіша дія, ніж виконавець.",
+      "prerequisites": [
+        "eng.grammar_b1.11"
+      ],
+      "program_refs": [
+        "eng.program.grammar_b1"
+      ],
+      "estimated_minutes": 30,
+      "status": "draft"
+    },
+    {
+      "id": "eng.grammar_b1.13",
+      "title": "Інфінітив і герундій",
+      "goal": "Ти зможеш обирати інфінітив або форму на -ing після поширених дієслів із вивчених груп.",
+      "prerequisites": [
+        "eng.grammar_b1.12"
+      ],
+      "program_refs": [
+        "eng.program.grammar_b1"
+      ],
+      "estimated_minutes": 30,
+      "status": "draft"
+    },
+    {
+      "id": "eng.grammar_b1.14",
+      "title": "Прийменники місця й часу",
+      "goal": "Ти зможеш обрати поширений прийменник у часовому та просторовому контексті.",
+      "prerequisites": [
+        "eng.grammar_b1.13"
+      ],
+      "program_refs": [
+        "eng.program.grammar_b1"
+      ],
+      "estimated_minutes": 30,
+      "status": "draft"
+    },
+    {
+      "id": "eng.grammar_b1.15",
+      "title": "Сполучники й логіка речення",
+      "goal": "Ти зможеш зв’язати думки причиною, протиставленням, послідовністю або умовою.",
+      "prerequisites": [
+        "eng.grammar_b1.14"
+      ],
+      "program_refs": [
+        "eng.program.grammar_b1"
+      ],
+      "estimated_minutes": 30,
+      "status": "draft"
+    },
+    {
+      "id": "eng.grammar_b1.16",
+      "title": "Словотвір: префікси й суфікси",
+      "goal": "Ти зможеш визначити потрібну частину мови та утворити поширену похідну форму слова.",
+      "prerequisites": [
+        "eng.grammar_b1.15"
+      ],
+      "program_refs": [
+        "eng.program.grammar_b1"
+      ],
+      "estimated_minutes": 30,
+      "status": "draft"
+    },
+    {
+      "id": "eng.lexicon.01",
+      "title": "Я, родина, друзі й особисті стосунки",
+      "goal": "Ти зможеш зрозуміти й використати слова про особисті дані, родину, характер і дружбу.",
+      "prerequisites": [],
+      "program_refs": [
+        "eng.program.lexicon"
+      ],
+      "estimated_minutes": 30,
+      "status": "draft"
+    },
+    {
+      "id": "eng.lexicon.02",
+      "title": "Дім, житло й побут",
+      "goal": "Ти зможеш описати кімнату, меблі, домашні справи та місце проживання.",
+      "prerequisites": [
+        "eng.lexicon.01"
+      ],
+      "program_refs": [
+        "eng.program.lexicon"
+      ],
+      "estimated_minutes": 30,
+      "status": "draft"
+    },
+    {
+      "id": "eng.lexicon.03",
+      "title": "Одяг, покупки й гроші",
+      "goal": "Ти зможеш зрозуміти опис одягу, асортименту, ціни й покупки.",
+      "prerequisites": [
+        "eng.lexicon.02"
+      ],
+      "program_refs": [
+        "eng.program.lexicon"
+      ],
+      "estimated_minutes": 30,
+      "status": "draft"
+    },
+    {
+      "id": "eng.lexicon.04",
+      "title": "Їжа, приготування та харчові звички",
+      "goal": "Ти зможеш читати меню й описувати продукти, страви та спосіб приготування.",
+      "prerequisites": [
+        "eng.lexicon.03"
+      ],
+      "program_refs": [
+        "eng.program.lexicon"
+      ],
+      "estimated_minutes": 30,
+      "status": "draft"
+    },
+    {
+      "id": "eng.lexicon.05",
+      "title": "Здоров’я й стиль життя",
+      "goal": "Ти зможеш зрозуміти слова про самопочуття, симптоми, гігієну та звички.",
+      "prerequisites": [
+        "eng.lexicon.04"
+      ],
+      "program_refs": [
+        "eng.program.lexicon"
+      ],
+      "estimated_minutes": 30,
+      "status": "draft"
+    },
+    {
+      "id": "eng.lexicon.06",
+      "title": "Відпочинок, хобі й свята",
+      "goal": "Ти зможеш зрозуміти розповідь про дозвілля, традиції та святкування.",
+      "prerequisites": [
+        "eng.lexicon.05"
+      ],
+      "program_refs": [
+        "eng.program.lexicon"
+      ],
+      "estimated_minutes": 30,
+      "status": "draft"
+    },
+    {
+      "id": "eng.lexicon.07",
+      "title": "Мистецтво, кіно, театр і література",
+      "goal": "Ти зможеш визначати жанр, описувати враження та знаходити головну інформацію про твір.",
+      "prerequisites": [
+        "eng.lexicon.06"
+      ],
+      "program_refs": [
+        "eng.program.lexicon"
+      ],
+      "estimated_minutes": 30,
+      "status": "draft"
+    },
+    {
+      "id": "eng.lexicon.08",
+      "title": "Музика й події",
+      "goal": "Ти зможеш зрозуміти повідомлення про музичні стилі, виконавців і концерти.",
+      "prerequisites": [
+        "eng.lexicon.07"
+      ],
+      "program_refs": [
+        "eng.program.lexicon"
+      ],
+      "estimated_minutes": 30,
+      "status": "draft"
+    },
+    {
+      "id": "eng.lexicon.09",
+      "title": "Спорт і змагання",
+      "goal": "Ти зможеш читати короткі повідомлення про види спорту, матчі й спортивні уподобання.",
+      "prerequisites": [
+        "eng.lexicon.08"
+      ],
+      "program_refs": [
+        "eng.program.lexicon"
+      ],
+      "estimated_minutes": 30,
+      "status": "draft"
+    },
+    {
+      "id": "eng.lexicon.10",
+      "title": "Природа, погода й довкілля",
+      "goal": "Ти зможеш розуміти базові описи погоди, природних явищ і захисту довкілля.",
+      "prerequisites": [
+        "eng.lexicon.09"
+      ],
+      "program_refs": [
+        "eng.program.lexicon"
+      ],
+      "estimated_minutes": 30,
+      "status": "draft"
+    },
+    {
+      "id": "eng.lexicon.11",
+      "title": "Подорожі й транспорт",
+      "goal": "Ти зможеш знаходити потрібні деталі про маршрут, транспорт, документи й подорож.",
+      "prerequisites": [
+        "eng.lexicon.10"
+      ],
+      "program_refs": [
+        "eng.program.lexicon"
+      ],
+      "estimated_minutes": 30,
+      "status": "draft"
+    },
+    {
+      "id": "eng.lexicon.12",
+      "title": "Медіа, інтернет і спілкування",
+      "goal": "Ти зможеш розуміти повідомлення про пресу, телебачення та онлайн-комунікацію.",
+      "prerequisites": [
+        "eng.lexicon.11"
+      ],
+      "program_refs": [
+        "eng.program.lexicon"
+      ],
+      "estimated_minutes": 30,
+      "status": "draft"
+    },
+    {
+      "id": "eng.lexicon.13",
+      "title": "Молодь, суспільство й наука",
+      "goal": "Ти зможеш читати про молодіжне життя, винаходи й вплив технологій.",
+      "prerequisites": [
+        "eng.lexicon.12"
+      ],
+      "program_refs": [
+        "eng.program.lexicon"
+      ],
+      "estimated_minutes": 30,
+      "status": "draft"
+    },
+    {
+      "id": "eng.lexicon.14",
+      "title": "Україна та країни, мови яких вивчають",
+      "goal": "Ти зможеш знаходити географічні, культурні та суспільні факти в короткому тексті.",
+      "prerequisites": [
+        "eng.lexicon.13"
+      ],
+      "program_refs": [
+        "eng.program.lexicon"
+      ],
+      "estimated_minutes": 30,
+      "status": "draft"
+    },
+    {
+      "id": "eng.lexicon.15",
+      "title": "Школа, освіта й майбутня професія",
+      "goal": "Ти зможеш розуміти тексти про навчання, іспити, професії та плани на майбутнє.",
+      "prerequisites": [
+        "eng.lexicon.14"
+      ],
+      "program_refs": [
+        "eng.program.lexicon"
+      ],
+      "estimated_minutes": 30,
+      "status": "draft"
+    },
+    {
+      "id": "eng.grammar_b2.01",
+      "title": "Як розпізнавати складніші часові форми",
+      "goal": "Ти зможеш зіставляти часові форми в контексті кількох пов’язаних подій.",
+      "prerequisites": [],
+      "program_refs": [
+        "eng.program.grammar_b2"
+      ],
+      "estimated_minutes": 30,
+      "status": "draft"
+    },
+    {
+      "id": "eng.grammar_b2.02",
+      "title": "Умови, припущення й шкодування",
+      "goal": "Ти зможеш розпізнавати розширені умовні конструкції, якщо їх вимагає контекст.",
+      "prerequisites": [
+        "eng.grammar_b2.01"
+      ],
+      "program_refs": [
+        "eng.program.grammar_b2"
+      ],
+      "estimated_minutes": 30,
+      "status": "draft"
+    },
+    {
+      "id": "eng.grammar_b2.03",
+      "title": "Непряма мова й узгодження часів",
+      "goal": "Ти зможеш зрозуміти, як змінюється форма повідомлення при переказі чужих слів.",
+      "prerequisites": [
+        "eng.grammar_b2.02"
+      ],
+      "program_refs": [
+        "eng.program.grammar_b2"
+      ],
+      "estimated_minutes": 30,
+      "status": "draft"
+    },
+    {
+      "id": "eng.grammar_b2.04",
+      "title": "Складні зв’язки між частинами речення",
+      "goal": "Ти зможеш прочитати довше речення й встановити логічну роль його частин.",
+      "prerequisites": [
+        "eng.grammar_b2.03"
+      ],
+      "program_refs": [
+        "eng.program.grammar_b2"
+      ],
+      "estimated_minutes": 30,
+      "status": "draft"
+    },
+    {
+      "id": "eng.grammar_b2.05",
+      "title": "Точність слова та граматичної форми",
+      "goal": "Ти зможеш перевіряти колокацію, частину мови й граматичну форму за змістом усього абзацу.",
+      "prerequisites": [
+        "eng.grammar_b2.04"
+      ],
+      "program_refs": [
+        "eng.program.grammar_b2"
+      ],
+      "estimated_minutes": 30,
+      "status": "draft"
+    },
+    {
+      "id": "eng.grammar_b2.06",
+      "title": "Змішані завдання B2 у контексті",
+      "goal": "Ти зможеш застосувати лексику та граматику разом у незнайомому тексті.",
+      "prerequisites": [
+        "eng.grammar_b2.05"
+      ],
+      "program_refs": [
+        "eng.program.grammar_b2"
+      ],
+      "estimated_minutes": 30,
+      "status": "draft"
+    },
+    {
+      "id": "eng.foundation.01",
+      "title": "З нуля: займенники, дієслово to be та порядок слів",
+      "goal": "Ти навчишся будувати базові англійські речення з нуля за схемою SVO та правильно вживати am / is / are.",
+      "prerequisites": [],
+      "program_refs": [
+        "eng.program.grammar_b1"
+      ],
+      "estimated_minutes": 25,
+      "status": "draft"
+    },
+    {
+      "id": "eng.foundation.02",
+      "title": "Present Simple і Present Continuous: звичка проти моменту",
+      "goal": "Ти чітко розрізнятимеш регулярні дії (Present Simple) та дії, що відбуваються просто зараз (Present Continuous).",
+      "prerequisites": [
+        "eng.foundation.01"
+      ],
+      "program_refs": [
+        "eng.program.grammar_b1"
+      ],
+      "estimated_minutes": 25,
+      "status": "draft"
+    },
+    {
+      "id": "eng.foundation.03",
+      "title": "Past Simple та неправильні дієслова: розповідь про минуле",
+      "goal": "Ти зможеш упевнено говорити про завершені події в минулому (yesterday, last week, ago) та не плутатися з did.",
+      "prerequisites": [
+        "eng.foundation.02"
+      ],
+      "program_refs": [
+        "eng.program.grammar_b1"
+      ],
+      "estimated_minutes": 25,
+      "status": "draft"
+    },
+    {
+      "id": "eng.foundation.04",
+      "title": "Майбутній час (will vs going to) та всі типи питань",
+      "goal": "Ти навчишся висловлювати плани, спонтанні рішення та впевнено ставити загальні й спеціальні питання.",
+      "prerequisites": [
+        "eng.foundation.03"
+      ],
+      "program_refs": [
+        "eng.program.grammar_b1"
+      ],
+      "estimated_minutes": 25,
+      "status": "draft"
+    },
+    {
+      "id": "eng.foundation.05",
+      "title": "Артиклі (a / an / the), there is / are та базові прийменники",
+      "goal": "Ти навчишся без помилок ставити a/an/the, будувати речення з there is/there are та розрізняти in / on / at.",
+      "prerequisites": [
+        "eng.foundation.01"
+      ],
+      "program_refs": [
+        "eng.program.grammar_b1"
+      ],
+      "estimated_minutes": 25,
+      "status": "draft"
+    },
+    {
+      "id": "eng.foundation.06",
+      "title": "Система часів англійської (12 часів): карта від A1 до B2",
+      "goal": "Ти побачиш усю матрицю часів як єдину логічну систему (3 часи × 4 аспекти) й навчишся безпомилково обирати потрібний час.",
+      "prerequisites": [
+        "eng.foundation.04"
+      ],
+      "program_refs": [
+        "eng.program.grammar_b1",
+        "eng.program.grammar_b2"
+      ],
+      "estimated_minutes": 25,
+      "status": "draft"
+    },
+    {
+      "id": "eng.travel.01",
+      "title": "Англійська для подорожей: аеропорт, кордон, готель і транспорт",
+      "goal": "Ти знатимеш ключові фрази й діалоги для реєстрації на рейс, паспортного контролю, заселення в готель та купівлі квитків.",
+      "prerequisites": [
+        "eng.foundation.02"
+      ],
+      "program_refs": [
+        "eng.program.communication",
+        "eng.program.lexicon"
+      ],
+      "estimated_minutes": 25,
+      "status": "draft"
+    },
+    {
+      "id": "eng.travel.02",
+      "title": "Англійська для подорожей: кафе, покупки, місто та екстрені ситуації",
+      "goal": "Ти зможеш замовляти їжу, запитувати дорогу, оплачувати покупки й пояснити проблему в аптеці чи поліції.",
+      "prerequisites": [
+        "eng.travel.01"
+      ],
+      "program_refs": [
+        "eng.program.communication",
+        "eng.program.lexicon"
+      ],
+      "estimated_minutes": 25,
+      "status": "draft"
+    }
+  ],
+  "coverage_status": "partial_appendix_level"
+}

@@ -1,0 +1,263 @@
+{
+  "id": "eng.grammar_b1.06",
+  "subject_id": "english",
+  "module_id": "grammar_b1",
+  "title": "Артиклі a, an, the та нульовий артикль",
+  "status": "draft",
+  "source_refs": [
+    "eng.program.grammar_b1"
+  ],
+  "estimated_minutes": 30,
+  "goal": "Ти зможеш обирати артикль з огляду на те, чи предмет новий, відомий або загальний.",
+  "why_this_matters": "Артиклі — найчастіша граматична тема англійської частини НМТ: у cloze-тексті кожен третій пропуск пов’язаний з a, an, the чи нульовим артиклем.",
+  "theory": [
+    {
+      "heading": "Неозначений артикль",
+      "text": "A/an вживаємо зі злічуваним іменником в однині, коли говоримо про один предмет уперше або будь-який предмет класу: I saw a dog. She is a doctor."
+    },
+    {
+      "heading": "A чи an",
+      "text": "Вибір залежить від звука, а не букви: a university, a European country, але an hour, an honest man, an apple."
+    },
+    {
+      "heading": "Означений артикль",
+      "text": "The вживаємо, коли зрозуміло, про який саме предмет ідеться: I saw a dog. The dog was black. Також із єдиними предметами: the sun, the Internet."
+    },
+    {
+      "heading": "Нульовий артикль",
+      "text": "Без артикля вживаємо незлічувані й множинні іменники в загальному значенні: Water is important. Cats like milk. Також із назвами прийомів їжі й видів спорту: have breakfast, play football."
+    },
+    {
+      "heading": "Географічні назви",
+      "text": "The вживаємо з річками, морями, океанами, горами-ланцюгами й назвами з Republic, Kingdom, States: the Dnipro, the Black Sea, the Alps, the United Kingdom. Без артикля — більшість країн і міст: Ukraine, Kyiv."
+    },
+    {
+      "heading": "Сталі вирази",
+      "text": "Go to school, go to bed, at home, by bus — без артикля. Але in the morning, at the weekend, the same, the best — з означеним."
+    }
+  ],
+  "visualization": {
+    "asset": "/data/course/english/visuals/eng.grammar_b1.06.svg",
+    "alt": "Артиклі a, an, the та нульовий артикль",
+    "caption": "Схема для швидкого повторення."
+  },
+  "worked_examples": [
+    {
+      "prompt": "Вставте артикль: «He waited for ___ hour».",
+      "solution": "an",
+      "explanation": "Hour починається з голосного звука, бо h не вимовляється."
+    },
+    {
+      "prompt": "Вставте артикль: «___ Dnipro is the longest river in Ukraine».",
+      "solution": "The",
+      "explanation": "Назви річок уживаємо з the."
+    },
+    {
+      "prompt": "Вставте артикль: «I usually have ___ breakfast at seven».",
+      "solution": "без артикля",
+      "explanation": "Назви прийомів їжі в загальному значенні вживаємо без артикля."
+    }
+  ],
+  "common_traps": [
+    {
+      "trap": "Писати an university",
+      "fix": "Вимова [ju:] — приголосний звук, тому a university."
+    },
+    {
+      "trap": "Ставити the перед Ukraine",
+      "fix": "Більшість назв країн — без артикля."
+    },
+    {
+      "trap": "Писати a water",
+      "fix": "Незлічувані іменники не мають a/an."
+    }
+  ],
+  "mini_test": [
+    {
+      "id": "eng.grammar_b1.06.check.01",
+      "prompt": "Choose the correct article: «She wants to become ___ engineer».",
+      "choices": [
+        "a",
+        "the",
+        "an",
+        "—"
+      ],
+      "answer": 2,
+      "hint": "Engineer починається з голосного звука.",
+      "explanation": {
+        "idea": "Професія — неозначений артикль, а перед голосним звуком — an.",
+        "steps": [
+          "Engineer — [en-].",
+          "Отже, an."
+        ],
+        "answer": "Правильна відповідь: an.",
+        "wrong_options": [
+          "«a» — перед голосним звуком потрібна інша форма неозначеного артикля",
+          "«the» — професію людини не визначаємо як відомий предмет",
+          "«—» — злічуваний іменник в однині не може стояти без артикля"
+        ]
+      }
+    },
+    {
+      "id": "eng.grammar_b1.06.check.02",
+      "prompt": "Choose the correct article: «We crossed ___ Atlantic Ocean».",
+      "choices": [
+        "the",
+        "a",
+        "an",
+        "—"
+      ],
+      "answer": 0,
+      "hint": "Назви океанів.",
+      "explanation": {
+        "idea": "Назви океанів, морів і річок вживаємо з the.",
+        "steps": [
+          "Ocean → the."
+        ],
+        "answer": "Правильна відповідь: the.",
+        "wrong_options": [
+          "«a» — океан — єдиний, його не вводять як один із багатьох",
+          "«an» — неозначений артикль не вживаємо з назвами океанів",
+          "«—» — назви океанів не вживаються без артикля"
+        ]
+      }
+    },
+    {
+      "id": "eng.grammar_b1.06.check.03",
+      "prompt": "Choose the correct article: «___ honesty is important in friendship».",
+      "choices": [
+        "The",
+        "A",
+        "—",
+        "An"
+      ],
+      "answer": 2,
+      "hint": "Абстрактне поняття в загальному значенні.",
+      "explanation": {
+        "idea": "Незлічуваний іменник у загальному значенні вживаємо без артикля.",
+        "steps": [
+          "Honesty — незлічуване.",
+          "Загальне значення."
+        ],
+        "answer": "Правильна відповідь: —.",
+        "wrong_options": [
+          "«The» — означений артикль конкретизував би якусь відому чесність, а тут загальне поняття",
+          "«A» — незлічуваний абстрактний іменник не має a",
+          "«An» — an теж неозначений, а з незлічуваним іменником він не вживається"
+        ]
+      }
+    },
+    {
+      "id": "eng.grammar_b1.06.check.04",
+      "prompt": "Choose the correct article: «I bought a book and ___ jacket. ___ book was cheap».",
+      "choices": [
+        "the / A",
+        "a / A",
+        "the / The",
+        "a / The"
+      ],
+      "answer": 3,
+      "hint": "Перша згадка й повторна.",
+      "explanation": {
+        "idea": "Уперше — a, повторно про той самий предмет — the.",
+        "steps": [
+          "A jacket.",
+          "The book."
+        ],
+        "answer": "Правильна відповідь: a / The.",
+        "wrong_options": [
+          "«the / A» — першу згадку не робимо означеною, а другу — неозначеною",
+          "«a / A» — друга згадка того самого предмета потребує the",
+          "«the / The» — при першій згадці куртку ще не визначено"
+        ]
+      }
+    },
+    {
+      "id": "eng.grammar_b1.06.check.05",
+      "prompt": "Which phrase is correct?",
+      "choices": [
+        "go to school",
+        "go to the school every day as a pupil",
+        "go to a school every morning to study",
+        "go to the schools"
+      ],
+      "answer": 0,
+      "hint": "Сталий вираз про навчання.",
+      "explanation": {
+        "idea": "Go to school — без артикля, коли йдеться про навчання.",
+        "steps": [
+          "Сталий вираз."
+        ],
+        "answer": "Правильна відповідь: go to school.",
+        "wrong_options": [
+          "«go to the school every day as a pupil» — з означеним артиклем ідеться про будівлю, а не навчання",
+          "«go to a school every morning to study» — неозначений артикль тут ламає сталий вираз про навчання",
+          "«go to the schools» — множина не пасує до сталого виразу"
+        ]
+      }
+    },
+    {
+      "id": "eng.grammar_b1.06.check.06",
+      "prompt": "Choose the correct article: «They live in ___ United States».",
+      "choices": [
+        "—",
+        "the",
+        "a",
+        "an"
+      ],
+      "answer": 1,
+      "hint": "У назві є слово States.",
+      "explanation": {
+        "idea": "Назви держав із States, Kingdom, Republic уживаємо з the.",
+        "steps": [
+          "The United States."
+        ],
+        "answer": "Правильна відповідь: the.",
+        "wrong_options": [
+          "«—» — назви зі словом States уживаємо з артиклем",
+          "«a» — неозначений артикль не вживаємо з назвами держав",
+          "«an» — перед приголосним звуком [j] an не ставимо"
+        ]
+      }
+    }
+  ],
+  "summary": [
+    "A/an — злічуваний іменник в однині, перша згадка.",
+    "A чи an — за звуком.",
+    "The — відомий або єдиний предмет.",
+    "Без артикля — незлічувані й множина в загальному значенні.",
+    "The — річки, моря, океани, the United Kingdom.",
+    "Сталі вирази: go to school, at home."
+  ],
+  "cards": [
+    {
+      "front": "A / an",
+      "back": "a university, an hour."
+    },
+    {
+      "front": "Повторна згадка",
+      "back": "I saw a dog. The dog was black."
+    },
+    {
+      "front": "Єдині предмети",
+      "back": "the sun, the Internet."
+    },
+    {
+      "front": "Нульовий артикль",
+      "back": "Water is important."
+    },
+    {
+      "front": "Географія",
+      "back": "the Dnipro, but Ukraine."
+    },
+    {
+      "front": "Сталі вирази",
+      "back": "go to bed, at home."
+    }
+  ],
+  "review_note": "Claude 25.11.2026: урок написано з нуля за планом курсу; статус draft — потребує перевірки вчителем.",
+  "prerequisites": [
+    "eng.grammar_b1.05"
+  ],
+  "course_quality": "claude_written"
+}

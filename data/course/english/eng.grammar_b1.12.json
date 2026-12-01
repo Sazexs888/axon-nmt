@@ -1,0 +1,261 @@
+{
+  "id": "eng.grammar_b1.12",
+  "subject_id": "english",
+  "module_id": "grammar_b1",
+  "title": "Пасивний стан",
+  "status": "draft",
+  "source_refs": [
+    "eng.program.grammar_b1"
+  ],
+  "estimated_minutes": 30,
+  "goal": "Ти зможеш побудувати базове пасивне речення й визначити, коли важливіша дія, ніж виконавець.",
+  "why_this_matters": "Пасивний стан часто трапляється в текстах НМТ про науку, історію й новини. Треба впізнавати його й утворювати форму в пропуску.",
+  "theory": [
+    {
+      "heading": "Коли вживати",
+      "text": "Пасив обирають, коли важливіша дія чи об’єкт, ніж виконавець: The bridge was built in 1960. Хто будував — неважливо або невідомо."
+    },
+    {
+      "heading": "Утворення",
+      "text": "Пасив = be у потрібному часі + третя форма дієслова: is made, was written, will be opened, has been sold."
+    },
+    {
+      "heading": "Часи",
+      "text": "Present Simple: English is spoken here. Past Simple: The letter was sent yesterday. Future: The results will be announced. Present Perfect: The window has been broken."
+    },
+    {
+      "heading": "Виконавець",
+      "text": "Якщо виконавця треба назвати, додаємо by: The novel was written by Ivan Franko."
+    },
+    {
+      "heading": "Модальні дієслова",
+      "text": "Після модальних — be + V3: The homework must be done today. It can be seen from here."
+    },
+    {
+      "heading": "Як знайти пасив",
+      "text": "Подивись, хто виконує дію. Якщо підмет сам дії не виконує, а зазнає її, потрібен пасив: The cake (зазнає дії) was eaten. Потім визнач час за підказками на кшталт yesterday чи next year і постав be у цьому часі."
+    }
+  ],
+  "visualization": {
+    "asset": "/data/course/english/visuals/eng.grammar_b1.12.svg",
+    "alt": "Пасивний стан",
+    "caption": "Схема для швидкого повторення."
+  },
+  "worked_examples": [
+    {
+      "prompt": "Перетворіть: «They clean the room every day».",
+      "solution": "The room is cleaned every day.",
+      "explanation": "Present Simple: is + cleaned."
+    },
+    {
+      "prompt": "Доповніть: «The museum ___ (open) in 1999».",
+      "solution": "was opened",
+      "explanation": "Past Simple: was + opened."
+    },
+    {
+      "prompt": "Доповніть: «The new school ___ (build) next year».",
+      "solution": "will be built",
+      "explanation": "Майбутній час: will be + built."
+    }
+  ],
+  "common_traps": [
+    {
+      "trap": "Пропускати be",
+      "fix": "Пасив без be неможливий: The book was written."
+    },
+    {
+      "trap": "Ставити другу форму замість третьої",
+      "fix": "Write — wrote — written: was written."
+    },
+    {
+      "trap": "Ставити is замість are з множиною",
+      "fix": "The rooms are cleaned."
+    }
+  ],
+  "mini_test": [
+    {
+      "id": "eng.grammar_b1.12.check.01",
+      "prompt": "Choose the correct form: «Ukrainian ___ by about forty million people».",
+      "choices": [
+        "speaks",
+        "is spoken",
+        "is speaking",
+        "spoken"
+      ],
+      "answer": 1,
+      "hint": "Мова — об’єкт дії.",
+      "explanation": {
+        "idea": "Підмет зазнає дії, тому потрібен пасив у Present Simple.",
+        "steps": [
+          "Is + spoken."
+        ],
+        "answer": "Правильна відповідь: is spoken.",
+        "wrong_options": [
+          "«speaks» — мова сама не говорить, вона зазнає дії",
+          "«is speaking» — це активний тривалий час, а мова не виконує дії",
+          "«spoken» — без is третя форма не утворює присудка"
+        ]
+      }
+    },
+    {
+      "id": "eng.grammar_b1.12.check.02",
+      "prompt": "Choose the correct form: «The letters ___ yesterday».",
+      "choices": [
+        "was sent",
+        "sent",
+        "are sent",
+        "were sent"
+      ],
+      "answer": 3,
+      "hint": "Множина й минулий час.",
+      "explanation": {
+        "idea": "Минулий пасив з множиною — were + V3.",
+        "steps": [
+          "Letters — множина.",
+          "Yesterday — минуле."
+        ],
+        "answer": "Правильна відповідь: were sent.",
+        "wrong_options": [
+          "«was sent» — з множиною letters потрібне were",
+          "«sent» — активна форма означала б, що листи самі щось надіслали",
+          "«are sent» — are — теперішній час, а yesterday — минуле"
+        ]
+      }
+    },
+    {
+      "id": "eng.grammar_b1.12.check.03",
+      "prompt": "Choose the correct form: «This poem ___ by Lesya Ukrainka».",
+      "choices": [
+        "was written",
+        "wrote",
+        "was wrote",
+        "has written"
+      ],
+      "answer": 0,
+      "hint": "Є by — назвали виконавця.",
+      "explanation": {
+        "idea": "Пасив із by: was + written.",
+        "steps": [
+          "Write — wrote — written."
+        ],
+        "answer": "Правильна відповідь: was written.",
+        "wrong_options": [
+          "«wrote» — вірш не може сам писати, це активна форма",
+          "«was wrote» — після was потрібна третя форма, а не друга",
+          "«has written» — активний Present Perfect означав би, що вірш щось написав"
+        ]
+      }
+    },
+    {
+      "id": "eng.grammar_b1.12.check.04",
+      "prompt": "Choose the correct form: «The documents must ___ today».",
+      "choices": [
+        "signed",
+        "be sign",
+        "being signed",
+        "be signed"
+      ],
+      "answer": 3,
+      "hint": "Модальне + be + V3.",
+      "explanation": {
+        "idea": "Після must пасив утворюємо як be + третя форма.",
+        "steps": [
+          "Must be signed."
+        ],
+        "answer": "Правильна відповідь: be signed.",
+        "wrong_options": [
+          "«signed» — після модального дієслова потрібна основна форма be",
+          "«be sign» — після be потрібна третя форма дієслова",
+          "«being signed» — після must не вживаємо -ing"
+        ]
+      }
+    },
+    {
+      "id": "eng.grammar_b1.12.check.05",
+      "prompt": "Which sentence is passive?",
+      "choices": [
+        "The car has been repaired.",
+        "The mechanic has repaired the car.",
+        "The mechanic is repairing the car.",
+        "The mechanic repairs cars."
+      ],
+      "answer": 0,
+      "hint": "Шукай be + V3.",
+      "explanation": {
+        "idea": "Has been + repaired — пасив Present Perfect.",
+        "steps": [
+          "Машина зазнала дії."
+        ],
+        "answer": "Правильна відповідь: The car has been repaired.",
+        "wrong_options": [
+          "«The mechanic has repaired the car.» — виконавець mechanic — підмет, це активний стан",
+          "«The mechanic is repairing the car.» — тут дію виконує підмет — активний тривалий час",
+          "«The mechanic repairs cars.» — підмет виконує дію — активний Present Simple"
+        ]
+      }
+    },
+    {
+      "id": "eng.grammar_b1.12.check.06",
+      "prompt": "Choose the correct form: «The winners ___ next Monday».",
+      "choices": [
+        "will be announced",
+        "will announce",
+        "are announcing",
+        "announced"
+      ],
+      "answer": 0,
+      "hint": "Next Monday — майбутнє.",
+      "explanation": {
+        "idea": "Майбутній пасив — will be + V3.",
+        "steps": [
+          "Will be announced."
+        ],
+        "answer": "Правильна відповідь: will be announced.",
+        "wrong_options": [
+          "«will announce» — переможці не оголошують, їх оголошують",
+          "«are announcing» — тривалий теперішній — активна форма",
+          "«announced» — минулий час не пасує до next Monday"
+        ]
+      }
+    }
+  ],
+  "summary": [
+    "Пасив — коли важлива дія чи об’єкт.",
+    "Пасив = be + V3.",
+    "Час показує форма be.",
+    "Виконавець — через by.",
+    "Після модальних — be + V3.",
+    "Підмет зазнає дії → пасив."
+  ],
+  "cards": [
+    {
+      "front": "Present Simple",
+      "back": "English is spoken here."
+    },
+    {
+      "front": "Past Simple",
+      "back": "The letter was sent."
+    },
+    {
+      "front": "Future",
+      "back": "It will be opened."
+    },
+    {
+      "front": "Present Perfect",
+      "back": "It has been sold."
+    },
+    {
+      "front": "By",
+      "back": "written by Franko."
+    },
+    {
+      "front": "Модальні",
+      "back": "must be done."
+    }
+  ],
+  "review_note": "Claude 25.11.2026: урок написано з нуля за планом курсу; статус draft — потребує перевірки вчителем.",
+  "prerequisites": [
+    "eng.grammar_b1.11"
+  ],
+  "course_quality": "claude_written"
+}

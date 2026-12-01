@@ -1,0 +1,269 @@
+{
+  "id": "eng.lexicon.03",
+  "subject_id": "english",
+  "module_id": "lexicon",
+  "title": "Одяг, покупки й гроші",
+  "status": "draft",
+  "source_refs": [
+    "eng.program.lexicon"
+  ],
+  "estimated_minutes": 30,
+  "goal": "Ти зможеш зрозуміти опис одягу, асортименту, ціни й покупки.",
+  "why_this_matters": "У текстах НМТ про покупки трапляються знижки, повернення товару й опис одягу; помилка в одному слові змінює зміст оголошення.",
+  "theory": [
+    {
+      "heading": "Одяг і взуття",
+      "text": "Jacket, coat, jumper / sweater, jeans, trousers, skirt, dress, trainers (кросівки), boots, scarf, gloves."
+    },
+    {
+      "heading": "Опис одягу",
+      "text": "Tight (тісний), loose (вільний), fit (пасувати за розміром), suit (пасувати за стилем), match (поєднуватися), striped (смугастий), checked (у клітинку)."
+    },
+    {
+      "heading": "Fit, suit, match",
+      "text": "«These jeans don’t fit me» — не той розмір. «Red suits you» — тобі личить. «The bag matches your shoes» — сумка поєднується з туфлями."
+    },
+    {
+      "heading": "Магазин",
+      "text": "Try on (приміряти), fitting room (примірочна), size, cashier (касир), checkout (каса), receipt (чек), shop assistant (продавець)."
+    },
+    {
+      "heading": "Ціни й знижки",
+      "text": "Sale (розпродаж), discount (знижка), bargain (вигідна покупка), expensive, affordable (доступний за ціною), half price (за пів ціни)."
+    },
+    {
+      "heading": "Повернення товару",
+      "text": "Return (повернути товар), refund (повернення грошей), exchange (обмін), faulty (зіпсований, бракований). Для повернення зазвичай потрібен receipt."
+    },
+    {
+      "heading": "Гроші",
+      "text": "Cash (готівка), card, change (решта), save (заощаджувати), spend (витрачати), afford (дозволити собі фінансово), borrow (позичати в когось), lend (позичати комусь)."
+    },
+    {
+      "heading": "Borrow і lend",
+      "text": "Borrow — брати в борг: «Can I borrow your pen?». Lend — давати в борг: «Can you lend me your pen?»."
+    }
+  ],
+  "worked_examples": [
+    {
+      "prompt": "Оберіть: These shoes are too small — they don’t ___ me. (fit / suit)",
+      "solution": "fit.",
+      "explanation": "Розмір — fit."
+    },
+    {
+      "prompt": "Що потрібно, щоб отримати refund?",
+      "solution": "Зазвичай receipt — чек.",
+      "explanation": "Повернення грошей підтверджують чеком."
+    },
+    {
+      "prompt": "Оберіть: Could you ___ me 50 hryvnias? (borrow / lend)",
+      "solution": "lend.",
+      "explanation": "Давати в борг — lend."
+    }
+  ],
+  "common_traps": [
+    {
+      "trap": "Плутати fit і suit",
+      "fix": "Fit — розмір; suit — личить."
+    },
+    {
+      "trap": "Плутати borrow і lend",
+      "fix": "Borrow — брати; lend — давати."
+    },
+    {
+      "trap": "Плутати change і exchange",
+      "fix": "Change — решта; exchange — обмін товару."
+    }
+  ],
+  "mini_test": [
+    {
+      "id": "eng.lexicon.03.check.01",
+      "prompt": "This jacket is the right size, but the colour doesn’t ___ you.",
+      "choices": [
+        "suit",
+        "fit",
+        "match",
+        "wear"
+      ],
+      "answer": 0,
+      "hint": "Розмір правильний — йдеться про колір.",
+      "explanation": {
+        "idea": "Личить — suit.",
+        "steps": [
+          "Розмір підходить.",
+          "Колір не личить — doesn’t suit."
+        ],
+        "answer": "Правильна відповідь: suit.",
+        "wrong_options": [
+          "«fit» — стосується розміру, а розмір правильний",
+          "«match» — поєднуватися з іншою річчю",
+          "«wear» — означає «носити»"
+        ]
+      }
+    },
+    {
+      "id": "eng.lexicon.03.check.02",
+      "prompt": "The coat was 50% off — a real ___!",
+      "choices": [
+        "bargain",
+        "receipt",
+        "refund",
+        "fitting room"
+      ],
+      "answer": 0,
+      "hint": "Вигідна покупка.",
+      "explanation": {
+        "idea": "Bargain — вигідна покупка.",
+        "steps": [
+          "50% знижки.",
+          "Bargain."
+        ],
+        "answer": "Правильна відповідь: bargain.",
+        "wrong_options": [
+          "«receipt» — чек",
+          "«refund» — повернення грошей",
+          "«fitting room» — примірочна"
+        ]
+      }
+    },
+    {
+      "id": "eng.lexicon.03.check.03",
+      "prompt": "The kettle I bought was faulty, so the shop gave me a ___.",
+      "choices": [
+        "discount",
+        "bargain",
+        "refund",
+        "change"
+      ],
+      "answer": 2,
+      "hint": "За зіпсований товар повертають гроші.",
+      "explanation": {
+        "idea": "Refund — повернення грошей.",
+        "steps": [
+          "Товар бракований.",
+          "Магазин повернув гроші."
+        ],
+        "answer": "Правильна відповідь: refund.",
+        "wrong_options": [
+          "«discount» — знижку дають до покупки, а не за брак",
+          "«bargain» — вигідна покупка, а не компенсація",
+          "«change» — решта після оплати"
+        ]
+      }
+    },
+    {
+      "id": "eng.lexicon.03.check.04",
+      "prompt": "Can I ___ your umbrella? I’ll give it back tomorrow.",
+      "choices": [
+        "lend",
+        "borrow",
+        "spend",
+        "afford"
+      ],
+      "answer": 1,
+      "hint": "Мовець бере на час.",
+      "explanation": {
+        "idea": "Брати в борг — borrow.",
+        "steps": [
+          "Я беру й поверну.",
+          "Borrow."
+        ],
+        "answer": "Правильна відповідь: borrow.",
+        "wrong_options": [
+          "«lend» — давати комусь, а тут беру я",
+          "«spend» — витрачати",
+          "«afford» — мати змогу оплатити"
+        ]
+      }
+    },
+    {
+      "id": "eng.lexicon.03.check.05",
+      "prompt": "Where can I ___ these jeans?",
+      "choices": [
+        "try out",
+        "try on",
+        "put off",
+        "take after"
+      ],
+      "answer": 1,
+      "hint": "Приміряти одяг.",
+      "explanation": {
+        "idea": "Try on — приміряти.",
+        "steps": [
+          "Одяг приміряють.",
+          "Try on."
+        ],
+        "answer": "Правильна відповідь: try on.",
+        "wrong_options": [
+          "«try out» — випробувати пристрій чи метод",
+          "«put off» — відкласти",
+          "«take after» — бути схожим на родича"
+        ]
+      }
+    },
+    {
+      "id": "eng.lexicon.03.check.06",
+      "prompt": "I paid with a 200-hryvnia note and got 35 hryvnias in ___.",
+      "choices": [
+        "cash",
+        "exchange",
+        "discount",
+        "change"
+      ],
+      "answer": 3,
+      "hint": "Гроші, які повертають після оплати.",
+      "explanation": {
+        "idea": "Решта — change.",
+        "steps": [
+          "Заплатив більше, ніж коштувало.",
+          "Решта — change."
+        ],
+        "answer": "Правильна відповідь: change.",
+        "wrong_options": [
+          "«cash» — готівка загалом, а не решта",
+          "«exchange» — обмін товару чи валюти",
+          "«discount» — знижка до оплати"
+        ]
+      }
+    }
+  ],
+  "summary": [
+    "Одяг: jumper, trousers, trainers, scarf; tight, loose, striped, checked.",
+    "Fit — розмір, suit — личить, match — поєднується.",
+    "Магазин: try on, fitting room, checkout, receipt.",
+    "Ціни: sale, discount, bargain, affordable.",
+    "Повернення: return, refund, exchange, faulty.",
+    "Borrow — брати; lend — давати; change — решта."
+  ],
+  "cards": [
+    {
+      "front": "Fit / suit",
+      "back": "Розмір / личить."
+    },
+    {
+      "front": "Try on",
+      "back": "Приміряти."
+    },
+    {
+      "front": "Bargain",
+      "back": "Вигідна покупка."
+    },
+    {
+      "front": "Refund",
+      "back": "Повернення грошей."
+    },
+    {
+      "front": "Borrow / lend",
+      "back": "Брати / давати в борг."
+    },
+    {
+      "front": "Change",
+      "back": "Решта."
+    }
+  ],
+  "review_note": "Claude Code 28.11.2026 (задача 66): урок написано за планом курсу; статус draft — потребує перевірки вчителем.",
+  "prerequisites": [
+    "eng.lexicon.02"
+  ],
+  "course_quality": "claude_written"
+}

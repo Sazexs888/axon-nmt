@@ -1,0 +1,267 @@
+{
+  "id": "eng.grammar_b1.01",
+  "subject_id": "english",
+  "module_id": "grammar_b1",
+  "title": "Порядок слів у ствердженні й запитанні",
+  "status": "draft",
+  "source_refs": [
+    "eng.program.grammar_b1"
+  ],
+  "estimated_minutes": 30,
+  "goal": "Ти зможеш будувати просте англійське речення та запитання з допоміжним дієсловом.",
+  "why_this_matters": "Порядок слів — основа всіх завдань НМТ з англійської: без нього не впізнати ні питання, ні правильної форми в пропуску.",
+  "theory": [
+    {
+      "heading": "Схема ствердження",
+      "text": "Англійське речення має сталий порядок: підмет — присудок — додаток — обставина. «My sister reads books in the evening». Переставити слова довільно, як в українській, не можна."
+    },
+    {
+      "heading": "Обставини місця й часу",
+      "text": "Обставину місця ставимо перед обставиною часу: «We met at the station yesterday», а не «yesterday at the station» у кінці речення."
+    },
+    {
+      "heading": "Прислівники частотності",
+      "text": "Always, usually, often, sometimes, never стоять перед основним дієсловом, але після to be: «She often walks to school», «He is always late»."
+    },
+    {
+      "heading": "Загальне питання",
+      "text": "Загальне питання (так/ні) починаємо з допоміжного дієслова: «Do you like tea?», «Is she at home?», «Did they call?». Підмет стоїть після допоміжного."
+    },
+    {
+      "heading": "Спеціальне питання",
+      "text": "Питальне слово стоїть на початку, за ним — допоміжне дієслово й підмет: «Where do you live?», «Why did he leave?»."
+    },
+    {
+      "heading": "Питання до підмета",
+      "text": "Якщо питаємо про підмет (who, what), допоміжного дієслова немає й порядок прямий: «Who called you?», «What happened?»."
+    },
+    {
+      "heading": "Заперечення",
+      "text": "Заперечення будуємо з допоміжним дієсловом і not: «I don’t know», «She didn’t come». Основне дієслово після do/does/did стоїть у початковій формі."
+    },
+    {
+      "heading": "Короткі відповіді",
+      "text": "На загальне питання відповідаємо коротко з тим самим допоміжним: «Do you play chess? — Yes, I do. / No, I don’t»."
+    }
+  ],
+  "worked_examples": [
+    {
+      "prompt": "Поставте слова в правильному порядку: usually / she / coffee / drinks.",
+      "solution": "She usually drinks coffee.",
+      "explanation": "Прислівник частотності стоїть перед основним дієсловом."
+    },
+    {
+      "prompt": "Утворіть загальне питання до речення «They went to the cinema».",
+      "solution": "Did they go to the cinema?",
+      "explanation": "Допоміжне did на початку; went повертається до go."
+    },
+    {
+      "prompt": "Чому в питанні «Who broke the window?» немає did?",
+      "solution": "Бо питаємо про підмет.",
+      "explanation": "Who заміщує підмет, тож порядок слів прямий, без допоміжного дієслова."
+    }
+  ],
+  "common_traps": [
+    {
+      "trap": "Залишати форму минулого часу після did",
+      "fix": "Did they go?, а не «Did they went?»."
+    },
+    {
+      "trap": "Ставити often після основного дієслова",
+      "fix": "She often walks, а не «She walks often to school»."
+    },
+    {
+      "trap": "Додавати do в питанні до підмета",
+      "fix": "Who called you?, а не «Who did call you?»."
+    }
+  ],
+  "mini_test": [
+    {
+      "id": "eng.grammar_b1.01.check.01",
+      "prompt": "Choose the correct sentence.",
+      "choices": [
+        "He is always polite.",
+        "He always is polite.",
+        "Always he is polite.",
+        "He is polite always and."
+      ],
+      "answer": 0,
+      "hint": "Прислівник частотності стоїть після to be.",
+      "explanation": {
+        "idea": "Після is ставимо always.",
+        "steps": [
+          "Дієслово to be — is.",
+          "Always стоїть після нього."
+        ],
+        "answer": "Правильна відповідь: He is always polite.",
+        "wrong_options": [
+          "«He always is polite.» — з to be прислівник ставимо після дієслова, а не перед ним",
+          "«Always he is polite.» — речення не починаємо прислівником частотності в такій будові",
+          "«He is polite always and.» — зайвий сполучник у кінці руйнує речення"
+        ]
+      }
+    },
+    {
+      "id": "eng.grammar_b1.01.check.02",
+      "prompt": "___ you speak French?",
+      "choices": [
+        "Are",
+        "Does",
+        "Is",
+        "Do"
+      ],
+      "answer": 3,
+      "hint": "Загальне питання з основним дієсловом speak.",
+      "explanation": {
+        "idea": "Для you у Present Simple — do.",
+        "steps": [
+          "Основне дієслово — speak.",
+          "Для you допоміжне — do."
+        ],
+        "answer": "Правильна відповідь: Do.",
+        "wrong_options": [
+          "«Are» — вживаємо з прикметником чи -ing, а тут основне дієслово speak",
+          "«Does» — для he, she, it",
+          "«Is» — форма to be для третьої особи однини"
+        ]
+      }
+    },
+    {
+      "id": "eng.grammar_b1.01.check.03",
+      "prompt": "Choose the correct question.",
+      "choices": [
+        "Where you bought this bag?",
+        "Where did you buy this bag?",
+        "Where did you bought this bag?",
+        "Where bought you this bag?"
+      ],
+      "answer": 1,
+      "hint": "Питальне слово + допоміжне + підмет + дієслово.",
+      "explanation": {
+        "idea": "Where did you buy...?",
+        "steps": [
+          "Після where ставимо did.",
+          "Основне дієслово — у початковій формі buy."
+        ],
+        "answer": "Правильна відповідь: Where did you buy this bag?.",
+        "wrong_options": [
+          "«Where you bought this bag?» — бракує допоміжного дієслова did",
+          "«Where did you bought this bag?» — після did дієслово має бути в початковій формі",
+          "«Where bought you this bag?» — англійське питання не будуємо перестановкою основного дієслова"
+        ]
+      }
+    },
+    {
+      "id": "eng.grammar_b1.01.check.04",
+      "prompt": "Choose the correct question about the subject: «Someone opened the door».",
+      "choices": [
+        "Who opened the door?",
+        "Who did open the door?",
+        "Who did opened the door?",
+        "Whom opened the door?"
+      ],
+      "answer": 0,
+      "hint": "Питання до підмета — без допоміжного.",
+      "explanation": {
+        "idea": "Who opened...? — прямий порядок.",
+        "steps": [
+          "Питаємо, хто виконав дію.",
+          "Who заміщує підмет, допоміжне не потрібне."
+        ],
+        "answer": "Правильна відповідь: Who opened the door?.",
+        "wrong_options": [
+          "«Who did open the door?» — did у питанні до підмета зайве (вживається лише для підсилення)",
+          "«Who did opened the door?» — і зайве did, і неправильна форма opened після нього",
+          "«Whom opened the door?» — whom — форма додатка, а не підмета"
+        ]
+      }
+    },
+    {
+      "id": "eng.grammar_b1.01.check.05",
+      "prompt": "Choose the correct word order.",
+      "choices": [
+        "We met yesterday at the park our teacher.",
+        "Yesterday at the park we our teacher met.",
+        "We met our teacher at the park yesterday.",
+        "We met at the park our teacher yesterday."
+      ],
+      "answer": 2,
+      "hint": "Підмет — присудок — додаток — місце — час.",
+      "explanation": {
+        "idea": "Додаток після дієслова, місце перед часом.",
+        "steps": [
+          "We met our teacher — основа й додаток.",
+          "Потім місце, потім час."
+        ],
+        "answer": "Правильна відповідь: We met our teacher at the park yesterday.",
+        "wrong_options": [
+          "«We met yesterday at the park our teacher.» — додаток відірвано від дієслова й поставлено в кінець",
+          "«Yesterday at the park we our teacher met.» — присудок поставлено після додатка",
+          "«We met at the park our teacher yesterday.» — додаток розірвав місце й час"
+        ]
+      }
+    },
+    {
+      "id": "eng.grammar_b1.01.check.06",
+      "prompt": "Do you like football? — Yes, ___.",
+      "choices": [
+        "I like",
+        "I do",
+        "I am",
+        "I does"
+      ],
+      "answer": 1,
+      "hint": "Коротка відповідь повторює допоміжне дієслово.",
+      "explanation": {
+        "idea": "Do you...? — Yes, I do.",
+        "steps": [
+          "Питання з do.",
+          "Коротка відповідь — I do."
+        ],
+        "answer": "Правильна відповідь: I do.",
+        "wrong_options": [
+          "«I like» — без додатка «like» звучить незавершено; коротка відповідь — з допоміжним",
+          "«I am» — am не відповідає питанню з do",
+          "«I does» — does — для третьої особи, а не для I"
+        ]
+      }
+    }
+  ],
+  "summary": [
+    "Порядок: підмет — присудок — додаток — місце — час.",
+    "Always, often, never — перед основним дієсловом, але після to be.",
+    "Загальне питання: допоміжне + підмет + дієслово.",
+    "Спеціальне питання: питальне слово + допоміжне + підмет + дієслово.",
+    "Питання до підмета: без допоміжного (Who called you?).",
+    "Після do/does/did — початкова форма дієслова."
+  ],
+  "cards": [
+    {
+      "front": "She ___ (often/walks) to school",
+      "back": "She often walks to school."
+    },
+    {
+      "front": "He is ___ (always) late",
+      "back": "He is always late — після to be."
+    },
+    {
+      "front": "Did they ___ (go/went)?",
+      "back": "Did they go? — початкова форма."
+    },
+    {
+      "front": "Who called you?",
+      "back": "Питання до підмета без did."
+    },
+    {
+      "front": "Do you like tea? — Yes, ...",
+      "back": "Yes, I do."
+    },
+    {
+      "front": "Місце чи час — що спершу?",
+      "back": "Спершу місце, потім час."
+    }
+  ],
+  "review_note": "Claude Code 28.11.2026 (задача 66): урок написано за планом курсу; статус draft — потребує перевірки вчителем.",
+  "prerequisites": [],
+  "course_quality": "claude_written"
+}

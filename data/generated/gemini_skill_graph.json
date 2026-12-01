@@ -1,0 +1,1123 @@
+{
+  "format": "vektor-gemini-skill-graph-v2",
+  "status": "draft",
+  "reviewed_at": null,
+  "roots": [
+    "eng.skill.context_vocabulary",
+    "eng.skill.reading",
+    "hist.skill.chronology",
+    "math.skill.combinatorics",
+    "math.skill.function_properties",
+    "math.skill.geometry_model",
+    "math.skill.linear_transposition",
+    "math.skill.number_representation",
+    "math.skill.percent",
+    "math.skill.probability_basics",
+    "math.skill.proportion",
+    "math.skill.statistics",
+    "math.skill.trig_radian",
+    "ukr.skill.orthography",
+    "ukr.skill.sound_analysis",
+    "ukr.skill.stress"
+  ],
+  "nodes": [
+    {
+      "id": "eng.skill.articles",
+      "subject": "eng",
+      "prerequisites": [
+        "eng.skill.context_vocabulary"
+      ],
+      "title_uk": "eng.skill.articles",
+      "status": "draft",
+      "rationale_uk": "Потрібна передумова: eng.skill.context_vocabulary"
+    },
+    {
+      "id": "eng.skill.cloze",
+      "subject": "eng",
+      "prerequisites": [
+        "eng.skill.reading"
+      ],
+      "title_uk": "eng.skill.cloze",
+      "status": "draft",
+      "rationale_uk": "Потрібна передумова: eng.skill.reading"
+    },
+    {
+      "id": "eng.skill.comparison",
+      "subject": "eng",
+      "prerequisites": [
+        "eng.skill.reading"
+      ],
+      "title_uk": "eng.skill.comparison",
+      "status": "draft",
+      "rationale_uk": "Потрібна передумова: eng.skill.reading"
+    },
+    {
+      "id": "eng.skill.conditionals",
+      "subject": "eng",
+      "prerequisites": [
+        "eng.skill.reading"
+      ],
+      "title_uk": "eng.skill.conditionals",
+      "status": "draft",
+      "rationale_uk": "Потрібна передумова: eng.skill.reading"
+    },
+    {
+      "id": "eng.skill.context_vocabulary",
+      "subject": "eng",
+      "prerequisites": [],
+      "title_uk": "eng.skill.context_vocabulary",
+      "status": "draft",
+      "rationale_uk": "Базова навичка для цієї предметної операції."
+    },
+    {
+      "id": "eng.skill.false_friends",
+      "subject": "eng",
+      "prerequisites": [
+        "eng.skill.context_vocabulary"
+      ],
+      "title_uk": "eng.skill.false_friends",
+      "status": "draft",
+      "rationale_uk": "Потрібна передумова: eng.skill.context_vocabulary"
+    },
+    {
+      "id": "eng.skill.passive",
+      "subject": "eng",
+      "prerequisites": [
+        "eng.skill.reading"
+      ],
+      "title_uk": "eng.skill.passive",
+      "status": "draft",
+      "rationale_uk": "Потрібна передумова: eng.skill.reading"
+    },
+    {
+      "id": "eng.skill.quantifiers",
+      "subject": "eng",
+      "prerequisites": [
+        "eng.skill.context_vocabulary"
+      ],
+      "title_uk": "eng.skill.quantifiers",
+      "status": "draft",
+      "rationale_uk": "Потрібна передумова: eng.skill.context_vocabulary"
+    },
+    {
+      "id": "eng.skill.reading",
+      "subject": "eng",
+      "prerequisites": [],
+      "title_uk": "eng.skill.reading",
+      "status": "draft",
+      "rationale_uk": "Базова навичка для цієї предметної операції."
+    },
+    {
+      "id": "eng.skill.relative_clauses",
+      "subject": "eng",
+      "prerequisites": [
+        "eng.skill.reading"
+      ],
+      "title_uk": "eng.skill.relative_clauses",
+      "status": "draft",
+      "rationale_uk": "Потрібна передумова: eng.skill.reading"
+    },
+    {
+      "id": "eng.skill.word_formation",
+      "subject": "eng",
+      "prerequisites": [
+        "eng.skill.context_vocabulary"
+      ],
+      "title_uk": "eng.skill.word_formation",
+      "status": "draft",
+      "rationale_uk": "Потрібна передумова: eng.skill.context_vocabulary"
+    },
+    {
+      "id": "hist.skill.causes",
+      "subject": "hist",
+      "prerequisites": [
+        "hist.skill.chronology"
+      ],
+      "title_uk": "hist.skill.causes",
+      "status": "draft",
+      "rationale_uk": "Потрібна передумова: hist.skill.chronology"
+    },
+    {
+      "id": "hist.skill.chronology",
+      "subject": "hist",
+      "prerequisites": [],
+      "title_uk": "hist.skill.chronology",
+      "status": "draft",
+      "rationale_uk": "Базова навичка для цієї предметної операції."
+    },
+    {
+      "id": "hist.skill.culture",
+      "subject": "hist",
+      "prerequisites": [
+        "hist.skill.chronology"
+      ],
+      "title_uk": "hist.skill.culture",
+      "status": "draft",
+      "rationale_uk": "Потрібна передумова: hist.skill.chronology"
+    },
+    {
+      "id": "hist.skill.maps",
+      "subject": "hist",
+      "prerequisites": [
+        "hist.skill.chronology"
+      ],
+      "title_uk": "hist.skill.maps",
+      "status": "draft",
+      "rationale_uk": "Потрібна передумова: hist.skill.chronology"
+    },
+    {
+      "id": "hist.skill.people",
+      "subject": "hist",
+      "prerequisites": [
+        "hist.skill.chronology"
+      ],
+      "title_uk": "hist.skill.people",
+      "status": "draft",
+      "rationale_uk": "Потрібна передумова: hist.skill.chronology"
+    },
+    {
+      "id": "hist.skill.periods",
+      "subject": "hist",
+      "prerequisites": [
+        "hist.skill.chronology"
+      ],
+      "title_uk": "hist.skill.periods",
+      "status": "draft",
+      "rationale_uk": "Потрібна передумова: hist.skill.chronology"
+    },
+    {
+      "id": "hist.skill.sources",
+      "subject": "hist",
+      "prerequisites": [
+        "hist.skill.chronology"
+      ],
+      "title_uk": "hist.skill.sources",
+      "status": "draft",
+      "rationale_uk": "Потрібна передумова: hist.skill.chronology"
+    },
+    {
+      "id": "hist.skill.statehood",
+      "subject": "hist",
+      "prerequisites": [
+        "hist.skill.chronology"
+      ],
+      "title_uk": "hist.skill.statehood",
+      "status": "draft",
+      "rationale_uk": "Потрібна передумова: hist.skill.chronology"
+    },
+    {
+      "id": "math.skill.absolute_value",
+      "subject": "math",
+      "prerequisites": [
+        "math.skill.number_representation"
+      ],
+      "title_uk": "math.skill.absolute_value",
+      "status": "draft",
+      "rationale_uk": "Потрібна передумова: math.skill.number_representation"
+    },
+    {
+      "id": "math.skill.antiderivative",
+      "subject": "math",
+      "prerequisites": [
+        "math.skill.derivative_power_rule"
+      ],
+      "title_uk": "math.skill.antiderivative",
+      "status": "draft",
+      "rationale_uk": "Потрібна передумова: math.skill.derivative_power_rule"
+    },
+    {
+      "id": "math.skill.area",
+      "subject": "math",
+      "prerequisites": [
+        "math.skill.geometry_model"
+      ],
+      "title_uk": "math.skill.area",
+      "status": "draft",
+      "rationale_uk": "Потрібна передумова: math.skill.geometry_model"
+    },
+    {
+      "id": "math.skill.arithmetic_progression",
+      "subject": "math",
+      "prerequisites": [
+        "math.skill.progression_term"
+      ],
+      "title_uk": "арифметична прогресія",
+      "status": "draft",
+      "rationale_uk": "Потрібна передумова: math.skill.progression_term"
+    },
+    {
+      "id": "math.skill.biquadratic_equation",
+      "subject": "math",
+      "prerequisites": [
+        "math.skill.quadratic_equation"
+      ],
+      "title_uk": "біквадратні рівняння",
+      "status": "draft",
+      "rationale_uk": "Потрібна передумова: math.skill.quadratic_equation"
+    },
+    {
+      "id": "math.skill.circle_geometry",
+      "subject": "math",
+      "prerequisites": [
+        "math.skill.geometry_model"
+      ],
+      "title_uk": "math.skill.circle_geometry",
+      "status": "draft",
+      "rationale_uk": "Потрібна передумова: math.skill.geometry_model"
+    },
+    {
+      "id": "math.skill.combinatorics",
+      "subject": "math",
+      "prerequisites": [],
+      "title_uk": "math.skill.combinatorics",
+      "status": "draft",
+      "rationale_uk": "Базова навичка для цієї предметної операції."
+    },
+    {
+      "id": "math.skill.cone_unfolding_angle",
+      "subject": "math",
+      "prerequisites": [
+        "math.skill.solid_units"
+      ],
+      "title_uk": "кут розгортки конуса",
+      "status": "draft",
+      "rationale_uk": "Потрібна передумова: math.skill.solid_units"
+    },
+    {
+      "id": "math.skill.coordinate_geometry",
+      "subject": "math",
+      "prerequisites": [
+        "math.skill.geometry_model"
+      ],
+      "title_uk": "координатна геометрія",
+      "status": "draft",
+      "rationale_uk": "Потрібна передумова: math.skill.geometry_model"
+    },
+    {
+      "id": "math.skill.definite_integral",
+      "subject": "math",
+      "prerequisites": [
+        "math.skill.antiderivative"
+      ],
+      "title_uk": "визначений інтеграл",
+      "status": "draft",
+      "rationale_uk": "Потрібна передумова: math.skill.antiderivative"
+    },
+    {
+      "id": "math.skill.derivative_application",
+      "subject": "math",
+      "prerequisites": [
+        "math.skill.derivative_power_rule"
+      ],
+      "title_uk": "math.skill.derivative_application",
+      "status": "draft",
+      "rationale_uk": "Потрібна передумова: math.skill.derivative_power_rule"
+    },
+    {
+      "id": "math.skill.derivative_power_rule",
+      "subject": "math",
+      "prerequisites": [
+        "math.skill.function_properties"
+      ],
+      "title_uk": "правила диференціювання",
+      "status": "draft",
+      "rationale_uk": "Потрібна передумова: math.skill.function_properties"
+    },
+    {
+      "id": "math.skill.domain_range",
+      "subject": "math",
+      "prerequisites": [
+        "math.skill.function_properties"
+      ],
+      "title_uk": "область визначення й значень",
+      "status": "draft",
+      "rationale_uk": "Потрібна передумова: math.skill.function_properties"
+    },
+    {
+      "id": "math.skill.domain_restriction",
+      "subject": "math",
+      "prerequisites": [
+        "math.skill.function_properties"
+      ],
+      "title_uk": "ОДЗ",
+      "status": "draft",
+      "rationale_uk": "Потрібна передумова: math.skill.function_properties"
+    },
+    {
+      "id": "math.skill.exponent_product",
+      "subject": "math",
+      "prerequisites": [
+        "math.skill.number_representation"
+      ],
+      "title_uk": "math.skill.exponent_product",
+      "status": "draft",
+      "rationale_uk": "Потрібна передумова: math.skill.number_representation"
+    },
+    {
+      "id": "math.skill.exponential_equations",
+      "subject": "math",
+      "prerequisites": [
+        "math.skill.logarithm_definition"
+      ],
+      "title_uk": "показникові рівняння й нерівності",
+      "status": "draft",
+      "rationale_uk": "Потрібна передумова: math.skill.logarithm_definition"
+    },
+    {
+      "id": "math.skill.factorization",
+      "subject": "math",
+      "prerequisites": [
+        "math.skill.number_representation"
+      ],
+      "title_uk": "розклад на множники",
+      "status": "draft",
+      "rationale_uk": "Потрібна передумова: math.skill.number_representation"
+    },
+    {
+      "id": "math.skill.fraction_operations",
+      "subject": "math",
+      "prerequisites": [
+        "math.skill.number_representation"
+      ],
+      "title_uk": "math.skill.fraction_operations",
+      "status": "draft",
+      "rationale_uk": "Потрібна передумова: math.skill.number_representation"
+    },
+    {
+      "id": "math.skill.function_graph",
+      "subject": "math",
+      "prerequisites": [
+        "math.skill.function_properties"
+      ],
+      "title_uk": "math.skill.function_graph",
+      "status": "draft",
+      "rationale_uk": "Потрібна передумова: math.skill.function_properties"
+    },
+    {
+      "id": "math.skill.function_properties",
+      "subject": "math",
+      "prerequisites": [],
+      "title_uk": "math.skill.function_properties",
+      "status": "draft",
+      "rationale_uk": "Базова навичка для цієї предметної операції."
+    },
+    {
+      "id": "math.skill.geometric_progression",
+      "subject": "math",
+      "prerequisites": [
+        "math.skill.progression_term"
+      ],
+      "title_uk": "геометрична прогресія",
+      "status": "draft",
+      "rationale_uk": "Потрібна передумова: math.skill.progression_term"
+    },
+    {
+      "id": "math.skill.geometry_model",
+      "subject": "math",
+      "prerequisites": [],
+      "title_uk": "math.skill.geometry_model",
+      "status": "draft",
+      "rationale_uk": "Базова навичка для цієї предметної операції."
+    },
+    {
+      "id": "math.skill.independent_probability",
+      "subject": "math",
+      "prerequisites": [
+        "math.skill.probability_basics"
+      ],
+      "title_uk": "math.skill.independent_probability",
+      "status": "draft",
+      "rationale_uk": "Потрібна передумова: math.skill.probability_basics"
+    },
+    {
+      "id": "math.skill.interval_method",
+      "subject": "math",
+      "prerequisites": [
+        "math.skill.linear_inequality"
+      ],
+      "title_uk": "метод інтервалів",
+      "status": "draft",
+      "rationale_uk": "Потрібна передумова: math.skill.linear_inequality"
+    },
+    {
+      "id": "math.skill.irrational_equation",
+      "subject": "math",
+      "prerequisites": [
+        "math.skill.root_properties"
+      ],
+      "title_uk": "ірраціональні рівняння",
+      "status": "draft",
+      "rationale_uk": "Потрібна передумова: math.skill.root_properties"
+    },
+    {
+      "id": "math.skill.linear_inequality",
+      "subject": "math",
+      "prerequisites": [
+        "math.skill.linear_transposition"
+      ],
+      "title_uk": "math.skill.linear_inequality",
+      "status": "draft",
+      "rationale_uk": "Потрібна передумова: math.skill.linear_transposition"
+    },
+    {
+      "id": "math.skill.linear_transposition",
+      "subject": "math",
+      "prerequisites": [],
+      "title_uk": "math.skill.linear_transposition",
+      "status": "draft",
+      "rationale_uk": "Базова навичка для цієї предметної операції."
+    },
+    {
+      "id": "math.skill.logarithm_definition",
+      "subject": "math",
+      "prerequisites": [
+        "math.skill.exponent_product"
+      ],
+      "title_uk": "math.skill.logarithm_definition",
+      "status": "draft",
+      "rationale_uk": "Потрібна передумова: math.skill.exponent_product"
+    },
+    {
+      "id": "math.skill.logarithm_properties",
+      "subject": "math",
+      "prerequisites": [
+        "math.skill.logarithm_definition"
+      ],
+      "title_uk": "властивості логарифмів",
+      "status": "draft",
+      "rationale_uk": "Потрібна передумова: math.skill.logarithm_definition"
+    },
+    {
+      "id": "math.skill.logarithmic_equations",
+      "subject": "math",
+      "prerequisites": [
+        "math.skill.logarithm_definition"
+      ],
+      "title_uk": "math.skill.logarithmic_equations",
+      "status": "draft",
+      "rationale_uk": "Потрібна передумова: math.skill.logarithm_definition"
+    },
+    {
+      "id": "math.skill.median",
+      "subject": "math",
+      "prerequisites": [
+        "math.skill.statistics"
+      ],
+      "title_uk": "медіана",
+      "status": "draft",
+      "rationale_uk": "Потрібна передумова: math.skill.statistics"
+    },
+    {
+      "id": "math.skill.mode",
+      "subject": "math",
+      "prerequisites": [
+        "math.skill.statistics"
+      ],
+      "title_uk": "мода",
+      "status": "draft",
+      "rationale_uk": "Потрібна передумова: math.skill.statistics"
+    },
+    {
+      "id": "math.skill.number_representation",
+      "subject": "math",
+      "prerequisites": [],
+      "title_uk": "числові записи",
+      "status": "draft",
+      "rationale_uk": "Базова навичка для цієї предметної операції."
+    },
+    {
+      "id": "math.skill.parameter_equation",
+      "subject": "math",
+      "prerequisites": [
+        "math.skill.linear_transposition"
+      ],
+      "title_uk": "рівняння з параметром",
+      "status": "draft",
+      "rationale_uk": "Потрібна передумова: math.skill.linear_transposition"
+    },
+    {
+      "id": "math.skill.percent",
+      "subject": "math",
+      "prerequisites": [],
+      "title_uk": "math.skill.percent",
+      "status": "draft",
+      "rationale_uk": "Базова навичка для цієї предметної операції."
+    },
+    {
+      "id": "math.skill.probability_basics",
+      "subject": "math",
+      "prerequisites": [],
+      "title_uk": "math.skill.probability_basics",
+      "status": "draft",
+      "rationale_uk": "Базова навичка для цієї предметної операції."
+    },
+    {
+      "id": "math.skill.progression_term",
+      "subject": "math",
+      "prerequisites": [
+        "math.skill.number_representation"
+      ],
+      "title_uk": "math.skill.progression_term",
+      "status": "draft",
+      "rationale_uk": "Потрібна передумова: math.skill.number_representation"
+    },
+    {
+      "id": "math.skill.proportion",
+      "subject": "math",
+      "prerequisites": [],
+      "title_uk": "пропорції",
+      "status": "draft",
+      "rationale_uk": "Базова навичка для цієї предметної операції."
+    },
+    {
+      "id": "math.skill.quadratic_equation",
+      "subject": "math",
+      "prerequisites": [
+        "math.skill.linear_transposition"
+      ],
+      "title_uk": "квадратні рівняння",
+      "status": "draft",
+      "rationale_uk": "Потрібна передумова: math.skill.linear_transposition"
+    },
+    {
+      "id": "math.skill.quadratic_inequality",
+      "subject": "math",
+      "prerequisites": [
+        "math.skill.quadratic_equation"
+      ],
+      "title_uk": "квадратні нерівності",
+      "status": "draft",
+      "rationale_uk": "Потрібна передумова: math.skill.quadratic_equation"
+    },
+    {
+      "id": "math.skill.quadrilateral_geometry",
+      "subject": "math",
+      "prerequisites": [
+        "math.skill.geometry_model"
+      ],
+      "title_uk": "геометрія чотирикутника",
+      "status": "draft",
+      "rationale_uk": "Потрібна передумова: math.skill.geometry_model"
+    },
+    {
+      "id": "math.skill.range",
+      "subject": "math",
+      "prerequisites": [
+        "math.skill.statistics"
+      ],
+      "title_uk": "розмах",
+      "status": "draft",
+      "rationale_uk": "Потрібна передумова: math.skill.statistics"
+    },
+    {
+      "id": "math.skill.rational_equation",
+      "subject": "math",
+      "prerequisites": [
+        "math.skill.linear_transposition"
+      ],
+      "title_uk": "дробово-раціональні рівняння",
+      "status": "draft",
+      "rationale_uk": "Потрібна передумова: math.skill.linear_transposition"
+    },
+    {
+      "id": "math.skill.rational_exponent",
+      "subject": "math",
+      "prerequisites": [
+        "math.skill.exponent_product"
+      ],
+      "title_uk": "раціональний показник",
+      "status": "draft",
+      "rationale_uk": "Потрібна передумова: math.skill.exponent_product"
+    },
+    {
+      "id": "math.skill.rational_simplification",
+      "subject": "math",
+      "prerequisites": [
+        "math.skill.fraction_operations"
+      ],
+      "title_uk": "math.skill.rational_simplification",
+      "status": "draft",
+      "rationale_uk": "Потрібна передумова: math.skill.fraction_operations"
+    },
+    {
+      "id": "math.skill.root_properties",
+      "subject": "math",
+      "prerequisites": [
+        "math.skill.exponent_product"
+      ],
+      "title_uk": "math.skill.root_properties",
+      "status": "draft",
+      "rationale_uk": "Потрібна передумова: math.skill.exponent_product"
+    },
+    {
+      "id": "math.skill.solid_angles",
+      "subject": "math",
+      "prerequisites": [
+        "math.skill.solid_units"
+      ],
+      "title_uk": "кути в стереометрії",
+      "status": "draft",
+      "rationale_uk": "Потрібна передумова: math.skill.solid_units"
+    },
+    {
+      "id": "math.skill.solid_units",
+      "subject": "math",
+      "prerequisites": [
+        "math.skill.geometry_model"
+      ],
+      "title_uk": "math.skill.solid_units",
+      "status": "draft",
+      "rationale_uk": "Потрібна передумова: math.skill.geometry_model"
+    },
+    {
+      "id": "math.skill.solid_volume",
+      "subject": "math",
+      "prerequisites": [
+        "math.skill.solid_units"
+      ],
+      "title_uk": "об’єм тіл",
+      "status": "draft",
+      "rationale_uk": "Потрібна передумова: math.skill.solid_units"
+    },
+    {
+      "id": "math.skill.spatial_coordinates",
+      "subject": "math",
+      "prerequisites": [
+        "math.skill.coordinate_geometry"
+      ],
+      "title_uk": "координати в просторі",
+      "status": "draft",
+      "rationale_uk": "Потрібна передумова: math.skill.coordinate_geometry"
+    },
+    {
+      "id": "math.skill.spatial_vectors",
+      "subject": "math",
+      "prerequisites": [
+        "math.skill.spatial_coordinates"
+      ],
+      "title_uk": "вектори в просторі",
+      "status": "draft",
+      "rationale_uk": "Потрібна передумова: math.skill.spatial_coordinates"
+    },
+    {
+      "id": "math.skill.statistics",
+      "subject": "math",
+      "prerequisites": [],
+      "title_uk": "статистичні характеристики",
+      "status": "draft",
+      "rationale_uk": "Базова навичка для цієї предметної операції."
+    },
+    {
+      "id": "math.skill.surface_area",
+      "subject": "math",
+      "prerequisites": [
+        "math.skill.solid_units"
+      ],
+      "title_uk": "площа поверхні тіл",
+      "status": "draft",
+      "rationale_uk": "Потрібна передумова: math.skill.solid_units"
+    },
+    {
+      "id": "math.skill.systems",
+      "subject": "math",
+      "prerequisites": [
+        "math.skill.linear_transposition"
+      ],
+      "title_uk": "math.skill.systems",
+      "status": "draft",
+      "rationale_uk": "Потрібна передумова: math.skill.linear_transposition"
+    },
+    {
+      "id": "math.skill.triangle_geometry",
+      "subject": "math",
+      "prerequisites": [
+        "math.skill.geometry_model"
+      ],
+      "title_uk": "геометрія трикутника",
+      "status": "draft",
+      "rationale_uk": "Потрібна передумова: math.skill.geometry_model"
+    },
+    {
+      "id": "math.skill.trig_equation",
+      "subject": "math",
+      "prerequisites": [
+        "math.skill.trig_identity"
+      ],
+      "title_uk": "math.skill.trig_equation",
+      "status": "draft",
+      "rationale_uk": "Потрібна передумова: math.skill.trig_identity"
+    },
+    {
+      "id": "math.skill.trig_identity",
+      "subject": "math",
+      "prerequisites": [
+        "math.skill.trig_values"
+      ],
+      "title_uk": "math.skill.trig_identity",
+      "status": "draft",
+      "rationale_uk": "Потрібна передумова: math.skill.trig_values"
+    },
+    {
+      "id": "math.skill.trig_radian",
+      "subject": "math",
+      "prerequisites": [],
+      "title_uk": "math.skill.trig_radian",
+      "status": "draft",
+      "rationale_uk": "Базова навичка для цієї предметної операції."
+    },
+    {
+      "id": "math.skill.trig_values",
+      "subject": "math",
+      "prerequisites": [
+        "math.skill.trig_radian"
+      ],
+      "title_uk": "значення тригонометричних функцій",
+      "status": "draft",
+      "rationale_uk": "Потрібна передумова: math.skill.trig_radian"
+    },
+    {
+      "id": "math.skill.vector_collinearity",
+      "subject": "math",
+      "prerequisites": [
+        "math.skill.vector_coordinates"
+      ],
+      "title_uk": "колінеарність векторів",
+      "status": "draft",
+      "rationale_uk": "Потрібна передумова: math.skill.vector_coordinates"
+    },
+    {
+      "id": "math.skill.vector_coordinates",
+      "subject": "math",
+      "prerequisites": [
+        "math.skill.coordinate_geometry"
+      ],
+      "title_uk": "math.skill.vector_coordinates",
+      "status": "draft",
+      "rationale_uk": "Потрібна передумова: math.skill.coordinate_geometry"
+    },
+    {
+      "id": "math.skill.vector_dot_product",
+      "subject": "math",
+      "prerequisites": [
+        "math.skill.vector_coordinates"
+      ],
+      "title_uk": "скалярний добуток векторів",
+      "status": "draft",
+      "rationale_uk": "Потрібна передумова: math.skill.vector_coordinates"
+    },
+    {
+      "id": "math.skill.vieta_equation",
+      "subject": "math",
+      "prerequisites": [
+        "math.skill.quadratic_equation"
+      ],
+      "title_uk": "теорема Вієта",
+      "status": "draft",
+      "rationale_uk": "Потрібна передумова: math.skill.quadratic_equation"
+    },
+    {
+      "id": "math.skill.volume_of_revolution",
+      "subject": "math",
+      "prerequisites": [
+        "math.skill.solid_units"
+      ],
+      "title_uk": "об’єм тіл обертання",
+      "status": "draft",
+      "rationale_uk": "Потрібна передумова: math.skill.solid_units"
+    },
+    {
+      "id": "math.skill.word_problem",
+      "subject": "math",
+      "prerequisites": [
+        "math.skill.number_representation"
+      ],
+      "title_uk": "math.skill.word_problem",
+      "status": "draft",
+      "rationale_uk": "Потрібна передумова: math.skill.number_representation"
+    },
+    {
+      "id": "ukr.skill.adjective",
+      "subject": "ukr",
+      "prerequisites": [
+        "ukr.skill.orthography"
+      ],
+      "title_uk": "ukr.skill.adjective",
+      "status": "draft",
+      "rationale_uk": "Потрібна передумова: ukr.skill.orthography"
+    },
+    {
+      "id": "ukr.skill.alternation",
+      "subject": "ukr",
+      "prerequisites": [
+        "ukr.skill.orthography"
+      ],
+      "title_uk": "ukr.skill.alternation",
+      "status": "draft",
+      "rationale_uk": "Потрібна передумова: ukr.skill.orthography"
+    },
+    {
+      "id": "ukr.skill.apostrophe",
+      "subject": "ukr",
+      "prerequisites": [
+        "ukr.skill.orthography"
+      ],
+      "title_uk": "ukr.skill.apostrophe",
+      "status": "draft",
+      "rationale_uk": "Потрібна передумова: ukr.skill.orthography"
+    },
+    {
+      "id": "ukr.skill.comma",
+      "subject": "ukr",
+      "prerequisites": [
+        "ukr.skill.orthography"
+      ],
+      "title_uk": "ukr.skill.comma",
+      "status": "draft",
+      "rationale_uk": "Потрібна передумова: ukr.skill.orthography"
+    },
+    {
+      "id": "ukr.skill.consonant_simplification",
+      "subject": "ukr",
+      "prerequisites": [
+        "ukr.skill.orthography"
+      ],
+      "title_uk": "ukr.skill.consonant_simplification",
+      "status": "draft",
+      "rationale_uk": "Потрібна передумова: ukr.skill.orthography"
+    },
+    {
+      "id": "ukr.skill.dash",
+      "subject": "ukr",
+      "prerequisites": [
+        "ukr.skill.orthography"
+      ],
+      "title_uk": "ukr.skill.dash",
+      "status": "draft",
+      "rationale_uk": "Потрібна передумова: ukr.skill.orthography"
+    },
+    {
+      "id": "ukr.skill.declension",
+      "subject": "ukr",
+      "prerequisites": [
+        "ukr.skill.orthography"
+      ],
+      "title_uk": "ukr.skill.declension",
+      "status": "draft",
+      "rationale_uk": "Потрібна передумова: ukr.skill.orthography"
+    },
+    {
+      "id": "ukr.skill.double_consonants",
+      "subject": "ukr",
+      "prerequisites": [
+        "ukr.skill.orthography"
+      ],
+      "title_uk": "ukr.skill.double_consonants",
+      "status": "draft",
+      "rationale_uk": "Потрібна передумова: ukr.skill.orthography"
+    },
+    {
+      "id": "ukr.skill.lexical_norm",
+      "subject": "ukr",
+      "prerequisites": [
+        "ukr.skill.orthography"
+      ],
+      "title_uk": "ukr.skill.lexical_norm",
+      "status": "draft",
+      "rationale_uk": "Потрібна передумова: ukr.skill.orthography"
+    },
+    {
+      "id": "ukr.skill.noun",
+      "subject": "ukr",
+      "prerequisites": [
+        "ukr.skill.orthography"
+      ],
+      "title_uk": "ukr.skill.noun",
+      "status": "draft",
+      "rationale_uk": "Потрібна передумова: ukr.skill.orthography"
+    },
+    {
+      "id": "ukr.skill.numeral",
+      "subject": "ukr",
+      "prerequisites": [
+        "ukr.skill.orthography"
+      ],
+      "title_uk": "ukr.skill.numeral",
+      "status": "draft",
+      "rationale_uk": "Потрібна передумова: ukr.skill.orthography"
+    },
+    {
+      "id": "ukr.skill.orthoepy",
+      "subject": "ukr",
+      "prerequisites": [
+        "ukr.skill.sound_analysis"
+      ],
+      "title_uk": "ukr.skill.orthoepy",
+      "status": "draft",
+      "rationale_uk": "Потрібна передумова: ukr.skill.sound_analysis"
+    },
+    {
+      "id": "ukr.skill.orthography",
+      "subject": "ukr",
+      "prerequisites": [],
+      "title_uk": "ukr.skill.orthography",
+      "status": "draft",
+      "rationale_uk": "Базова навичка для цієї предметної операції."
+    },
+    {
+      "id": "ukr.skill.phonetic_change",
+      "subject": "ukr",
+      "prerequisites": [
+        "ukr.skill.sound_analysis"
+      ],
+      "title_uk": "ukr.skill.phonetic_change",
+      "status": "draft",
+      "rationale_uk": "Потрібна передумова: ukr.skill.sound_analysis"
+    },
+    {
+      "id": "ukr.skill.phraseology",
+      "subject": "ukr",
+      "prerequisites": [
+        "ukr.skill.orthography"
+      ],
+      "title_uk": "ukr.skill.phraseology",
+      "status": "draft",
+      "rationale_uk": "Потрібна передумова: ukr.skill.orthography"
+    },
+    {
+      "id": "ukr.skill.prefix_spelling",
+      "subject": "ukr",
+      "prerequisites": [
+        "ukr.skill.orthography"
+      ],
+      "title_uk": "ukr.skill.prefix_spelling",
+      "status": "draft",
+      "rationale_uk": "Потрібна передумова: ukr.skill.orthography"
+    },
+    {
+      "id": "ukr.skill.pronoun",
+      "subject": "ukr",
+      "prerequisites": [
+        "ukr.skill.orthography"
+      ],
+      "title_uk": "ukr.skill.pronoun",
+      "status": "draft",
+      "rationale_uk": "Потрібна передумова: ukr.skill.orthography"
+    },
+    {
+      "id": "ukr.skill.punctuation",
+      "subject": "ukr",
+      "prerequisites": [
+        "ukr.skill.orthography"
+      ],
+      "title_uk": "ukr.skill.punctuation",
+      "status": "draft",
+      "rationale_uk": "Потрібна передумова: ukr.skill.orthography"
+    },
+    {
+      "id": "ukr.skill.sentence_structure",
+      "subject": "ukr",
+      "prerequisites": [
+        "ukr.skill.orthography"
+      ],
+      "title_uk": "ukr.skill.sentence_structure",
+      "status": "draft",
+      "rationale_uk": "Потрібна передумова: ukr.skill.orthography"
+    },
+    {
+      "id": "ukr.skill.soft_sign",
+      "subject": "ukr",
+      "prerequisites": [
+        "ukr.skill.orthography"
+      ],
+      "title_uk": "ukr.skill.soft_sign",
+      "status": "draft",
+      "rationale_uk": "Потрібна передумова: ukr.skill.orthography"
+    },
+    {
+      "id": "ukr.skill.sound_analysis",
+      "subject": "ukr",
+      "prerequisites": [],
+      "title_uk": "ukr.skill.sound_analysis",
+      "status": "draft",
+      "rationale_uk": "Базова навичка для цієї предметної операції."
+    },
+    {
+      "id": "ukr.skill.sound_classification",
+      "subject": "ukr",
+      "prerequisites": [
+        "ukr.skill.sound_analysis"
+      ],
+      "title_uk": "ukr.skill.sound_classification",
+      "status": "draft",
+      "rationale_uk": "Потрібна передумова: ukr.skill.sound_analysis"
+    },
+    {
+      "id": "ukr.skill.stress",
+      "subject": "ukr",
+      "prerequisites": [],
+      "title_uk": "ukr.skill.stress",
+      "status": "draft",
+      "rationale_uk": "Базова навичка для цієї предметної операції."
+    },
+    {
+      "id": "ukr.skill.stylistics",
+      "subject": "ukr",
+      "prerequisites": [
+        "ukr.skill.orthography"
+      ],
+      "title_uk": "ukr.skill.stylistics",
+      "status": "draft",
+      "rationale_uk": "Потрібна передумова: ukr.skill.orthography"
+    },
+    {
+      "id": "ukr.skill.suffixes",
+      "subject": "ukr",
+      "prerequisites": [
+        "ukr.skill.orthography"
+      ],
+      "title_uk": "ukr.skill.suffixes",
+      "status": "draft",
+      "rationale_uk": "Потрібна передумова: ukr.skill.orthography"
+    },
+    {
+      "id": "ukr.skill.syllables",
+      "subject": "ukr",
+      "prerequisites": [
+        "ukr.skill.sound_analysis"
+      ],
+      "title_uk": "ukr.skill.syllables",
+      "status": "draft",
+      "rationale_uk": "Потрібна передумова: ukr.skill.sound_analysis"
+    },
+    {
+      "id": "ukr.skill.synonyms",
+      "subject": "ukr",
+      "prerequisites": [
+        "ukr.skill.orthography"
+      ],
+      "title_uk": "ukr.skill.synonyms",
+      "status": "draft",
+      "rationale_uk": "Потрібна передумова: ukr.skill.orthography"
+    },
+    {
+      "id": "ukr.skill.verb",
+      "subject": "ukr",
+      "prerequisites": [
+        "ukr.skill.orthography"
+      ],
+      "title_uk": "ukr.skill.verb",
+      "status": "draft",
+      "rationale_uk": "Потрібна передумова: ukr.skill.orthography"
+    },
+    {
+      "id": "ukr.skill.word_combination",
+      "subject": "ukr",
+      "prerequisites": [
+        "ukr.skill.orthography"
+      ],
+      "title_uk": "ukr.skill.word_combination",
+      "status": "draft",
+      "rationale_uk": "Потрібна передумова: ukr.skill.orthography"
+    }
+  ]
+}

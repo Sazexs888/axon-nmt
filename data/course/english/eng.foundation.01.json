@@ -1,0 +1,220 @@
+{
+  "id": "eng.foundation.01",
+  "subject_id": "english",
+  "module_id": "foundation_a1_a2",
+  "title": "З нуля: займенники, дієслово to be та порядок слів",
+  "status": "draft",
+  "source_refs": [
+    "eng.program.grammar_b1"
+  ],
+  "estimated_minutes": 25,
+  "goal": "Ти навчишся будувати базові англійські речення з нуля за схемою SVO та правильно вживати am / is / are.",
+  "why_this_matters": "Без чіткого розуміння підмета, дієслова to be і сталого порядку слів неможливо ні говорити в подорожі, ні розв’язувати тести НМТ.",
+  "theory": [
+    {
+      "heading": "Порядок слів (SVO)",
+      "text": "В англійській мові майже кожне розповідне речення будується за схемою: Підмет (Subject) + Присудок/Дієслово (Verb) + Додаток (Object). Наприклад: «I drink coffee» (Я п’ю каву). Пропускати підмет (як в українській «Холодно» чи «Піду додому») не можна — завжди потрібен підмет: «It is cold», «I will go home»."
+    },
+    {
+      "heading": "Дієслово to be (am/is/are)",
+      "text": "Коли в українському реченні немає дії («Я студент», «Київ великий», «Ми готові»), в англійській обов’язково ставимо форму to be: I am (I’m), He/She/It is (He’s/She’s/It’s), You/We/They are (You’re/We’re/They’re)."
+    },
+    {
+      "heading": "Заперечення й питання з to be",
+      "text": "Для заперечення додаємо not після am/is/are: «She is not (isn’t) tired». Для питання ставимо am/is/are перед підметом: «Are you ready?», «Is he at work?». Допоміжне do/does з to be НЕ вживається."
+    },
+    {
+      "heading": "Особові та присвійні займенники",
+      "text": "Розрізняй підмет (I, you, he, she, it, we, they) і присвійний займенник перед іменником (my, your, his, her, its, our, their). Наприклад: «This is my passport» (Це мій паспорт), але «I have a passport»."
+    },
+    {
+      "heading": "Конструкції It is та There is",
+      "text": "Про погоду, час або відстань завжди починай з It is: «It is sunny», «It is 5 o’clock». Коли говориш, що щось десь є або знаходиться, використовуй There is (однина) / There are (множина): «There is a cafe near the hotel»."
+    },
+    {
+      "heading": "Короткі відповіді з to be",
+      "text": "На запитання з to be відповідай коротко з тим самим дієсловом: «Are you from Kyiv? — Yes, I am / No, I’m not». Ніколи не скорочуй ствердну коротку відповідь: правильно «Yes, she is», а не «Yes, she’s»."
+    }
+  ],
+  "worked_examples": [
+    {
+      "prompt": "Переклади: «Вона лікарка».",
+      "solution": "She is a doctor.",
+      "explanation": "Є підмет She, дієслово-зв’язка is (бо немає дії) й артикль a перед професією в однині."
+    },
+    {
+      "prompt": "Утвори питання: «They are from Lviv».",
+      "solution": "Are they from Lviv?",
+      "explanation": "Виносимо are на перше місце перед підметом they."
+    },
+    {
+      "prompt": "Переклади: «Зараз холодно, але ми готові».",
+      "solution": "It is cold now, but we are ready.",
+      "explanation": "Перша частина безособова → It is; друга має підмет we → are."
+    }
+  ],
+  "common_traps": [
+    {
+      "trap": "«Do you are ready?» або «Is cold today».",
+      "fix": "З to be не вживаємо do/does, а безособові речення завжди починаємо з It: «Are you ready?», «It is cold today»."
+    },
+    {
+      "trap": "«Yes, she’s» у короткій відповіді.",
+      "fix": "Правильно повністю: «Yes, she is»."
+    }
+  ],
+  "summary": [
+    "Порядок слів: Підмет + Дієслово + Додаток (+ Місце + Час).",
+    "I am · He/She/It is · You/We/They are.",
+    "Безособові речення завжди мають підмет It або There.",
+    "Конструкція There is/are показує наявність предмета у певному місці.",
+    "У ствердній короткій відповіді з to be скорочення не ставимо (Yes, I am)."
+  ],
+  "cards": [
+    {
+      "front": "I / he / they + to be",
+      "back": "I am / he is / they are"
+    },
+    {
+      "front": "Як спитати з to be?",
+      "back": "Перенести am/is/are перед підметом (Are you ready?)"
+    },
+    {
+      "front": "Безособове «Холодно»",
+      "back": "It is cold. (обов’язковий підмет It)"
+    },
+    {
+      "front": "Є готель поруч",
+      "back": "There is a hotel nearby."
+    }
+  ],
+  "prerequisites": [],
+  "course_quality": "claude_written",
+  "mini_test": [
+    {
+      "id": "eng.foundation.01.check.01",
+      "prompt": "My friends ___ from Ukraine.",
+      "choices": [
+        "is",
+        "am",
+        "are",
+        "be"
+      ],
+      "answer": 2,
+      "hint": "My friends = they (множина).",
+      "explanation": {
+        "idea": "Для множини вживаємо are.",
+        "steps": [
+          "Визначаємо підмет: my friends (вони).",
+          "Для they форма to be — are."
+        ],
+        "answer": "Правильна відповідь: are.",
+        "wrong_options": [
+          "«is» — лише для однини (he/she/it)",
+          "«am» — лише для I",
+          "«be» — інфінітив без узгодження"
+        ]
+      }
+    },
+    {
+      "id": "eng.foundation.01.check.02",
+      "prompt": "Choose the correct sentence:",
+      "choices": [
+        "Is very warm today.",
+        "It is very warm today.",
+        "Today warm very is.",
+        "It are very warm today."
+      ],
+      "answer": 1,
+      "hint": "В англійській не можна пропускати підмет.",
+      "explanation": {
+        "idea": "У безособових реченнях про погоду потрібен підмет It + is.",
+        "steps": [
+          "Потрібен формальний підмет It.",
+          "Дієслово — is."
+        ],
+        "answer": "Правильна відповідь: It is very warm today.",
+        "wrong_options": [
+          "«Is very warm today.» — Перший варіант без підмета",
+          "«Today warm very is.» — хаотичний порядок слів",
+          "«It are very warm today.» — помилка узгодження It are"
+        ]
+      }
+    },
+    {
+      "id": "eng.foundation.01.check.03",
+      "prompt": "___ your brother at home now?",
+      "choices": [
+        "Is",
+        "Does",
+        "Do",
+        "Are"
+      ],
+      "answer": 0,
+      "hint": "У реченні немає дії — лише місце перебування.",
+      "explanation": {
+        "idea": "З to be питання ставимо через Is/Are, без do/does.",
+        "steps": [
+          "Your brother = he.",
+          "Отже, на початку ставимо Is."
+        ],
+        "answer": "Правильна відповідь: Is.",
+        "wrong_options": [
+          "«Does» — допоміжне для дії у 3-й особі однини, не для to be",
+          "«Do» — допоміжне для дієслів дії, а тут у реченні немає дії",
+          "«Are» — вживається для множини або займенника you, а не для your sister"
+        ]
+      }
+    },
+    {
+      "id": "eng.foundation.01.check.04",
+      "prompt": "___ a good hotel near the train station.",
+      "choices": [
+        "It is",
+        "Is",
+        "There are",
+        "There is"
+      ],
+      "answer": 3,
+      "hint": "Йдеться про наявність об’єкта в певному місці (однина).",
+      "explanation": {
+        "idea": "Конструкція There is позначає наявність чогось в одному місці.",
+        "steps": [
+          "Визначаємо тип речення: повідомлення про наявність готелю.",
+          "Оскільки a good hotel — однина, обираємо There is."
+        ],
+        "answer": "Правильна відповідь: There is.",
+        "wrong_options": [
+          "«It is» — не передає наявність об’єкта в місці",
+          "«Is» — пропущено формальний підмет",
+          "«There are» — для множини"
+        ]
+      }
+    },
+    {
+      "id": "eng.foundation.01.check.05",
+      "prompt": "Is your sister at home? — Yes, ___.",
+      "choices": [
+        "she’s",
+        "she does",
+        "she is",
+        "it is"
+      ],
+      "answer": 2,
+      "hint": "У ствердній короткій відповіді форма to be не скорочується.",
+      "explanation": {
+        "idea": "Питання з is → відповідь Yes, she is.",
+        "steps": [
+          "Підмет your sister замінюємо на she.",
+          "Ствердну коротку відповідь пишемо повністю: she is."
+        ],
+        "answer": "Правильна відповідь: she is.",
+        "wrong_options": [
+          "«she’s» — скорочення у ствердній короткій відповіді заборонене",
+          "«she does» — інше допоміжне дієслово",
+          "«it is» — sister це she, а не it"
+        ]
+      }
+    }
+  ]
+}

@@ -1,0 +1,855 @@
+RUN 1 START 2026-11-14 16:20:42
+| Перевірка | Результат | Час |
+|---|---:|---:|
+| motion CSS audit | OK | 0.0s |
+| content | OK | 0.1s |
+| service-worker manifest | OK | 0.1s |
+| course structure | OK | 0.1s |
+| course quality audit | OK | 0.4s |
+| course index | OK | 0.1s |
+| official math bank | OK | 0.1s |
+| official language banks | OK | 12.0s |
+| English vocabulary | OK | 0.1s |
+| math program coverage | OK | 0.1s |
+| audit | OK | 4.2s |
+| visual audit | OK | 0.1s |
+| generator | OK | 0.2s |
+| review packet | OK | 0.2s |
+| math review packet | OK | 0.4s |
+| contrast | OK | 0.0s |
+| Gemini theme contrast | OK | 0.0s |
+| Gemini reference audit | OK | 0.0s |
+| pilot freeze dry-run | OK | 0.3s |
+| Python tests | OK | 193.9s |
+| JS syntax app.js | OK | 0.1s |
+| JS syntax app_state.js | OK | 0.1s |
+| JS syntax appearance.js | OK | 0.1s |
+| JS syntax ai.js | OK | 0.1s |
+| JS syntax explainer.js | OK | 0.1s |
+| JS syntax pet.js | OK | 0.1s |
+| JS syntax accessories.js | OK | 0.1s |
+| JS syntax atomik.js | OK | 0.1s |
+| JS syntax bubble.js | OK | 0.1s |
+| JS syntax chorna_dira.js | OK | 0.1s |
+| JS syntax kometa.js | OK | 0.1s |
+| JS syntax molekula.js | OK | 0.1s |
+| JS syntax pet.js | OK | 0.1s |
+| JS syntax pixel.js | OK | 0.1s |
+| JS syntax planetka.js | OK | 0.1s |
+| JS syntax sigma.js | OK | 0.1s |
+| JS syntax sonechko.js | OK | 0.1s |
+| JS syntax space_fx.js | OK | 0.1s |
+| JS syntax teabit.js | OK | 0.1s |
+| JS syntax ui.js | OK | 0.1s |
+| JS syntax atom.js | OK | 0.1s |
+| JS syntax attempt_store.js | OK | 0.1s |
+| JS syntax card_games.js | OK | 0.1s |
+| JS syntax cards.js | OK | 0.1s |
+| JS syntax content_loader.js | OK | 0.1s |
+| JS syntax content_queries.js | OK | 0.1s |
+| JS syntax course.js | OK | 0.1s |
+| JS syntax dom.js | OK | 0.1s |
+| JS syntax exam_builder.js | OK | 0.1s |
+| JS syntax feedback.js | OK | 0.1s |
+| JS syntax figures.js | OK | 0.1s |
+| JS syntax focus_tools.js | OK | 0.1s |
+| JS syntax gemini_themes.js | OK | 0.1s |
+| JS syntax keyboard.js | OK | 0.1s |
+| JS syntax learning_tools.js | OK | 0.1s |
+| JS syntax math_render.js | OK | 0.1s |
+| JS syntax model.js | OK | 0.1s |
+| JS syntax pilot.js | OK | 0.1s |
+| JS syntax placement.js | OK | 0.1s |
+| JS syntax placement_ui.js | OK | 0.1s |
+| JS syntax question_response.js | OK | 0.1s |
+| JS syntax quiz.js | OK | 0.1s |
+| JS syntax recommenders.js | OK | 0.1s |
+| JS syntax session_draft.js | OK | 0.1s |
+| JS syntax sound.js | OK | 0.1s |
+| JS syntax state_store.js | OK | 0.1s |
+| JS syntax sw.js | OK | 0.1s |
+| JS syntax katex.min.js | OK | 0.1s |
+| JS syntax diagnostics.js | OK | 0.1s |
+| JS syntax error_log.js | OK | 0.1s |
+| JS syntax lesson.js | OK | 0.1s |
+| JS syntax progress.js | OK | 0.1s |
+| JS syntax subject_hub.js | OK | 0.1s |
+| JS syntax subjects.js | OK | 0.1s |
+| JS syntax visual_textures.js | OK | 0.1s |
+| Node tests | OK | 3.6s |
+| quick simulation | OK | 36.4s |
+| HMT baseline | OK | 0.5s |
+| Firefox smoke | OK | 18.3s |
+| Firefox accessibility names | OK | 7.9s |
+| Firefox course reader | OK | 7.4s |
+| Firefox motion | OK | 9.4s |
+| Firefox images | OK | 20.6s |
+| Firefox math-all | OK | 13.6s |
+| Firefox screens | OK | 114.5s |
+| Firefox performance | OK | 5.6s |
+| Firefox offline | OK | 9.5s |
+RUN 1 EXIT 0
+RUN 2 START 2026-11-14 16:28:29
+| Перевірка | Результат | Час |
+|---|---:|---:|
+| motion CSS audit | OK | 0.1s |
+| content | OK | 0.2s |
+| service-worker manifest | OK | 0.1s |
+| course structure | OK | 0.1s |
+| course quality audit | OK | 0.4s |
+| course index | OK | 0.1s |
+| official math bank | OK | 0.2s |
+| official language banks | OK | 12.2s |
+| English vocabulary | OK | 0.1s |
+| math program coverage | OK | 0.1s |
+| audit | OK | 4.3s |
+| visual audit | OK | 0.1s |
+| generator | OK | 0.2s |
+| review packet | OK | 0.2s |
+| math review packet | OK | 0.4s |
+| contrast | OK | 0.1s |
+| Gemini theme contrast | OK | 0.0s |
+| Gemini reference audit | OK | 0.0s |
+| pilot freeze dry-run | OK | 0.3s |
+| Python tests | OK | 199.8s |
+| JS syntax app.js | OK | 0.1s |
+| JS syntax app_state.js | OK | 0.1s |
+| JS syntax appearance.js | OK | 0.1s |
+| JS syntax ai.js | OK | 0.1s |
+| JS syntax explainer.js | OK | 0.1s |
+| JS syntax pet.js | OK | 0.1s |
+| JS syntax accessories.js | OK | 0.1s |
+| JS syntax atomik.js | OK | 0.1s |
+| JS syntax bubble.js | OK | 0.1s |
+| JS syntax chorna_dira.js | OK | 0.1s |
+| JS syntax kometa.js | OK | 0.1s |
+| JS syntax molekula.js | OK | 0.1s |
+| JS syntax pet.js | OK | 0.1s |
+| JS syntax pixel.js | OK | 0.1s |
+| JS syntax planetka.js | OK | 0.1s |
+| JS syntax sigma.js | OK | 0.1s |
+| JS syntax sonechko.js | OK | 0.1s |
+| JS syntax space_fx.js | OK | 0.1s |
+| JS syntax teabit.js | OK | 0.1s |
+| JS syntax ui.js | OK | 0.1s |
+| JS syntax atom.js | OK | 0.1s |
+| JS syntax attempt_store.js | OK | 0.1s |
+| JS syntax card_games.js | OK | 0.1s |
+| JS syntax cards.js | OK | 0.2s |
+| JS syntax content_loader.js | OK | 0.1s |
+| JS syntax content_queries.js | OK | 0.1s |
+| JS syntax course.js | OK | 0.1s |
+| JS syntax dom.js | OK | 0.1s |
+| JS syntax exam_builder.js | OK | 0.1s |
+| JS syntax feedback.js | OK | 0.1s |
+| JS syntax figures.js | OK | 0.1s |
+| JS syntax focus_tools.js | OK | 0.1s |
+| JS syntax gemini_themes.js | OK | 0.1s |
+| JS syntax keyboard.js | OK | 0.1s |
+| JS syntax learning_tools.js | OK | 0.1s |
+| JS syntax math_render.js | OK | 0.1s |
+| JS syntax model.js | OK | 0.1s |
+| JS syntax pilot.js | OK | 0.1s |
+| JS syntax placement.js | OK | 0.1s |
+| JS syntax placement_ui.js | OK | 0.1s |
+| JS syntax question_response.js | OK | 0.1s |
+| JS syntax quiz.js | OK | 0.1s |
+| JS syntax recommenders.js | OK | 0.1s |
+| JS syntax session_draft.js | OK | 0.1s |
+| JS syntax sound.js | OK | 0.1s |
+| JS syntax state_store.js | OK | 0.1s |
+| JS syntax sw.js | OK | 0.1s |
+| JS syntax katex.min.js | OK | 0.1s |
+| JS syntax diagnostics.js | OK | 0.1s |
+| JS syntax error_log.js | OK | 0.1s |
+| JS syntax lesson.js | OK | 0.1s |
+| JS syntax progress.js | OK | 0.1s |
+| JS syntax subject_hub.js | OK | 0.1s |
+| JS syntax subjects.js | OK | 0.1s |
+| JS syntax visual_textures.js | OK | 0.1s |
+| Node tests | OK | 3.7s |
+| quick simulation | OK | 39.2s |
+| HMT baseline | OK | 0.5s |
+| Firefox smoke | FAIL | 33.3s |
+| Firefox accessibility names | FAIL | 19.1s |
+| Firefox course reader | OK | 8.0s |
+| Firefox motion | OK | 8.7s |
+| Firefox images | OK | 17.2s |
+| Firefox math-all | OK | 7.3s |
+| Firefox screens | FAIL | 35.3s |
+| Firefox performance | OK | 5.2s |
+| Firefox offline | OK | 6.6s |
+
+FAIL: Firefox smoke
+QA FAILED: Умова браузерної перевірки не виконалась: document.querySelector('#page-practice')?.classList.contains('active') && Boolean(document.querySelector('#question-prompt')?.dataset.questionId); останнє значення=False; стан={'url': 'http://127.0.0.1:8091/app/#/home', 'dialogOpen': False, 'step': 'Крок 1 з 3', 'subjectsActive': False, 'onboardingDone': True}
+Завантажено інтерфейс: http://127.0.0.1:8091/app/
+
+FAIL: Firefox accessibility names
+QA FAILED: Умова браузерної перевірки не виконалась: document.querySelector('#page-placement')?.classList.contains('active'); останнє значення=False; стан={'url': 'http://127.0.0.1:8091/app/#/diagnostics', 'dialogOpen': False, 'step': 'Крок 1 з 3', 'subjectsActive': False, 'onboardingDone': True}
+Завантажено інтерфейс: http://127.0.0.1:8091/app/
+
+FAIL: Firefox screens
+QA FAILED: Умова браузерної перевірки не виконалась: document.querySelector('#page-home')?.classList.contains('active'); останнє значення=False; стан={'url': 'http://127.0.0.1:8091/app/#/practice', 'dialogOpen': False, 'step': 'Крок 1 з 3', 'subjectsActive': False, 'onboardingDone': True}
+Завантажено інтерфейс: http://127.0.0.1:8091/app/
+RUN 2 EXIT 1
+ISOLATED RUN 1 START 2026-11-14 16:35:50
+| Перевірка | Результат | Час |
+|---|---:|---:|
+| motion CSS audit | OK | 0.0s |
+| content | OK | 0.1s |
+| service-worker manifest | OK | 0.1s |
+| course structure | OK | 0.1s |
+| course quality audit | OK | 0.4s |
+| course index | OK | 0.1s |
+| official math bank | OK | 0.1s |
+| official language banks | OK | 13.7s |
+| English vocabulary | OK | 0.1s |
+| math program coverage | OK | 0.1s |
+| audit | OK | 4.3s |
+| visual audit | OK | 0.1s |
+| generator | OK | 0.3s |
+| review packet | OK | 0.2s |
+| math review packet | OK | 0.4s |
+| contrast | OK | 0.1s |
+| Gemini theme contrast | OK | 0.0s |
+| Gemini reference audit | OK | 0.0s |
+| pilot freeze dry-run | OK | 0.3s |
+| Python tests | OK | 195.6s |
+| JS syntax app.js | OK | 0.1s |
+| JS syntax app_state.js | OK | 0.1s |
+| JS syntax appearance.js | OK | 0.1s |
+| JS syntax ai.js | OK | 0.1s |
+| JS syntax explainer.js | OK | 0.1s |
+| JS syntax pet.js | OK | 0.1s |
+| JS syntax accessories.js | OK | 0.1s |
+| JS syntax atomik.js | OK | 0.2s |
+| JS syntax bubble.js | OK | 0.1s |
+| JS syntax chorna_dira.js | OK | 0.1s |
+| JS syntax kometa.js | OK | 0.1s |
+| JS syntax molekula.js | OK | 0.1s |
+| JS syntax pet.js | OK | 0.1s |
+| JS syntax pixel.js | OK | 0.2s |
+| JS syntax planetka.js | OK | 0.1s |
+| JS syntax sigma.js | OK | 0.1s |
+| JS syntax sonechko.js | OK | 0.1s |
+| JS syntax space_fx.js | OK | 0.1s |
+| JS syntax teabit.js | OK | 0.1s |
+| JS syntax ui.js | OK | 0.1s |
+| JS syntax atom.js | OK | 0.1s |
+| JS syntax attempt_store.js | OK | 0.1s |
+| JS syntax card_games.js | OK | 0.1s |
+| JS syntax cards.js | OK | 0.1s |
+| JS syntax content_loader.js | OK | 0.1s |
+| JS syntax content_queries.js | OK | 0.1s |
+| JS syntax course.js | OK | 0.1s |
+| JS syntax dom.js | OK | 0.1s |
+| JS syntax exam_builder.js | OK | 0.1s |
+| JS syntax feedback.js | OK | 0.1s |
+| JS syntax figures.js | OK | 0.1s |
+| JS syntax focus_tools.js | OK | 0.1s |
+| JS syntax gemini_themes.js | OK | 0.1s |
+| JS syntax keyboard.js | OK | 0.1s |
+| JS syntax learning_tools.js | OK | 0.2s |
+| JS syntax math_render.js | OK | 0.1s |
+| JS syntax model.js | OK | 0.1s |
+| JS syntax pilot.js | OK | 0.1s |
+| JS syntax placement.js | OK | 0.1s |
+| JS syntax placement_ui.js | OK | 0.2s |
+| JS syntax question_response.js | OK | 0.1s |
+| JS syntax quiz.js | OK | 0.1s |
+| JS syntax recommenders.js | OK | 0.1s |
+| JS syntax session_draft.js | OK | 0.1s |
+| JS syntax sound.js | OK | 0.2s |
+| JS syntax state_store.js | OK | 0.1s |
+| JS syntax sw.js | OK | 0.1s |
+| JS syntax katex.min.js | OK | 0.1s |
+| JS syntax diagnostics.js | OK | 0.1s |
+| JS syntax error_log.js | OK | 0.1s |
+| JS syntax lesson.js | OK | 0.1s |
+| JS syntax progress.js | OK | 0.1s |
+| JS syntax subject_hub.js | OK | 0.1s |
+| JS syntax subjects.js | OK | 0.1s |
+| JS syntax visual_textures.js | OK | 0.1s |
+| Node tests | OK | 3.9s |
+| quick simulation | OK | 36.5s |
+| HMT baseline | OK | 0.5s |
+| Firefox smoke | OK | 20.0s |
+| Firefox accessibility names | OK | 8.2s |
+| Firefox course reader | OK | 6.9s |
+| Firefox motion | OK | 8.6s |
+| Firefox images | OK | 16.8s |
+| Firefox math-all | OK | 12.0s |
+| Firefox screens | OK | 101.8s |
+| Firefox performance | OK | 5.6s |
+| Firefox offline | OK | 7.3s |
+ISOLATED RUN 1 EXIT 0
+ISOLATED RUN 2 START 2026-11-14 16:43:21
+| Перевірка | Результат | Час |
+|---|---:|---:|
+| motion CSS audit | OK | 0.0s |
+| content | OK | 0.1s |
+| service-worker manifest | OK | 0.1s |
+| course structure | OK | 0.1s |
+| course quality audit | OK | 0.4s |
+| course index | OK | 0.1s |
+| official math bank | OK | 0.1s |
+| official language banks | OK | 11.9s |
+| English vocabulary | OK | 0.1s |
+| math program coverage | OK | 0.1s |
+| audit | OK | 4.2s |
+| visual audit | OK | 0.1s |
+| generator | OK | 0.3s |
+| review packet | OK | 0.2s |
+| math review packet | OK | 0.4s |
+| contrast | OK | 0.1s |
+| Gemini theme contrast | OK | 0.0s |
+| Gemini reference audit | OK | 0.0s |
+| pilot freeze dry-run | OK | 0.3s |
+| Python tests | OK | 195.4s |
+| JS syntax app.js | OK | 0.1s |
+| JS syntax app_state.js | OK | 0.1s |
+| JS syntax appearance.js | OK | 0.1s |
+| JS syntax ai.js | OK | 0.1s |
+| JS syntax explainer.js | OK | 0.1s |
+| JS syntax pet.js | OK | 0.1s |
+| JS syntax accessories.js | OK | 0.1s |
+| JS syntax atomik.js | OK | 0.1s |
+| JS syntax bubble.js | OK | 0.1s |
+| JS syntax chorna_dira.js | OK | 0.1s |
+| JS syntax kometa.js | OK | 0.1s |
+| JS syntax molekula.js | OK | 0.1s |
+| JS syntax pet.js | OK | 0.1s |
+| JS syntax pixel.js | OK | 0.1s |
+| JS syntax planetka.js | OK | 0.1s |
+| JS syntax sigma.js | OK | 0.1s |
+| JS syntax sonechko.js | OK | 0.1s |
+| JS syntax space_fx.js | OK | 0.1s |
+| JS syntax teabit.js | OK | 0.1s |
+| JS syntax ui.js | OK | 0.1s |
+| JS syntax atom.js | OK | 0.1s |
+| JS syntax attempt_store.js | OK | 0.1s |
+| JS syntax card_games.js | OK | 0.1s |
+| JS syntax cards.js | OK | 0.1s |
+| JS syntax content_loader.js | OK | 0.1s |
+| JS syntax content_queries.js | OK | 0.1s |
+| JS syntax course.js | OK | 0.1s |
+| JS syntax dom.js | OK | 0.2s |
+| JS syntax exam_builder.js | OK | 0.1s |
+| JS syntax feedback.js | OK | 0.1s |
+| JS syntax figures.js | OK | 0.1s |
+| JS syntax focus_tools.js | OK | 0.1s |
+| JS syntax gemini_themes.js | OK | 0.1s |
+| JS syntax keyboard.js | OK | 0.1s |
+| JS syntax learning_tools.js | OK | 0.1s |
+| JS syntax math_render.js | OK | 0.1s |
+| JS syntax model.js | OK | 0.1s |
+| JS syntax pilot.js | OK | 0.1s |
+| JS syntax placement.js | OK | 0.1s |
+| JS syntax placement_ui.js | OK | 0.1s |
+| JS syntax question_response.js | OK | 0.1s |
+| JS syntax quiz.js | OK | 0.1s |
+| JS syntax recommenders.js | OK | 0.1s |
+| JS syntax session_draft.js | OK | 0.1s |
+| JS syntax sound.js | OK | 0.1s |
+| JS syntax state_store.js | OK | 0.1s |
+| JS syntax sw.js | OK | 0.1s |
+| JS syntax katex.min.js | OK | 0.1s |
+| JS syntax diagnostics.js | OK | 0.1s |
+| JS syntax error_log.js | OK | 0.1s |
+| JS syntax lesson.js | OK | 0.1s |
+| JS syntax progress.js | OK | 0.1s |
+| JS syntax subject_hub.js | OK | 0.1s |
+| JS syntax subjects.js | OK | 0.1s |
+| JS syntax visual_textures.js | OK | 0.1s |
+| Node tests | OK | 3.6s |
+| quick simulation | OK | 35.8s |
+| HMT baseline | OK | 0.5s |
+| Firefox smoke | OK | 18.6s |
+| Firefox accessibility names | OK | 7.8s |
+| Firefox course reader | OK | 7.4s |
+| Firefox motion | OK | 8.4s |
+| Firefox images | OK | 16.3s |
+| Firefox math-all | OK | 7.0s |
+| Firefox screens | OK | 82.0s |
+| Firefox performance | OK | 5.0s |
+| Firefox offline | OK | 7.0s |
+ISOLATED RUN 2 EXIT 0
+ISOLATED RUN 3 START 2026-11-14 16:50:22
+| Перевірка | Результат | Час |
+|---|---:|---:|
+| motion CSS audit | OK | 0.0s |
+| content | OK | 0.1s |
+| service-worker manifest | OK | 0.1s |
+| course structure | OK | 0.1s |
+| course quality audit | OK | 0.4s |
+| course index | OK | 0.1s |
+| official math bank | OK | 0.2s |
+| official language banks | OK | 11.9s |
+| English vocabulary | OK | 0.1s |
+| math program coverage | OK | 0.1s |
+| audit | OK | 4.3s |
+| visual audit | OK | 0.1s |
+| generator | OK | 0.3s |
+| review packet | OK | 0.2s |
+| math review packet | OK | 0.5s |
+| contrast | OK | 0.1s |
+| Gemini theme contrast | OK | 0.0s |
+| Gemini reference audit | OK | 0.0s |
+| pilot freeze dry-run | OK | 0.4s |
+| Python tests | OK | 195.4s |
+| JS syntax app.js | OK | 0.1s |
+| JS syntax app_state.js | OK | 0.1s |
+| JS syntax appearance.js | OK | 0.1s |
+| JS syntax ai.js | OK | 0.1s |
+| JS syntax explainer.js | OK | 0.1s |
+| JS syntax pet.js | OK | 0.1s |
+| JS syntax accessories.js | OK | 0.1s |
+| JS syntax atomik.js | OK | 0.1s |
+| JS syntax bubble.js | OK | 0.1s |
+| JS syntax chorna_dira.js | OK | 0.1s |
+| JS syntax kometa.js | OK | 0.1s |
+| JS syntax molekula.js | OK | 0.1s |
+| JS syntax pet.js | OK | 0.1s |
+| JS syntax pixel.js | OK | 0.1s |
+| JS syntax planetka.js | OK | 0.1s |
+| JS syntax sigma.js | OK | 0.1s |
+| JS syntax sonechko.js | OK | 0.1s |
+| JS syntax space_fx.js | OK | 0.1s |
+| JS syntax teabit.js | OK | 0.1s |
+| JS syntax ui.js | OK | 0.1s |
+| JS syntax atom.js | OK | 0.1s |
+| JS syntax attempt_store.js | OK | 0.1s |
+| JS syntax card_games.js | OK | 0.1s |
+| JS syntax cards.js | OK | 0.1s |
+| JS syntax content_loader.js | OK | 0.1s |
+| JS syntax content_queries.js | OK | 0.1s |
+| JS syntax course.js | OK | 0.1s |
+| JS syntax dom.js | OK | 0.1s |
+| JS syntax exam_builder.js | OK | 0.1s |
+| JS syntax feedback.js | OK | 0.1s |
+| JS syntax figures.js | OK | 0.1s |
+| JS syntax focus_tools.js | OK | 0.1s |
+| JS syntax gemini_themes.js | OK | 0.1s |
+| JS syntax keyboard.js | OK | 0.1s |
+| JS syntax learning_tools.js | OK | 0.1s |
+| JS syntax math_render.js | OK | 0.1s |
+| JS syntax model.js | OK | 0.1s |
+| JS syntax pilot.js | OK | 0.1s |
+| JS syntax placement.js | OK | 0.1s |
+| JS syntax placement_ui.js | OK | 0.1s |
+| JS syntax question_response.js | OK | 0.1s |
+| JS syntax quiz.js | OK | 0.1s |
+| JS syntax recommenders.js | OK | 0.1s |
+| JS syntax session_draft.js | OK | 0.1s |
+| JS syntax sound.js | OK | 0.1s |
+| JS syntax state_store.js | OK | 0.1s |
+| JS syntax sw.js | OK | 0.1s |
+| JS syntax katex.min.js | OK | 0.1s |
+| JS syntax diagnostics.js | OK | 0.1s |
+| JS syntax error_log.js | OK | 0.1s |
+| JS syntax lesson.js | OK | 0.1s |
+| JS syntax progress.js | OK | 0.1s |
+| JS syntax subject_hub.js | OK | 0.1s |
+| JS syntax subjects.js | OK | 0.1s |
+| JS syntax visual_textures.js | OK | 0.1s |
+| Node tests | OK | 3.6s |
+| quick simulation | OK | 35.8s |
+| HMT baseline | OK | 0.5s |
+| Firefox smoke | OK | 18.4s |
+| Firefox accessibility names | FAIL | 19.1s |
+| Firefox course reader | OK | 7.1s |
+| Firefox motion | FAIL | 16.6s |
+| Firefox images | OK | 16.6s |
+| Firefox math-all | OK | 11.9s |
+| Firefox screens | FAIL | 33.6s |
+| Firefox performance | OK | 5.0s |
+| Firefox offline | OK | 6.7s |
+
+FAIL: Firefox accessibility names
+QA FAILED: Умова браузерної перевірки не виконалась: document.querySelector('#page-placement')?.classList.contains('active'); останнє значення=False; стан={'url': 'http://127.0.0.1:8092/app/#/diagnostics', 'dialogOpen': False, 'step': 'Крок 1 з 3', 'subjectsActive': False, 'onboardingDone': True}
+Завантажено інтерфейс: http://127.0.0.1:8092/app/
+
+FAIL: Firefox motion
+QA FAILED: Умова браузерної перевірки не виконалась: document.querySelector('#page-practice')?.classList.contains('active') && Boolean(document.querySelector('#question-prompt')?.dataset.questionId); останнє значення=False; стан={'url': 'http://127.0.0.1:8094/app/#/home', 'dialogOpen': False, 'step': 'Крок 1 з 3', 'subjectsActive': False, 'onboardingDone': True}
+Завантажено інтерфейс: http://127.0.0.1:8094/app/
+
+FAIL: Firefox screens
+QA FAILED: Умова браузерної перевірки не виконалась: document.querySelector('#page-home')?.classList.contains('active'); останнє значення=False; стан={'url': 'http://127.0.0.1:8097/app/#/practice', 'dialogOpen': False, 'step': 'Крок 1 з 3', 'subjectsActive': False, 'onboardingDone': True}
+Завантажено інтерфейс: http://127.0.0.1:8097/app/
+ISOLATED RUN 3 EXIT 1
+FINAL RUN 1 START 2026-11-14 17:04:17
+| Перевірка | Результат | Час |
+|---|---:|---:|
+| motion CSS audit | OK | 0.0s |
+| content | OK | 0.1s |
+| service-worker manifest | OK | 0.1s |
+| course structure | OK | 0.1s |
+| course quality audit | OK | 0.4s |
+| course index | OK | 0.1s |
+| official math bank | OK | 0.1s |
+| official language banks | OK | 11.9s |
+| English vocabulary | OK | 0.1s |
+| math program coverage | OK | 0.1s |
+| audit | OK | 4.2s |
+| visual audit | OK | 0.1s |
+| generator | OK | 0.3s |
+| review packet | OK | 0.2s |
+| math review packet | OK | 0.4s |
+| contrast | OK | 0.0s |
+| Gemini theme contrast | OK | 0.0s |
+| Gemini reference audit | OK | 0.0s |
+| pilot freeze dry-run | OK | 0.3s |
+| Python tests | OK | 192.8s |
+| JS syntax app.js | OK | 0.1s |
+| JS syntax app_state.js | OK | 0.1s |
+| JS syntax appearance.js | OK | 0.1s |
+| JS syntax ai.js | OK | 0.1s |
+| JS syntax explainer.js | OK | 0.1s |
+| JS syntax pet.js | OK | 0.1s |
+| JS syntax accessories.js | OK | 0.1s |
+| JS syntax atomik.js | OK | 0.1s |
+| JS syntax bubble.js | OK | 0.1s |
+| JS syntax chorna_dira.js | OK | 0.1s |
+| JS syntax kometa.js | OK | 0.1s |
+| JS syntax molekula.js | OK | 0.1s |
+| JS syntax pet.js | OK | 0.1s |
+| JS syntax pixel.js | OK | 0.1s |
+| JS syntax planetka.js | OK | 0.1s |
+| JS syntax sigma.js | OK | 0.1s |
+| JS syntax sonechko.js | OK | 0.1s |
+| JS syntax space_fx.js | OK | 0.1s |
+| JS syntax teabit.js | OK | 0.1s |
+| JS syntax ui.js | OK | 0.1s |
+| JS syntax atom.js | OK | 0.1s |
+| JS syntax attempt_store.js | OK | 0.1s |
+| JS syntax card_games.js | OK | 0.1s |
+| JS syntax cards.js | OK | 0.1s |
+| JS syntax content_loader.js | OK | 0.1s |
+| JS syntax content_queries.js | OK | 0.1s |
+| JS syntax course.js | OK | 0.1s |
+| JS syntax dom.js | OK | 0.1s |
+| JS syntax exam_builder.js | OK | 0.1s |
+| JS syntax feedback.js | OK | 0.1s |
+| JS syntax figures.js | OK | 0.1s |
+| JS syntax focus_tools.js | OK | 0.1s |
+| JS syntax gemini_themes.js | OK | 0.1s |
+| JS syntax keyboard.js | OK | 0.1s |
+| JS syntax learning_tools.js | OK | 0.1s |
+| JS syntax math_render.js | OK | 0.1s |
+| JS syntax model.js | OK | 0.1s |
+| JS syntax pilot.js | OK | 0.1s |
+| JS syntax placement.js | OK | 0.1s |
+| JS syntax placement_ui.js | OK | 0.1s |
+| JS syntax question_response.js | OK | 0.1s |
+| JS syntax quiz.js | OK | 0.1s |
+| JS syntax recommenders.js | OK | 0.1s |
+| JS syntax session_draft.js | OK | 0.1s |
+| JS syntax sound.js | OK | 0.1s |
+| JS syntax state_store.js | OK | 0.1s |
+| JS syntax sw.js | OK | 0.1s |
+| JS syntax katex.min.js | OK | 0.1s |
+| JS syntax diagnostics.js | OK | 0.1s |
+| JS syntax error_log.js | OK | 0.1s |
+| JS syntax lesson.js | OK | 0.1s |
+| JS syntax progress.js | OK | 0.1s |
+| JS syntax subject_hub.js | OK | 0.1s |
+| JS syntax subjects.js | OK | 0.1s |
+| JS syntax visual_textures.js | OK | 0.1s |
+| Node tests | OK | 3.6s |
+| quick simulation | OK | 35.7s |
+| HMT baseline | OK | 0.5s |
+| Firefox smoke | FAIL | 20.1s |
+| Firefox accessibility names | OK | 9.3s |
+| Firefox course reader | OK | 7.0s |
+| Firefox motion | FAIL | 16.7s |
+| Firefox images | OK | 16.7s |
+| Firefox math-all | OK | 6.6s |
+| Firefox screens | FAIL | 72.9s |
+| Firefox performance | OK | 4.8s |
+| Firefox offline | OK | 6.4s |
+
+FAIL: Firefox smoke
+QA FAILED: Умова браузерної перевірки не виконалась: document.querySelector('#page-placement')?.classList.contains('active'); останнє значення=False; стан={'url': 'http://127.0.0.1:8091/app/#/diagnostics', 'dialogOpen': False, 'step': 'Крок 3 з 3', 'subjectsActive': False, 'onboardingDone': True}
+Завантажено інтерфейс: http://127.0.0.1:8091/app/
+
+FAIL: Firefox motion
+QA FAILED: Умова браузерної перевірки не виконалась: document.querySelector('#page-practice')?.classList.contains('active') && Boolean(document.querySelector('#question-prompt')?.dataset.questionId); останнє значення=False; стан={'url': 'http://127.0.0.1:8094/app/#/home', 'dialogOpen': False, 'step': 'Крок 1 з 3', 'subjectsActive': False, 'onboardingDone': True}
+Завантажено інтерфейс: http://127.0.0.1:8094/app/
+
+FAIL: Firefox screens
+QA FAILED: Умова браузерної перевірки не виконалась: location.hash === '#/insights'; останнє значення=False; стан={'url': 'http://127.0.0.1:8097/app/#/home', 'dialogOpen': False, 'step': 'Крок 1 з 3', 'subjectsActive': False, 'onboardingDone': True}
+Завантажено інтерфейс: http://127.0.0.1:8097/app/
+FINAL RUN 1 EXIT 1
+RETRY RUN 1 START 2026-11-14 17:11:43
+| Перевірка | Результат | Час |
+|---|---:|---:|
+| motion CSS audit | OK | 0.1s |
+| content | OK | 0.2s |
+| service-worker manifest | OK | 0.2s |
+| course structure | OK | 0.2s |
+| course quality audit | OK | 0.7s |
+| course index | OK | 0.1s |
+| official math bank | OK | 0.2s |
+| official language banks | OK | 13.1s |
+| English vocabulary | OK | 0.1s |
+| math program coverage | OK | 0.1s |
+| audit | OK | 4.8s |
+| visual audit | OK | 0.1s |
+| generator | OK | 0.3s |
+| review packet | OK | 0.2s |
+| math review packet | OK | 0.4s |
+| contrast | OK | 0.0s |
+| Gemini theme contrast | OK | 0.0s |
+| Gemini reference audit | OK | 0.0s |
+| pilot freeze dry-run | OK | 0.3s |
+| Python tests | OK | 194.6s |
+| JS syntax app.js | OK | 0.1s |
+| JS syntax app_state.js | OK | 0.1s |
+| JS syntax appearance.js | OK | 0.1s |
+| JS syntax ai.js | OK | 0.1s |
+| JS syntax explainer.js | OK | 0.1s |
+| JS syntax pet.js | OK | 0.1s |
+| JS syntax accessories.js | OK | 0.1s |
+| JS syntax atomik.js | OK | 0.1s |
+| JS syntax bubble.js | OK | 0.1s |
+| JS syntax chorna_dira.js | OK | 0.1s |
+| JS syntax kometa.js | OK | 0.1s |
+| JS syntax molekula.js | OK | 0.1s |
+| JS syntax pet.js | OK | 0.1s |
+| JS syntax pixel.js | OK | 0.1s |
+| JS syntax planetka.js | OK | 0.1s |
+| JS syntax sigma.js | OK | 0.1s |
+| JS syntax sonechko.js | OK | 0.1s |
+| JS syntax space_fx.js | OK | 0.1s |
+| JS syntax teabit.js | OK | 0.1s |
+| JS syntax ui.js | OK | 0.1s |
+| JS syntax atom.js | OK | 0.1s |
+| JS syntax attempt_store.js | OK | 0.1s |
+| JS syntax card_games.js | OK | 0.1s |
+| JS syntax cards.js | OK | 0.1s |
+| JS syntax content_loader.js | OK | 0.1s |
+| JS syntax content_queries.js | OK | 0.1s |
+| JS syntax course.js | OK | 0.1s |
+| JS syntax dom.js | OK | 0.1s |
+| JS syntax exam_builder.js | OK | 0.1s |
+| JS syntax feedback.js | OK | 0.1s |
+| JS syntax figures.js | OK | 0.1s |
+| JS syntax focus_tools.js | OK | 0.1s |
+| JS syntax gemini_themes.js | OK | 0.1s |
+| JS syntax keyboard.js | OK | 0.1s |
+| JS syntax learning_tools.js | OK | 0.1s |
+| JS syntax math_render.js | OK | 0.1s |
+| JS syntax model.js | OK | 0.1s |
+| JS syntax pilot.js | OK | 0.1s |
+| JS syntax placement.js | OK | 0.1s |
+| JS syntax placement_ui.js | OK | 0.1s |
+| JS syntax question_response.js | OK | 0.1s |
+| JS syntax quiz.js | OK | 0.1s |
+| JS syntax recommenders.js | OK | 0.1s |
+| JS syntax session_draft.js | OK | 0.1s |
+| JS syntax sound.js | OK | 0.1s |
+| JS syntax state_store.js | OK | 0.1s |
+| JS syntax sw.js | OK | 0.1s |
+| JS syntax katex.min.js | OK | 0.1s |
+| JS syntax diagnostics.js | OK | 0.1s |
+| JS syntax error_log.js | OK | 0.1s |
+| JS syntax lesson.js | OK | 0.1s |
+| JS syntax progress.js | OK | 0.1s |
+| JS syntax subject_hub.js | OK | 0.1s |
+| JS syntax subjects.js | OK | 0.1s |
+| JS syntax visual_textures.js | OK | 0.1s |
+| Node tests | OK | 3.7s |
+| quick simulation | OK | 35.6s |
+| HMT baseline | OK | 0.4s |
+| Firefox smoke | OK | 17.8s |
+| Firefox accessibility names | OK | 8.6s |
+| Firefox course reader | OK | 26.1s |
+| Firefox motion | OK | 11.3s |
+| Firefox images | OK | 19.9s |
+| Firefox math-all | OK | 7.1s |
+| Firefox screens | OK | 102.3s |
+| Firefox performance | OK | 4.7s |
+| Firefox offline | OK | 6.8s |
+RETRY RUN 1 EXIT 0
+RETRY RUN 2 START 2026-11-14 17:19:29
+| Перевірка | Результат | Час |
+|---|---:|---:|
+| motion CSS audit | OK | 0.0s |
+| content | OK | 0.1s |
+| service-worker manifest | OK | 0.1s |
+| course structure | OK | 0.1s |
+| course quality audit | OK | 0.4s |
+| course index | OK | 0.1s |
+| official math bank | OK | 0.1s |
+| official language banks | OK | 12.0s |
+| English vocabulary | OK | 0.1s |
+| math program coverage | OK | 0.1s |
+| audit | OK | 4.3s |
+| visual audit | OK | 0.1s |
+| generator | OK | 0.3s |
+| review packet | OK | 0.2s |
+| math review packet | OK | 0.4s |
+| contrast | OK | 0.1s |
+| Gemini theme contrast | OK | 0.0s |
+| Gemini reference audit | OK | 0.0s |
+| pilot freeze dry-run | OK | 0.4s |
+| Python tests | OK | 195.2s |
+| JS syntax app.js | OK | 0.1s |
+| JS syntax app_state.js | OK | 0.1s |
+| JS syntax appearance.js | OK | 0.1s |
+| JS syntax ai.js | OK | 0.1s |
+| JS syntax explainer.js | OK | 0.1s |
+| JS syntax pet.js | OK | 0.1s |
+| JS syntax accessories.js | OK | 0.1s |
+| JS syntax atomik.js | OK | 0.1s |
+| JS syntax bubble.js | OK | 0.1s |
+| JS syntax chorna_dira.js | OK | 0.1s |
+| JS syntax kometa.js | OK | 0.1s |
+| JS syntax molekula.js | OK | 0.1s |
+| JS syntax pet.js | OK | 0.1s |
+| JS syntax pixel.js | OK | 0.1s |
+| JS syntax planetka.js | OK | 0.1s |
+| JS syntax sigma.js | OK | 0.1s |
+| JS syntax sonechko.js | OK | 0.1s |
+| JS syntax space_fx.js | OK | 0.1s |
+| JS syntax teabit.js | OK | 0.1s |
+| JS syntax ui.js | OK | 0.1s |
+| JS syntax atom.js | OK | 0.1s |
+| JS syntax attempt_store.js | OK | 0.1s |
+| JS syntax card_games.js | OK | 0.1s |
+| JS syntax cards.js | OK | 0.1s |
+| JS syntax content_loader.js | OK | 0.1s |
+| JS syntax content_queries.js | OK | 0.1s |
+| JS syntax course.js | OK | 0.1s |
+| JS syntax dom.js | OK | 0.1s |
+| JS syntax exam_builder.js | OK | 0.1s |
+| JS syntax feedback.js | OK | 0.1s |
+| JS syntax figures.js | OK | 0.2s |
+| JS syntax focus_tools.js | OK | 0.1s |
+| JS syntax gemini_themes.js | OK | 0.1s |
+| JS syntax keyboard.js | OK | 0.1s |
+| JS syntax learning_tools.js | OK | 0.1s |
+| JS syntax math_render.js | OK | 0.1s |
+| JS syntax model.js | OK | 0.1s |
+| JS syntax pilot.js | OK | 0.1s |
+| JS syntax placement.js | OK | 0.1s |
+| JS syntax placement_ui.js | OK | 0.1s |
+| JS syntax question_response.js | OK | 0.1s |
+| JS syntax quiz.js | OK | 0.1s |
+| JS syntax recommenders.js | OK | 0.1s |
+| JS syntax session_draft.js | OK | 0.1s |
+| JS syntax sound.js | OK | 0.1s |
+| JS syntax state_store.js | OK | 0.1s |
+| JS syntax sw.js | OK | 0.1s |
+| JS syntax katex.min.js | OK | 0.1s |
+| JS syntax diagnostics.js | OK | 0.1s |
+| JS syntax error_log.js | OK | 0.1s |
+| JS syntax lesson.js | OK | 0.1s |
+| JS syntax progress.js | OK | 0.1s |
+| JS syntax subject_hub.js | OK | 0.1s |
+| JS syntax subjects.js | OK | 0.1s |
+| JS syntax visual_textures.js | OK | 0.1s |
+| Node tests | OK | 3.6s |
+| quick simulation | OK | 35.5s |
+| HMT baseline | OK | 0.5s |
+| Firefox smoke | OK | 17.9s |
+| Firefox accessibility names | OK | 24.0s |
+| Firefox course reader | OK | 6.8s |
+| Firefox motion | OK | 8.6s |
+| Firefox images | OK | 16.5s |
+| Firefox math-all | OK | 11.9s |
+| Firefox screens | OK | 91.6s |
+| Firefox performance | OK | 5.0s |
+| Firefox offline | OK | 6.9s |
+RETRY RUN 2 EXIT 0
+RETRY RUN 3 START 2026-11-14 17:26:59
+| Перевірка | Результат | Час |
+|---|---:|---:|
+| motion CSS audit | OK | 0.0s |
+| content | OK | 0.1s |
+| service-worker manifest | OK | 0.1s |
+| course structure | OK | 0.1s |
+| course quality audit | OK | 0.4s |
+| course index | OK | 0.1s |
+| official math bank | OK | 0.2s |
+| official language banks | OK | 11.9s |
+| English vocabulary | OK | 0.1s |
+| math program coverage | OK | 0.1s |
+| audit | OK | 4.2s |
+| visual audit | OK | 0.1s |
+| generator | OK | 0.3s |
+| review packet | OK | 0.2s |
+| math review packet | OK | 0.4s |
+| contrast | OK | 0.0s |
+| Gemini theme contrast | OK | 0.0s |
+| Gemini reference audit | OK | 0.0s |
+| pilot freeze dry-run | OK | 0.3s |
+| Python tests | OK | 200.9s |
+| JS syntax app.js | OK | 0.2s |
+| JS syntax app_state.js | OK | 0.1s |
+| JS syntax appearance.js | OK | 0.1s |
+| JS syntax ai.js | OK | 0.2s |
+| JS syntax explainer.js | OK | 0.2s |
+| JS syntax pet.js | OK | 0.3s |
+| JS syntax accessories.js | OK | 0.2s |
+| JS syntax atomik.js | OK | 0.2s |
+| JS syntax bubble.js | OK | 0.1s |
+| JS syntax chorna_dira.js | OK | 0.2s |
+| JS syntax kometa.js | OK | 0.1s |
+| JS syntax molekula.js | OK | 0.1s |
+| JS syntax pet.js | OK | 0.1s |
+| JS syntax pixel.js | OK | 0.2s |
+| JS syntax planetka.js | OK | 0.2s |
+| JS syntax sigma.js | OK | 0.1s |
+| JS syntax sonechko.js | OK | 0.1s |
+| JS syntax space_fx.js | OK | 0.1s |
+| JS syntax teabit.js | OK | 0.1s |
+| JS syntax ui.js | OK | 0.1s |
+| JS syntax atom.js | OK | 0.1s |
+| JS syntax attempt_store.js | OK | 0.1s |
+| JS syntax card_games.js | OK | 0.2s |
+| JS syntax cards.js | OK | 0.2s |
+| JS syntax content_loader.js | OK | 0.2s |
+| JS syntax content_queries.js | OK | 0.1s |
+| JS syntax course.js | OK | 0.2s |
+| JS syntax dom.js | OK | 0.2s |
+| JS syntax exam_builder.js | OK | 0.1s |
+| JS syntax feedback.js | OK | 0.1s |
+| JS syntax figures.js | OK | 0.1s |
+| JS syntax focus_tools.js | OK | 0.1s |
+| JS syntax gemini_themes.js | OK | 0.1s |
+| JS syntax keyboard.js | OK | 0.1s |
+| JS syntax learning_tools.js | OK | 0.1s |
+| JS syntax math_render.js | OK | 0.1s |
+| JS syntax model.js | OK | 0.1s |
+| JS syntax pilot.js | OK | 0.1s |
+| JS syntax placement.js | OK | 0.1s |
+| JS syntax placement_ui.js | OK | 0.1s |
+| JS syntax question_response.js | OK | 0.1s |
+| JS syntax quiz.js | OK | 0.1s |
+| JS syntax recommenders.js | OK | 0.1s |
+| JS syntax session_draft.js | OK | 0.1s |
+| JS syntax sound.js | OK | 0.1s |
+| JS syntax state_store.js | OK | 0.1s |
+| JS syntax sw.js | OK | 0.1s |
+| JS syntax katex.min.js | OK | 0.1s |
+| JS syntax diagnostics.js | OK | 0.1s |
+| JS syntax error_log.js | OK | 0.1s |
+| JS syntax lesson.js | OK | 0.1s |
+| JS syntax progress.js | OK | 0.1s |
+| JS syntax subject_hub.js | OK | 0.1s |
+| JS syntax subjects.js | OK | 0.1s |
+| JS syntax visual_textures.js | OK | 0.1s |
+| Node tests | OK | 3.8s |
+| quick simulation | OK | 36.4s |
+| HMT baseline | OK | 0.5s |
+| Firefox smoke | OK | 18.4s |
+| Firefox accessibility names | OK | 27.1s |
+| Firefox course reader | OK | 7.3s |
+| Firefox motion | OK | 42.0s |
+| Firefox images | OK | 16.1s |
+| Firefox math-all | OK | 6.8s |
+| Firefox screens | OK | 94.7s |
+| Firefox performance | OK | 4.9s |
+| Firefox offline | OK | 6.9s |
+RETRY RUN 3 EXIT 0

@@ -1,0 +1,633 @@
+{
+  "schema_version": 1,
+  "subject_id": "history",
+  "title": "Історія України: хронологічний план курсу",
+  "status": "draft",
+  "source": {
+    "title": "Програма ЗНО з історії України; опис блоку НМТ-2026",
+    "organization": "УЦОЯО",
+    "program_url": "https://testportal.gov.ua/progist/",
+    "nmt_alignment_url": "https://testportal.gov.ua/istoriya-ukrayiny-2026/",
+    "note": "УЦОЯО підтверджує, що НМТ охоплює історію України від найдавніших часів до початку XXI ст. Ці модулі є авторською чернеткою хронологічного плану, а не точним переліком 32 тем програми. Назви й межі кожного офіційного пункту потрібно звірити з PDF; покриття програми не заявляється."
+  },
+  "program_refs": {
+    "history.program.full_range": {
+      "label": "Охоплення НМТ-2026: історія України від найдавніших часів до подій початку XXI ст.",
+      "official_heading": false,
+      "detail": "Офіційна сторінка підтверджує часові межі, але перелік усіх підтематичних пунктів має бути окремо звірений із PDF програми."
+    }
+  },
+  "modules": [
+    {
+      "id": "ancient",
+      "title": "Найдавніші часи та античні держави",
+      "lessons": [
+        "history.ancient.01",
+        "history.ancient.02",
+        "history.ancient.03",
+        "history.ancient.04"
+      ]
+    },
+    {
+      "id": "rus",
+      "title": "Русь і середньовічні держави",
+      "lessons": [
+        "history.rus.01",
+        "history.rus.02",
+        "history.rus.03",
+        "history.rus.04",
+        "history.rus.05",
+        "history.rus.06",
+        "history.rus.07"
+      ]
+    },
+    {
+      "id": "early_modern",
+      "title": "Українські землі у складі держав ранньомодерної доби",
+      "lessons": [
+        "history.early_modern.01",
+        "history.early_modern.02",
+        "history.early_modern.03",
+        "history.early_modern.04",
+        "history.early_modern.05",
+        "history.early_modern.06",
+        "history.early_modern.07",
+        "history.early_modern.08",
+        "history.early_modern.09"
+      ]
+    },
+    {
+      "id": "imperial",
+      "title": "Українські землі у складі імперій",
+      "lessons": [
+        "history.imperial.01",
+        "history.imperial.02",
+        "history.imperial.03",
+        "history.imperial.04",
+        "history.imperial.05",
+        "history.imperial.06"
+      ]
+    },
+    {
+      "id": "twentieth",
+      "title": "Україна у XX столітті",
+      "lessons": [
+        "history.twentieth.01",
+        "history.twentieth.02",
+        "history.twentieth.03",
+        "history.twentieth.04",
+        "history.twentieth.05",
+        "history.twentieth.06",
+        "history.twentieth.07",
+        "history.twentieth.08",
+        "history.twentieth.09"
+      ]
+    },
+    {
+      "id": "independent",
+      "title": "Незалежна Україна та історична пам’ять",
+      "lessons": [
+        "history.independent.01",
+        "history.independent.02",
+        "history.independent.03",
+        "history.independent.04",
+        "history.independent.05",
+        "history.independent.06"
+      ]
+    }
+  ],
+  "lessons": [
+    {
+      "id": "history.ancient.01",
+      "title": "Історичний час і періодизація",
+      "goal": "Розташовувати події на шкалі часу й відрізняти століття від календарного року.",
+      "prerequisites": [],
+      "program_refs": [
+        "history.program.full_range"
+      ],
+      "estimated_minutes": 30,
+      "status": "draft"
+    },
+    {
+      "id": "history.ancient.02",
+      "title": "Первісні люди на території України",
+      "goal": "Пояснювати археологічні джерела та побут найдавніших спільнот.",
+      "prerequisites": [
+        "history.ancient.01"
+      ],
+      "program_refs": [
+        "history.program.full_range"
+      ],
+      "estimated_minutes": 30,
+      "status": "draft"
+    },
+    {
+      "id": "history.ancient.03",
+      "title": "Кочові народи степу",
+      "goal": "Порівнювати кіммерійців, скіфів і сарматів за територією, часом і джерелами.",
+      "prerequisites": [
+        "history.ancient.02"
+      ],
+      "program_refs": [
+        "history.program.full_range"
+      ],
+      "estimated_minutes": 30,
+      "status": "draft"
+    },
+    {
+      "id": "history.ancient.04",
+      "title": "Античні міста Північного Причорномор’я",
+      "goal": "Пояснювати, як грецькі колонії взаємодіяли з населенням степу.",
+      "prerequisites": [
+        "history.ancient.03"
+      ],
+      "program_refs": [
+        "history.program.full_range"
+      ],
+      "estimated_minutes": 30,
+      "status": "draft"
+    },
+    {
+      "id": "history.rus.01",
+      "title": "Східні слов’яни й утворення Русі",
+      "goal": "Розрізняти літописні свідчення, археологічні дані та пізніші інтерпретації.",
+      "prerequisites": [
+        "history.ancient.04"
+      ],
+      "program_refs": [
+        "history.program.full_range"
+      ],
+      "estimated_minutes": 30,
+      "status": "draft"
+    },
+    {
+      "id": "history.rus.02",
+      "title": "Русь за перших князів",
+      "goal": "Упорядковувати основні події становлення князівської влади.",
+      "prerequisites": [
+        "history.rus.01"
+      ],
+      "program_refs": [
+        "history.program.full_range"
+      ],
+      "estimated_minutes": 30,
+      "status": "draft"
+    },
+    {
+      "id": "history.rus.03",
+      "title": "Русь у добу розквіту",
+      "goal": "Пов’язувати реформи князів із зміцненням держави та міжнародними контактами.",
+      "prerequisites": [
+        "history.rus.02"
+      ],
+      "program_refs": [
+        "history.program.full_range"
+      ],
+      "estimated_minutes": 30,
+      "status": "draft"
+    },
+    {
+      "id": "history.rus.04",
+      "title": "Хрещення Русі та культура",
+      "goal": "Пояснювати зміни в культурі й політичних зв’язках після хрещення.",
+      "prerequisites": [
+        "history.rus.03"
+      ],
+      "program_refs": [
+        "history.program.full_range"
+      ],
+      "estimated_minutes": 30,
+      "status": "draft"
+    },
+    {
+      "id": "history.rus.05",
+      "title": "Роздробленість Русі",
+      "goal": "Пояснювати причини політичного дроблення та його наслідки.",
+      "prerequisites": [
+        "history.rus.04"
+      ],
+      "program_refs": [
+        "history.program.full_range"
+      ],
+      "estimated_minutes": 30,
+      "status": "draft"
+    },
+    {
+      "id": "history.rus.06",
+      "title": "Галицько-Волинська держава",
+      "goal": "Визначати її місце в продовженні руської державної традиції.",
+      "prerequisites": [
+        "history.rus.05"
+      ],
+      "program_refs": [
+        "history.program.full_range"
+      ],
+      "estimated_minutes": 30,
+      "status": "draft"
+    },
+    {
+      "id": "history.rus.07",
+      "title": "Монгольська навала та її наслідки",
+      "goal": "Співвідносити навалу з політичними й демографічними змінами.",
+      "prerequisites": [
+        "history.rus.06"
+      ],
+      "program_refs": [
+        "history.program.full_range"
+      ],
+      "estimated_minutes": 30,
+      "status": "draft"
+    },
+    {
+      "id": "history.early_modern.01",
+      "title": "Українські землі в Литві та Польщі",
+      "goal": "Порівнювати політичний статус українських земель у складі різних держав.",
+      "prerequisites": [
+        "history.rus.07"
+      ],
+      "program_refs": [
+        "history.program.full_range"
+      ],
+      "estimated_minutes": 30,
+      "status": "draft"
+    },
+    {
+      "id": "history.early_modern.02",
+      "title": "Кримське ханство",
+      "goal": "Пояснювати виникнення ханства, його суспільство й контакти з сусідами.",
+      "prerequisites": [
+        "history.early_modern.01"
+      ],
+      "program_refs": [
+        "history.program.full_range"
+      ],
+      "estimated_minutes": 30,
+      "status": "draft"
+    },
+    {
+      "id": "history.early_modern.03",
+      "title": "Люблінська та Берестейська унії",
+      "goal": "Розрізняти політичну й церковну унії та їхні наслідки.",
+      "prerequisites": [
+        "history.early_modern.02"
+      ],
+      "program_refs": [
+        "history.program.full_range"
+      ],
+      "estimated_minutes": 30,
+      "status": "draft"
+    },
+    {
+      "id": "history.early_modern.04",
+      "title": "Козацтво: виникнення та устрій",
+      "goal": "Пояснювати причини появи козацтва й особливості його організації.",
+      "prerequisites": [
+        "history.early_modern.03"
+      ],
+      "program_refs": [
+        "history.program.full_range"
+      ],
+      "estimated_minutes": 30,
+      "status": "draft"
+    },
+    {
+      "id": "history.early_modern.05",
+      "title": "Козацькі повстання першої половини XVII ст.",
+      "goal": "Порівнювати причини, перебіг і наслідки повстань за історичними джерелами.",
+      "prerequisites": [
+        "history.early_modern.04"
+      ],
+      "program_refs": [
+        "history.program.full_range"
+      ],
+      "estimated_minutes": 30,
+      "status": "draft"
+    },
+    {
+      "id": "history.early_modern.06",
+      "title": "Національно-визвольна війна середини XVII ст.",
+      "goal": "Упорядковувати ключові етапи війни й розрізняти її причини та привід.",
+      "prerequisites": [
+        "history.early_modern.05"
+      ],
+      "program_refs": [
+        "history.program.full_range"
+      ],
+      "estimated_minutes": 30,
+      "status": "draft"
+    },
+    {
+      "id": "history.early_modern.07",
+      "title": "Козацька держава й доба Руїни",
+      "goal": "Пояснювати зміни влади й територіального устрою в другій половині XVII ст.",
+      "prerequisites": [
+        "history.early_modern.06"
+      ],
+      "program_refs": [
+        "history.program.full_range"
+      ],
+      "estimated_minutes": 30,
+      "status": "draft"
+    },
+    {
+      "id": "history.early_modern.08",
+      "title": "Гетьманщина у XVIII ст.",
+      "goal": "Визначати, як змінювалася автономія українських земель у складі імперій.",
+      "prerequisites": [
+        "history.early_modern.07"
+      ],
+      "program_refs": [
+        "history.program.full_range"
+      ],
+      "estimated_minutes": 30,
+      "status": "draft"
+    },
+    {
+      "id": "history.early_modern.09",
+      "title": "Культура ранньомодерної України",
+      "goal": "Розпізнавати пам’ятки та пояснювати культурні процеси в їхньому часі.",
+      "prerequisites": [
+        "history.early_modern.08"
+      ],
+      "program_refs": [
+        "history.program.full_range"
+      ],
+      "estimated_minutes": 30,
+      "status": "draft"
+    },
+    {
+      "id": "history.imperial.01",
+      "title": "Інкорпорація українських земель до імперій",
+      "goal": "Порівнювати політичні умови на українських землях у Російській та Австрійській імперіях.",
+      "prerequisites": [
+        "history.early_modern.09"
+      ],
+      "program_refs": [
+        "history.program.full_range"
+      ],
+      "estimated_minutes": 30,
+      "status": "draft"
+    },
+    {
+      "id": "history.imperial.02",
+      "title": "Соціальні зміни XVIII–XIX ст.",
+      "goal": "Пояснювати зміни станів, господарства й становища селян.",
+      "prerequisites": [
+        "history.imperial.01"
+      ],
+      "program_refs": [
+        "history.program.full_range"
+      ],
+      "estimated_minutes": 30,
+      "status": "draft"
+    },
+    {
+      "id": "history.imperial.03",
+      "title": "Українське національне відродження",
+      "goal": "Визначати етапи культурного й політичного руху XIX ст.",
+      "prerequisites": [
+        "history.imperial.02"
+      ],
+      "program_refs": [
+        "history.program.full_range"
+      ],
+      "estimated_minutes": 30,
+      "status": "draft"
+    },
+    {
+      "id": "history.imperial.04",
+      "title": "Громадівський рух і політичні організації",
+      "goal": "Розпізнавати цілі організацій і пов’язувати їх із суспільним контекстом.",
+      "prerequisites": [
+        "history.imperial.03"
+      ],
+      "program_refs": [
+        "history.program.full_range"
+      ],
+      "estimated_minutes": 30,
+      "status": "draft"
+    },
+    {
+      "id": "history.imperial.05",
+      "title": "Західноукраїнські землі у XIX ст.",
+      "goal": "Порівнювати умови розвитку українського руху в різних імперіях.",
+      "prerequisites": [
+        "history.imperial.04"
+      ],
+      "program_refs": [
+        "history.program.full_range"
+      ],
+      "estimated_minutes": 30,
+      "status": "draft"
+    },
+    {
+      "id": "history.imperial.06",
+      "title": "Культура України XIX ст.",
+      "goal": "Співвідносити діячів і пам’ятки з напрямами культурного розвитку.",
+      "prerequisites": [
+        "history.imperial.05"
+      ],
+      "program_refs": [
+        "history.program.full_range"
+      ],
+      "estimated_minutes": 30,
+      "status": "draft"
+    },
+    {
+      "id": "history.twentieth.01",
+      "title": "Українські землі на початку XX ст.",
+      "goal": "Пояснювати політичні й соціальні зміни напередодні Першої світової війни.",
+      "prerequisites": [
+        "history.imperial.06"
+      ],
+      "program_refs": [
+        "history.program.full_range"
+      ],
+      "estimated_minutes": 30,
+      "status": "draft"
+    },
+    {
+      "id": "history.twentieth.02",
+      "title": "Україна у Першій світовій війні",
+      "goal": "Розрізняти фронтові події та становище цивільного населення.",
+      "prerequisites": [
+        "history.twentieth.01"
+      ],
+      "program_refs": [
+        "history.program.full_range"
+      ],
+      "estimated_minutes": 30,
+      "status": "draft"
+    },
+    {
+      "id": "history.twentieth.03",
+      "title": "Українська революція 1917–1921 років",
+      "goal": "Упорядковувати державотворчі події та порівнювати політичні проєкти.",
+      "prerequisites": [
+        "history.twentieth.02"
+      ],
+      "program_refs": [
+        "history.program.full_range"
+      ],
+      "estimated_minutes": 30,
+      "status": "draft"
+    },
+    {
+      "id": "history.twentieth.04",
+      "title": "Радянська Україна між війнами",
+      "goal": "Пояснювати НЕП, індустріалізацію, колективізацію та Голодомор окремо й у зв’язку.",
+      "prerequisites": [
+        "history.twentieth.03"
+      ],
+      "program_refs": [
+        "history.program.full_range"
+      ],
+      "estimated_minutes": 30,
+      "status": "draft"
+    },
+    {
+      "id": "history.twentieth.05",
+      "title": "Західноукраїнські землі між війнами",
+      "goal": "Порівнювати політику держав, до складу яких входили західноукраїнські землі.",
+      "prerequisites": [
+        "history.twentieth.04"
+      ],
+      "program_refs": [
+        "history.program.full_range"
+      ],
+      "estimated_minutes": 30,
+      "status": "draft"
+    },
+    {
+      "id": "history.twentieth.06",
+      "title": "Україна у Другій світовій війні",
+      "goal": "Розрізняти воєнні події, окупаційні режими, рухи опору та досвід цивільних.",
+      "prerequisites": [
+        "history.twentieth.05"
+      ],
+      "program_refs": [
+        "history.program.full_range"
+      ],
+      "estimated_minutes": 30,
+      "status": "draft"
+    },
+    {
+      "id": "history.twentieth.07",
+      "title": "Повоєнна радянізація й опір",
+      "goal": "Пояснювати відбудову, репресії та форми спротиву.",
+      "prerequisites": [
+        "history.twentieth.06"
+      ],
+      "program_refs": [
+        "history.program.full_range"
+      ],
+      "estimated_minutes": 30,
+      "status": "draft"
+    },
+    {
+      "id": "history.twentieth.08",
+      "title": "Україна в добу відлиги й застою",
+      "goal": "Визначати зміни політичного режиму та прояви дисидентського руху.",
+      "prerequisites": [
+        "history.twentieth.07"
+      ],
+      "program_refs": [
+        "history.program.full_range"
+      ],
+      "estimated_minutes": 30,
+      "status": "draft"
+    },
+    {
+      "id": "history.twentieth.09",
+      "title": "Перебудова й шлях до незалежності",
+      "goal": "Упорядковувати події, що привели до відновлення незалежності України.",
+      "prerequisites": [
+        "history.twentieth.08"
+      ],
+      "program_refs": [
+        "history.program.full_range"
+      ],
+      "estimated_minutes": 30,
+      "status": "draft"
+    },
+    {
+      "id": "history.independent.01",
+      "title": "Державотворення після 1991 року",
+      "goal": "Визначати ключові етапи формування інституцій незалежної держави.",
+      "prerequisites": [
+        "history.twentieth.09"
+      ],
+      "program_refs": [
+        "history.program.full_range"
+      ],
+      "estimated_minutes": 30,
+      "status": "draft"
+    },
+    {
+      "id": "history.independent.02",
+      "title": "Суспільно-політичні зміни незалежної України",
+      "goal": "Порівнювати події новітньої історії, не змішуючи причини й наслідки.",
+      "prerequisites": [
+        "history.independent.01"
+      ],
+      "program_refs": [
+        "history.program.full_range"
+      ],
+      "estimated_minutes": 30,
+      "status": "draft"
+    },
+    {
+      "id": "history.independent.03",
+      "title": "Революції та громадянська участь",
+      "goal": "Аналізувати передумови, перебіг і суспільні наслідки масових протестів.",
+      "prerequisites": [
+        "history.independent.02"
+      ],
+      "program_refs": [
+        "history.program.full_range"
+      ],
+      "estimated_minutes": 30,
+      "status": "draft"
+    },
+    {
+      "id": "history.independent.04",
+      "title": "Російська агресія проти України",
+      "goal": "Будувати точну хронологію та розрізняти етапи агресії за надійними джерелами.",
+      "prerequisites": [
+        "history.independent.03"
+      ],
+      "program_refs": [
+        "history.program.full_range"
+      ],
+      "estimated_minutes": 30,
+      "status": "draft"
+    },
+    {
+      "id": "history.independent.05",
+      "title": "Історичні джерела, карти й зображення",
+      "goal": "Визначати автора, час, мету та межі висновків із джерела.",
+      "prerequisites": [
+        "history.independent.04"
+      ],
+      "program_refs": [
+        "history.program.full_range"
+      ],
+      "estimated_minutes": 30,
+      "status": "draft"
+    },
+    {
+      "id": "history.independent.06",
+      "title": "Постаті, пам’ятки й події: змішане повторення",
+      "goal": "Поєднувати дату, місце, діяча й джерело та пояснювати, що саме підтверджує відповідь.",
+      "prerequisites": [
+        "history.independent.05"
+      ],
+      "program_refs": [
+        "history.program.full_range"
+      ],
+      "estimated_minutes": 30,
+      "status": "draft"
+    }
+  ],
+  "coverage_status": "partial_time_span_only"
+}

@@ -1,0 +1,269 @@
+{
+  "id": "eng.lexicon.10",
+  "subject_id": "english",
+  "module_id": "lexicon",
+  "title": "Природа, погода й довкілля",
+  "status": "draft",
+  "source_refs": [
+    "eng.program.lexicon"
+  ],
+  "estimated_minutes": 30,
+  "goal": "Ти зможеш розуміти базові описи погоди, природних явищ і захисту довкілля.",
+  "why_this_matters": "Тексти про погоду й довкілля — постійна тема НМТ: від прогнозу погоди до статей про переробку відходів.",
+  "theory": [
+    {
+      "heading": "Погода",
+      "text": "Sunny, cloudy, foggy (туманно), windy, rainy, snowy, freezing (морозно), humid (вологий). Прогноз — weather forecast."
+    },
+    {
+      "heading": "Явища природи",
+      "text": "Thunderstorm (гроза), lightning (блискавка), thunder (грім), flood (повінь), drought (посуха), heatwave (спека), hurricane, earthquake."
+    },
+    {
+      "heading": "Ландшафт",
+      "text": "Mountain, valley (долина), river bank, coast (узбережжя), forest, meadow (луг), desert, cave (печера)."
+    },
+    {
+      "heading": "Проблеми довкілля",
+      "text": "Pollution (забруднення), climate change, global warming, deforestation (вирубування лісів), extinction (вимирання), endangered species (види під загрозою)."
+    },
+    {
+      "heading": "Захист довкілля",
+      "text": "Recycle (переробляти), reduce waste, reuse, save energy, renewable energy (відновлювана енергія), protect wildlife, plant trees."
+    },
+    {
+      "heading": "Weather і climate",
+      "text": "Weather — погода на певний день; climate — типова погода регіону протягом багатьох років: «Ukraine has a temperate climate»."
+    },
+    {
+      "heading": "Прогноз погоди",
+      "text": "«Heavy rain is expected in the west; temperatures will drop to minus five at night». Слова expected, drop, rise описують зміни."
+    },
+    {
+      "heading": "Колокації",
+      "text": "Heavy rain, strong wind, thick fog, bright sunshine, mild winter (м’яка зима). Неправильна колокація («strong rain») звучить для носія мови незвично, тож у тестах її обирати не варто."
+    }
+  ],
+  "worked_examples": [
+    {
+      "prompt": "Чим weather відрізняється від climate?",
+      "solution": "Weather — погода сьогодні; climate — типова погода роками.",
+      "explanation": "Climate change — зміна клімату, а не погоди одного дня."
+    },
+    {
+      "prompt": "Що означає «endangered species»?",
+      "solution": "Види під загрозою зникнення.",
+      "explanation": "Endangered — той, якому загрожує небезпека."
+    },
+    {
+      "prompt": "Як сказати «густий туман»?",
+      "solution": "Thick fog.",
+      "explanation": "Колокація thick fog, а не strong fog."
+    }
+  ],
+  "common_traps": [
+    {
+      "trap": "Плутати weather і climate",
+      "fix": "Weather — день; climate — роки."
+    },
+    {
+      "trap": "Казати «strong rain»",
+      "fix": "Heavy rain."
+    },
+    {
+      "trap": "Плутати thunder і lightning",
+      "fix": "Thunder — грім (звук); lightning — блискавка (спалах)."
+    }
+  ],
+  "mini_test": [
+    {
+      "id": "eng.lexicon.10.check.01",
+      "prompt": "There was no rain for three months, and the long ___ destroyed the crops.",
+      "choices": [
+        "drought",
+        "flood",
+        "fog",
+        "thunderstorm"
+      ],
+      "answer": 0,
+      "hint": "Без дощу три місяці.",
+      "explanation": {
+        "idea": "Посуха — drought.",
+        "steps": [
+          "No rain for months.",
+          "Drought."
+        ],
+        "answer": "Правильна відповідь: drought.",
+        "wrong_options": [
+          "«flood» — повінь — надлишок води, а дощу не було",
+          "«fog» — туман не знищує врожай тривалою відсутністю дощу",
+          "«thunderstorm» — гроза приносить дощ"
+        ]
+      }
+    },
+    {
+      "id": "eng.lexicon.10.check.02",
+      "prompt": "We should ___ plastic bottles instead of throwing them away.",
+      "choices": [
+        "pollute",
+        "waste",
+        "destroy",
+        "recycle"
+      ],
+      "answer": 3,
+      "hint": "Переробляти.",
+      "explanation": {
+        "idea": "Recycle — переробляти.",
+        "steps": [
+          "Instead of throwing away.",
+          "Recycle."
+        ],
+        "answer": "Правильна відповідь: recycle.",
+        "wrong_options": [
+          "«pollute» — забруднювати",
+          "«waste» — марнувати",
+          "«destroy» — знищувати"
+        ]
+      }
+    },
+    {
+      "id": "eng.lexicon.10.check.03",
+      "prompt": "Northern Ukraine has a cold winter and a warm summer; this is its typical ___.",
+      "choices": [
+        "climate",
+        "weather",
+        "forecast",
+        "temperature"
+      ],
+      "answer": 0,
+      "hint": "Типова погода протягом років.",
+      "explanation": {
+        "idea": "Climate.",
+        "steps": [
+          "Typical — постійно, з року в рік.",
+          "Climate."
+        ],
+        "answer": "Правильна відповідь: climate.",
+        "wrong_options": [
+          "«weather» — погода певного дня",
+          "«forecast» — прогноз передбачає погоду",
+          "«temperature» — лише одна характеристика"
+        ]
+      }
+    },
+    {
+      "id": "eng.lexicon.10.check.04",
+      "prompt": "Solar and wind power are examples of ___ energy.",
+      "choices": [
+        "endangered",
+        "renewable",
+        "humid",
+        "polluted"
+      ],
+      "answer": 1,
+      "hint": "Енергія, що не вичерпується.",
+      "explanation": {
+        "idea": "Renewable — відновлювана.",
+        "steps": [
+          "Сонце й вітер не закінчуються.",
+          "Renewable."
+        ],
+        "answer": "Правильна відповідь: renewable.",
+        "wrong_options": [
+          "«endangered» — описує види під загрозою",
+          "«humid» — вологий",
+          "«polluted» — забруднений"
+        ]
+      }
+    },
+    {
+      "id": "eng.lexicon.10.check.05",
+      "prompt": "First we saw the ___, and a few seconds later we heard the thunder.",
+      "choices": [
+        "fog",
+        "lightning",
+        "drought",
+        "heatwave"
+      ],
+      "answer": 1,
+      "hint": "Спалах перед громом.",
+      "explanation": {
+        "idea": "Lightning — блискавка.",
+        "steps": [
+          "Спочатку бачимо, потім чуємо.",
+          "Lightning."
+        ],
+        "answer": "Правильна відповідь: lightning.",
+        "wrong_options": [
+          "«fog» — туман не передує грому",
+          "«drought» — посуха — тривале явище",
+          "«heatwave» — спека — тривала висока температура"
+        ]
+      }
+    },
+    {
+      "id": "eng.lexicon.10.check.06",
+      "prompt": "The forecast says that temperatures will ___ to minus ten tonight.",
+      "choices": [
+        "rise",
+        "recycle",
+        "drop",
+        "protect"
+      ],
+      "answer": 2,
+      "hint": "Мінус десять — похолодання.",
+      "explanation": {
+        "idea": "Drop — знизитися.",
+        "steps": [
+          "До мінус десяти.",
+          "Drop."
+        ],
+        "answer": "Правильна відповідь: drop.",
+        "wrong_options": [
+          "«rise» — підвищитися, а йдеться про мороз",
+          "«recycle» — переробляти",
+          "«protect» — захищати"
+        ]
+      }
+    }
+  ],
+  "summary": [
+    "Погода: sunny, foggy, windy, freezing, humid; forecast.",
+    "Явища: thunderstorm, lightning, thunder, flood, drought, heatwave.",
+    "Проблеми: pollution, climate change, deforestation, endangered species.",
+    "Захист: recycle, reduce, reuse, renewable energy.",
+    "Weather — день; climate — роки.",
+    "Heavy rain, strong wind, thick fog."
+  ],
+  "cards": [
+    {
+      "front": "Drought",
+      "back": "Посуха."
+    },
+    {
+      "front": "Recycle",
+      "back": "Переробляти."
+    },
+    {
+      "front": "Climate",
+      "back": "Клімат, типова погода."
+    },
+    {
+      "front": "Renewable energy",
+      "back": "Відновлювана енергія."
+    },
+    {
+      "front": "Lightning / thunder",
+      "back": "Блискавка / грім."
+    },
+    {
+      "front": "Endangered species",
+      "back": "Види під загрозою."
+    }
+  ],
+  "review_note": "Claude Code 28.11.2026 (задача 66): урок написано за планом курсу; статус draft — потребує перевірки вчителем.",
+  "prerequisites": [
+    "eng.lexicon.09"
+  ],
+  "course_quality": "claude_written"
+}

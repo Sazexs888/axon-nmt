@@ -1,0 +1,768 @@
+{
+  "schema_version": 1,
+  "subject_id": "math",
+  "title": "Математика з нуля",
+  "status": "draft",
+  "source": {
+    "title": "Програма зовнішнього незалежного оцінювання з математики",
+    "organization": "УЦОЯО / МОН України",
+    "url": "https://testportal.gov.ua/wp-content/uploads/2016/12/Programa_2020_matematyka.pdf",
+    "exam_alignment_url": "https://testportal.gov.ua/matematyka-2026/",
+    "note": "НМТ-2026 узгоджує зміст із програмою ЗНО; програмні заголовки зафіксовано за PDF. Чернетка потребує звіряння кожного підпункту та рецензування вчителем."
+  },
+  "program_refs": {
+    "math.program.numbers_expressions": {
+      "label": "Числа і вирази",
+      "pdf_page": 1
+    },
+    "math.program.equations_inequalities_systems": {
+      "label": "Рівняння, нерівності та їхні системи",
+      "pdf_page": 3
+    },
+    "math.program.functions": {
+      "label": "Функції",
+      "pdf_page": 3
+    },
+    "math.program.combinatorics_probability_statistics": {
+      "label": "Елементи комбінаторики, початки теорії ймовірностей та елементи математичної статистики",
+      "pdf_page": 4
+    },
+    "math.program.planimetry": {
+      "label": "Планіметрія",
+      "pdf_page": 5
+    },
+    "math.program.stereometry": {
+      "label": "Стереометрія",
+      "pdf_page": 7
+    }
+  },
+  "modules": [
+    {
+      "id": "numbers_expressions",
+      "title": "Числа та вирази",
+      "lessons": [
+        "math.numbers_expressions.01",
+        "math.numbers_expressions.02",
+        "math.numbers_expressions.03",
+        "math.numbers_expressions.04",
+        "math.numbers_expressions.05",
+        "math.numbers_expressions.06",
+        "math.numbers_expressions.07",
+        "math.numbers_expressions.08",
+        "math.numbers_expressions.09",
+        "math.numbers_expressions.10"
+      ]
+    },
+    {
+      "id": "equations",
+      "title": "Рівняння, нерівності та системи",
+      "lessons": [
+        "math.equations.01",
+        "math.equations.02",
+        "math.equations.03",
+        "math.equations.04",
+        "math.equations.05",
+        "math.equations.06",
+        "math.equations.07",
+        "math.equations.08",
+        "math.equations.09",
+        "math.equations.10"
+      ]
+    },
+    {
+      "id": "functions",
+      "title": "Функції та початки аналізу",
+      "lessons": [
+        "math.functions.01",
+        "math.functions.02",
+        "math.functions.03",
+        "math.functions.04",
+        "math.functions.05",
+        "math.functions.06",
+        "math.functions.07",
+        "math.functions.08",
+        "math.functions.09",
+        "math.functions.10",
+        "math.functions.11"
+      ]
+    },
+    {
+      "id": "combinatorics_probability_statistics",
+      "title": "Комбінаторика, ймовірність і статистика",
+      "lessons": [
+        "math.combinatorics_probability_statistics.01",
+        "math.combinatorics_probability_statistics.02",
+        "math.combinatorics_probability_statistics.03",
+        "math.combinatorics_probability_statistics.04",
+        "math.combinatorics_probability_statistics.05"
+      ]
+    },
+    {
+      "id": "planimetry",
+      "title": "Планіметрія",
+      "lessons": [
+        "math.planimetry.01",
+        "math.planimetry.02",
+        "math.planimetry.03",
+        "math.planimetry.04",
+        "math.planimetry.05",
+        "math.planimetry.06",
+        "math.planimetry.07",
+        "math.planimetry.08",
+        "math.planimetry.09"
+      ]
+    },
+    {
+      "id": "stereometry",
+      "title": "Стереометрія",
+      "lessons": [
+        "math.stereometry.01",
+        "math.stereometry.02",
+        "math.stereometry.03",
+        "math.stereometry.04",
+        "math.stereometry.05"
+      ]
+    }
+  ],
+  "lessons": [
+    {
+      "id": "math.numbers_expressions.01",
+      "title": "Натуральні числа й подільність",
+      "goal": "Ти зможеш виконувати дії з натуральними числами та перевіряти подільність на 2, 3, 5, 9 і 10.",
+      "prerequisites": [],
+      "program_refs": [
+        "math.program.numbers_expressions"
+      ],
+      "estimated_minutes": 30,
+      "status": "draft"
+    },
+    {
+      "id": "math.numbers_expressions.02",
+      "title": "Цілі й раціональні числа",
+      "goal": "Ти зможеш порівнювати цілі числа та виконувати з ними арифметичні дії.",
+      "prerequisites": [
+        "math.numbers_expressions.01"
+      ],
+      "program_refs": [
+        "math.program.numbers_expressions"
+      ],
+      "estimated_minutes": 30,
+      "status": "draft"
+    },
+    {
+      "id": "math.numbers_expressions.03",
+      "title": "Звичайні дроби",
+      "goal": "Ти зможеш скорочувати дроби, зводити їх до спільного знаменника й виконувати чотири дії.",
+      "prerequisites": [
+        "math.numbers_expressions.02"
+      ],
+      "program_refs": [
+        "math.program.numbers_expressions"
+      ],
+      "estimated_minutes": 30,
+      "status": "draft"
+    },
+    {
+      "id": "math.numbers_expressions.04",
+      "title": "Десяткові дроби й округлення",
+      "goal": "Ти зможеш перетворювати звичайні дроби на десяткові та округлювати числа до заданого розряду.",
+      "prerequisites": [
+        "math.numbers_expressions.03"
+      ],
+      "program_refs": [
+        "math.program.numbers_expressions"
+      ],
+      "estimated_minutes": 30,
+      "status": "draft"
+    },
+    {
+      "id": "math.numbers_expressions.05",
+      "title": "Відношення, пропорції та відсотки",
+      "goal": "Ти зможеш знаходити відсоток від числа, число за його відсотком і розв’язувати пропорції.",
+      "prerequisites": [
+        "math.numbers_expressions.04"
+      ],
+      "program_refs": [
+        "math.program.numbers_expressions"
+      ],
+      "estimated_minutes": 30,
+      "status": "draft"
+    },
+    {
+      "id": "math.numbers_expressions.06",
+      "title": "Дійсні числа, модуль і числові проміжки",
+      "goal": "Ти зможеш розрізняти види дійсних чисел, записувати проміжки та обчислювати модуль.",
+      "prerequisites": [
+        "math.numbers_expressions.05"
+      ],
+      "program_refs": [
+        "math.program.numbers_expressions"
+      ],
+      "estimated_minutes": 30,
+      "status": "draft"
+    },
+    {
+      "id": "math.numbers_expressions.07",
+      "title": "Степені й корені",
+      "goal": "Ти зможеш застосовувати означення та властивості степенів і коренів у числових виразах.",
+      "prerequisites": [
+        "math.numbers_expressions.06"
+      ],
+      "program_refs": [
+        "math.program.numbers_expressions"
+      ],
+      "estimated_minutes": 30,
+      "status": "draft"
+    },
+    {
+      "id": "math.numbers_expressions.08",
+      "title": "Одночлени, многочлени й тотожні перетворення",
+      "goal": "Ти зможеш спрощувати вирази, використовувати формули скороченого множення та розкладати многочлени на множники.",
+      "prerequisites": [
+        "math.numbers_expressions.07"
+      ],
+      "program_refs": [
+        "math.program.numbers_expressions"
+      ],
+      "estimated_minutes": 30,
+      "status": "draft"
+    },
+    {
+      "id": "math.numbers_expressions.09",
+      "title": "Раціональні й ірраціональні вирази",
+      "goal": "Ти зможеш перетворювати дробово-раціональні та ірраціональні вирази й визначати допустимі значення змінних.",
+      "prerequisites": [
+        "math.numbers_expressions.08"
+      ],
+      "program_refs": [
+        "math.program.numbers_expressions"
+      ],
+      "estimated_minutes": 30,
+      "status": "draft"
+    },
+    {
+      "id": "math.numbers_expressions.10",
+      "title": "Показникові, логарифмічні й тригонометричні вирази",
+      "goal": "Ти зможеш обчислювати значення базових показникових, логарифмічних і тригонометричних виразів за їхніми властивостями.",
+      "prerequisites": [
+        "math.numbers_expressions.09"
+      ],
+      "program_refs": [
+        "math.program.numbers_expressions"
+      ],
+      "estimated_minutes": 30,
+      "status": "draft"
+    },
+    {
+      "id": "math.equations.01",
+      "title": "Що означає розв’язати рівняння",
+      "goal": "Ти зможеш перевірити, чи є число коренем рівняння, і розв’язувати прості лінійні рівняння.",
+      "prerequisites": [],
+      "program_refs": [
+        "math.program.equations_inequalities_systems"
+      ],
+      "estimated_minutes": 30,
+      "status": "draft"
+    },
+    {
+      "id": "math.equations.02",
+      "title": "Лінійні рівняння й текстові задачі",
+      "goal": "Ти зможеш складати лінійне рівняння за умовою задачі та перевіряти отриману відповідь.",
+      "prerequisites": [
+        "math.equations.01"
+      ],
+      "program_refs": [
+        "math.program.equations_inequalities_systems"
+      ],
+      "estimated_minutes": 30,
+      "status": "draft"
+    },
+    {
+      "id": "math.equations.03",
+      "title": "Квадратні рівняння",
+      "goal": "Ти зможеш розв’язувати квадратні рівняння розкладанням на множники та за формулою коренів.",
+      "prerequisites": [
+        "math.equations.02"
+      ],
+      "program_refs": [
+        "math.program.equations_inequalities_systems"
+      ],
+      "estimated_minutes": 30,
+      "status": "draft"
+    },
+    {
+      "id": "math.equations.04",
+      "title": "Раціональні рівняння",
+      "goal": "Ти зможеш розв’язувати прості дробово-раціональні рівняння та відкидати сторонні корені.",
+      "prerequisites": [
+        "math.equations.03"
+      ],
+      "program_refs": [
+        "math.program.equations_inequalities_systems"
+      ],
+      "estimated_minutes": 30,
+      "status": "draft"
+    },
+    {
+      "id": "math.equations.05",
+      "title": "Ірраціональні рівняння",
+      "goal": "Ти зможеш розв’язувати базові рівняння з коренями й перевіряти корені в початковому рівнянні.",
+      "prerequisites": [
+        "math.equations.04"
+      ],
+      "program_refs": [
+        "math.program.equations_inequalities_systems"
+      ],
+      "estimated_minutes": 30,
+      "status": "draft"
+    },
+    {
+      "id": "math.equations.06",
+      "title": "Показникові, логарифмічні й тригонометричні рівняння",
+      "goal": "Ти зможеш розпізнати базовий тип такого рівняння й застосувати означення або властивості функції.",
+      "prerequisites": [
+        "math.equations.05"
+      ],
+      "program_refs": [
+        "math.program.equations_inequalities_systems"
+      ],
+      "estimated_minutes": 30,
+      "status": "draft"
+    },
+    {
+      "id": "math.equations.07",
+      "title": "Лінійні й квадратні нерівності",
+      "goal": "Ти зможеш розв’язувати лінійні та квадратні нерівності й записувати відповідь проміжком.",
+      "prerequisites": [
+        "math.equations.06"
+      ],
+      "program_refs": [
+        "math.program.equations_inequalities_systems"
+      ],
+      "estimated_minutes": 30,
+      "status": "draft"
+    },
+    {
+      "id": "math.equations.08",
+      "title": "Системи рівнянь і нерівностей",
+      "goal": "Ти зможеш розв’язувати прості системи підстановкою, додаванням і графічним способом.",
+      "prerequisites": [
+        "math.equations.07"
+      ],
+      "program_refs": [
+        "math.program.equations_inequalities_systems"
+      ],
+      "estimated_minutes": 30,
+      "status": "draft"
+    },
+    {
+      "id": "math.equations.09",
+      "title": "Модуль у рівняннях і нерівностях",
+      "goal": "Ти зможеш розкривати модуль за означенням у простих рівняннях і нерівностях.",
+      "prerequisites": [
+        "math.equations.08"
+      ],
+      "program_refs": [
+        "math.program.equations_inequalities_systems"
+      ],
+      "estimated_minutes": 30,
+      "status": "draft"
+    },
+    {
+      "id": "math.equations.10",
+      "title": "Заміна змінної та текстові задачі",
+      "goal": "Ти зможеш вибрати заміну або систему рівнянь для задачі й пояснити перевірку розв’язків.",
+      "prerequisites": [
+        "math.equations.09"
+      ],
+      "program_refs": [
+        "math.program.equations_inequalities_systems"
+      ],
+      "estimated_minutes": 30,
+      "status": "draft"
+    },
+    {
+      "id": "math.functions.01",
+      "title": "Функція, аргумент і значення",
+      "goal": "Ти зможеш знаходити значення функції за формулою та читати позначення f(x).",
+      "prerequisites": [],
+      "program_refs": [
+        "math.program.functions"
+      ],
+      "estimated_minutes": 30,
+      "status": "draft"
+    },
+    {
+      "id": "math.functions.02",
+      "title": "Область визначення й область значень",
+      "goal": "Ти зможеш визначати допустимі значення аргументу для дробів і коренів та читати область значень із графіка.",
+      "prerequisites": [
+        "math.functions.01"
+      ],
+      "program_refs": [
+        "math.program.functions"
+      ],
+      "estimated_minutes": 30,
+      "status": "draft"
+    },
+    {
+      "id": "math.functions.03",
+      "title": "Координатна площина й графік",
+      "goal": "Ти зможеш позначати точки та будувати графік за таблицею кількох значень.",
+      "prerequisites": [
+        "math.functions.02"
+      ],
+      "program_refs": [
+        "math.program.functions"
+      ],
+      "estimated_minutes": 30,
+      "status": "draft"
+    },
+    {
+      "id": "math.functions.04",
+      "title": "Лінійна й квадратична функції",
+      "goal": "Ти зможеш будувати графіки прямої та параболи й знаходити їхні основні характеристики.",
+      "prerequisites": [
+        "math.functions.03"
+      ],
+      "program_refs": [
+        "math.program.functions"
+      ],
+      "estimated_minutes": 30,
+      "status": "draft"
+    },
+    {
+      "id": "math.functions.05",
+      "title": "Степенева, показникова й логарифмічна функції",
+      "goal": "Ти зможеш розпізнавати типові графіки та порівнювати їхню поведінку.",
+      "prerequisites": [
+        "math.functions.04"
+      ],
+      "program_refs": [
+        "math.program.functions"
+      ],
+      "estimated_minutes": 30,
+      "status": "draft"
+    },
+    {
+      "id": "math.functions.06",
+      "title": "Тригонометричні функції",
+      "goal": "Ти зможеш читати базові значення та періодичність синуса й косинуса на графіку.",
+      "prerequisites": [
+        "math.functions.05"
+      ],
+      "program_refs": [
+        "math.program.functions"
+      ],
+      "estimated_minutes": 30,
+      "status": "draft"
+    },
+    {
+      "id": "math.functions.07",
+      "title": "Перетворення графіків",
+      "goal": "Ти зможеш передбачити зсув або відбиття графіка за зміною формули.",
+      "prerequisites": [
+        "math.functions.06"
+      ],
+      "program_refs": [
+        "math.program.functions"
+      ],
+      "estimated_minutes": 30,
+      "status": "draft"
+    },
+    {
+      "id": "math.functions.08",
+      "title": "Парність, монотонність і нулі функції",
+      "goal": "Ти зможеш визначати нулі, проміжки зростання/спадання та парність за формулою або графіком.",
+      "prerequisites": [
+        "math.functions.07"
+      ],
+      "program_refs": [
+        "math.program.functions"
+      ],
+      "estimated_minutes": 30,
+      "status": "draft"
+    },
+    {
+      "id": "math.functions.09",
+      "title": "Арифметична й геометрична прогресії",
+      "goal": "Ти зможеш знаходити член і суму прогресії та розпізнавати її за послідовністю.",
+      "prerequisites": [
+        "math.functions.08"
+      ],
+      "program_refs": [
+        "math.program.functions"
+      ],
+      "estimated_minutes": 30,
+      "status": "draft"
+    },
+    {
+      "id": "math.functions.10",
+      "title": "Похідна: зміст і правила",
+      "goal": "Ти зможеш знаходити похідні базових функцій і пояснювати геометричний зміст похідної.",
+      "prerequisites": [
+        "math.functions.09"
+      ],
+      "program_refs": [
+        "math.program.functions"
+      ],
+      "estimated_minutes": 30,
+      "status": "draft"
+    },
+    {
+      "id": "math.functions.11",
+      "title": "Дослідження функції за похідною",
+      "goal": "Ти зможеш знаходити проміжки монотонності й точки екстремуму в простих задачах.",
+      "prerequisites": [
+        "math.functions.10"
+      ],
+      "program_refs": [
+        "math.program.functions"
+      ],
+      "estimated_minutes": 30,
+      "status": "draft"
+    },
+    {
+      "id": "math.combinatorics_probability_statistics.01",
+      "title": "Правило суми й правило добутку",
+      "goal": "Ти зможеш визначити, коли кількість способів знаходять додаванням, а коли множенням.",
+      "prerequisites": [],
+      "program_refs": [
+        "math.program.combinatorics_probability_statistics"
+      ],
+      "estimated_minutes": 30,
+      "status": "draft"
+    },
+    {
+      "id": "math.combinatorics_probability_statistics.02",
+      "title": "Перестановки, розміщення та сполучення",
+      "goal": "Ти зможеш розрізняти порядок і вибір та обирати відповідний спосіб підрахунку.",
+      "prerequisites": [
+        "math.combinatorics_probability_statistics.01"
+      ],
+      "program_refs": [
+        "math.program.combinatorics_probability_statistics"
+      ],
+      "estimated_minutes": 30,
+      "status": "draft"
+    },
+    {
+      "id": "math.combinatorics_probability_statistics.03",
+      "title": "Випадкова подія й простір результатів",
+      "goal": "Ти зможеш перелічити рівноймовірні результати та обчислити ймовірність події.",
+      "prerequisites": [
+        "math.combinatorics_probability_statistics.02"
+      ],
+      "program_refs": [
+        "math.program.combinatorics_probability_statistics"
+      ],
+      "estimated_minutes": 30,
+      "status": "draft"
+    },
+    {
+      "id": "math.combinatorics_probability_statistics.04",
+      "title": "Незалежні події та складені події",
+      "goal": "Ти зможеш розв’язувати базові задачі на сумісні та незалежні події.",
+      "prerequisites": [
+        "math.combinatorics_probability_statistics.03"
+      ],
+      "program_refs": [
+        "math.program.combinatorics_probability_statistics"
+      ],
+      "estimated_minutes": 30,
+      "status": "draft"
+    },
+    {
+      "id": "math.combinatorics_probability_statistics.05",
+      "title": "Таблиці, діаграми й статистичні характеристики",
+      "goal": "Ти зможеш зчитувати дані з таблиці або діаграми та знаходити середнє, медіану й моду.",
+      "prerequisites": [
+        "math.combinatorics_probability_statistics.04"
+      ],
+      "program_refs": [
+        "math.program.combinatorics_probability_statistics"
+      ],
+      "estimated_minutes": 30,
+      "status": "draft"
+    },
+    {
+      "id": "math.planimetry.01",
+      "title": "Точки, прямі, відрізки та кути",
+      "goal": "Ти зможеш читати геометричний рисунок, розпізнавати суміжні й вертикальні кути та застосовувати їхні властивості.",
+      "prerequisites": [],
+      "program_refs": [
+        "math.program.planimetry"
+      ],
+      "estimated_minutes": 30,
+      "status": "draft"
+    },
+    {
+      "id": "math.planimetry.02",
+      "title": "Трикутники й сума кутів",
+      "goal": "Ти зможеш класифікувати трикутники, знаходити невідомі кути й застосовувати нерівність трикутника.",
+      "prerequisites": [
+        "math.planimetry.01"
+      ],
+      "program_refs": [
+        "math.program.planimetry"
+      ],
+      "estimated_minutes": 30,
+      "status": "draft"
+    },
+    {
+      "id": "math.planimetry.03",
+      "title": "Рівність і подібність трикутників",
+      "goal": "Ти зможеш перевіряти ознаки рівності/подібності й знаходити невідомі сторони.",
+      "prerequisites": [
+        "math.planimetry.02"
+      ],
+      "program_refs": [
+        "math.program.planimetry"
+      ],
+      "estimated_minutes": 30,
+      "status": "draft"
+    },
+    {
+      "id": "math.planimetry.04",
+      "title": "Теорема Піфагора й тригонометричні відношення",
+      "goal": "Ти зможеш знаходити сторони прямокутного трикутника за теоремою Піфагора або відношеннями sin, cos, tg.",
+      "prerequisites": [
+        "math.planimetry.03"
+      ],
+      "program_refs": [
+        "math.program.planimetry"
+      ],
+      "estimated_minutes": 30,
+      "status": "draft"
+    },
+    {
+      "id": "math.planimetry.05",
+      "title": "Чотирикутники й многокутники",
+      "goal": "Ти зможеш застосовувати властивості паралелограма, прямокутника, ромба, квадрата й трапеції.",
+      "prerequisites": [
+        "math.planimetry.04"
+      ],
+      "program_refs": [
+        "math.program.planimetry"
+      ],
+      "estimated_minutes": 30,
+      "status": "draft"
+    },
+    {
+      "id": "math.planimetry.06",
+      "title": "Коло, круг і геометричні величини",
+      "goal": "Ти зможеш знаходити довжини дуг, довжину кола, площу круга й сектора.",
+      "prerequisites": [
+        "math.planimetry.05"
+      ],
+      "program_refs": [
+        "math.program.planimetry"
+      ],
+      "estimated_minutes": 30,
+      "status": "draft"
+    },
+    {
+      "id": "math.planimetry.07",
+      "title": "Площі фігур і практичні задачі",
+      "goal": "Ти зможеш вибрати формулу площі та перевірити одиниці вимірювання.",
+      "prerequisites": [
+        "math.planimetry.06"
+      ],
+      "program_refs": [
+        "math.program.planimetry"
+      ],
+      "estimated_minutes": 30,
+      "status": "draft"
+    },
+    {
+      "id": "math.planimetry.08",
+      "title": "Координати, вектори й рівняння фігур",
+      "goal": "Ти зможеш обчислювати координати/довжини векторів, відстань між точками та застосовувати рівняння прямої чи кола.",
+      "prerequisites": [
+        "math.planimetry.07"
+      ],
+      "program_refs": [
+        "math.program.planimetry"
+      ],
+      "estimated_minutes": 30,
+      "status": "draft"
+    },
+    {
+      "id": "math.planimetry.09",
+      "title": "Геометричні переміщення",
+      "goal": "Ти зможеш розпізнавати симетрію, поворот і паралельне перенесення та використовувати їхні властивості.",
+      "prerequisites": [
+        "math.planimetry.08"
+      ],
+      "program_refs": [
+        "math.program.planimetry"
+      ],
+      "estimated_minutes": 30,
+      "status": "draft"
+    },
+    {
+      "id": "math.stereometry.01",
+      "title": "Прямі й площини у просторі",
+      "goal": "Ти зможеш розрізняти взаємне розміщення прямих і площин та читати просторовий рисунок.",
+      "prerequisites": [],
+      "program_refs": [
+        "math.program.stereometry"
+      ],
+      "estimated_minutes": 30,
+      "status": "draft"
+    },
+    {
+      "id": "math.stereometry.02",
+      "title": "Паралельність і перпендикулярність у просторі",
+      "goal": "Ти зможеш застосовувати ознаки паралельності й перпендикулярності в базових задачах.",
+      "prerequisites": [
+        "math.stereometry.01"
+      ],
+      "program_refs": [
+        "math.program.stereometry"
+      ],
+      "estimated_minutes": 30,
+      "status": "draft"
+    },
+    {
+      "id": "math.stereometry.03",
+      "title": "Призма й паралелепіпед",
+      "goal": "Ти зможеш визначати елементи призми та обчислювати площу поверхні й об’єм за даними задачі.",
+      "prerequisites": [
+        "math.stereometry.02"
+      ],
+      "program_refs": [
+        "math.program.stereometry"
+      ],
+      "estimated_minutes": 30,
+      "status": "draft"
+    },
+    {
+      "id": "math.stereometry.04",
+      "title": "Піраміда, циліндр, конус і куля",
+      "goal": "Ти зможеш розпізнавати тіла, їхні елементи та добирати потрібну формулу.",
+      "prerequisites": [
+        "math.stereometry.03"
+      ],
+      "program_refs": [
+        "math.program.stereometry"
+      ],
+      "estimated_minutes": 30,
+      "status": "draft"
+    },
+    {
+      "id": "math.stereometry.05",
+      "title": "Перерізи, площі поверхонь і об’єми",
+      "goal": "Ти зможеш пов’язати просторовий рисунок із розмірами й перевірити одиниці довжини, площі та об’єму.",
+      "prerequisites": [
+        "math.stereometry.04"
+      ],
+      "program_refs": [
+        "math.program.stereometry"
+      ],
+      "estimated_minutes": 30,
+      "status": "draft"
+    }
+  ],
+  "coverage_status": "partial_heading_level"
+}

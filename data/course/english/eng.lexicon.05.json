@@ -1,0 +1,269 @@
+{
+  "id": "eng.lexicon.05",
+  "subject_id": "english",
+  "module_id": "lexicon",
+  "title": "Здоров’я й стиль життя",
+  "status": "draft",
+  "source_refs": [
+    "eng.program.lexicon"
+  ],
+  "estimated_minutes": 30,
+  "goal": "Ти зможеш зрозуміти слова про самопочуття, симптоми, гігієну та звички.",
+  "why_this_matters": "Тексти про здоров’я на НМТ описують симптоми, поради лікаря й звички; треба розрізняти схожі слова на кшталт ache, pain, injury.",
+  "theory": [
+    {
+      "heading": "Симптоми",
+      "text": "Headache (головний біль), stomachache, sore throat (біль у горлі), cough (кашель), fever / high temperature, runny nose (нежить), dizzy (запаморочення)."
+    },
+    {
+      "heading": "Хвороби й травми",
+      "text": "A cold (застуда), flu (грип), allergy, injury (травма), sprain (розтягнення), break a leg (зламати ногу), bruise (синець)."
+    },
+    {
+      "heading": "Лікування",
+      "text": "Prescription (рецепт), medicine, pills, take medicine, see a doctor, make an appointment (записатися), recover (одужати), get better."
+    },
+    {
+      "heading": "Здоровий спосіб життя",
+      "text": "Work out (тренуватися), keep fit, balanced diet, get enough sleep, avoid stress, give up smoking (кинути палити)."
+    },
+    {
+      "heading": "Гігієна",
+      "text": "Wash your hands, brush your teeth, take a shower, keep clean."
+    },
+    {
+      "heading": "Ache і pain",
+      "text": "Ache — тривалий тупий біль, часто в складних словах (headache, toothache). Pain — біль загалом: «I have a pain in my back»."
+    },
+    {
+      "heading": "Injury і damage",
+      "text": "Injury — травма людини чи тварини; damage — пошкодження речей: «The storm caused damage to the roof»."
+    },
+    {
+      "heading": "Фразові дієслова",
+      "text": "Come down with (захворіти на), get over (одужати після), pass out (знепритомніти), throw up (вирвати)."
+    }
+  ],
+  "worked_examples": [
+    {
+      "prompt": "Як сказати «болить горло»?",
+      "solution": "I have a sore throat.",
+      "explanation": "Sore — болючий, запалений."
+    },
+    {
+      "prompt": "Оберіть: She ___ the flu quickly. (got over / came down with) — тепер вона здорова.",
+      "solution": "got over.",
+      "explanation": "Одужала — get over."
+    },
+    {
+      "prompt": "Чим injury відрізняється від damage?",
+      "solution": "Injury — травма людини; damage — пошкодження речей.",
+      "explanation": "Footballer’s injury, але damage to the car."
+    }
+  ],
+  "common_traps": [
+    {
+      "trap": "Казати «damage» про травму людини",
+      "fix": "Injury."
+    },
+    {
+      "trap": "Плутати get over і come down with",
+      "fix": "Come down with — захворіти; get over — одужати."
+    },
+    {
+      "trap": "Казати «headpain»",
+      "fix": "Headache."
+    }
+  ],
+  "mini_test": [
+    {
+      "id": "eng.lexicon.05.check.01",
+      "prompt": "I can’t speak loudly — I have a ___ throat.",
+      "choices": [
+        "runny",
+        "broken",
+        "sore",
+        "dizzy"
+      ],
+      "answer": 2,
+      "hint": "Болить горло.",
+      "explanation": {
+        "idea": "Sore throat.",
+        "steps": [
+          "Горло болить.",
+          "Sore throat."
+        ],
+        "answer": "Правильна відповідь: sore.",
+        "wrong_options": [
+          "«runny» — вживаємо з nose",
+          "«broken» — зламаним буває кістка",
+          "«dizzy» — описує запаморочення людини"
+        ]
+      }
+    },
+    {
+      "id": "eng.lexicon.05.check.02",
+      "prompt": "The footballer missed three matches because of a knee ___.",
+      "choices": [
+        "damage",
+        "allergy",
+        "cough",
+        "injury"
+      ],
+      "answer": 3,
+      "hint": "Травма людини.",
+      "explanation": {
+        "idea": "Травма коліна — injury.",
+        "steps": [
+          "Коліно — частина тіла.",
+          "Injury."
+        ],
+        "answer": "Правильна відповідь: injury.",
+        "wrong_options": [
+          "«damage» — пошкодження речей",
+          "«allergy» — алергія не стосується коліна",
+          "«cough» — кашель не є травмою коліна"
+        ]
+      }
+    },
+    {
+      "id": "eng.lexicon.05.check.03",
+      "prompt": "If you feel ill, you should make an ___ with your doctor.",
+      "choices": [
+        "prescription",
+        "appointment",
+        "injury",
+        "operation"
+      ],
+      "answer": 1,
+      "hint": "Записатися на прийом.",
+      "explanation": {
+        "idea": "Make an appointment.",
+        "steps": [
+          "Записуємося до лікаря.",
+          "Appointment."
+        ],
+        "answer": "Правильна відповідь: appointment.",
+        "wrong_options": [
+          "«prescription» — рецепт виписує лікар, з make не вживаємо",
+          "«injury» — травму не «роблять» записом",
+          "«operation» — не поєднуємо з make an … with your doctor"
+        ]
+      }
+    },
+    {
+      "id": "eng.lexicon.05.check.04",
+      "prompt": "It took him two weeks to ___ the flu.",
+      "choices": [
+        "come down with",
+        "get over",
+        "pass out",
+        "throw up"
+      ],
+      "answer": 1,
+      "hint": "Два тижні одужував.",
+      "explanation": {
+        "idea": "Get over — одужати.",
+        "steps": [
+          "Тривалість одужання.",
+          "Get over."
+        ],
+        "answer": "Правильна відповідь: get over.",
+        "wrong_options": [
+          "«come down with» — захворіти, а не одужати",
+          "«pass out» — знепритомніти",
+          "«throw up» — вирвати"
+        ]
+      }
+    },
+    {
+      "id": "eng.lexicon.05.check.05",
+      "prompt": "I’ve had a terrible ___ all day — maybe I need glasses.",
+      "choices": [
+        "headache",
+        "stomachache",
+        "sore throat",
+        "runny nose"
+      ],
+      "answer": 0,
+      "hint": "Окуляри допомагають від болю, пов’язаного з очима й головою.",
+      "explanation": {
+        "idea": "Головний біль — headache.",
+        "steps": [
+          "Окуляри пов’язані з головою.",
+          "Headache."
+        ],
+        "answer": "Правильна відповідь: headache.",
+        "wrong_options": [
+          "«stomachache» — біль у животі не лікують окулярами",
+          "«sore throat» — горло не пов’язане з окулярами",
+          "«runny nose» — нежить не лікують окулярами"
+        ]
+      }
+    },
+    {
+      "id": "eng.lexicon.05.check.06",
+      "prompt": "To keep fit, she ___ three times a week.",
+      "choices": [
+        "works out",
+        "gives up",
+        "passes out",
+        "comes down"
+      ],
+      "answer": 0,
+      "hint": "Тренується.",
+      "explanation": {
+        "idea": "Work out — тренуватися.",
+        "steps": [
+          "Keep fit — підтримувати форму.",
+          "Works out."
+        ],
+        "answer": "Правильна відповідь: works out.",
+        "wrong_options": [
+          "«gives up» — give up — кинути",
+          "«passes out» — pass out — знепритомніти",
+          "«comes down» — come down без with має інше значення"
+        ]
+      }
+    }
+  ],
+  "summary": [
+    "Симптоми: headache, sore throat, cough, fever, runny nose.",
+    "Хвороби й травми: cold, flu, injury, sprain, bruise.",
+    "Лікування: make an appointment, prescription, recover.",
+    "Ache — тупий біль у складних словах; pain — біль загалом.",
+    "Injury — травма; damage — пошкодження речей.",
+    "Come down with — захворіти; get over — одужати."
+  ],
+  "cards": [
+    {
+      "front": "Sore throat",
+      "back": "Біль у горлі."
+    },
+    {
+      "front": "Injury",
+      "back": "Травма."
+    },
+    {
+      "front": "Make an appointment",
+      "back": "Записатися на прийом."
+    },
+    {
+      "front": "Get over",
+      "back": "Одужати."
+    },
+    {
+      "front": "Work out",
+      "back": "Тренуватися."
+    },
+    {
+      "front": "Headache",
+      "back": "Головний біль."
+    }
+  ],
+  "review_note": "Claude Code 28.11.2026 (задача 66): урок написано за планом курсу; статус draft — потребує перевірки вчителем.",
+  "prerequisites": [
+    "eng.lexicon.04"
+  ],
+  "course_quality": "claude_written"
+}

@@ -1,0 +1,260 @@
+{
+  "id": "eng.grammar_b1.13",
+  "subject_id": "english",
+  "module_id": "grammar_b1",
+  "title": "Інфінітив і герундій",
+  "status": "draft",
+  "source_refs": [
+    "eng.program.grammar_b1"
+  ],
+  "estimated_minutes": 30,
+  "goal": "Ти зможеш обирати інфінітив або форму на -ing після поширених дієслів із вивчених груп.",
+  "why_this_matters": "Після одних дієслів вживаємо інфінітив, після інших — герундій. На НМТ це типове завдання на заповнення пропусків.",
+  "theory": [
+    {
+      "heading": "Інфінітив",
+      "text": "Інфінітив — to + дієслово: to read, to go. Він уживається після want, decide, hope, plan, agree, refuse, promise, would like: I decided to stay."
+    },
+    {
+      "heading": "Герундій",
+      "text": "Герундій — дієслово з -ing у ролі іменника: reading, swimming. Він уживається після enjoy, finish, avoid, mind, suggest, keep, practise: She enjoys dancing."
+    },
+    {
+      "heading": "Після прийменників",
+      "text": "Після будь-якого прийменника — герундій: interested in learning, good at drawing, before leaving, look forward to meeting."
+    },
+    {
+      "heading": "Мета",
+      "text": "Мету передає інфінітив: I went to the shop to buy bread. Не for buy."
+    },
+    {
+      "heading": "Зміна значення",
+      "text": "Stop doing — припинити робити: He stopped smoking. Stop to do — зупинитися, щоб зробити: He stopped to rest. Remember doing — пам’ятати, що зробив; remember to do — не забути зробити."
+    },
+    {
+      "heading": "Без to",
+      "text": "Після модальних і після make, let вживаємо інфінітив без to: You can go. My mum let me stay."
+    }
+  ],
+  "visualization": {
+    "asset": "/data/course/english/visuals/eng.grammar_b1.13.svg",
+    "alt": "Інфінітив і герундій",
+    "caption": "Схема для швидкого повторення."
+  },
+  "worked_examples": [
+    {
+      "prompt": "Доповніть: «They agreed ___ (help) us».",
+      "solution": "to help",
+      "explanation": "Agree вимагає інфінітива."
+    },
+    {
+      "prompt": "Доповніть: «He is afraid of ___ (fly)».",
+      "solution": "flying",
+      "explanation": "Після прийменника of — герундій."
+    },
+    {
+      "prompt": "Доповніть: «My parents let me ___ (go) to the concert».",
+      "solution": "go",
+      "explanation": "Після let — інфінітив без to."
+    }
+  ],
+  "common_traps": [
+    {
+      "trap": "Писати enjoy to read",
+      "fix": "Після enjoy — герундій: enjoy reading."
+    },
+    {
+      "trap": "Писати look forward to see",
+      "fix": "To тут прийменник: look forward to seeing."
+    },
+    {
+      "trap": "Писати for buy замість to buy",
+      "fix": "Мету передаємо інфінітивом."
+    }
+  ],
+  "mini_test": [
+    {
+      "id": "eng.grammar_b1.13.check.01",
+      "prompt": "Choose the correct form: «I want ___ a doctor».",
+      "choices": [
+        "becoming",
+        "become",
+        "to become",
+        "to becoming"
+      ],
+      "answer": 2,
+      "hint": "Want — дієслово бажання.",
+      "explanation": {
+        "idea": "Після want уживаємо інфінітив з to.",
+        "steps": [
+          "Want + to do."
+        ],
+        "answer": "Правильна відповідь: to become.",
+        "wrong_options": [
+          "«becoming» — після want герундій не вживається",
+          "«become» — після want потрібна частка to",
+          "«to becoming» — після to в інфінітиві -ing не додаємо"
+        ]
+      }
+    },
+    {
+      "id": "eng.grammar_b1.13.check.02",
+      "prompt": "Choose the correct form: «Have you finished ___ the report?».",
+      "choices": [
+        "to write",
+        "writing",
+        "write",
+        "wrote"
+      ],
+      "answer": 1,
+      "hint": "Finish + -ing.",
+      "explanation": {
+        "idea": "Після finish уживаємо герундій.",
+        "steps": [
+          "Finish writing."
+        ],
+        "answer": "Правильна відповідь: writing.",
+        "wrong_options": [
+          "«to write» — після finish інфінітив не вживається",
+          "«write» — після finish потрібна -ing-форма, а не основна",
+          "«wrote» — минулий час тут не може бути доповненням"
+        ]
+      }
+    },
+    {
+      "id": "eng.grammar_b1.13.check.03",
+      "prompt": "Choose the correct form: «She is good at ___ problems».",
+      "choices": [
+        "solving",
+        "to solve",
+        "solve",
+        "solved"
+      ],
+      "answer": 0,
+      "hint": "At — прийменник.",
+      "explanation": {
+        "idea": "Після прийменника — герундій.",
+        "steps": [
+          "Good at + -ing."
+        ],
+        "answer": "Правильна відповідь: solving.",
+        "wrong_options": [
+          "«to solve» — після прийменника at інфінітив не вживаємо",
+          "«solve» — основна форма дієслова не стоїть після прийменника",
+          "«solved» — третя форма тут не пасує за змістом"
+        ]
+      }
+    },
+    {
+      "id": "eng.grammar_b1.13.check.04",
+      "prompt": "Choose the correct meaning: «He stopped to buy water».",
+      "choices": [
+        "він припинив купувати воду",
+        "він зупинився, щоб купити воду",
+        "він забув купити воду",
+        "він не любить купувати воду"
+      ],
+      "answer": 1,
+      "hint": "Stop + to do — мета.",
+      "explanation": {
+        "idea": "Інфінітив після stop показує мету зупинки.",
+        "steps": [
+          "Зупинився — щоб купити."
+        ],
+        "answer": "Правильна відповідь: він зупинився, щоб купити воду.",
+        "wrong_options": [
+          "«він припинив купувати воду» — цей зміст передає stop + -ing",
+          "«він забув купити воду» — про забування тут не йдеться",
+          "«він не любить купувати воду» — про ставлення до дії в реченні не сказано"
+        ]
+      }
+    },
+    {
+      "id": "eng.grammar_b1.13.check.05",
+      "prompt": "Choose the correct form: «We are looking forward to ___ you».",
+      "choices": [
+        "see",
+        "to see",
+        "saw",
+        "seeing"
+      ],
+      "answer": 3,
+      "hint": "To у виразі look forward to — прийменник.",
+      "explanation": {
+        "idea": "Після прийменника to — герундій.",
+        "steps": [
+          "Look forward to + -ing."
+        ],
+        "answer": "Правильна відповідь: seeing.",
+        "wrong_options": [
+          "«see» — to тут прийменник, після нього основна форма не стоїть",
+          "«to see» — повторне to неможливе, а форма має бути -ing",
+          "«saw» — минулий час не може стояти після прийменника"
+        ]
+      }
+    },
+    {
+      "id": "eng.grammar_b1.13.check.06",
+      "prompt": "Choose the correct form: «She went to the library ___ for the exam».",
+      "choices": [
+        "to study",
+        "for study",
+        "studying",
+        "studying for"
+      ],
+      "answer": 0,
+      "hint": "Навіщо вона пішла?",
+      "explanation": {
+        "idea": "Мету передає інфінітив з to.",
+        "steps": [
+          "Went … to study."
+        ],
+        "answer": "Правильна відповідь: to study.",
+        "wrong_options": [
+          "«for study» — мету після дієслова руху передаємо інфінітивом, не for",
+          "«studying» — -ing-форма не виражає мети в цьому реченні",
+          "«studying for» — такий порядок слів не передає мети й ламає речення"
+        ]
+      }
+    }
+  ],
+  "summary": [
+    "Інфінітив після want, decide, hope, agree, refuse.",
+    "Герундій після enjoy, finish, avoid, mind, suggest.",
+    "Після прийменника — герундій.",
+    "Мета — інфінітив з to.",
+    "Stop doing / stop to do — різне значення.",
+    "Після модальних, make, let — без to."
+  ],
+  "cards": [
+    {
+      "front": "Інфінітив",
+      "back": "decide to stay, want to go."
+    },
+    {
+      "front": "Герундій",
+      "back": "enjoy dancing, finish writing."
+    },
+    {
+      "front": "Прийменник",
+      "back": "good at drawing, interested in learning."
+    },
+    {
+      "front": "Мета",
+      "back": "went to buy bread."
+    },
+    {
+      "front": "Stop",
+      "back": "stop smoking / stop to rest."
+    },
+    {
+      "front": "Без to",
+      "back": "let me go, can swim."
+    }
+  ],
+  "review_note": "Claude 25.11.2026: урок написано з нуля за планом курсу; статус draft — потребує перевірки вчителем.",
+  "prerequisites": [
+    "eng.grammar_b1.12"
+  ],
+  "course_quality": "claude_written"
+}

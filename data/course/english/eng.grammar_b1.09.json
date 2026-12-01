@@ -1,0 +1,269 @@
+{
+  "id": "eng.grammar_b1.09",
+  "subject_id": "english",
+  "module_id": "grammar_b1",
+  "title": "Прикметники, прислівники й порівняння",
+  "status": "draft",
+  "source_refs": [
+    "eng.program.grammar_b1"
+  ],
+  "estimated_minutes": 30,
+  "goal": "Ти зможеш утворювати базові ступені порівняння та відрізняти прикметник від прислівника.",
+  "why_this_matters": "Ступені порівняння й різниця між прикметником і прислівником (good/well, quick/quickly) — постійні пастки НМТ.",
+  "theory": [
+    {
+      "heading": "Короткі прикметники",
+      "text": "Односкладові прикметники отримують -er, -est: tall — taller — the tallest. Перед -est ставимо the."
+    },
+    {
+      "heading": "Довгі прикметники",
+      "text": "Прикметники з двох-трьох складів отримують more/most: interesting — more interesting — the most interesting."
+    },
+    {
+      "heading": "Прикметники на -y",
+      "text": "Двоскладові на -y змінюють y на i: happy — happier — the happiest, easy — easier."
+    },
+    {
+      "heading": "Неправильні форми",
+      "text": "Good — better — the best; bad — worse — the worst; far — farther/further — the farthest/furthest."
+    },
+    {
+      "heading": "Than і as … as",
+      "text": "У порівнянні вживаємо than: «She is taller than me». Рівність — as … as: «He is as tall as his father»."
+    },
+    {
+      "heading": "Прикметник чи прислівник",
+      "text": "Прикметник описує іменник: a quick runner. Прислівник описує дієслово: he runs quickly. Більшість прислівників утворено від прикметників суфіксом -ly."
+    },
+    {
+      "heading": "Good і well",
+      "text": "Good — прикметник (a good singer), well — прислівник (she sings well). Після be, look, feel (стан) ставимо прикметник: «The soup tastes good»."
+    },
+    {
+      "heading": "Не подвоювати порівняння",
+      "text": "Не можна «more taller» чи «the most best» — обираємо одну форму: taller, the best."
+    }
+  ],
+  "worked_examples": [
+    {
+      "prompt": "Утворіть найвищий ступінь від «comfortable».",
+      "solution": "the most comfortable.",
+      "explanation": "Довгий прикметник — most."
+    },
+    {
+      "prompt": "Оберіть: She speaks English very ___. (good/well)",
+      "solution": "well.",
+      "explanation": "Speaks як? — прислівник well."
+    },
+    {
+      "prompt": "Виправте: «This test is more easier than the last one».",
+      "solution": "This test is easier than the last one.",
+      "explanation": "Easy — короткий на -y: easier, без more."
+    }
+  ],
+  "common_traps": [
+    {
+      "trap": "Казати «more taller»",
+      "fix": "Taller — без more."
+    },
+    {
+      "trap": "Плутати good і well",
+      "fix": "She sings well; she is a good singer."
+    },
+    {
+      "trap": "Пропускати the перед найвищим ступенем",
+      "fix": "The tallest, the most interesting."
+    }
+  ],
+  "mini_test": [
+    {
+      "id": "eng.grammar_b1.09.check.01",
+      "prompt": "This is ___ film I have ever seen.",
+      "choices": [
+        "the excitingest",
+        "more exciting",
+        "the most exciting",
+        "the more exciting"
+      ],
+      "answer": 2,
+      "hint": "Найвищий ступінь довгого прикметника.",
+      "explanation": {
+        "idea": "Exciting — the most exciting.",
+        "steps": [
+          "Exciting — довгий прикметник.",
+          "The most exciting."
+        ],
+        "answer": "Правильна відповідь: the most exciting.",
+        "wrong_options": [
+          "«the excitingest» — довгі прикметники не отримують -est",
+          "«more exciting» — це вищий ступінь, а потрібен найвищий",
+          "«the more exciting» — the more вживаємо в інших конструкціях, а не в найвищому ступені"
+        ]
+      }
+    },
+    {
+      "id": "eng.grammar_b1.09.check.02",
+      "prompt": "My brother is ___ than me.",
+      "choices": [
+        "more tall",
+        "tallest",
+        "more taller",
+        "taller"
+      ],
+      "answer": 3,
+      "hint": "Короткий прикметник у вищому ступені.",
+      "explanation": {
+        "idea": "Tall — taller.",
+        "steps": [
+          "Tall — односкладовий.",
+          "Додаємо -er: taller."
+        ],
+        "answer": "Правильна відповідь: taller.",
+        "wrong_options": [
+          "«more tall» — короткі прикметники утворюють ступінь закінченням -er",
+          "«tallest» — найвищий ступінь не поєднуємо з than",
+          "«more taller» — подвоєне порівняння — помилка"
+        ]
+      }
+    },
+    {
+      "id": "eng.grammar_b1.09.check.03",
+      "prompt": "She plays the piano very ___.",
+      "choices": [
+        "well",
+        "good",
+        "better",
+        "best"
+      ],
+      "answer": 0,
+      "hint": "Як вона грає? — прислівник.",
+      "explanation": {
+        "idea": "Дієслово описує прислівник well.",
+        "steps": [
+          "Plays як?",
+          "Прислівник — well."
+        ],
+        "answer": "Правильна відповідь: well.",
+        "wrong_options": [
+          "«good» — прикметник, описує іменник",
+          "«better» — вищий ступінь, тут немає порівняння",
+          "«best» — найвищий ступінь без the й без порівняння"
+        ]
+      }
+    },
+    {
+      "id": "eng.grammar_b1.09.check.04",
+      "prompt": "Today is ___ than yesterday.",
+      "choices": [
+        "badder",
+        "worse",
+        "more bad",
+        "worst"
+      ],
+      "answer": 1,
+      "hint": "Bad — неправильна форма.",
+      "explanation": {
+        "idea": "Bad — worse — the worst.",
+        "steps": [
+          "Bad має неправильні ступені.",
+          "Вищий — worse."
+        ],
+        "answer": "Правильна відповідь: worse.",
+        "wrong_options": [
+          "«badder» — такої форми не існує",
+          "«more bad» — bad не утворює ступенів з more",
+          "«worst» — найвищий ступінь, з than не вживаємо"
+        ]
+      }
+    },
+    {
+      "id": "eng.grammar_b1.09.check.05",
+      "prompt": "Drive ___ — the road is wet.",
+      "choices": [
+        "careful",
+        "carefully",
+        "more careful",
+        "carefuller"
+      ],
+      "answer": 1,
+      "hint": "Як їхати? — прислівник.",
+      "explanation": {
+        "idea": "Дієслово drive описує прислівник carefully.",
+        "steps": [
+          "Порада стосується того, як керувати автомобілем.",
+          "Від careful утворюємо прислівник із -ly: carefully."
+        ],
+        "answer": "Правильна відповідь: carefully.",
+        "wrong_options": [
+          "«careful» — прикметник, описує іменник",
+          "«more careful» — прикметник у вищому ступені не описує дієслова",
+          "«carefuller» — такої форми не існує"
+        ]
+      }
+    },
+    {
+      "id": "eng.grammar_b1.09.check.06",
+      "prompt": "Is your bag as heavy ___ mine?",
+      "choices": [
+        "as",
+        "than",
+        "like",
+        "so"
+      ],
+      "answer": 0,
+      "hint": "Порівняння рівності.",
+      "explanation": {
+        "idea": "As … as.",
+        "steps": [
+          "Конструкція as heavy as.",
+          "Друге слово — as."
+        ],
+        "answer": "Правильна відповідь: as.",
+        "wrong_options": [
+          "«than» — для нерівності з вищим ступенем",
+          "«like» — не утворює конструкції рівності з as",
+          "«so» — … as уживаємо переважно в запереченнях"
+        ]
+      }
+    }
+  ],
+  "summary": [
+    "Короткі: -er, -est (taller, the tallest); на -y: happier.",
+    "Довгі: more, most (more interesting, the most interesting).",
+    "Неправильні: good — better — best; bad — worse — worst.",
+    "Than — нерівність; as … as — рівність.",
+    "Прикметник описує іменник, прислівник (-ly) — дієслово.",
+    "Good — прикметник, well — прислівник; без подвійного порівняння."
+  ],
+  "cards": [
+    {
+      "front": "Tall → вищий ступінь",
+      "back": "taller."
+    },
+    {
+      "front": "Interesting → найвищий ступінь",
+      "back": "the most interesting."
+    },
+    {
+      "front": "Bad → вищий ступінь",
+      "back": "worse."
+    },
+    {
+      "front": "She sings ___ (good/well)",
+      "back": "well."
+    },
+    {
+      "front": "Drive ___ (careful)",
+      "back": "carefully."
+    },
+    {
+      "front": "«More taller»",
+      "back": "Помилка; taller."
+    }
+  ],
+  "review_note": "Claude Code 28.11.2026 (задача 66): урок написано за планом курсу; статус draft — потребує перевірки вчителем.",
+  "prerequisites": [
+    "eng.grammar_b1.08"
+  ],
+  "course_quality": "claude_written"
+}

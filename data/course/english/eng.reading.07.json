@@ -1,0 +1,269 @@
+{
+  "id": "eng.reading.07",
+  "subject_id": "english",
+  "module_id": "reading",
+  "title": "Multiple choice без пасток",
+  "status": "draft",
+  "source_refs": [
+    "eng.program.communication"
+  ],
+  "estimated_minutes": 30,
+  "goal": "Ти зможеш відкидати варіанти, які суперечать тексту, надто широкі або містять непідтверджену деталь.",
+  "why_this_matters": "У питаннях з вибором відповіді НМТ хибні варіанти суперечать тексту, надто широкі або містять деталь, якої в тексті немає.",
+  "theory": [
+    {
+      "heading": "Три типи пасток",
+      "text": "Хибний варіант буває: 1) суперечить тексту; 2) надто широкий (усі, завжди); 3) містить деталь, якої немає в тексті. Правильний підтверджується текстом повністю."
+    },
+    {
+      "heading": "Спершу питання",
+      "text": "Прочитай питання до тексту, щоб знати, що шукати. Потім знайди відповідний фрагмент і перечитай його уважно."
+    },
+    {
+      "heading": "Парафраз",
+      "text": "Правильна відповідь зазвичай переказує текст іншими словами. Варіант, що дослівно копіює слова тексту, може бути пасткою з іншим змістом."
+    },
+    {
+      "heading": "Надто широкі варіанти",
+      "text": "Слова all, always, never, everybody роблять твердження абсолютним. Якщо текст каже «many students», варіант «all students» хибний."
+    },
+    {
+      "heading": "Непідтверджена деталь",
+      "text": "Варіант може звучати правдоподібно, але якщо в тексті цього немає, обирати його не можна. Не додавай власних знань."
+    },
+    {
+      "heading": "Питання про мету й ставлення",
+      "text": "Мету тексту (inform, persuade, entertain) визначає жанр і тон. Ставлення автора видно з оцінних слів: unfortunately, surprisingly, wonderful."
+    },
+    {
+      "heading": "Питання NOT TRUE",
+      "text": "Для «Which is NOT mentioned?» перевір кожен варіант у тексті й закресли знайдені. Залишиться той, якого немає."
+    },
+    {
+      "heading": "Остаточна перевірка",
+      "text": "Перед вибором знайди в тексті речення-доказ. Якщо доказу немає, варіант хибний."
+    }
+  ],
+  "worked_examples": [
+    {
+      "prompt": "Текст: «Many teenagers prefer online games». Варіант: «All teenagers prefer online games». Чому хибний?",
+      "solution": "Бо many ≠ all.",
+      "explanation": "Варіант надто широкий."
+    },
+    {
+      "prompt": "Текст: «The bus leaves at 8 and costs 20 hryvnias». Варіант: «The bus is always late». Чому хибний?",
+      "solution": "Цієї деталі в тексті немає.",
+      "explanation": "Не додаємо того, що текст не стверджує."
+    },
+    {
+      "prompt": "Текст: «Unfortunately, the concert was cancelled». Яке ставлення автора?",
+      "solution": "Шкодує, розчарований.",
+      "explanation": "Unfortunately показує негативне ставлення."
+    }
+  ],
+  "common_traps": [
+    {
+      "trap": "Обирати варіант із дослівними словами тексту",
+      "fix": "Перевір, чи збігається зміст."
+    },
+    {
+      "trap": "Приймати all замість many",
+      "fix": "Абсолютні слова часто роблять варіант хибним."
+    },
+    {
+      "trap": "Додавати власні знання",
+      "fix": "Відповідь має підтверджуватися текстом."
+    }
+  ],
+  "mini_test": [
+    {
+      "id": "eng.reading.07.check.01",
+      "prompt": "Text: «Most of the volunteers were students, but a few retired teachers also helped». Which is true?",
+      "choices": [
+        "Some helpers were not students.",
+        "All the volunteers were students.",
+        "No teachers took part.",
+        "The volunteers were paid."
+      ],
+      "answer": 0,
+      "hint": "Most ≠ all.",
+      "explanation": {
+        "idea": "Пенсіонери-вчителі теж допомагали.",
+        "steps": [
+          "Most — більшість.",
+          "A few retired teachers — не студенти."
+        ],
+        "answer": "Правильна відповідь: Some helpers were not students.",
+        "wrong_options": [
+          "«All the volunteers were students.» — most не означає всі",
+          "«No teachers took part.» — текст прямо згадує вчителів",
+          "«The volunteers were paid.» — про оплату в тексті нічого немає"
+        ]
+      }
+    },
+    {
+      "id": "eng.reading.07.check.02",
+      "prompt": "Text: «The new park opened in May. It has a playground, a pond and free sports courts». Which is NOT mentioned?",
+      "choices": [
+        "a café",
+        "a playground",
+        "a pond",
+        "sports courts"
+      ],
+      "answer": 0,
+      "hint": "Закресли все, що є в тексті.",
+      "explanation": {
+        "idea": "Кафе в тексті не згадано.",
+        "steps": [
+          "Перевіряємо кожен варіант.",
+          "Кафе не назване."
+        ],
+        "answer": "Правильна відповідь: a café.",
+        "wrong_options": [
+          "«a playground» — майданчик названо в тексті",
+          "«a pond» — ставок названо в тексті",
+          "«sports courts» — спортивні майданчики названо в тексті"
+        ]
+      }
+    },
+    {
+      "id": "eng.reading.07.check.03",
+      "prompt": "Text: «Surprisingly, the quiet student won the debate competition». The author’s attitude is:",
+      "choices": [
+        "angry",
+        "surprised",
+        "bored",
+        "worried"
+      ],
+      "answer": 1,
+      "hint": "Знайди оцінне слово.",
+      "explanation": {
+        "idea": "Surprisingly — здивування.",
+        "steps": [
+          "Оцінне слово — surprisingly.",
+          "Ставлення — здивування."
+        ],
+        "answer": "Правильна відповідь: surprised.",
+        "wrong_options": [
+          "«angry» — у тексті немає ознак гніву",
+          "«bored» — нудьги текст не виражає",
+          "«worried» — занепокоєння в тексті не видно"
+        ]
+      }
+    },
+    {
+      "id": "eng.reading.07.check.04",
+      "prompt": "Text: «The museum is open from Tuesday to Sunday. Entry is free for children under seven». Which is true?",
+      "choices": [
+        "The museum is open every day.",
+        "Everyone enters for free.",
+        "Young children can visit for free.",
+        "Children under seven cannot visit."
+      ],
+      "answer": 2,
+      "hint": "Шукай перефразоване речення.",
+      "explanation": {
+        "idea": "Under seven — безкоштовно.",
+        "steps": [
+          "Безкоштовно для дітей до семи.",
+          "Young children = under seven."
+        ],
+        "answer": "Правильна відповідь: Young children can visit for free.",
+        "wrong_options": [
+          "«The museum is open every day.» — у понеділок музей зачинено",
+          "«Everyone enters for free.» — безкоштовно лише для малих дітей",
+          "«Children under seven cannot visit.» — текст, навпаки, запрошує дітей безкоштовно"
+        ]
+      }
+    },
+    {
+      "id": "eng.reading.07.check.05",
+      "prompt": "Text: «This guide explains how to choose a bike, what to check before buying, and where to ride safely». The purpose of the text is to:",
+      "choices": [
+        "tell a funny story",
+        "give practical advice",
+        "criticise bike shops",
+        "advertise one brand"
+      ],
+      "answer": 1,
+      "hint": "Поради — мета довідника.",
+      "explanation": {
+        "idea": "Довідник дає практичні поради.",
+        "steps": [
+          "How to, what to check, where to — поради.",
+          "Мета — порадити."
+        ],
+        "answer": "Правильна відповідь: give practical advice.",
+        "wrong_options": [
+          "«tell a funny story» — у тексті немає історії чи гумору",
+          "«criticise bike shops» — критики магазинів немає",
+          "«advertise one brand» — жодної марки не названо"
+        ]
+      }
+    },
+    {
+      "id": "eng.reading.07.check.06",
+      "prompt": "Text: «Kateryna often reads before bed». Which statement is too broad?",
+      "choices": [
+        "Kateryna likes reading in the evening.",
+        "Kateryna reads quite regularly.",
+        "Reading is part of Kateryna’s routine.",
+        "Kateryna reads every night without exception."
+      ],
+      "answer": 3,
+      "hint": "Often ≠ always.",
+      "explanation": {
+        "idea": "Without exception — надто сильне твердження.",
+        "steps": [
+          "Often — часто.",
+          "Every night without exception — завжди."
+        ],
+        "answer": "Правильна відповідь: Kateryna reads every night without exception.",
+        "wrong_options": [
+          "«Kateryna likes reading in the evening.» — читання перед сном підтверджує любов до вечірнього читання",
+          "«Kateryna reads quite regularly.» — often відповідає слову regularly",
+          "«Reading is part of Kateryna’s routine.» — часте читання перед сном — частина розпорядку"
+        ]
+      }
+    }
+  ],
+  "summary": [
+    "Пастки: суперечність, надто широке твердження, непідтверджена деталь.",
+    "Спершу питання, потім пошук у тексті.",
+    "Правильна відповідь — парафраз.",
+    "All, always, never — сигнал перебільшення.",
+    "Мета й ставлення — з жанру й оцінних слів.",
+    "Для кожного вибору знайди речення-доказ."
+  ],
+  "cards": [
+    {
+      "front": "Many ≠ all",
+      "back": "Надто широкий варіант — хибний."
+    },
+    {
+      "front": "Непідтверджена деталь",
+      "back": "Немає в тексті — не обираємо."
+    },
+    {
+      "front": "Unfortunately",
+      "back": "Ставлення: жаль, розчарування."
+    },
+    {
+      "front": "NOT mentioned",
+      "back": "Закресли знайдене, залишиться відповідь."
+    },
+    {
+      "front": "Парафраз",
+      "back": "Правильна відповідь переказує текст."
+    },
+    {
+      "front": "Доказ",
+      "back": "Речення з тексту, що підтверджує варіант."
+    }
+  ],
+  "review_note": "Claude Code 28.11.2026 (задача 66): урок написано за планом курсу; статус draft — потребує перевірки вчителем.",
+  "prerequisites": [
+    "eng.reading.06"
+  ],
+  "course_quality": "claude_written"
+}

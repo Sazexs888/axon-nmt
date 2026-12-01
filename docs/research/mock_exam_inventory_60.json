@@ -1,0 +1,129 @@
+{
+  "generated_at": "2026-11-15",
+  "status": "inventory_only",
+  "subjects": {
+    "english": {
+      "question_count": 90,
+      "difficulty": {
+        "1": 30,
+        "2": 30,
+        "3": 30
+      },
+      "topics": 8,
+      "draft_questions": 90,
+      "missing_answer": 23
+    },
+    "history": {
+      "question_count": 2200,
+      "difficulty": {
+        "1": 535,
+        "2": 1232,
+        "3": 433
+      },
+      "topics": 8,
+      "draft_questions": 2200,
+      "missing_answer": 423
+    },
+    "math": {
+      "question_count": 1581,
+      "difficulty": {
+        "1": 486,
+        "2": 697,
+        "3": 398
+      },
+      "topics": 18,
+      "draft_questions": 1581,
+      "missing_answer": 389
+    },
+    "ukrainian": {
+      "question_count": 1980,
+      "difficulty": {
+        "1": 554,
+        "2": 990,
+        "3": 436
+      },
+      "topics": 7,
+      "draft_questions": 1980,
+      "missing_answer": 470
+    }
+  },
+  "mock_variants": [
+    {
+      "subject": "english",
+      "variant": 1,
+      "questions": 20,
+      "time_minutes": 60,
+      "status": "draft"
+    },
+    {
+      "subject": "english",
+      "variant": 2,
+      "questions": 20,
+      "time_minutes": 60,
+      "status": "draft"
+    },
+    {
+      "subject": "english",
+      "variant": 3,
+      "questions": 20,
+      "time_minutes": 60,
+      "status": "draft"
+    },
+    {
+      "subject": "english",
+      "variant": 4,
+      "questions": 20,
+      "time_minutes": 60,
+      "status": "draft"
+    },
+    {
+      "subject": "english",
+      "variant": 5,
+      "questions": 20,
+      "time_minutes": 60,
+      "status": "draft"
+    },
+    {
+      "subject": "math",
+      "variant": 1,
+      "questions": 22,
+      "time_minutes": 60,
+      "status": "draft"
+    },
+    {
+      "subject": "math",
+      "variant": 2,
+      "questions": 22,
+      "time_minutes": 60,
+      "status": "draft"
+    },
+    {
+      "subject": "math",
+      "variant": 3,
+      "questions": 22,
+      "time_minutes": 60,
+      "status": "draft"
+    },
+    {
+      "subject": "math",
+      "variant": 4,
+      "questions": 22,
+      "time_minutes": 60,
+      "status": "draft"
+    },
+    {
+      "subject": "math",
+      "variant": 5,
+      "questions": 22,
+      "time_minutes": 60,
+      "status": "draft"
+    },
+    {
+      "subject": "math",
+      "variant": 6,
+      "questions": 22,
+      "time_minutes": 60,
+      "status": "draft"
+    }
+  ]
+}

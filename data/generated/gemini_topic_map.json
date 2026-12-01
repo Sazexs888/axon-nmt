@@ -1,0 +1,2131 @@
+{
+  "format": "vektor-gemini-topic-map-v1",
+  "status": "draft",
+  "method": "ручна семантична таблиця, застосована технічним скриптом",
+  "rows": [
+    {
+      "source_package": "pack1/M1/bank/math_m1_match.json",
+      "gemini_topic": "math.numbers",
+      "subject": "math",
+      "vektor_topic": "math.numbers",
+      "skills": [
+        "math.skill.rational_simplification"
+      ]
+    },
+    {
+      "source_package": "pack1/M1/bank/math_m1_match.json",
+      "gemini_topic": "math.powers_roots",
+      "subject": "math",
+      "vektor_topic": "math.powers_roots",
+      "skills": [
+        "math.skill.root_properties"
+      ]
+    },
+    {
+      "source_package": "pack1/M1/bank/math_m1_short.json",
+      "gemini_topic": "math.numbers",
+      "subject": "math",
+      "vektor_topic": "math.numbers",
+      "skills": [
+        "math.skill.rational_simplification"
+      ]
+    },
+    {
+      "source_package": "pack1/M1/bank/math_m1_short.json",
+      "gemini_topic": "math.powers_roots",
+      "subject": "math",
+      "vektor_topic": "math.powers_roots",
+      "skills": [
+        "math.skill.root_properties"
+      ]
+    },
+    {
+      "source_package": "pack1/M1/bank/math_m1_single.json",
+      "gemini_topic": "math.numbers",
+      "subject": "math",
+      "vektor_topic": "math.numbers",
+      "skills": [
+        "math.skill.rational_simplification"
+      ]
+    },
+    {
+      "source_package": "pack1/M1/bank/math_m1_single.json",
+      "gemini_topic": "math.powers_roots",
+      "subject": "math",
+      "vektor_topic": "math.powers_roots",
+      "skills": [
+        "math.skill.root_properties"
+      ]
+    },
+    {
+      "source_package": "pack1/M2/bank/math_m2_match.json",
+      "gemini_topic": "math.absolute_equations",
+      "subject": "math",
+      "vektor_topic": "math.absolute_equations",
+      "skills": [
+        "math.skill.absolute_value"
+      ]
+    },
+    {
+      "source_package": "pack1/M2/bank/math_m2_match.json",
+      "gemini_topic": "math.inequalities",
+      "subject": "math",
+      "vektor_topic": "math.inequalities",
+      "skills": [
+        "math.skill.linear_inequality"
+      ]
+    },
+    {
+      "source_package": "pack1/M2/bank/math_m2_match.json",
+      "gemini_topic": "math.linear_equations",
+      "subject": "math",
+      "vektor_topic": "math.linear_equations",
+      "skills": [
+        "math.skill.linear_transposition"
+      ]
+    },
+    {
+      "source_package": "pack1/M2/bank/math_m2_match.json",
+      "gemini_topic": "math.numbers",
+      "subject": "math",
+      "vektor_topic": "math.numbers",
+      "skills": [
+        "math.skill.word_problem"
+      ]
+    },
+    {
+      "source_package": "pack1/M2/bank/math_m2_match.json",
+      "gemini_topic": "math.powers_roots",
+      "subject": "math",
+      "vektor_topic": "math.powers_roots",
+      "skills": [
+        "math.skill.rational_simplification"
+      ]
+    },
+    {
+      "source_package": "pack1/M2/bank/math_m2_match.json",
+      "gemini_topic": "math.systems",
+      "subject": "math",
+      "vektor_topic": "math.systems",
+      "skills": [
+        "math.skill.systems"
+      ]
+    },
+    {
+      "source_package": "pack1/M2/bank/math_m2_short.json",
+      "gemini_topic": "math.absolute_equations",
+      "subject": "math",
+      "vektor_topic": "math.absolute_equations",
+      "skills": [
+        "math.skill.absolute_value"
+      ]
+    },
+    {
+      "source_package": "pack1/M2/bank/math_m2_short.json",
+      "gemini_topic": "math.inequalities",
+      "subject": "math",
+      "vektor_topic": "math.inequalities",
+      "skills": [
+        "math.skill.linear_inequality"
+      ]
+    },
+    {
+      "source_package": "pack1/M2/bank/math_m2_short.json",
+      "gemini_topic": "math.linear_equations",
+      "subject": "math",
+      "vektor_topic": "math.linear_equations",
+      "skills": [
+        "math.skill.linear_transposition"
+      ]
+    },
+    {
+      "source_package": "pack1/M2/bank/math_m2_short.json",
+      "gemini_topic": "math.numbers",
+      "subject": "math",
+      "vektor_topic": "math.numbers",
+      "skills": [
+        "math.skill.word_problem"
+      ]
+    },
+    {
+      "source_package": "pack1/M2/bank/math_m2_short.json",
+      "gemini_topic": "math.powers_roots",
+      "subject": "math",
+      "vektor_topic": "math.powers_roots",
+      "skills": [
+        "math.skill.rational_simplification"
+      ]
+    },
+    {
+      "source_package": "pack1/M2/bank/math_m2_short.json",
+      "gemini_topic": "math.systems",
+      "subject": "math",
+      "vektor_topic": "math.systems",
+      "skills": [
+        "math.skill.systems"
+      ]
+    },
+    {
+      "source_package": "pack1/M2/bank/math_m2_single.json",
+      "gemini_topic": "math.absolute_equations",
+      "subject": "math",
+      "vektor_topic": "math.absolute_equations",
+      "skills": [
+        "math.skill.absolute_value"
+      ]
+    },
+    {
+      "source_package": "pack1/M2/bank/math_m2_single.json",
+      "gemini_topic": "math.inequalities",
+      "subject": "math",
+      "vektor_topic": "math.inequalities",
+      "skills": [
+        "math.skill.linear_inequality"
+      ]
+    },
+    {
+      "source_package": "pack1/M2/bank/math_m2_single.json",
+      "gemini_topic": "math.linear_equations",
+      "subject": "math",
+      "vektor_topic": "math.linear_equations",
+      "skills": [
+        "math.skill.linear_transposition"
+      ]
+    },
+    {
+      "source_package": "pack1/M2/bank/math_m2_single.json",
+      "gemini_topic": "math.numbers",
+      "subject": "math",
+      "vektor_topic": "math.numbers",
+      "skills": [
+        "math.skill.word_problem"
+      ]
+    },
+    {
+      "source_package": "pack1/M2/bank/math_m2_single.json",
+      "gemini_topic": "math.powers_roots",
+      "subject": "math",
+      "vektor_topic": "math.powers_roots",
+      "skills": [
+        "math.skill.rational_simplification"
+      ]
+    },
+    {
+      "source_package": "pack1/M2/bank/math_m2_single.json",
+      "gemini_topic": "math.systems",
+      "subject": "math",
+      "vektor_topic": "math.systems",
+      "skills": [
+        "math.skill.systems"
+      ]
+    },
+    {
+      "source_package": "pack1/M3/bank/math_m3_match.json",
+      "gemini_topic": "math.exponential_logarithmic",
+      "subject": "math",
+      "vektor_topic": "math.exponential_logarithmic",
+      "skills": [
+        "math.skill.logarithmic_equations"
+      ]
+    },
+    {
+      "source_package": "pack1/M3/bank/math_m3_match.json",
+      "gemini_topic": "math.functions",
+      "subject": "math",
+      "vektor_topic": "math.functions",
+      "skills": [
+        "math.skill.function_graph"
+      ]
+    },
+    {
+      "source_package": "pack1/M3/bank/math_m3_match.json",
+      "gemini_topic": "math.progressions",
+      "subject": "math",
+      "vektor_topic": "math.progressions",
+      "skills": [
+        "math.skill.progression_term"
+      ]
+    },
+    {
+      "source_package": "pack1/M3/bank/math_m3_short.json",
+      "gemini_topic": "math.exponential_logarithmic",
+      "subject": "math",
+      "vektor_topic": "math.exponential_logarithmic",
+      "skills": [
+        "math.skill.logarithmic_equations"
+      ]
+    },
+    {
+      "source_package": "pack1/M3/bank/math_m3_short.json",
+      "gemini_topic": "math.functions",
+      "subject": "math",
+      "vektor_topic": "math.functions",
+      "skills": [
+        "math.skill.function_graph"
+      ]
+    },
+    {
+      "source_package": "pack1/M3/bank/math_m3_short.json",
+      "gemini_topic": "math.progressions",
+      "subject": "math",
+      "vektor_topic": "math.progressions",
+      "skills": [
+        "math.skill.progression_term"
+      ]
+    },
+    {
+      "source_package": "pack1/M3/bank/math_m3_single.json",
+      "gemini_topic": "math.exponential_logarithmic",
+      "subject": "math",
+      "vektor_topic": "math.exponential_logarithmic",
+      "skills": [
+        "math.skill.logarithmic_equations"
+      ]
+    },
+    {
+      "source_package": "pack1/M3/bank/math_m3_single.json",
+      "gemini_topic": "math.functions",
+      "subject": "math",
+      "vektor_topic": "math.functions",
+      "skills": [
+        "math.skill.function_graph"
+      ]
+    },
+    {
+      "source_package": "pack1/M3/bank/math_m3_single.json",
+      "gemini_topic": "math.progressions",
+      "subject": "math",
+      "vektor_topic": "math.progressions",
+      "skills": [
+        "math.skill.progression_term"
+      ]
+    },
+    {
+      "source_package": "pack1/M4/bank/math_m4_match.json",
+      "gemini_topic": "math.derivative",
+      "subject": "math",
+      "vektor_topic": "math.derivative",
+      "skills": [
+        "math.skill.derivative_application"
+      ]
+    },
+    {
+      "source_package": "pack1/M4/bank/math_m4_match.json",
+      "gemini_topic": "math.integrals",
+      "subject": "math",
+      "vektor_topic": "math.integrals",
+      "skills": [
+        "math.skill.antiderivative"
+      ]
+    },
+    {
+      "source_package": "pack1/M4/bank/math_m4_match.json",
+      "gemini_topic": "math.trigonometry",
+      "subject": "math",
+      "vektor_topic": "math.trigonometry",
+      "skills": [
+        "math.skill.trig_equation"
+      ]
+    },
+    {
+      "source_package": "pack1/M4/bank/math_m4_short.json",
+      "gemini_topic": "math.derivative",
+      "subject": "math",
+      "vektor_topic": "math.derivative",
+      "skills": [
+        "math.skill.derivative_application"
+      ]
+    },
+    {
+      "source_package": "pack1/M4/bank/math_m4_short.json",
+      "gemini_topic": "math.integrals",
+      "subject": "math",
+      "vektor_topic": "math.integrals",
+      "skills": [
+        "math.skill.antiderivative"
+      ]
+    },
+    {
+      "source_package": "pack1/M4/bank/math_m4_short.json",
+      "gemini_topic": "math.trigonometry",
+      "subject": "math",
+      "vektor_topic": "math.trigonometry",
+      "skills": [
+        "math.skill.trig_equation"
+      ]
+    },
+    {
+      "source_package": "pack1/M4/bank/math_m4_single.json",
+      "gemini_topic": "math.derivative",
+      "subject": "math",
+      "vektor_topic": "math.derivative",
+      "skills": [
+        "math.skill.derivative_application"
+      ]
+    },
+    {
+      "source_package": "pack1/M4/bank/math_m4_single.json",
+      "gemini_topic": "math.integrals",
+      "subject": "math",
+      "vektor_topic": "math.integrals",
+      "skills": [
+        "math.skill.antiderivative"
+      ]
+    },
+    {
+      "source_package": "pack1/M4/bank/math_m4_single.json",
+      "gemini_topic": "math.trigonometry",
+      "subject": "math",
+      "vektor_topic": "math.trigonometry",
+      "skills": [
+        "math.skill.trig_equation"
+      ]
+    },
+    {
+      "source_package": "pack1/M5/bank/math_m5_match.json",
+      "gemini_topic": "math.geometry",
+      "subject": "math",
+      "vektor_topic": "math.geometry",
+      "skills": [
+        "math.skill.area"
+      ]
+    },
+    {
+      "source_package": "pack1/M5/bank/math_m5_match.json",
+      "gemini_topic": "math.vectors",
+      "subject": "math",
+      "vektor_topic": "math.vectors",
+      "skills": [
+        "math.skill.vector_coordinates"
+      ]
+    },
+    {
+      "source_package": "pack1/M5/bank/math_m5_short.json",
+      "gemini_topic": "math.geometry",
+      "subject": "math",
+      "vektor_topic": "math.geometry",
+      "skills": [
+        "math.skill.area"
+      ]
+    },
+    {
+      "source_package": "pack1/M5/bank/math_m5_short.json",
+      "gemini_topic": "math.vectors",
+      "subject": "math",
+      "vektor_topic": "math.vectors",
+      "skills": [
+        "math.skill.vector_coordinates"
+      ]
+    },
+    {
+      "source_package": "pack1/M5/bank/math_m5_single.json",
+      "gemini_topic": "math.geometry",
+      "subject": "math",
+      "vektor_topic": "math.geometry",
+      "skills": [
+        "math.skill.area"
+      ]
+    },
+    {
+      "source_package": "pack1/M5/bank/math_m5_single.json",
+      "gemini_topic": "math.vectors",
+      "subject": "math",
+      "vektor_topic": "math.vectors",
+      "skills": [
+        "math.skill.vector_coordinates"
+      ]
+    },
+    {
+      "source_package": "pack1/M6/bank/math_m6_match.json",
+      "gemini_topic": "math.combinatorics",
+      "subject": "math",
+      "vektor_topic": "math.combinatorics",
+      "skills": [
+        "math.skill.combinatorics"
+      ]
+    },
+    {
+      "source_package": "pack1/M6/bank/math_m6_match.json",
+      "gemini_topic": "math.probability",
+      "subject": "math",
+      "vektor_topic": "math.probability",
+      "skills": [
+        "math.skill.probability_basics"
+      ]
+    },
+    {
+      "source_package": "pack1/M6/bank/math_m6_match.json",
+      "gemini_topic": "math.solids",
+      "subject": "math",
+      "vektor_topic": "math.solids",
+      "skills": [
+        "math.skill.solid_units"
+      ]
+    },
+    {
+      "source_package": "pack1/M6/bank/math_m6_short.json",
+      "gemini_topic": "math.combinatorics",
+      "subject": "math",
+      "vektor_topic": "math.combinatorics",
+      "skills": [
+        "math.skill.combinatorics"
+      ]
+    },
+    {
+      "source_package": "pack1/M6/bank/math_m6_short.json",
+      "gemini_topic": "math.probability",
+      "subject": "math",
+      "vektor_topic": "math.probability",
+      "skills": [
+        "math.skill.probability_basics"
+      ]
+    },
+    {
+      "source_package": "pack1/M6/bank/math_m6_short.json",
+      "gemini_topic": "math.solids",
+      "subject": "math",
+      "vektor_topic": "math.solids",
+      "skills": [
+        "math.skill.solid_units"
+      ]
+    },
+    {
+      "source_package": "pack1/M6/bank/math_m6_single.json",
+      "gemini_topic": "math.combinatorics",
+      "subject": "math",
+      "vektor_topic": "math.combinatorics",
+      "skills": [
+        "math.skill.combinatorics"
+      ]
+    },
+    {
+      "source_package": "pack1/M6/bank/math_m6_single.json",
+      "gemini_topic": "math.probability",
+      "subject": "math",
+      "vektor_topic": "math.probability",
+      "skills": [
+        "math.skill.probability_basics"
+      ]
+    },
+    {
+      "source_package": "pack1/M6/bank/math_m6_single.json",
+      "gemini_topic": "math.solids",
+      "subject": "math",
+      "vektor_topic": "math.solids",
+      "skills": [
+        "math.skill.solid_units"
+      ]
+    },
+    {
+      "source_package": "pack1/U1/bank/ukr_phonetics_match.json",
+      "gemini_topic": "ukr.phonetics",
+      "subject": "ukrainian",
+      "vektor_topic": "ukr.phonetics",
+      "skills": [
+        "ukr.skill.orthoepy"
+      ]
+    },
+    {
+      "source_package": "pack1/U1/bank/ukr_phonetics_single.json",
+      "gemini_topic": "ukr.phonetics",
+      "subject": "ukrainian",
+      "vektor_topic": "ukr.phonetics",
+      "skills": [
+        "ukr.skill.stress"
+      ]
+    },
+    {
+      "source_package": "pack1/U2/bank/ukr_ortho1_match.json",
+      "gemini_topic": "ukr.spelling",
+      "subject": "ukrainian",
+      "vektor_topic": "ukr.spelling",
+      "skills": [
+        "ukr.skill.soft_sign"
+      ]
+    },
+    {
+      "source_package": "pack1/U2/bank/ukr_ortho1_single.json",
+      "gemini_topic": "ukr.spelling",
+      "subject": "ukrainian",
+      "vektor_topic": "ukr.spelling",
+      "skills": [
+        "ukr.skill.soft_sign"
+      ]
+    },
+    {
+      "source_package": "pack1/U3/bank/ukr_ortho2_match.json",
+      "gemini_topic": "ukr.morphology",
+      "subject": "ukrainian",
+      "vektor_topic": "ukr.morphology",
+      "skills": [
+        "ukr.skill.adjective"
+      ]
+    },
+    {
+      "source_package": "pack1/U3/bank/ukr_ortho2_match.json",
+      "gemini_topic": "ukr.spelling",
+      "subject": "ukrainian",
+      "vektor_topic": "ukr.spelling",
+      "skills": [
+        "ukr.skill.orthography"
+      ]
+    },
+    {
+      "source_package": "pack1/U3/bank/ukr_ortho2_match.json",
+      "gemini_topic": "ukr.syntax",
+      "subject": "ukrainian",
+      "vektor_topic": "ukr.syntax",
+      "skills": [
+        "ukr.skill.sentence_structure"
+      ]
+    },
+    {
+      "source_package": "pack1/U3/bank/ukr_ortho2_match.json",
+      "gemini_topic": "ukr.word_formation",
+      "subject": "ukrainian",
+      "vektor_topic": "ukr.word_formation",
+      "skills": [
+        "ukr.skill.suffixes"
+      ]
+    },
+    {
+      "source_package": "pack1/U3/bank/ukr_ortho2_single.json",
+      "gemini_topic": "ukr.morphology",
+      "subject": "ukrainian",
+      "vektor_topic": "ukr.morphology",
+      "skills": [
+        "ukr.skill.adjective"
+      ]
+    },
+    {
+      "source_package": "pack1/U3/bank/ukr_ortho2_single.json",
+      "gemini_topic": "ukr.spelling",
+      "subject": "ukrainian",
+      "vektor_topic": "ukr.spelling",
+      "skills": [
+        "ukr.skill.orthography"
+      ]
+    },
+    {
+      "source_package": "pack1/U3/bank/ukr_ortho2_single.json",
+      "gemini_topic": "ukr.syntax",
+      "subject": "ukrainian",
+      "vektor_topic": "ukr.syntax",
+      "skills": [
+        "ukr.skill.sentence_structure"
+      ]
+    },
+    {
+      "source_package": "pack1/U3/bank/ukr_ortho2_single.json",
+      "gemini_topic": "ukr.word_formation",
+      "subject": "ukrainian",
+      "vektor_topic": "ukr.word_formation",
+      "skills": [
+        "ukr.skill.suffixes"
+      ]
+    },
+    {
+      "source_package": "pack1/U4/bank/ukr_lexis_match.json",
+      "gemini_topic": "ukr.lexis",
+      "subject": "ukrainian",
+      "vektor_topic": "ukr.lexis",
+      "skills": [
+        "ukr.skill.stylistics"
+      ]
+    },
+    {
+      "source_package": "pack1/U4/bank/ukr_lexis_match.json",
+      "gemini_topic": "ukr.syntax",
+      "subject": "ukrainian",
+      "vektor_topic": "ukr.syntax",
+      "skills": [
+        "ukr.skill.sentence_structure"
+      ]
+    },
+    {
+      "source_package": "pack1/U4/bank/ukr_lexis_single.json",
+      "gemini_topic": "ukr.lexis",
+      "subject": "ukrainian",
+      "vektor_topic": "ukr.lexis",
+      "skills": [
+        "ukr.skill.stylistics"
+      ]
+    },
+    {
+      "source_package": "pack1/U4/bank/ukr_lexis_single.json",
+      "gemini_topic": "ukr.syntax",
+      "subject": "ukrainian",
+      "vektor_topic": "ukr.syntax",
+      "skills": [
+        "ukr.skill.sentence_structure"
+      ]
+    },
+    {
+      "source_package": "pack1/U5/bank/ukr_morph1_match.json",
+      "gemini_topic": "ukr.morphology",
+      "subject": "ukrainian",
+      "vektor_topic": "ukr.morphology",
+      "skills": [
+        "ukr.skill.declension"
+      ]
+    },
+    {
+      "source_package": "pack1/U5/bank/ukr_morph1_match.json",
+      "gemini_topic": "ukr.spelling",
+      "subject": "ukrainian",
+      "vektor_topic": "ukr.spelling",
+      "skills": [
+        "ukr.skill.orthography"
+      ]
+    },
+    {
+      "source_package": "pack1/U5/bank/ukr_morph1_match.json",
+      "gemini_topic": "ukr.syntax",
+      "subject": "ukrainian",
+      "vektor_topic": "ukr.syntax",
+      "skills": [
+        "ukr.skill.sentence_structure"
+      ]
+    },
+    {
+      "source_package": "pack1/U5/bank/ukr_morph1_single.json",
+      "gemini_topic": "ukr.morphology",
+      "subject": "ukrainian",
+      "vektor_topic": "ukr.morphology",
+      "skills": [
+        "ukr.skill.pronoun"
+      ]
+    },
+    {
+      "source_package": "pack1/U5/bank/ukr_morph1_single.json",
+      "gemini_topic": "ukr.spelling",
+      "subject": "ukrainian",
+      "vektor_topic": "ukr.spelling",
+      "skills": [
+        "ukr.skill.orthography"
+      ]
+    },
+    {
+      "source_package": "pack1/U5/bank/ukr_morph1_single.json",
+      "gemini_topic": "ukr.syntax",
+      "subject": "ukrainian",
+      "vektor_topic": "ukr.syntax",
+      "skills": [
+        "ukr.skill.sentence_structure"
+      ]
+    },
+    {
+      "source_package": "pack1/U5/bank/ukr_morph1_single.json",
+      "gemini_topic": "ukr.word_formation",
+      "subject": "ukrainian",
+      "vektor_topic": "ukr.word_formation",
+      "skills": [
+        "ukr.skill.suffixes"
+      ]
+    },
+    {
+      "source_package": "pack1/U6/bank/ukr_morph2_match.json",
+      "gemini_topic": "ukr.morphology",
+      "subject": "ukrainian",
+      "vektor_topic": "ukr.morphology",
+      "skills": [
+        "ukr.skill.adjective"
+      ]
+    },
+    {
+      "source_package": "pack1/U6/bank/ukr_morph2_match.json",
+      "gemini_topic": "ukr.punctuation",
+      "subject": "ukrainian",
+      "vektor_topic": "ukr.punctuation",
+      "skills": [
+        "ukr.skill.punctuation"
+      ]
+    },
+    {
+      "source_package": "pack1/U6/bank/ukr_morph2_match.json",
+      "gemini_topic": "ukr.spelling",
+      "subject": "ukrainian",
+      "vektor_topic": "ukr.spelling",
+      "skills": [
+        "ukr.skill.orthography"
+      ]
+    },
+    {
+      "source_package": "pack1/U6/bank/ukr_morph2_match.json",
+      "gemini_topic": "ukr.syntax",
+      "subject": "ukrainian",
+      "vektor_topic": "ukr.syntax",
+      "skills": [
+        "ukr.skill.sentence_structure"
+      ]
+    },
+    {
+      "source_package": "pack1/U6/bank/ukr_morph2_single.json",
+      "gemini_topic": "ukr.morphology",
+      "subject": "ukrainian",
+      "vektor_topic": "ukr.morphology",
+      "skills": [
+        "ukr.skill.adjective"
+      ]
+    },
+    {
+      "source_package": "pack1/U6/bank/ukr_morph2_single.json",
+      "gemini_topic": "ukr.punctuation",
+      "subject": "ukrainian",
+      "vektor_topic": "ukr.punctuation",
+      "skills": [
+        "ukr.skill.punctuation"
+      ]
+    },
+    {
+      "source_package": "pack1/U6/bank/ukr_morph2_single.json",
+      "gemini_topic": "ukr.spelling",
+      "subject": "ukrainian",
+      "vektor_topic": "ukr.spelling",
+      "skills": [
+        "ukr.skill.orthography"
+      ]
+    },
+    {
+      "source_package": "pack1/U6/bank/ukr_morph2_single.json",
+      "gemini_topic": "ukr.syntax",
+      "subject": "ukrainian",
+      "vektor_topic": "ukr.syntax",
+      "skills": [
+        "ukr.skill.sentence_structure"
+      ]
+    },
+    {
+      "source_package": "pack1/U6/bank/ukr_morph2_single.json",
+      "gemini_topic": "ukr.word_formation",
+      "subject": "ukrainian",
+      "vektor_topic": "ukr.word_formation",
+      "skills": [
+        "ukr.skill.suffixes"
+      ]
+    },
+    {
+      "source_package": "pack2/LE/lessons/eng_lessons.json",
+      "gemini_topic": "eng.articles",
+      "subject": "english",
+      "vektor_topic": "eng.articles",
+      "skills": [
+        "eng.skill.articles"
+      ]
+    },
+    {
+      "source_package": "pack2/LE/lessons/eng_lessons.json",
+      "gemini_topic": "eng.conditionals",
+      "subject": "english",
+      "vektor_topic": "eng.conditionals",
+      "skills": [
+        "eng.skill.conditionals"
+      ]
+    },
+    {
+      "source_package": "pack2/LE/lessons/eng_lessons.json",
+      "gemini_topic": "eng.countability",
+      "subject": "english",
+      "vektor_topic": "eng.countability",
+      "skills": [
+        "eng.skill.quantifiers"
+      ]
+    },
+    {
+      "source_package": "pack2/LE/lessons/eng_lessons.json",
+      "gemini_topic": "eng.passive_voice",
+      "subject": "english",
+      "vektor_topic": "eng.passive_voice",
+      "skills": [
+        "eng.skill.passive"
+      ]
+    },
+    {
+      "source_package": "pack2/LE/lessons/eng_lessons.json",
+      "gemini_topic": "eng.reading",
+      "subject": "english",
+      "vektor_topic": "eng.reading",
+      "skills": [
+        "eng.skill.cloze"
+      ]
+    },
+    {
+      "source_package": "pack2/LE/lessons/eng_lessons.json",
+      "gemini_topic": "eng.tenses",
+      "subject": "english",
+      "vektor_topic": "eng.tenses",
+      "skills": [
+        "eng.skill.comparison"
+      ]
+    },
+    {
+      "source_package": "pack2/LE/lessons/eng_lessons.json",
+      "gemini_topic": "eng.vocabulary",
+      "subject": "english",
+      "vektor_topic": "eng.vocabulary",
+      "skills": [
+        "eng.skill.context_vocabulary"
+      ]
+    },
+    {
+      "source_package": "pack2/LE/lessons/eng_lessons.json",
+      "gemini_topic": "eng.word_formation",
+      "subject": "english",
+      "vektor_topic": "eng.word_formation",
+      "skills": [
+        "eng.skill.word_formation"
+      ]
+    },
+    {
+      "source_package": "pack2/NMT_U7_U8_H1_H8/H1/bank/hist_h1_match.json",
+      "gemini_topic": "hist.culture",
+      "subject": "history",
+      "vektor_topic": "hist.culture",
+      "skills": [
+        "hist.skill.culture"
+      ]
+    },
+    {
+      "source_package": "pack2/NMT_U7_U8_H1_H8/H1/bank/hist_h1_match.json",
+      "gemini_topic": "hist.sources",
+      "subject": "history",
+      "vektor_topic": "hist.sources",
+      "skills": [
+        "hist.skill.sources"
+      ]
+    },
+    {
+      "source_package": "pack2/NMT_U7_U8_H1_H8/H1/bank/hist_h1_match.json",
+      "gemini_topic": "hist.statehood",
+      "subject": "history",
+      "vektor_topic": "hist.statehood",
+      "skills": [
+        "hist.skill.statehood"
+      ]
+    },
+    {
+      "source_package": "pack2/NMT_U7_U8_H1_H8/H1/bank/hist_h1_seq.json",
+      "gemini_topic": "hist.culture",
+      "subject": "history",
+      "vektor_topic": "hist.culture",
+      "skills": [
+        "hist.skill.culture"
+      ]
+    },
+    {
+      "source_package": "pack2/NMT_U7_U8_H1_H8/H1/bank/hist_h1_seq.json",
+      "gemini_topic": "hist.maps",
+      "subject": "history",
+      "vektor_topic": "hist.maps",
+      "skills": [
+        "hist.skill.maps"
+      ]
+    },
+    {
+      "source_package": "pack2/NMT_U7_U8_H1_H8/H1/bank/hist_h1_seq.json",
+      "gemini_topic": "hist.periods",
+      "subject": "history",
+      "vektor_topic": "hist.periods",
+      "skills": [
+        "hist.skill.periods"
+      ]
+    },
+    {
+      "source_package": "pack2/NMT_U7_U8_H1_H8/H1/bank/hist_h1_seq.json",
+      "gemini_topic": "hist.statehood",
+      "subject": "history",
+      "vektor_topic": "hist.statehood",
+      "skills": [
+        "hist.skill.statehood"
+      ]
+    },
+    {
+      "source_package": "pack2/NMT_U7_U8_H1_H8/H1/bank/hist_h1_single.json",
+      "gemini_topic": "hist.culture",
+      "subject": "history",
+      "vektor_topic": "hist.culture",
+      "skills": [
+        "hist.skill.culture"
+      ]
+    },
+    {
+      "source_package": "pack2/NMT_U7_U8_H1_H8/H1/bank/hist_h1_single.json",
+      "gemini_topic": "hist.periods",
+      "subject": "history",
+      "vektor_topic": "hist.periods",
+      "skills": [
+        "hist.skill.periods"
+      ]
+    },
+    {
+      "source_package": "pack2/NMT_U7_U8_H1_H8/H1/bank/hist_h1_single.json",
+      "gemini_topic": "hist.statehood",
+      "subject": "history",
+      "vektor_topic": "hist.statehood",
+      "skills": [
+        "hist.skill.statehood"
+      ]
+    },
+    {
+      "source_package": "pack2/NMT_U7_U8_H1_H8/H2/bank/hist_h2_match.json",
+      "gemini_topic": "hist.causes",
+      "subject": "history",
+      "vektor_topic": "hist.causes",
+      "skills": [
+        "hist.skill.causes"
+      ]
+    },
+    {
+      "source_package": "pack2/NMT_U7_U8_H1_H8/H2/bank/hist_h2_match.json",
+      "gemini_topic": "hist.culture",
+      "subject": "history",
+      "vektor_topic": "hist.culture",
+      "skills": [
+        "hist.skill.culture"
+      ]
+    },
+    {
+      "source_package": "pack2/NMT_U7_U8_H1_H8/H2/bank/hist_h2_match.json",
+      "gemini_topic": "hist.people",
+      "subject": "history",
+      "vektor_topic": "hist.people",
+      "skills": [
+        "hist.skill.people"
+      ]
+    },
+    {
+      "source_package": "pack2/NMT_U7_U8_H1_H8/H2/bank/hist_h2_match.json",
+      "gemini_topic": "hist.statehood",
+      "subject": "history",
+      "vektor_topic": "hist.statehood",
+      "skills": [
+        "hist.skill.statehood"
+      ]
+    },
+    {
+      "source_package": "pack2/NMT_U7_U8_H1_H8/H2/bank/hist_h2_seq.json",
+      "gemini_topic": "hist.culture",
+      "subject": "history",
+      "vektor_topic": "hist.culture",
+      "skills": [
+        "hist.skill.culture"
+      ]
+    },
+    {
+      "source_package": "pack2/NMT_U7_U8_H1_H8/H2/bank/hist_h2_seq.json",
+      "gemini_topic": "hist.people",
+      "subject": "history",
+      "vektor_topic": "hist.people",
+      "skills": [
+        "hist.skill.people"
+      ]
+    },
+    {
+      "source_package": "pack2/NMT_U7_U8_H1_H8/H2/bank/hist_h2_seq.json",
+      "gemini_topic": "hist.sources",
+      "subject": "history",
+      "vektor_topic": "hist.sources",
+      "skills": [
+        "hist.skill.sources"
+      ]
+    },
+    {
+      "source_package": "pack2/NMT_U7_U8_H1_H8/H2/bank/hist_h2_seq.json",
+      "gemini_topic": "hist.statehood",
+      "subject": "history",
+      "vektor_topic": "hist.statehood",
+      "skills": [
+        "hist.skill.statehood"
+      ]
+    },
+    {
+      "source_package": "pack2/NMT_U7_U8_H1_H8/H2/bank/hist_h2_single.json",
+      "gemini_topic": "hist.causes",
+      "subject": "history",
+      "vektor_topic": "hist.causes",
+      "skills": [
+        "hist.skill.causes"
+      ]
+    },
+    {
+      "source_package": "pack2/NMT_U7_U8_H1_H8/H2/bank/hist_h2_single.json",
+      "gemini_topic": "hist.chronology",
+      "subject": "history",
+      "vektor_topic": "hist.chronology",
+      "skills": [
+        "hist.skill.chronology"
+      ]
+    },
+    {
+      "source_package": "pack2/NMT_U7_U8_H1_H8/H2/bank/hist_h2_single.json",
+      "gemini_topic": "hist.culture",
+      "subject": "history",
+      "vektor_topic": "hist.culture",
+      "skills": [
+        "hist.skill.culture"
+      ]
+    },
+    {
+      "source_package": "pack2/NMT_U7_U8_H1_H8/H2/bank/hist_h2_single.json",
+      "gemini_topic": "hist.people",
+      "subject": "history",
+      "vektor_topic": "hist.people",
+      "skills": [
+        "hist.skill.people"
+      ]
+    },
+    {
+      "source_package": "pack2/NMT_U7_U8_H1_H8/H2/bank/hist_h2_single.json",
+      "gemini_topic": "hist.sources",
+      "subject": "history",
+      "vektor_topic": "hist.sources",
+      "skills": [
+        "hist.skill.sources"
+      ]
+    },
+    {
+      "source_package": "pack2/NMT_U7_U8_H1_H8/H2/bank/hist_h2_single.json",
+      "gemini_topic": "hist.statehood",
+      "subject": "history",
+      "vektor_topic": "hist.statehood",
+      "skills": [
+        "hist.skill.statehood"
+      ]
+    },
+    {
+      "source_package": "pack2/NMT_U7_U8_H1_H8/H3/bank/hist_h3_match.json",
+      "gemini_topic": "hist.culture",
+      "subject": "history",
+      "vektor_topic": "hist.culture",
+      "skills": [
+        "hist.skill.culture"
+      ]
+    },
+    {
+      "source_package": "pack2/NMT_U7_U8_H1_H8/H3/bank/hist_h3_match.json",
+      "gemini_topic": "hist.people",
+      "subject": "history",
+      "vektor_topic": "hist.people",
+      "skills": [
+        "hist.skill.people"
+      ]
+    },
+    {
+      "source_package": "pack2/NMT_U7_U8_H1_H8/H3/bank/hist_h3_match.json",
+      "gemini_topic": "hist.sources",
+      "subject": "history",
+      "vektor_topic": "hist.sources",
+      "skills": [
+        "hist.skill.sources"
+      ]
+    },
+    {
+      "source_package": "pack2/NMT_U7_U8_H1_H8/H3/bank/hist_h3_match.json",
+      "gemini_topic": "hist.statehood",
+      "subject": "history",
+      "vektor_topic": "hist.statehood",
+      "skills": [
+        "hist.skill.statehood"
+      ]
+    },
+    {
+      "source_package": "pack2/NMT_U7_U8_H1_H8/H3/bank/hist_h3_seq.json",
+      "gemini_topic": "hist.causes",
+      "subject": "history",
+      "vektor_topic": "hist.causes",
+      "skills": [
+        "hist.skill.causes"
+      ]
+    },
+    {
+      "source_package": "pack2/NMT_U7_U8_H1_H8/H3/bank/hist_h3_seq.json",
+      "gemini_topic": "hist.chronology",
+      "subject": "history",
+      "vektor_topic": "hist.chronology",
+      "skills": [
+        "hist.skill.chronology"
+      ]
+    },
+    {
+      "source_package": "pack2/NMT_U7_U8_H1_H8/H3/bank/hist_h3_seq.json",
+      "gemini_topic": "hist.culture",
+      "subject": "history",
+      "vektor_topic": "hist.culture",
+      "skills": [
+        "hist.skill.culture"
+      ]
+    },
+    {
+      "source_package": "pack2/NMT_U7_U8_H1_H8/H3/bank/hist_h3_seq.json",
+      "gemini_topic": "hist.periods",
+      "subject": "history",
+      "vektor_topic": "hist.periods",
+      "skills": [
+        "hist.skill.periods"
+      ]
+    },
+    {
+      "source_package": "pack2/NMT_U7_U8_H1_H8/H3/bank/hist_h3_seq.json",
+      "gemini_topic": "hist.statehood",
+      "subject": "history",
+      "vektor_topic": "hist.statehood",
+      "skills": [
+        "hist.skill.statehood"
+      ]
+    },
+    {
+      "source_package": "pack2/NMT_U7_U8_H1_H8/H3/bank/hist_h3_single.json",
+      "gemini_topic": "hist.causes",
+      "subject": "history",
+      "vektor_topic": "hist.causes",
+      "skills": [
+        "hist.skill.causes"
+      ]
+    },
+    {
+      "source_package": "pack2/NMT_U7_U8_H1_H8/H3/bank/hist_h3_single.json",
+      "gemini_topic": "hist.chronology",
+      "subject": "history",
+      "vektor_topic": "hist.chronology",
+      "skills": [
+        "hist.skill.chronology"
+      ]
+    },
+    {
+      "source_package": "pack2/NMT_U7_U8_H1_H8/H3/bank/hist_h3_single.json",
+      "gemini_topic": "hist.culture",
+      "subject": "history",
+      "vektor_topic": "hist.culture",
+      "skills": [
+        "hist.skill.culture"
+      ]
+    },
+    {
+      "source_package": "pack2/NMT_U7_U8_H1_H8/H3/bank/hist_h3_single.json",
+      "gemini_topic": "hist.people",
+      "subject": "history",
+      "vektor_topic": "hist.people",
+      "skills": [
+        "hist.skill.people"
+      ]
+    },
+    {
+      "source_package": "pack2/NMT_U7_U8_H1_H8/H3/bank/hist_h3_single.json",
+      "gemini_topic": "hist.periods",
+      "subject": "history",
+      "vektor_topic": "hist.periods",
+      "skills": [
+        "hist.skill.periods"
+      ]
+    },
+    {
+      "source_package": "pack2/NMT_U7_U8_H1_H8/H3/bank/hist_h3_single.json",
+      "gemini_topic": "hist.sources",
+      "subject": "history",
+      "vektor_topic": "hist.sources",
+      "skills": [
+        "hist.skill.sources"
+      ]
+    },
+    {
+      "source_package": "pack2/NMT_U7_U8_H1_H8/H3/bank/hist_h3_single.json",
+      "gemini_topic": "hist.statehood",
+      "subject": "history",
+      "vektor_topic": "hist.statehood",
+      "skills": [
+        "hist.skill.statehood"
+      ]
+    },
+    {
+      "source_package": "pack2/NMT_U7_U8_H1_H8/H4/bank/hist_h4_match.json",
+      "gemini_topic": "hist.causes",
+      "subject": "history",
+      "vektor_topic": "hist.causes",
+      "skills": [
+        "hist.skill.causes"
+      ]
+    },
+    {
+      "source_package": "pack2/NMT_U7_U8_H1_H8/H4/bank/hist_h4_match.json",
+      "gemini_topic": "hist.chronology",
+      "subject": "history",
+      "vektor_topic": "hist.chronology",
+      "skills": [
+        "hist.skill.chronology"
+      ]
+    },
+    {
+      "source_package": "pack2/NMT_U7_U8_H1_H8/H4/bank/hist_h4_match.json",
+      "gemini_topic": "hist.culture",
+      "subject": "history",
+      "vektor_topic": "hist.culture",
+      "skills": [
+        "hist.skill.culture"
+      ]
+    },
+    {
+      "source_package": "pack2/NMT_U7_U8_H1_H8/H4/bank/hist_h4_match.json",
+      "gemini_topic": "hist.people",
+      "subject": "history",
+      "vektor_topic": "hist.people",
+      "skills": [
+        "hist.skill.people"
+      ]
+    },
+    {
+      "source_package": "pack2/NMT_U7_U8_H1_H8/H4/bank/hist_h4_match.json",
+      "gemini_topic": "hist.statehood",
+      "subject": "history",
+      "vektor_topic": "hist.statehood",
+      "skills": [
+        "hist.skill.statehood"
+      ]
+    },
+    {
+      "source_package": "pack2/NMT_U7_U8_H1_H8/H4/bank/hist_h4_seq.json",
+      "gemini_topic": "hist.causes",
+      "subject": "history",
+      "vektor_topic": "hist.causes",
+      "skills": [
+        "hist.skill.causes"
+      ]
+    },
+    {
+      "source_package": "pack2/NMT_U7_U8_H1_H8/H4/bank/hist_h4_seq.json",
+      "gemini_topic": "hist.chronology",
+      "subject": "history",
+      "vektor_topic": "hist.chronology",
+      "skills": [
+        "hist.skill.chronology"
+      ]
+    },
+    {
+      "source_package": "pack2/NMT_U7_U8_H1_H8/H4/bank/hist_h4_seq.json",
+      "gemini_topic": "hist.culture",
+      "subject": "history",
+      "vektor_topic": "hist.culture",
+      "skills": [
+        "hist.skill.culture"
+      ]
+    },
+    {
+      "source_package": "pack2/NMT_U7_U8_H1_H8/H4/bank/hist_h4_seq.json",
+      "gemini_topic": "hist.people",
+      "subject": "history",
+      "vektor_topic": "hist.people",
+      "skills": [
+        "hist.skill.people"
+      ]
+    },
+    {
+      "source_package": "pack2/NMT_U7_U8_H1_H8/H4/bank/hist_h4_seq.json",
+      "gemini_topic": "hist.sources",
+      "subject": "history",
+      "vektor_topic": "hist.sources",
+      "skills": [
+        "hist.skill.sources"
+      ]
+    },
+    {
+      "source_package": "pack2/NMT_U7_U8_H1_H8/H4/bank/hist_h4_seq.json",
+      "gemini_topic": "hist.statehood",
+      "subject": "history",
+      "vektor_topic": "hist.statehood",
+      "skills": [
+        "hist.skill.statehood"
+      ]
+    },
+    {
+      "source_package": "pack2/NMT_U7_U8_H1_H8/H4/bank/hist_h4_single.json",
+      "gemini_topic": "hist.causes",
+      "subject": "history",
+      "vektor_topic": "hist.causes",
+      "skills": [
+        "hist.skill.causes"
+      ]
+    },
+    {
+      "source_package": "pack2/NMT_U7_U8_H1_H8/H4/bank/hist_h4_single.json",
+      "gemini_topic": "hist.chronology",
+      "subject": "history",
+      "vektor_topic": "hist.chronology",
+      "skills": [
+        "hist.skill.chronology"
+      ]
+    },
+    {
+      "source_package": "pack2/NMT_U7_U8_H1_H8/H4/bank/hist_h4_single.json",
+      "gemini_topic": "hist.culture",
+      "subject": "history",
+      "vektor_topic": "hist.culture",
+      "skills": [
+        "hist.skill.culture"
+      ]
+    },
+    {
+      "source_package": "pack2/NMT_U7_U8_H1_H8/H4/bank/hist_h4_single.json",
+      "gemini_topic": "hist.maps",
+      "subject": "history",
+      "vektor_topic": "hist.maps",
+      "skills": [
+        "hist.skill.maps"
+      ]
+    },
+    {
+      "source_package": "pack2/NMT_U7_U8_H1_H8/H4/bank/hist_h4_single.json",
+      "gemini_topic": "hist.people",
+      "subject": "history",
+      "vektor_topic": "hist.people",
+      "skills": [
+        "hist.skill.people"
+      ]
+    },
+    {
+      "source_package": "pack2/NMT_U7_U8_H1_H8/H4/bank/hist_h4_single.json",
+      "gemini_topic": "hist.sources",
+      "subject": "history",
+      "vektor_topic": "hist.sources",
+      "skills": [
+        "hist.skill.sources"
+      ]
+    },
+    {
+      "source_package": "pack2/NMT_U7_U8_H1_H8/H4/bank/hist_h4_single.json",
+      "gemini_topic": "hist.statehood",
+      "subject": "history",
+      "vektor_topic": "hist.statehood",
+      "skills": [
+        "hist.skill.statehood"
+      ]
+    },
+    {
+      "source_package": "pack2/NMT_U7_U8_H1_H8/H5/bank/hist_h5_match.json",
+      "gemini_topic": "hist.chronology",
+      "subject": "history",
+      "vektor_topic": "hist.chronology",
+      "skills": [
+        "hist.skill.chronology"
+      ]
+    },
+    {
+      "source_package": "pack2/NMT_U7_U8_H1_H8/H5/bank/hist_h5_match.json",
+      "gemini_topic": "hist.culture",
+      "subject": "history",
+      "vektor_topic": "hist.culture",
+      "skills": [
+        "hist.skill.culture"
+      ]
+    },
+    {
+      "source_package": "pack2/NMT_U7_U8_H1_H8/H5/bank/hist_h5_match.json",
+      "gemini_topic": "hist.people",
+      "subject": "history",
+      "vektor_topic": "hist.people",
+      "skills": [
+        "hist.skill.people"
+      ]
+    },
+    {
+      "source_package": "pack2/NMT_U7_U8_H1_H8/H5/bank/hist_h5_match.json",
+      "gemini_topic": "hist.statehood",
+      "subject": "history",
+      "vektor_topic": "hist.statehood",
+      "skills": [
+        "hist.skill.statehood"
+      ]
+    },
+    {
+      "source_package": "pack2/NMT_U7_U8_H1_H8/H5/bank/hist_h5_seq.json",
+      "gemini_topic": "hist.chronology",
+      "subject": "history",
+      "vektor_topic": "hist.chronology",
+      "skills": [
+        "hist.skill.chronology"
+      ]
+    },
+    {
+      "source_package": "pack2/NMT_U7_U8_H1_H8/H5/bank/hist_h5_seq.json",
+      "gemini_topic": "hist.culture",
+      "subject": "history",
+      "vektor_topic": "hist.culture",
+      "skills": [
+        "hist.skill.culture"
+      ]
+    },
+    {
+      "source_package": "pack2/NMT_U7_U8_H1_H8/H5/bank/hist_h5_seq.json",
+      "gemini_topic": "hist.people",
+      "subject": "history",
+      "vektor_topic": "hist.people",
+      "skills": [
+        "hist.skill.people"
+      ]
+    },
+    {
+      "source_package": "pack2/NMT_U7_U8_H1_H8/H5/bank/hist_h5_seq.json",
+      "gemini_topic": "hist.statehood",
+      "subject": "history",
+      "vektor_topic": "hist.statehood",
+      "skills": [
+        "hist.skill.statehood"
+      ]
+    },
+    {
+      "source_package": "pack2/NMT_U7_U8_H1_H8/H5/bank/hist_h5_single.json",
+      "gemini_topic": "hist.causes",
+      "subject": "history",
+      "vektor_topic": "hist.causes",
+      "skills": [
+        "hist.skill.causes"
+      ]
+    },
+    {
+      "source_package": "pack2/NMT_U7_U8_H1_H8/H5/bank/hist_h5_single.json",
+      "gemini_topic": "hist.chronology",
+      "subject": "history",
+      "vektor_topic": "hist.chronology",
+      "skills": [
+        "hist.skill.chronology"
+      ]
+    },
+    {
+      "source_package": "pack2/NMT_U7_U8_H1_H8/H5/bank/hist_h5_single.json",
+      "gemini_topic": "hist.culture",
+      "subject": "history",
+      "vektor_topic": "hist.culture",
+      "skills": [
+        "hist.skill.culture"
+      ]
+    },
+    {
+      "source_package": "pack2/NMT_U7_U8_H1_H8/H5/bank/hist_h5_single.json",
+      "gemini_topic": "hist.people",
+      "subject": "history",
+      "vektor_topic": "hist.people",
+      "skills": [
+        "hist.skill.people"
+      ]
+    },
+    {
+      "source_package": "pack2/NMT_U7_U8_H1_H8/H5/bank/hist_h5_single.json",
+      "gemini_topic": "hist.periods",
+      "subject": "history",
+      "vektor_topic": "hist.periods",
+      "skills": [
+        "hist.skill.periods"
+      ]
+    },
+    {
+      "source_package": "pack2/NMT_U7_U8_H1_H8/H5/bank/hist_h5_single.json",
+      "gemini_topic": "hist.sources",
+      "subject": "history",
+      "vektor_topic": "hist.sources",
+      "skills": [
+        "hist.skill.sources"
+      ]
+    },
+    {
+      "source_package": "pack2/NMT_U7_U8_H1_H8/H5/bank/hist_h5_single.json",
+      "gemini_topic": "hist.statehood",
+      "subject": "history",
+      "vektor_topic": "hist.statehood",
+      "skills": [
+        "hist.skill.statehood"
+      ]
+    },
+    {
+      "source_package": "pack2/NMT_U7_U8_H1_H8/H6/bank/hist_h6_match.json",
+      "gemini_topic": "hist.chronology",
+      "subject": "history",
+      "vektor_topic": "hist.chronology",
+      "skills": [
+        "hist.skill.chronology"
+      ]
+    },
+    {
+      "source_package": "pack2/NMT_U7_U8_H1_H8/H6/bank/hist_h6_match.json",
+      "gemini_topic": "hist.culture",
+      "subject": "history",
+      "vektor_topic": "hist.culture",
+      "skills": [
+        "hist.skill.culture"
+      ]
+    },
+    {
+      "source_package": "pack2/NMT_U7_U8_H1_H8/H6/bank/hist_h6_match.json",
+      "gemini_topic": "hist.periods",
+      "subject": "history",
+      "vektor_topic": "hist.periods",
+      "skills": [
+        "hist.skill.periods"
+      ]
+    },
+    {
+      "source_package": "pack2/NMT_U7_U8_H1_H8/H6/bank/hist_h6_match.json",
+      "gemini_topic": "hist.statehood",
+      "subject": "history",
+      "vektor_topic": "hist.statehood",
+      "skills": [
+        "hist.skill.statehood"
+      ]
+    },
+    {
+      "source_package": "pack2/NMT_U7_U8_H1_H8/H6/bank/hist_h6_seq.json",
+      "gemini_topic": "hist.causes",
+      "subject": "history",
+      "vektor_topic": "hist.causes",
+      "skills": [
+        "hist.skill.causes"
+      ]
+    },
+    {
+      "source_package": "pack2/NMT_U7_U8_H1_H8/H6/bank/hist_h6_seq.json",
+      "gemini_topic": "hist.chronology",
+      "subject": "history",
+      "vektor_topic": "hist.chronology",
+      "skills": [
+        "hist.skill.chronology"
+      ]
+    },
+    {
+      "source_package": "pack2/NMT_U7_U8_H1_H8/H6/bank/hist_h6_seq.json",
+      "gemini_topic": "hist.culture",
+      "subject": "history",
+      "vektor_topic": "hist.culture",
+      "skills": [
+        "hist.skill.culture"
+      ]
+    },
+    {
+      "source_package": "pack2/NMT_U7_U8_H1_H8/H6/bank/hist_h6_seq.json",
+      "gemini_topic": "hist.statehood",
+      "subject": "history",
+      "vektor_topic": "hist.statehood",
+      "skills": [
+        "hist.skill.statehood"
+      ]
+    },
+    {
+      "source_package": "pack2/NMT_U7_U8_H1_H8/H6/bank/hist_h6_single.json",
+      "gemini_topic": "hist.causes",
+      "subject": "history",
+      "vektor_topic": "hist.causes",
+      "skills": [
+        "hist.skill.causes"
+      ]
+    },
+    {
+      "source_package": "pack2/NMT_U7_U8_H1_H8/H6/bank/hist_h6_single.json",
+      "gemini_topic": "hist.chronology",
+      "subject": "history",
+      "vektor_topic": "hist.chronology",
+      "skills": [
+        "hist.skill.chronology"
+      ]
+    },
+    {
+      "source_package": "pack2/NMT_U7_U8_H1_H8/H6/bank/hist_h6_single.json",
+      "gemini_topic": "hist.culture",
+      "subject": "history",
+      "vektor_topic": "hist.culture",
+      "skills": [
+        "hist.skill.culture"
+      ]
+    },
+    {
+      "source_package": "pack2/NMT_U7_U8_H1_H8/H6/bank/hist_h6_single.json",
+      "gemini_topic": "hist.people",
+      "subject": "history",
+      "vektor_topic": "hist.people",
+      "skills": [
+        "hist.skill.people"
+      ]
+    },
+    {
+      "source_package": "pack2/NMT_U7_U8_H1_H8/H6/bank/hist_h6_single.json",
+      "gemini_topic": "hist.periods",
+      "subject": "history",
+      "vektor_topic": "hist.periods",
+      "skills": [
+        "hist.skill.periods"
+      ]
+    },
+    {
+      "source_package": "pack2/NMT_U7_U8_H1_H8/H6/bank/hist_h6_single.json",
+      "gemini_topic": "hist.statehood",
+      "subject": "history",
+      "vektor_topic": "hist.statehood",
+      "skills": [
+        "hist.skill.statehood"
+      ]
+    },
+    {
+      "source_package": "pack2/NMT_U7_U8_H1_H8/H7/bank/hist_h7_match.json",
+      "gemini_topic": "hist.causes",
+      "subject": "history",
+      "vektor_topic": "hist.causes",
+      "skills": [
+        "hist.skill.causes"
+      ]
+    },
+    {
+      "source_package": "pack2/NMT_U7_U8_H1_H8/H7/bank/hist_h7_match.json",
+      "gemini_topic": "hist.chronology",
+      "subject": "history",
+      "vektor_topic": "hist.chronology",
+      "skills": [
+        "hist.skill.chronology"
+      ]
+    },
+    {
+      "source_package": "pack2/NMT_U7_U8_H1_H8/H7/bank/hist_h7_match.json",
+      "gemini_topic": "hist.culture",
+      "subject": "history",
+      "vektor_topic": "hist.culture",
+      "skills": [
+        "hist.skill.culture"
+      ]
+    },
+    {
+      "source_package": "pack2/NMT_U7_U8_H1_H8/H7/bank/hist_h7_match.json",
+      "gemini_topic": "hist.maps",
+      "subject": "history",
+      "vektor_topic": "hist.maps",
+      "skills": [
+        "hist.skill.maps"
+      ]
+    },
+    {
+      "source_package": "pack2/NMT_U7_U8_H1_H8/H7/bank/hist_h7_match.json",
+      "gemini_topic": "hist.people",
+      "subject": "history",
+      "vektor_topic": "hist.people",
+      "skills": [
+        "hist.skill.people"
+      ]
+    },
+    {
+      "source_package": "pack2/NMT_U7_U8_H1_H8/H7/bank/hist_h7_match.json",
+      "gemini_topic": "hist.periods",
+      "subject": "history",
+      "vektor_topic": "hist.periods",
+      "skills": [
+        "hist.skill.periods"
+      ]
+    },
+    {
+      "source_package": "pack2/NMT_U7_U8_H1_H8/H7/bank/hist_h7_match.json",
+      "gemini_topic": "hist.sources",
+      "subject": "history",
+      "vektor_topic": "hist.sources",
+      "skills": [
+        "hist.skill.sources"
+      ]
+    },
+    {
+      "source_package": "pack2/NMT_U7_U8_H1_H8/H7/bank/hist_h7_match.json",
+      "gemini_topic": "hist.statehood",
+      "subject": "history",
+      "vektor_topic": "hist.statehood",
+      "skills": [
+        "hist.skill.statehood"
+      ]
+    },
+    {
+      "source_package": "pack2/NMT_U7_U8_H1_H8/H7/bank/hist_h7_seq.json",
+      "gemini_topic": "hist.causes",
+      "subject": "history",
+      "vektor_topic": "hist.causes",
+      "skills": [
+        "hist.skill.causes"
+      ]
+    },
+    {
+      "source_package": "pack2/NMT_U7_U8_H1_H8/H7/bank/hist_h7_seq.json",
+      "gemini_topic": "hist.chronology",
+      "subject": "history",
+      "vektor_topic": "hist.chronology",
+      "skills": [
+        "hist.skill.chronology"
+      ]
+    },
+    {
+      "source_package": "pack2/NMT_U7_U8_H1_H8/H7/bank/hist_h7_seq.json",
+      "gemini_topic": "hist.culture",
+      "subject": "history",
+      "vektor_topic": "hist.culture",
+      "skills": [
+        "hist.skill.culture"
+      ]
+    },
+    {
+      "source_package": "pack2/NMT_U7_U8_H1_H8/H7/bank/hist_h7_seq.json",
+      "gemini_topic": "hist.people",
+      "subject": "history",
+      "vektor_topic": "hist.people",
+      "skills": [
+        "hist.skill.people"
+      ]
+    },
+    {
+      "source_package": "pack2/NMT_U7_U8_H1_H8/H7/bank/hist_h7_seq.json",
+      "gemini_topic": "hist.sources",
+      "subject": "history",
+      "vektor_topic": "hist.sources",
+      "skills": [
+        "hist.skill.sources"
+      ]
+    },
+    {
+      "source_package": "pack2/NMT_U7_U8_H1_H8/H7/bank/hist_h7_seq.json",
+      "gemini_topic": "hist.statehood",
+      "subject": "history",
+      "vektor_topic": "hist.statehood",
+      "skills": [
+        "hist.skill.statehood"
+      ]
+    },
+    {
+      "source_package": "pack2/NMT_U7_U8_H1_H8/H7/bank/hist_h7_single.json",
+      "gemini_topic": "hist.causes",
+      "subject": "history",
+      "vektor_topic": "hist.causes",
+      "skills": [
+        "hist.skill.causes"
+      ]
+    },
+    {
+      "source_package": "pack2/NMT_U7_U8_H1_H8/H7/bank/hist_h7_single.json",
+      "gemini_topic": "hist.chronology",
+      "subject": "history",
+      "vektor_topic": "hist.chronology",
+      "skills": [
+        "hist.skill.chronology"
+      ]
+    },
+    {
+      "source_package": "pack2/NMT_U7_U8_H1_H8/H7/bank/hist_h7_single.json",
+      "gemini_topic": "hist.culture",
+      "subject": "history",
+      "vektor_topic": "hist.culture",
+      "skills": [
+        "hist.skill.culture"
+      ]
+    },
+    {
+      "source_package": "pack2/NMT_U7_U8_H1_H8/H7/bank/hist_h7_single.json",
+      "gemini_topic": "hist.maps",
+      "subject": "history",
+      "vektor_topic": "hist.maps",
+      "skills": [
+        "hist.skill.maps"
+      ]
+    },
+    {
+      "source_package": "pack2/NMT_U7_U8_H1_H8/H7/bank/hist_h7_single.json",
+      "gemini_topic": "hist.people",
+      "subject": "history",
+      "vektor_topic": "hist.people",
+      "skills": [
+        "hist.skill.people"
+      ]
+    },
+    {
+      "source_package": "pack2/NMT_U7_U8_H1_H8/H7/bank/hist_h7_single.json",
+      "gemini_topic": "hist.periods",
+      "subject": "history",
+      "vektor_topic": "hist.periods",
+      "skills": [
+        "hist.skill.periods"
+      ]
+    },
+    {
+      "source_package": "pack2/NMT_U7_U8_H1_H8/H7/bank/hist_h7_single.json",
+      "gemini_topic": "hist.sources",
+      "subject": "history",
+      "vektor_topic": "hist.sources",
+      "skills": [
+        "hist.skill.sources"
+      ]
+    },
+    {
+      "source_package": "pack2/NMT_U7_U8_H1_H8/H7/bank/hist_h7_single.json",
+      "gemini_topic": "hist.statehood",
+      "subject": "history",
+      "vektor_topic": "hist.statehood",
+      "skills": [
+        "hist.skill.statehood"
+      ]
+    },
+    {
+      "source_package": "pack2/NMT_U7_U8_H1_H8/H8/bank/hist_h8_match.json",
+      "gemini_topic": "hist.causes",
+      "subject": "history",
+      "vektor_topic": "hist.causes",
+      "skills": [
+        "hist.skill.causes"
+      ]
+    },
+    {
+      "source_package": "pack2/NMT_U7_U8_H1_H8/H8/bank/hist_h8_match.json",
+      "gemini_topic": "hist.chronology",
+      "subject": "history",
+      "vektor_topic": "hist.chronology",
+      "skills": [
+        "hist.skill.chronology"
+      ]
+    },
+    {
+      "source_package": "pack2/NMT_U7_U8_H1_H8/H8/bank/hist_h8_match.json",
+      "gemini_topic": "hist.culture",
+      "subject": "history",
+      "vektor_topic": "hist.culture",
+      "skills": [
+        "hist.skill.culture"
+      ]
+    },
+    {
+      "source_package": "pack2/NMT_U7_U8_H1_H8/H8/bank/hist_h8_match.json",
+      "gemini_topic": "hist.periods",
+      "subject": "history",
+      "vektor_topic": "hist.periods",
+      "skills": [
+        "hist.skill.periods"
+      ]
+    },
+    {
+      "source_package": "pack2/NMT_U7_U8_H1_H8/H8/bank/hist_h8_match.json",
+      "gemini_topic": "hist.statehood",
+      "subject": "history",
+      "vektor_topic": "hist.statehood",
+      "skills": [
+        "hist.skill.statehood"
+      ]
+    },
+    {
+      "source_package": "pack2/NMT_U7_U8_H1_H8/H8/bank/hist_h8_seq.json",
+      "gemini_topic": "hist.causes",
+      "subject": "history",
+      "vektor_topic": "hist.causes",
+      "skills": [
+        "hist.skill.causes"
+      ]
+    },
+    {
+      "source_package": "pack2/NMT_U7_U8_H1_H8/H8/bank/hist_h8_seq.json",
+      "gemini_topic": "hist.chronology",
+      "subject": "history",
+      "vektor_topic": "hist.chronology",
+      "skills": [
+        "hist.skill.chronology"
+      ]
+    },
+    {
+      "source_package": "pack2/NMT_U7_U8_H1_H8/H8/bank/hist_h8_seq.json",
+      "gemini_topic": "hist.culture",
+      "subject": "history",
+      "vektor_topic": "hist.culture",
+      "skills": [
+        "hist.skill.culture"
+      ]
+    },
+    {
+      "source_package": "pack2/NMT_U7_U8_H1_H8/H8/bank/hist_h8_seq.json",
+      "gemini_topic": "hist.maps",
+      "subject": "history",
+      "vektor_topic": "hist.maps",
+      "skills": [
+        "hist.skill.maps"
+      ]
+    },
+    {
+      "source_package": "pack2/NMT_U7_U8_H1_H8/H8/bank/hist_h8_seq.json",
+      "gemini_topic": "hist.periods",
+      "subject": "history",
+      "vektor_topic": "hist.periods",
+      "skills": [
+        "hist.skill.periods"
+      ]
+    },
+    {
+      "source_package": "pack2/NMT_U7_U8_H1_H8/H8/bank/hist_h8_seq.json",
+      "gemini_topic": "hist.statehood",
+      "subject": "history",
+      "vektor_topic": "hist.statehood",
+      "skills": [
+        "hist.skill.statehood"
+      ]
+    },
+    {
+      "source_package": "pack2/NMT_U7_U8_H1_H8/H8/bank/hist_h8_single.json",
+      "gemini_topic": "hist.causes",
+      "subject": "history",
+      "vektor_topic": "hist.causes",
+      "skills": [
+        "hist.skill.causes"
+      ]
+    },
+    {
+      "source_package": "pack2/NMT_U7_U8_H1_H8/H8/bank/hist_h8_single.json",
+      "gemini_topic": "hist.chronology",
+      "subject": "history",
+      "vektor_topic": "hist.chronology",
+      "skills": [
+        "hist.skill.chronology"
+      ]
+    },
+    {
+      "source_package": "pack2/NMT_U7_U8_H1_H8/H8/bank/hist_h8_single.json",
+      "gemini_topic": "hist.culture",
+      "subject": "history",
+      "vektor_topic": "hist.culture",
+      "skills": [
+        "hist.skill.culture"
+      ]
+    },
+    {
+      "source_package": "pack2/NMT_U7_U8_H1_H8/H8/bank/hist_h8_single.json",
+      "gemini_topic": "hist.maps",
+      "subject": "history",
+      "vektor_topic": "hist.maps",
+      "skills": [
+        "hist.skill.maps"
+      ]
+    },
+    {
+      "source_package": "pack2/NMT_U7_U8_H1_H8/H8/bank/hist_h8_single.json",
+      "gemini_topic": "hist.periods",
+      "subject": "history",
+      "vektor_topic": "hist.periods",
+      "skills": [
+        "hist.skill.periods"
+      ]
+    },
+    {
+      "source_package": "pack2/NMT_U7_U8_H1_H8/H8/bank/hist_h8_single.json",
+      "gemini_topic": "hist.statehood",
+      "subject": "history",
+      "vektor_topic": "hist.statehood",
+      "skills": [
+        "hist.skill.statehood"
+      ]
+    },
+    {
+      "source_package": "pack2/NMT_U7_U8_H1_H8/U7/bank/ukr_syntax1_match.json",
+      "gemini_topic": "ukr.syntax",
+      "subject": "ukrainian",
+      "vektor_topic": "ukr.syntax",
+      "skills": [
+        "ukr.skill.sentence_structure"
+      ]
+    },
+    {
+      "source_package": "pack2/NMT_U7_U8_H1_H8/U7/bank/ukr_syntax1_short.json",
+      "gemini_topic": "ukr.lexis",
+      "subject": "ukrainian",
+      "vektor_topic": "ukr.lexis",
+      "skills": [
+        "ukr.skill.phraseology"
+      ]
+    },
+    {
+      "source_package": "pack2/NMT_U7_U8_H1_H8/U7/bank/ukr_syntax1_short.json",
+      "gemini_topic": "ukr.morphology",
+      "subject": "ukrainian",
+      "vektor_topic": "ukr.morphology",
+      "skills": [
+        "ukr.skill.pronoun"
+      ]
+    },
+    {
+      "source_package": "pack2/NMT_U7_U8_H1_H8/U7/bank/ukr_syntax1_short.json",
+      "gemini_topic": "ukr.punctuation",
+      "subject": "ukrainian",
+      "vektor_topic": "ukr.punctuation",
+      "skills": [
+        "ukr.skill.punctuation"
+      ]
+    },
+    {
+      "source_package": "pack2/NMT_U7_U8_H1_H8/U7/bank/ukr_syntax1_short.json",
+      "gemini_topic": "ukr.syntax",
+      "subject": "ukrainian",
+      "vektor_topic": "ukr.syntax",
+      "skills": [
+        "ukr.skill.sentence_structure"
+      ]
+    },
+    {
+      "source_package": "pack2/NMT_U7_U8_H1_H8/U7/bank/ukr_syntax1_single.json",
+      "gemini_topic": "ukr.syntax",
+      "subject": "ukrainian",
+      "vektor_topic": "ukr.syntax",
+      "skills": [
+        "ukr.skill.sentence_structure"
+      ]
+    },
+    {
+      "source_package": "pack2/NMT_U7_U8_H1_H8/U8/bank/ukr_syntax2_match.json",
+      "gemini_topic": "ukr.punctuation",
+      "subject": "ukrainian",
+      "vektor_topic": "ukr.punctuation",
+      "skills": [
+        "ukr.skill.punctuation"
+      ]
+    },
+    {
+      "source_package": "pack2/NMT_U7_U8_H1_H8/U8/bank/ukr_syntax2_match.json",
+      "gemini_topic": "ukr.syntax",
+      "subject": "ukrainian",
+      "vektor_topic": "ukr.syntax",
+      "skills": [
+        "ukr.skill.sentence_structure"
+      ]
+    },
+    {
+      "source_package": "pack2/NMT_U7_U8_H1_H8/U8/bank/ukr_syntax2_short.json",
+      "gemini_topic": "ukr.lexis",
+      "subject": "ukrainian",
+      "vektor_topic": "ukr.lexis",
+      "skills": [
+        "ukr.skill.phraseology"
+      ]
+    },
+    {
+      "source_package": "pack2/NMT_U7_U8_H1_H8/U8/bank/ukr_syntax2_short.json",
+      "gemini_topic": "ukr.morphology",
+      "subject": "ukrainian",
+      "vektor_topic": "ukr.morphology",
+      "skills": [
+        "ukr.skill.adjective"
+      ]
+    },
+    {
+      "source_package": "pack2/NMT_U7_U8_H1_H8/U8/bank/ukr_syntax2_short.json",
+      "gemini_topic": "ukr.syntax",
+      "subject": "ukrainian",
+      "vektor_topic": "ukr.syntax",
+      "skills": [
+        "ukr.skill.sentence_structure"
+      ]
+    },
+    {
+      "source_package": "pack2/NMT_U7_U8_H1_H8/U8/bank/ukr_syntax2_single.json",
+      "gemini_topic": "ukr.punctuation",
+      "subject": "ukrainian",
+      "vektor_topic": "ukr.punctuation",
+      "skills": [
+        "ukr.skill.punctuation"
+      ]
+    },
+    {
+      "source_package": "pack2/NMT_U7_U8_H1_H8/U8/bank/ukr_syntax2_single.json",
+      "gemini_topic": "ukr.syntax",
+      "subject": "ukrainian",
+      "vektor_topic": "ukr.syntax",
+      "skills": [
+        "ukr.skill.sentence_structure"
+      ]
+    }
+  ]
+}

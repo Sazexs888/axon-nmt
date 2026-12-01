@@ -1,0 +1,269 @@
+{
+  "id": "eng.lexicon.07",
+  "subject_id": "english",
+  "module_id": "lexicon",
+  "title": "Мистецтво, кіно, театр і література",
+  "status": "draft",
+  "source_refs": [
+    "eng.program.lexicon"
+  ],
+  "estimated_minutes": 30,
+  "goal": "Ти зможеш визначати жанр, описувати враження та знаходити головну інформацію про твір.",
+  "why_this_matters": "Відгуки на фільми й книжки — поширений жанр текстів НМТ; треба розуміти жанри та слова для оцінки.",
+  "theory": [
+    {
+      "heading": "Жанри кіно",
+      "text": "Comedy, drama, thriller (трилер), horror (жахи), documentary (документальний), animated film / cartoon, science fiction (фантастика), historical drama."
+    },
+    {
+      "heading": "Жанри літератури",
+      "text": "Novel (роман), short story (оповідання), poem (вірш), biography, autobiography, fairy tale (казка), detective story."
+    },
+    {
+      "heading": "Люди в кіно",
+      "text": "Director (режисер), actor, actress, cast (акторський склад), character (персонаж), main character, audience (глядачі), critic (критик)."
+    },
+    {
+      "heading": "Частини фільму",
+      "text": "Plot (сюжет), setting (місце й час дії), scene, ending, soundtrack, special effects, subtitles (субтитри)."
+    },
+    {
+      "heading": "Оцінка",
+      "text": "Gripping (захопливий), moving (зворушливий), boring, predictable (передбачуваний), thought-provoking (що змушує думати), overrated (переоцінений)."
+    },
+    {
+      "heading": "Театр і мистецтво",
+      "text": "Stage (сцена), performance (вистава), play (п’єса), exhibition (виставка), gallery, sculpture, portrait, landscape (пейзаж)."
+    },
+    {
+      "heading": "Відгук",
+      "text": "Відгук (review) зазвичай містить сюжет без спойлерів, оцінку акторської гри й рекомендацію: «I’d highly recommend it»."
+    },
+    {
+      "heading": "Хибні друзі",
+      "text": "Novel — роман, а не «новела» (новела — short story). Actual — справжній, а не «актуальний» (це relevant)."
+    }
+  ],
+  "worked_examples": [
+    {
+      "prompt": "Що означає «The plot was predictable»?",
+      "solution": "Сюжет був передбачуваний.",
+      "explanation": "Глядач заздалегідь знав, що станеться."
+    },
+    {
+      "prompt": "Як англійською «режисер»?",
+      "solution": "Director.",
+      "explanation": "Producer — продюсер, інша професія."
+    },
+    {
+      "prompt": "Що таке «documentary»?",
+      "solution": "Документальний фільм.",
+      "explanation": "Показує реальні події й людей."
+    }
+  ],
+  "common_traps": [
+    {
+      "trap": "Перекладати novel як «новела»",
+      "fix": "Novel — роман."
+    },
+    {
+      "trap": "Плутати director і producer",
+      "fix": "Director — режисер."
+    },
+    {
+      "trap": "Плутати audience і public",
+      "fix": "Audience — глядачі конкретної вистави."
+    }
+  ],
+  "mini_test": [
+    {
+      "id": "eng.lexicon.07.check.01",
+      "prompt": "A film about real animals in the wild, with no actors, is a ___.",
+      "choices": [
+        "thriller",
+        "comedy",
+        "fairy tale",
+        "documentary"
+      ],
+      "answer": 3,
+      "hint": "Реальні події, без акторів.",
+      "explanation": {
+        "idea": "Documentary.",
+        "steps": [
+          "No actors, real animals.",
+          "Documentary."
+        ],
+        "answer": "Правильна відповідь: documentary.",
+        "wrong_options": [
+          "«thriller» — трилер — вигаданий напружений сюжет",
+          "«comedy» — комедія — смішний вигаданий фільм",
+          "«fairy tale» — казка — вигадана історія, не фільм про реальних тварин"
+        ]
+      }
+    },
+    {
+      "id": "eng.lexicon.07.check.02",
+      "prompt": "The ___ of the film was so gripping that nobody left during the show.",
+      "choices": [
+        "audience",
+        "plot",
+        "subtitle",
+        "stage"
+      ],
+      "answer": 1,
+      "hint": "Сюжет захоплює.",
+      "explanation": {
+        "idea": "Plot — сюжет.",
+        "steps": [
+          "Gripping — захопливий.",
+          "Захоплює сюжет — plot."
+        ],
+        "answer": "Правильна відповідь: plot.",
+        "wrong_options": [
+          "«audience» — глядачі, а не те, що їх захоплює",
+          "«subtitle» — субтитри не роблять фільм захопливим",
+          "«stage» — сцена театру"
+        ]
+      }
+    },
+    {
+      "id": "eng.lexicon.07.check.03",
+      "prompt": "I knew how the story would end after ten minutes — it was too ___.",
+      "choices": [
+        "predictable",
+        "gripping",
+        "moving",
+        "thought-provoking"
+      ],
+      "answer": 0,
+      "hint": "Знав кінець заздалегідь.",
+      "explanation": {
+        "idea": "Передбачуваний — predictable.",
+        "steps": [
+          "Кінець відомий наперед.",
+          "Predictable."
+        ],
+        "answer": "Правильна відповідь: predictable.",
+        "wrong_options": [
+          "«gripping» — захопливий сюжет не дає вгадати кінець",
+          "«moving» — зворушливий — про почуття, а не передбачуваність",
+          "«thought-provoking» — такий фільм змушує думати, а не вгадувати кінець"
+        ]
+      }
+    },
+    {
+      "id": "eng.lexicon.07.check.04",
+      "prompt": "«War and Peace» is a long ___ by Leo Tolstoy.",
+      "choices": [
+        "short story",
+        "poem",
+        "novel",
+        "documentary"
+      ],
+      "answer": 2,
+      "hint": "Великий прозовий твір.",
+      "explanation": {
+        "idea": "Роман — novel.",
+        "steps": [
+          "Довгий прозовий твір.",
+          "Novel."
+        ],
+        "answer": "Правильна відповідь: novel.",
+        "wrong_options": [
+          "«short story» — оповідання короткі",
+          "«poem» — вірш — поетичний твір",
+          "«documentary» — фільм"
+        ]
+      }
+    },
+    {
+      "id": "eng.lexicon.07.check.05",
+      "prompt": "The ___ clapped for five minutes after the performance.",
+      "choices": [
+        "audience",
+        "director",
+        "plot",
+        "setting"
+      ],
+      "answer": 0,
+      "hint": "Глядачі в залі.",
+      "explanation": {
+        "idea": "Audience — глядачі.",
+        "steps": [
+          "Хто аплодує? — глядачі.",
+          "Audience."
+        ],
+        "answer": "Правильна відповідь: audience.",
+        "wrong_options": [
+          "«director» — режисер — одна людина, а аплодує зал",
+          "«plot» — сюжет не може аплодувати",
+          "«setting» — місце й час дії"
+        ]
+      }
+    },
+    {
+      "id": "eng.lexicon.07.check.06",
+      "prompt": "The ___ of the story is a small village in the Carpathians in 1914.",
+      "choices": [
+        "cast",
+        "setting",
+        "review",
+        "soundtrack"
+      ],
+      "answer": 1,
+      "hint": "Місце й час дії.",
+      "explanation": {
+        "idea": "Setting — місце й час дії.",
+        "steps": [
+          "Village + 1914.",
+          "Setting."
+        ],
+        "answer": "Правильна відповідь: setting.",
+        "wrong_options": [
+          "«cast» — акторський склад",
+          "«review» — відгук",
+          "«soundtrack» — музика фільму"
+        ]
+      }
+    }
+  ],
+  "summary": [
+    "Кіно: comedy, thriller, horror, documentary, science fiction.",
+    "Література: novel, short story, poem, biography, fairy tale.",
+    "Люди: director, cast, character, audience, critic.",
+    "Частини: plot, setting, scene, ending, subtitles.",
+    "Оцінка: gripping, moving, predictable, thought-provoking.",
+    "Novel — роман; actual — справжній."
+  ],
+  "cards": [
+    {
+      "front": "Documentary",
+      "back": "Документальний фільм."
+    },
+    {
+      "front": "Plot",
+      "back": "Сюжет."
+    },
+    {
+      "front": "Setting",
+      "back": "Місце й час дії."
+    },
+    {
+      "front": "Predictable",
+      "back": "Передбачуваний."
+    },
+    {
+      "front": "Audience",
+      "back": "Глядачі."
+    },
+    {
+      "front": "Novel",
+      "back": "Роман."
+    }
+  ],
+  "review_note": "Claude Code 28.11.2026 (задача 66): урок написано за планом курсу; статус draft — потребує перевірки вчителем.",
+  "prerequisites": [
+    "eng.lexicon.06"
+  ],
+  "course_quality": "claude_written"
+}

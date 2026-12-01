@@ -1,0 +1,222 @@
+{
+  "id": "eng.foundation.03",
+  "subject_id": "english",
+  "module_id": "foundation_a1_a2",
+  "title": "Past Simple та неправильні дієслова: розповідь про минуле",
+  "status": "draft",
+  "source_refs": [
+    "eng.program.grammar_b1"
+  ],
+  "estimated_minutes": 25,
+  "goal": "Ти зможеш упевнено говорити про завершені події в минулому (yesterday, last week, ago) та не плутатися з did.",
+  "why_this_matters": "У кожному діалозі й у тестах НМТ постійно потрібно розповідати, що вже відбулося.",
+  "theory": [
+    {
+      "heading": "Правильні й неправильні дієслова (V2)",
+      "text": "Для завершеної дії в минулому (yesterday, in 2022, two days ago, last summer) до правильних дієслів додаємо -ed (work → worked, stop → stopped, study → studied), а для неправильних беремо другу форму V2 (go → went, see → saw, buy → bought, take → took)."
+    },
+    {
+      "heading": "Питання й заперечення через did",
+      "text": "У питанні й запереченні з’являється did / didn’t, а основне дієслово ПОВЕРТАЄТЬСЯ в початкову форму V1: «Did you see him?» (а не Did you saw), «I didn’t buy a ticket» (а не didn’t bought)."
+    },
+    {
+      "heading": "Минулий час to be: was/were",
+      "text": "З was (I/he/she/it) та were (you/we/they) допоміжне did НЕ вживається: «Where were you yesterday?», «He wasn’t at the hotel»."
+    },
+    {
+      "heading": "Таблиця базових неправильних дієслів",
+      "text": "Правильні дієслова в Past Simple додають -ed (worked, visited, stopped, tried). Неправильні мають окрему 2-гу форму (go → went, see → saw, buy → bought, take → took), яку варто вчити парами."
+    },
+    {
+      "heading": "Короткі відповіді в Past Simple",
+      "text": "У запереченні та питанні з’являється допоміжне did, а основне дієслово повертається у початкову форму V1: «I didn’t go», «Did you buy a ticket?». Форму V2 використовуємо ТІЛЬКИ у ствердних реченнях."
+    },
+    {
+      "heading": "Past Continuous: тривалий фон",
+      "text": "Past Continuous описує тривалу дію в певний момент минулого або фон для іншої короткої дії: «I was walking to the station when it started to rain». Маркери: at 6 p.m. yesterday, while, when."
+    }
+  ],
+  "worked_examples": [
+    {
+      "prompt": "Виправ помилку: «Did they went to Warsaw last month?»",
+      "solution": "Did they go to Warsaw last month?",
+      "explanation": "Після did завжди стоїть початкова форма дієслова (go)."
+    },
+    {
+      "prompt": "Поєднай дві дії: «Я готував вечерю, коли зателефонував друг».",
+      "solution": "I was cooking dinner when my friend called.",
+      "explanation": "Тривалий фон → Past Continuous (was cooking), коротка переривчаста дія → Past Simple (called)."
+    },
+    {
+      "prompt": "Виправ помилку: «Did she went to London last year?»",
+      "solution": "Did she go to London last year?",
+      "explanation": "Після did завжди ставимо початкову форму go."
+    }
+  ],
+  "common_traps": [
+    {
+      "trap": "«I didn’t knew» або «Did you was there?».",
+      "fix": "I didn’t know; Were you there?."
+    },
+    {
+      "trap": "«Did you went?»",
+      "fix": "Після did завжди початкова форма V1: «Did you go?»."
+    }
+  ],
+  "summary": [
+    "Past Simple: V-ed або V2 (went, saw, bought, took, made).",
+    "Після did / didn’t — завжди початкова форма V1.",
+    "Для стану в минулому: was / were (без did).",
+    "У питанні й запереченні Past Simple після did/didn’t ставимо V1.",
+    "Past Continuous (was/were + V-ing) описує тривалий фон у минулому."
+  ],
+  "cards": [
+    {
+      "front": "go / buy / see / take у Past Simple",
+      "back": "went / bought / saw / took"
+    },
+    {
+      "front": "Did you ___ (saw/see)?",
+      "back": "Did you see? — після did завжди V1."
+    },
+    {
+      "front": "Чи ти купив квиток?",
+      "back": "Did you buy a ticket? (не bought!)"
+    },
+    {
+      "front": "Я чекав, коли пішов дощ",
+      "back": "I was waiting when it started to rain."
+    }
+  ],
+  "prerequisites": [
+    "eng.foundation.02"
+  ],
+  "course_quality": "claude_written",
+  "mini_test": [
+    {
+      "id": "eng.foundation.03.check.01",
+      "prompt": "We ___ a great museum in Rome two days ago.",
+      "choices": [
+        "visit",
+        "were visit",
+        "visiting",
+        "visited"
+      ],
+      "answer": 3,
+      "hint": "Маркер two days ago вказує на завершений минулий час.",
+      "explanation": {
+        "idea": "Дія завершилася два дні тому → Past Simple (V2).",
+        "steps": [
+          "Ago = Past Simple.",
+          "Visit — правильне дієслово → visited."
+        ],
+        "answer": "Правильна відповідь: visited.",
+        "wrong_options": [
+          "«visit» — теперішній час",
+          "«were visit» — граматично неможливо",
+          "«visiting» — без допоміжного не є присудком"
+        ]
+      }
+    },
+    {
+      "id": "eng.foundation.03.check.02",
+      "prompt": "She ___ the email yesterday because she was busy.",
+      "choices": [
+        "didn’t send",
+        "didn’t sent",
+        "not sent",
+        "wasn’t send"
+      ],
+      "answer": 0,
+      "hint": "У запереченні Past Simple після didn’t ставимо V1.",
+      "explanation": {
+        "idea": "did/didn’t вже несе минулий час, тому send у V1.",
+        "steps": [
+          "Заперечення з дієсловом дії → didn’t.",
+          "Початкова форма — send."
+        ],
+        "answer": "Правильна відповідь: didn’t send.",
+        "wrong_options": [
+          "«didn’t sent» — подвійний минулий час",
+          "«not sent» — бракує допоміжного did",
+          "«wasn’t send» — плутанина з to be"
+        ]
+      }
+    },
+    {
+      "id": "eng.foundation.03.check.03",
+      "prompt": "Where ___ you at 8 p.m. last night?",
+      "choices": [
+        "did",
+        "was",
+        "were",
+        "are"
+      ],
+      "answer": 2,
+      "hint": "У реченні немає дії — лише стан/місце перебування.",
+      "explanation": {
+        "idea": "Для you в минулому to be має форму were.",
+        "steps": [
+          "Підмет you.",
+          "У Past Simple форма to be для you — were."
+        ],
+        "answer": "Правильна відповідь: were.",
+        "wrong_options": [
+          "«did» — потребує іншого дієслова дії",
+          "«was» — для однини I/he/she/it",
+          "«are» — теперішній час"
+        ]
+      }
+    },
+    {
+      "id": "eng.foundation.03.check.04",
+      "prompt": "We ___ a taxi because we were late for the flight.",
+      "choices": [
+        "take",
+        "took",
+        "taken",
+        "were take"
+      ],
+      "answer": 1,
+      "hint": "Подія завершилася в минулому (were late).",
+      "explanation": {
+        "idea": "У ствердному реченні Past Simple потрібна друга форма (V2).",
+        "steps": [
+          "Контекст минулий (were late).",
+          "Неправильне дієслово take у V2 має форму took."
+        ],
+        "answer": "Правильна відповідь: took.",
+        "wrong_options": [
+          "«take» — теперішній час",
+          "«taken» — V3 (третя форма)",
+          "«were take» — граматично неможливе поєднання"
+        ]
+      }
+    },
+    {
+      "id": "eng.foundation.03.check.05",
+      "prompt": "While I ___ for the bus, I met an old classmate.",
+      "choices": [
+        "waited",
+        "wait",
+        "am waiting",
+        "was waiting"
+      ],
+      "answer": 3,
+      "hint": "While вводить тривалу фонову дію в минулому.",
+      "explanation": {
+        "idea": "Тривала дія, яку перервала інша (met), стоїть у Past Continuous.",
+        "steps": [
+          "Сполучник while + минулий контекст (met).",
+          "Для I форма Past Continuous — was waiting."
+        ],
+        "answer": "Правильна відповідь: was waiting.",
+        "wrong_options": [
+          "«waited» — не підкреслює тривалий процес",
+          "«wait» — теперішній час",
+          "«am waiting» — теперішній час не узгоджується з met"
+        ]
+      }
+    }
+  ]
+}

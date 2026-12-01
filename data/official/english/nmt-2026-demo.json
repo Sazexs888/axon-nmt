@@ -1,0 +1,1480 @@
+{
+  "format": "vektor-official-english",
+  "version": 1,
+  "source": {
+    "id": "ucocyao-nmt-2026-english-demo",
+    "title": "НМТ-2026: демонстраційний варіант з англійської мови",
+    "org": "Український центр оцінювання якості освіти",
+    "exam": "НМТ",
+    "year": 2026,
+    "session": "демонстраційний варіант",
+    "variant": "повний демонстраційний варіант; авторські навчальні адаптації всіх оцінюваних позицій",
+    "url": "https://testportal.gov.ua/wp-content/uploads/2026/01/NMT-2026_anglijska-mova_demo.pdf",
+    "answer_key_url": "https://testportal.gov.ua/wp-content/uploads/2026/01/NMT-2026_anglijska-mova_demo.pdf",
+    "rights": "Офіційний ключ атрибутовано УЦОЯО; контексти й пояснення авторські адаптації. Усі матеріали draft; право на подальше розповсюдження погодити з керівником.",
+    "status": "draft",
+    "reviewed_at": null
+  },
+  "questions": [
+    {
+      "id": "official-nmt26-english-01",
+      "original_number": 1,
+      "format_year": 2026,
+      "points": 5,
+      "max_score": 5,
+      "verified": "key_only",
+      "topic": "eng.reading",
+      "skills": [],
+      "skills_source": "codex_estimate",
+      "difficulty": {
+        "level": "середній",
+        "source": "codex_estimate"
+      },
+      "type": "matching",
+      "prompt": "Match each short advertisement description (1–5) with its main subject (A–H). Three options are not used.",
+      "answer": {
+        "0": 1,
+        "1": 3,
+        "2": 2,
+        "3": 4,
+        "4": 6
+      },
+      "hint": "Знайди в кожному описі головну дію: оренда, найм працівника, продаж товарів, навчання або медична допомога.",
+      "explanation": "Описи створено наново за зображеннями оголошень; потрібно визначити основну послугу кожного. Правильні пари: 1–B, 2–D, 3–C, 4–E, 5–G.",
+      "detailed_explanation": {
+        "given": "П’ять авторських коротких описів оголошень і вісім можливих тем.",
+        "idea": "Виділення ключової послуги або пропозиції в короткому рекламному описі.",
+        "steps": [
+          "Перше оголошення («rent bikes and explore nearby towns») відповідає оренді транспорту — «hiring a vehicle» (індекс 1), а друге («looking for a new team member and offers a starting bonus») — пропозиції роботи «a job offer» (індекс 3).",
+          "Третє («advertises clothes and household goods from independent sellers») поєднується з «shopping opportunities» (індекс 2).",
+          "Четверте («performing-arts school invites students to apply for courses») відповідає «an educational institution» (індекс 4), а п’яте («hearing clinic offers consultations and support») — «medical services» (індекс 6)."
+        ],
+        "answer": "1–B, 2–D, 3–C, 4–E, 5–G.",
+        "check": "Ці ключі відповідають завданням 1–5 у таблиці УЦОЯО на сторінці 8.",
+        "common_mistake": "У другому оголошенні згадка про «fast-food restaurant» іноді змушує обрати «eating out», хоча ресторан шукає працівника, а не відвідувачів.",
+        "wrong_options": {
+          "0": "Опис стосується оренди велосипеда, а не їжі в закладі.",
+          "1": "Ресторан швидкого харчування запрошує на роботу, а не на святкову подію («a holiday party»).",
+          "2": "Маркетплейс пропонує придбати речі, отже це покупки.",
+          "3": "Програма школи пропонує курси, а не один театральний візит.",
+          "4": "Клініка надає допомогу зі слухом; це медична послуга."
+        },
+        "distractor_notes": {
+          "0": "Опис стосується оренди велосипеда, а не їжі в закладі.",
+          "1": "Ресторан швидкого харчування запрошує на роботу, а не на святкову подію («a holiday party»).",
+          "2": "Маркетплейс пропонує придбати речі, отже це покупки.",
+          "3": "Програма школи пропонує курси, а не один театральний візит.",
+          "4": "Клініка надає допомогу зі слухом; це медична послуга."
+        },
+        "explanation_source": "gemini-vektor-OE2, цитати звірено з нашим текстом, Claude 2026-11-16",
+        "tempting_pairs": {
+          "1_0": "Ресторан швидкого харчування пропонує вакансію й стартовий бонус («looking for a new team member»), а не запрошує поїсти («eating out»).",
+          "3_7": "Школа сценічних мистецтв набирає студентів на курси, тож це навчальний заклад («an educational institution»), а не похід у театр («a visit to the theatre»)."
+        }
+      },
+      "error": "Не перевірити зміст уривка або граматичний сигнал у контексті.",
+      "error_type": "eng.reading_evidence",
+      "purposes": [
+        "practice"
+      ],
+      "source": "ucocyao-nmt-2026-english-demo",
+      "status": "draft",
+      "reviewed_at": null,
+      "transcription": {
+        "pdf_page": 2,
+        "answer_key_pdf_page": 8,
+        "checked_by": "codex",
+        "method": "adapted_from_page_image",
+        "complete_choices": true,
+        "adaptation_note": "Авторська навчальна адаптація за зображенням офіційної сторінки; відповідь звірено з ключем УЦОЯО."
+      },
+      "pilot_scope": false,
+      "left": [
+        "A local cycling business invites visitors to rent bikes and explore nearby towns.",
+        "A fast-food restaurant is looking for a new team member and offers a starting bonus.",
+        "A marketplace advertises clothes and household goods from independent sellers.",
+        "A performing-arts school invites students to apply for courses in theatre, music and dance.",
+        "A hearing clinic offers consultations and support for people with hearing difficulties."
+      ],
+      "right": [
+        "eating out",
+        "hiring a vehicle",
+        "shopping opportunities",
+        "a job offer",
+        "an educational institution",
+        "a holiday party",
+        "medical services",
+        "a visit to the theatre"
+      ],
+      "original_numbers": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ]
+    },
+    {
+      "id": "official-nmt26-english-06",
+      "original_number": 6,
+      "format_year": 2026,
+      "points": 1,
+      "max_score": 1,
+      "verified": "key_only",
+      "topic": "eng.reading",
+      "skills": [],
+      "skills_source": "codex_estimate",
+      "difficulty": {
+        "level": "середній",
+        "source": "codex_estimate"
+      },
+      "type": "single_choice",
+      "prompt": "What decision did John make after years of postponing college?",
+      "answer": 0,
+      "hint": "Прочитай перше речення переказу: що Джон нарешті зробив у 64 роки?",
+      "explanation": "Він припинив відкладати навчання й вступив до коледжу.",
+      "detailed_explanation": {
+        "given": "Знайти в переказі конкретну деталь, яка відповідає запитанню.",
+        "idea": "Пошук головного факту про вступ у першому реченні розповіді.",
+        "steps": [
+          "Перше речення одразу дає відповідь: «At 64, John finally enrolled in a college programme he had dreamed about for years.»",
+          "Фраза «At 64, John finally enrolled» прямо відповідає варіанту «He chose to begin studying despite his age.»"
+        ],
+        "answer": "He chose to begin studying despite his age.",
+        "check": "Правильну літеру звірено з таблицею УЦОЯО: завдання 6 — A.",
+        "common_mistake": "Слово «age» у тексті поєднується із сумнівами перед першим заняттям, але саме в 64 роки Джон усе ж вступив.",
+        "wrong_options": {
+          "1": "У тексті немає жодної згадки про дітей Джона або спільне навчання з ними.",
+          "2": "Про отримання річної стипендії в цій історії не йдеться.",
+          "3": "Джон записався на наявну програму коледжу, а не створював курс для літніх студентів."
+        },
+        "distractor_notes": {
+          "1": "У тексті немає жодної згадки про дітей Джона або спільне навчання з ними.",
+          "2": "Про отримання річної стипендії в цій історії не йдеться.",
+          "3": "Джон записався на наявну програму коледжу, а не створював курс для літніх студентів."
+        },
+        "explanation_source": "gemini-vektor-OE2, цитати звірено з нашим текстом, Claude 2026-11-16"
+      },
+      "error": "Не перевірити зміст уривка або граматичний сигнал у контексті.",
+      "error_type": "eng.reading_evidence",
+      "purposes": [
+        "practice"
+      ],
+      "source": "ucocyao-nmt-2026-english-demo",
+      "status": "draft",
+      "reviewed_at": null,
+      "transcription": {
+        "pdf_page": 3,
+        "answer_key_pdf_page": 8,
+        "checked_by": "codex",
+        "method": "adapted_from_page_image",
+        "complete_choices": true,
+        "adaptation_note": "Авторська навчальна адаптація за зображенням офіційної сторінки; відповідь звірено з ключем УЦОЯО."
+      },
+      "pilot_scope": false,
+      "choices": [
+        "He chose to begin studying despite his age.",
+        "He enrolled in the same class as his children.",
+        "He accepted a scholarship for one year.",
+        "He created a programme for older learners."
+      ],
+      "stimulus_id": "official-nmt26-eng-stimulus-john-adapted"
+    },
+    {
+      "id": "official-nmt26-english-07",
+      "original_number": 7,
+      "format_year": 2026,
+      "points": 1,
+      "max_score": 1,
+      "verified": "key_only",
+      "topic": "eng.reading",
+      "skills": [],
+      "skills_source": "codex_estimate",
+      "difficulty": {
+        "level": "середній",
+        "source": "codex_estimate"
+      },
+      "type": "single_choice",
+      "prompt": "Which subject did John NOT worry about on the drive?",
+      "answer": 0,
+      "hint": "Звір варіанти з переліком думок Джона в першому абзаці.",
+      "explanation": "Він хвилювався через одногрупників, майбутню роботу й можливий провал першого заняття, але не через навчальні теми. Правильний варіант — A.",
+      "detailed_explanation": {
+        "given": "Знайти в переказі конкретну деталь, яка відповідає запитанню.",
+        "idea": "Зіставлення переліку тривог героя з дистракторами в питанні із запереченням «NOT».",
+        "steps": [
+          "Друге речення перелічує його побоювання: «Before his first class, he doubted his age and ability and worried about his classmates, about finding a job later and about failing his first class.»",
+          "Отже, Джон хвилювався через одногрупників («his classmates»), майбутню роботу («finding a job later») і можливий провал («failing his first class»), але про навчальні теми («The topics he would study in class.») у переліку не згадано."
+        ],
+        "answer": "The topics he would study in class.",
+        "check": "Правильну літеру звірено з таблицею УЦОЯО: завдання 7 — A.",
+        "common_mistake": "Якщо не помітити частку «NOT», легко обрати варіант про роботу чи одногрупників, бо про них справді сказано в тексті.",
+        "wrong_options": {
+          "1": "Майбутня робота прямо названа серед його тривог («finding a job later»).",
+          "2": "Ставлення інших студентів відповідає згаданим переживанням щодо одногрупників («his classmates»).",
+          "3": "Страх провалити перше заняття названо прямо («failing his first class»)."
+        },
+        "distractor_notes": {
+          "1": "Майбутня робота прямо названа серед його тривог («finding a job later»).",
+          "2": "Ставлення інших студентів відповідає згаданим переживанням щодо одногрупників («his classmates»).",
+          "3": "Страх провалити перше заняття названо прямо («failing his first class»)."
+        },
+        "explanation_source": "gemini-vektor-OE2, цитати звірено з нашим текстом, Claude 2026-11-16"
+      },
+      "error": "Не перевірити зміст уривка або граматичний сигнал у контексті.",
+      "error_type": "eng.reading_evidence",
+      "purposes": [
+        "practice"
+      ],
+      "source": "ucocyao-nmt-2026-english-demo",
+      "status": "draft",
+      "reviewed_at": null,
+      "transcription": {
+        "pdf_page": 3,
+        "answer_key_pdf_page": 8,
+        "checked_by": "codex",
+        "method": "adapted_from_page_image",
+        "complete_choices": true,
+        "adaptation_note": "Авторська навчальна адаптація за зображенням офіційної сторінки; відповідь звірено з ключем УЦОЯО."
+      },
+      "pilot_scope": false,
+      "choices": [
+        "The topics he would study in class.",
+        "His chances of finding work later.",
+        "How other students would react to him.",
+        "Whether he might fail his first class."
+      ],
+      "stimulus_id": "official-nmt26-eng-stimulus-john-adapted",
+      "content_fix": {
+        "problem": "У переказі було «worried about classmates, work and exams»: слово «work» у контексті коледжу читається і як навчальні завдання, тож дистрактор про роботу й ключ про навчальні теми ставали спірними.",
+        "fix": "Речення переказу (official-nmt26-eng-stimulus-john-adapted) уточнено: «his classmates, about finding a job later and about failing his first class», як в офіційному тексті; ключ A не змінено.",
+        "by": "claude-agent",
+        "date": "2026-11-18"
+      }
+    },
+    {
+      "id": "official-nmt26-english-08",
+      "original_number": 8,
+      "format_year": 2026,
+      "points": 1,
+      "max_score": 1,
+      "verified": "key_only",
+      "topic": "eng.reading",
+      "skills": [],
+      "skills_source": "codex_estimate",
+      "difficulty": {
+        "level": "середній",
+        "source": "codex_estimate"
+      },
+      "type": "single_choice",
+      "prompt": "What first helped John feel more positive?",
+      "answer": 2,
+      "hint": "Знайди перший рекламний щит, що змінив його настрій.",
+      "explanation": "Першим Джон побачив щит із жабеням Кермітом і закликом не відмовлятися від мрії.",
+      "detailed_explanation": {
+        "given": "Знайти в переказі конкретну деталь, яка відповідає запитанню.",
+        "idea": "Виділення першого елемента в послідовності подій.",
+        "steps": [
+          "У тексті описано три білборди, перший із яких належав персонажу: «Three roadside billboards changed his mood: one featured Kermit with an invitation to live a dream».",
+          "Запрошення жити своєю мрією від персонажа Керміта точно відповідає «A character’s encouraging words.»"
+        ],
+        "answer": "A character’s encouraging words.",
+        "check": "Правильну літеру звірено з таблицею УЦОЯО: завдання 8 — C.",
+        "common_mistake": "Дехто обирає Айнштайна («A famous scientist speaking to him»), забуваючи, що це був другий білборд і не жива розмова.",
+        "wrong_options": {
+          "0": "Уздовж дороги стояли мотиваційні білборди, а не повідомлення про дорожній рух («traffic notice»).",
+          "1": "Перше послання належало персонажу Керміту, а не особистому девізу якогось студента.",
+          "3": "Айнштайн з’явився лише на другому білборді, до того ж він не розмовляв із Джоном особисто."
+        },
+        "distractor_notes": {
+          "0": "Уздовж дороги стояли мотиваційні білборди, а не повідомлення про дорожній рух («traffic notice»).",
+          "1": "Перше послання належало персонажу Керміту, а не особистому девізу якогось студента.",
+          "3": "Айнштайн з’явився лише на другому білборді, до того ж він не розмовляв із Джоном особисто."
+        },
+        "explanation_source": "gemini-vektor-OE2, цитати звірено з нашим текстом, Claude 2026-11-16"
+      },
+      "error": "Не перевірити зміст уривка або граматичний сигнал у контексті.",
+      "error_type": "eng.reading_evidence",
+      "purposes": [
+        "practice"
+      ],
+      "source": "ucocyao-nmt-2026-english-demo",
+      "status": "draft",
+      "reviewed_at": null,
+      "transcription": {
+        "pdf_page": 3,
+        "answer_key_pdf_page": 8,
+        "checked_by": "codex",
+        "method": "adapted_from_page_image",
+        "complete_choices": true,
+        "adaptation_note": "Авторська навчальна адаптація за зображенням офіційної сторінки; відповідь звірено з ключем УЦОЯО."
+      },
+      "pilot_scope": false,
+      "choices": [
+        "A roadside traffic notice.",
+        "A student’s personal motto.",
+        "A character’s encouraging words.",
+        "A famous scientist speaking to him."
+      ],
+      "stimulus_id": "official-nmt26-eng-stimulus-john-adapted"
+    },
+    {
+      "id": "official-nmt26-english-09",
+      "original_number": 9,
+      "format_year": 2026,
+      "points": 1,
+      "max_score": 1,
+      "verified": "key_only",
+      "topic": "eng.reading",
+      "skills": [],
+      "skills_source": "codex_estimate",
+      "difficulty": {
+        "level": "середній",
+        "source": "codex_estimate"
+      },
+      "type": "single_choice",
+      "prompt": "What changed John’s outlook as he drove to campus?",
+      "answer": 2,
+      "hint": "Порівняй, що показували другий і третій щити.",
+      "explanation": "Щит з Айнштайном закликав до впевненості, а третій щит прославляв людину, яка здобула диплом у 95 років: ці приклади визначних досягнень змінили настрій Джона. Правильний варіант — C.",
+      "detailed_explanation": {
+        "given": "Знайти в переказі конкретну деталь, яка відповідає запитанню.",
+        "idea": "Узагальнення трьох наведених прикладів із тексту.",
+        "steps": [
+          "Текст описує натхненні приклади на білбордах: «one featured Kermit with an invitation to live a dream, another used Einstein to promote confidence, and a third celebrated a 95-year-old graduate.»",
+          "Разом ці історії (особливо 95-річний випускник і Айнштайн) ілюструють «Examples of people achieving remarkable goals.»"
+        ],
+        "answer": "Examples of people achieving remarkable goals.",
+        "check": "Правильну літеру звірено з таблицею УЦОЯО: завдання 9 — C.",
+        "common_mistake": "Можна звузити відповідь до самого лише Айнштайна, хоча питання стосується загальної причини зміни настрою.",
+        "wrong_options": {
+          "0": "Айнштайн на білборді лише підтримував упевненість у собі, а не згадувалася його автобіографія.",
+          "1": "Підтримка з боку дітей Джона в оповіданні взагалі відсутня.",
+          "3": "Працівники коледжу не давали Джонові порад дорогою до кампусу."
+        },
+        "distractor_notes": {
+          "0": "Айнштайн на білборді лише підтримував упевненість у собі, а не згадувалася його автобіографія.",
+          "1": "Підтримка з боку дітей Джона в оповіданні взагалі відсутня.",
+          "3": "Працівники коледжу не давали Джонові порад дорогою до кампусу."
+        },
+        "explanation_source": "gemini-vektor-OE2, цитати звірено з нашим текстом, Claude 2026-11-16"
+      },
+      "error": "Не перевірити зміст уривка або граматичний сигнал у контексті.",
+      "error_type": "eng.reading_evidence",
+      "purposes": [
+        "practice"
+      ],
+      "source": "ucocyao-nmt-2026-english-demo",
+      "status": "draft",
+      "reviewed_at": null,
+      "transcription": {
+        "pdf_page": 3,
+        "answer_key_pdf_page": 8,
+        "checked_by": "codex",
+        "method": "adapted_from_page_image",
+        "complete_choices": true,
+        "adaptation_note": "Авторська навчальна адаптація за зображенням офіційної сторінки; відповідь звірено з ключем УЦОЯО."
+      },
+      "pilot_scope": false,
+      "choices": [
+        "Einstein’s autobiography.",
+        "Encouragement from his children.",
+        "Examples of people achieving remarkable goals.",
+        "Advice from the college staff."
+      ],
+      "stimulus_id": "official-nmt26-eng-stimulus-john-adapted"
+    },
+    {
+      "id": "official-nmt26-english-10",
+      "original_number": 10,
+      "format_year": 2026,
+      "points": 1,
+      "max_score": 1,
+      "verified": "key_only",
+      "topic": "eng.reading",
+      "skills": [],
+      "skills_source": "codex_estimate",
+      "difficulty": {
+        "level": "середній",
+        "source": "codex_estimate"
+      },
+      "type": "single_choice",
+      "prompt": "Why is John pleased at the end of the story?",
+      "answer": 3,
+      "hint": "Знайди фінальне речення переказу.",
+      "explanation": "Джон нарешті вступив на програму коледжу, про яку мріяв роками, і їде на перше заняття з оптимізмом — це перший крок до його мрії. Правильний варіант — D.",
+      "detailed_explanation": {
+        "given": "Знайти в переказі конкретну деталь, яка відповідає запитанню.",
+        "idea": "Розуміння емоційного підсумку оповіді.",
+        "steps": [
+          "На початку сказано про його давню мрію: «John finally enrolled in a college programme he had dreamed about for years.»",
+          "У кінці герой долає сумніви: «John continued to campus feeling optimistic.»",
+          "Тому правильний підсумок — він зробив перший крок до власної мрії («He has taken the first step toward his own ambition.»)."
+        ],
+        "answer": "He has taken the first step toward his own ambition.",
+        "check": "Правильну літеру звірено з таблицею УЦОЯО: завдання 10 — D.",
+        "common_mistake": "Побачивши цифри «64» і «95-year-old graduate», учні іноді плутають Джона з найстаршим студентом закладу.",
+        "wrong_options": {
+          "0": "У тексті згадано 95-річного випускника на білборді, а не те, що 64-річний Джон є найстаршим у коледжі.",
+          "1": "Джон лише сам іде на перше заняття й не допомагав іншим людям реалізувати їхні мрії.",
+          "2": "Він не засновував організацію, що розміщує мотиваційні білборди."
+        },
+        "distractor_notes": {
+          "0": "У тексті згадано 95-річного випускника на білборді, а не те, що 64-річний Джон є найстаршим у коледжі.",
+          "1": "Джон лише сам іде на перше заняття й не допомагав іншим людям реалізувати їхні мрії.",
+          "2": "Він не засновував організацію, що розміщує мотиваційні білборди."
+        },
+        "explanation_source": "gemini-vektor-OE2, цитати звірено з нашим текстом, Claude 2026-11-16"
+      },
+      "error": "Не перевірити зміст уривка або граматичний сигнал у контексті.",
+      "error_type": "eng.reading_evidence",
+      "purposes": [
+        "practice"
+      ],
+      "source": "ucocyao-nmt-2026-english-demo",
+      "status": "draft",
+      "reviewed_at": null,
+      "transcription": {
+        "pdf_page": 3,
+        "answer_key_pdf_page": 8,
+        "checked_by": "codex",
+        "method": "adapted_from_page_image",
+        "complete_choices": true,
+        "adaptation_note": "Авторська навчальна адаптація за зображенням офіційної сторінки; відповідь звірено з ключем УЦОЯО."
+      },
+      "pilot_scope": false,
+      "choices": [
+        "He is now the oldest person enrolled there.",
+        "He has helped other people reach their dreams.",
+        "He has founded the billboard organisation.",
+        "He has taken the first step toward his own ambition."
+      ],
+      "stimulus_id": "official-nmt26-eng-stimulus-john-adapted"
+    },
+    {
+      "id": "official-nmt26-english-11",
+      "original_number": 11,
+      "format_year": 2026,
+      "points": 3,
+      "max_score": 3,
+      "verified": "key_only",
+      "topic": "eng.reading",
+      "skills": [],
+      "skills_source": "codex_estimate",
+      "difficulty": {
+        "level": "середній",
+        "source": "codex_estimate"
+      },
+      "type": "matching",
+      "prompt": "Match museum summaries 11–13 with their main features (A–H).",
+      "answer": {
+        "0": 0,
+        "1": 5,
+        "2": 2
+      },
+      "hint": "Шукай у кожному описі конкретну ознаку, яка відрізняє саме цей музей.",
+      "explanation": "У першій трійці ключові ознаки — медична колекція, історія дитячої благодійності та розвиток брендів.",
+      "detailed_explanation": {
+        "given": "Три авторські описи музеїв і вісім можливих характеристик.",
+        "idea": "Розпізнавання тематики музею за ключовими термінами в коротких описах.",
+        "steps": [
+          "Перший опис («links art with the history of health and medicine») точно відповідає «focuses on health and medicine» (індекс 0).",
+          "Другий опис («explains how a children’s charity began in a former hospital») поєднується з «was founded to care for abandoned children» (індекс 5).",
+          "Третій опис («follows changing brands, products and everyday consumer life») збігається з «traces the history of consumer goods and advertising» (індекс 2)."
+        ],
+        "answer": "11–A, 12–F, 13–C.",
+        "check": "Відповіді до №11–13 звірено з офіційною таблицею на сторінці 8.",
+        "common_mistake": "У другому описі згадується «former hospital», через що його легко помилково віднести до медицини (індекс 0), хоча там ідеться про дитячу благодійну організацію.",
+        "wrong_options": {
+          "0": "Здоров’я та історія медицини є головною темою першої колекції.",
+          "1": "Заснування дитячої благодійної установи відрізняє цей музей від решти.",
+          "2": "Історія брендів і товарів указує на культуру споживання."
+        },
+        "distractor_notes": {
+          "0": "Здоров’я та історія медицини є головною темою першої колекції.",
+          "1": "Заснування дитячої благодійної установи відрізняє цей музей від решти.",
+          "2": "Історія брендів і товарів указує на культуру споживання."
+        },
+        "explanation_source": "gemini-vektor-OE2, цитати звірено з нашим текстом, Claude 2026-11-16",
+        "tempting_pairs": {
+          "1_0": "Колишній шпиталь у другому описі є місцем заснування дитячої благодійності, а не профілем експозиції про здоров’я й медицину.",
+          "2_7": "Історія брендів і споживчого життя описує споживчі товари та рекламу, а не продаж іграшок ручної роботи («displays handmade toys for sale»)."
+        }
+      },
+      "error": "Не перевірити зміст уривка або граматичний сигнал у контексті.",
+      "error_type": "eng.reading_evidence",
+      "purposes": [
+        "practice"
+      ],
+      "source": "ucocyao-nmt-2026-english-demo",
+      "status": "draft",
+      "reviewed_at": null,
+      "transcription": {
+        "pdf_page": 4,
+        "answer_key_pdf_page": 8,
+        "checked_by": "codex",
+        "method": "adapted_from_page_image",
+        "complete_choices": true,
+        "adaptation_note": "Авторська навчальна адаптація за зображенням офіційної сторінки; відповідь звірено з ключем УЦОЯО."
+      },
+      "pilot_scope": false,
+      "left": [
+        "A London collection links art with the history of health and medicine.",
+        "A museum explains how a children’s charity began in a former hospital.",
+        "A gallery follows changing brands, products and everyday consumer life."
+      ],
+      "right": [
+        "focuses on health and medicine",
+        "gives access to an underground railway",
+        "traces the history of consumer goods and advertising",
+        "shares stories about well-known people",
+        "runs learning activities for school groups",
+        "was founded to care for abandoned children",
+        "has a historic house beside an attractive garden",
+        "displays handmade toys for sale"
+      ],
+      "original_numbers": [
+        11,
+        12,
+        13
+      ]
+    },
+    {
+      "id": "official-nmt26-english-14",
+      "original_number": 14,
+      "format_year": 2026,
+      "points": 3,
+      "max_score": 3,
+      "verified": "key_only",
+      "topic": "eng.reading",
+      "skills": [],
+      "skills_source": "codex_estimate",
+      "difficulty": {
+        "level": "середній",
+        "source": "codex_estimate"
+      },
+      "type": "matching",
+      "prompt": "Match museum summaries 14–16 with their main features (A–H).",
+      "answer": {
+        "0": 1,
+        "1": 6,
+        "2": 4
+      },
+      "hint": "Шукай у кожному описі конкретну ознаку, яка відрізняє саме цей музей.",
+      "explanation": "У другій трійці йдеться про підземну пошту, сад при музеї віял і програму для шкільних груп.",
+      "detailed_explanation": {
+        "given": "Три авторські описи музеїв і вісім можливих характеристик.",
+        "idea": "Точне зіставлення деталей про транспорт, сад та освітні програми для шкіл.",
+        "steps": [
+          "Четвертий опис («explore a former underground railway used to move mail») відповідає «gives access to an underground railway» (індекс 1).",
+          "П’ятий опис («displayed in restored eighteenth-century houses beside a landscaped Japanese-style garden») узгоджується з «has a historic house beside an attractive garden» (індекс 6).",
+          "Шостий опис («offers activities and an award-winning programme for schools») прямо передає «runs learning activities for school groups» (індекс 4)."
+        ],
+        "answer": "14–B, 15–G, 16–E.",
+        "check": "Відповіді до №14–16 звірено з офіційною таблицею на сторінці 8.",
+        "common_mistake": "У шостому описі слово «childhood» може підштовхнути до вибору варіанта про іграшки на продаж, хоча там ідеться про шкільні програми.",
+        "wrong_options": {
+          "0": "Поштова залізниця проходила під землею й перевозила листи.",
+          "1": "Сад поруч із відреставрованою історичною будівлею є ключовою ознакою колекції віял.",
+          "2": "Шкільна програма прямо вказує на освітні зустрічі."
+        },
+        "distractor_notes": {
+          "0": "Поштова залізниця проходила під землею й перевозила листи.",
+          "1": "Сад поруч із відреставрованою історичною будівлею є ключовою ознакою колекції віял.",
+          "2": "Шкільна програма прямо вказує на освітні зустрічі."
+        },
+        "explanation_source": "gemini-vektor-OE2, цитати звірено з нашим текстом, Claude 2026-11-16",
+        "tempting_pairs": {
+          "2_7": "Музей дитинства проводить навчальні заходи для шкіл, а не виставляє іграшки на продаж.",
+          "1_3": "Колекція віял поруч із японським садом підкреслює саме локацію біля саду, а не розповіді про відомих людей («shares stories about well-known people»)."
+        }
+      },
+      "error": "Не перевірити зміст уривка або граматичний сигнал у контексті.",
+      "error_type": "eng.reading_evidence",
+      "purposes": [
+        "practice"
+      ],
+      "source": "ucocyao-nmt-2026-english-demo",
+      "status": "draft",
+      "reviewed_at": null,
+      "transcription": {
+        "pdf_page": 5,
+        "answer_key_pdf_page": 8,
+        "checked_by": "codex",
+        "method": "adapted_from_page_image",
+        "complete_choices": true,
+        "adaptation_note": "Авторська навчальна адаптація за зображенням офіційної сторінки; відповідь звірено з ключем УЦОЯО."
+      },
+      "pilot_scope": false,
+      "left": [
+        "Visitors can explore a former underground railway used to move mail across London.",
+        "A historic fan collection is displayed in restored eighteenth-century houses beside a landscaped Japanese-style garden.",
+        "A childhood collection offers activities and an award-winning programme for schools."
+      ],
+      "right": [
+        "focuses on health and medicine",
+        "gives access to an underground railway",
+        "traces the history of consumer goods and advertising",
+        "shares stories about well-known people",
+        "runs learning activities for school groups",
+        "was founded to care for abandoned children",
+        "has a historic house beside an attractive garden",
+        "displays handmade toys for sale"
+      ],
+      "original_numbers": [
+        14,
+        15,
+        16
+      ],
+      "content_fix": {
+        "problem": "Ключ G («has a historic house beside an attractive garden») згадує історичну будівлю, якої не було в авторському описі музею віял.",
+        "fix": "До опису 15 додано «in restored eighteenth-century houses» (як в офіційному тексті); ключ не змінено.",
+        "by": "claude-agent",
+        "date": "2026-11-18"
+      }
+    },
+    {
+      "id": "official-nmt26-english-17",
+      "original_number": 17,
+      "format_year": 2026,
+      "points": 3,
+      "max_score": 3,
+      "verified": "key_only",
+      "topic": "eng.reading",
+      "skills": [],
+      "skills_source": "codex_estimate",
+      "difficulty": {
+        "level": "середній",
+        "source": "codex_estimate"
+      },
+      "type": "matching",
+      "prompt": "Match statements 17–19 with the options (A–H) that express the same fact. Five options are not used.",
+      "answer": {
+        "0": 4,
+        "1": 1,
+        "2": 6
+      },
+      "hint": "Знайди варіант, який передає той самий факт із переказу іншими словами.",
+      "explanation": "Твердження 17–19 зіставляються з фактами переказу: рідкісність багатомовності у США (E), велика аудиторія відео (B) і державна мова Афганістану (G).",
+      "detailed_explanation": {
+        "given": "Три твердження з авторського переказу про Донера та вісім варіантів (A–H).",
+        "idea": "Знайти варіант, що іншими словами передає той самий факт переказу.",
+        "steps": [
+          "Твердження 17 спирається на речення «Speaking many languages is unusual in the United States.» і відповідає «the ability is exceptionally rare in the United States» (варіант E).",
+          "Твердження 18 переказує «Videos of him speaking languages from around the world attracted a large audience.», тому пасує «the videos brought him a much larger audience» (варіант B).",
+          "Твердження 19 про пушту спирається на «Pashto, is Afghanistan’s official language» і відповідає «the official language of Afghanistan» (варіант G)."
+        ],
+        "answer": "17–E, 18–B, 19–G.",
+        "check": "Порядок відповідей звірено з офіційною таблицею УЦОЯО на сторінці 8.",
+        "common_mistake": "Підставляти варіант лише за темою, не перевіривши граматичний зв’язок і конкретний факт.",
+        "wrong_options": {
+          "0": "Пункт 17 питає про рідкісність багатомовності у США; вибір про майбутній коледж не продовжує цю думку.",
+          "1": "Пункт 18 стосується результату відео для глядачів; відомість про Афганістан не пояснює зростання аудиторії.",
+          "2": "У пункті 19 треба назвати країну, а варіант про мову дитинства не дає потрібного географічного факту."
+        },
+        "distractor_notes": {
+          "0": "Пункт 17 питає про рідкісність багатомовності у США; вибір про майбутній коледж не продовжує цю думку.",
+          "1": "Пункт 18 стосується результату відео для глядачів; відомість про Афганістан не пояснює зростання аудиторії.",
+          "2": "У пункті 19 треба назвати країну, а варіант про мову дитинства не дає потрібного географічного факту."
+        }
+      },
+      "error": "Не перевірити зміст уривка або граматичний сигнал у контексті.",
+      "error_type": "eng.reading_evidence",
+      "purposes": [
+        "practice"
+      ],
+      "source": "ucocyao-nmt-2026-english-demo",
+      "status": "draft",
+      "reviewed_at": null,
+      "transcription": {
+        "pdf_page": 6,
+        "answer_key_pdf_page": 8,
+        "checked_by": "codex",
+        "method": "adapted_from_page_image",
+        "complete_choices": true,
+        "adaptation_note": "Авторська навчальна адаптація за зображенням офіційної сторінки; відповідь звірено з ключем УЦОЯО."
+      },
+      "pilot_scope": false,
+      "left": [
+        "In the U.S., a teenager who speaks about twenty languages is unusual.",
+        "His online videos about language learning attracted many more viewers.",
+        "Pashto is the official language of this country."
+      ],
+      "right": [
+        "where he hopes to study after school",
+        "the videos brought him a much larger audience",
+        "whether the talent is natural or learned",
+        "a language he used from childhood",
+        "the ability is exceptionally rare in the United States",
+        "when subjects are taught without real-life context",
+        "the official language of Afghanistan",
+        "it opens access to a wider culture"
+      ],
+      "original_numbers": [
+        17,
+        18,
+        19
+      ],
+      "stimulus_id": "official-nmt26-eng-stimulus-doner-adapted"
+    },
+    {
+      "id": "official-nmt26-english-20",
+      "original_number": 20,
+      "format_year": 2026,
+      "points": 3,
+      "max_score": 3,
+      "verified": "key_only",
+      "topic": "eng.reading",
+      "skills": [],
+      "skills_source": "codex_estimate",
+      "difficulty": {
+        "level": "середній",
+        "source": "codex_estimate"
+      },
+      "type": "matching",
+      "prompt": "Match statements 20–22 with the options (A–H) that express the same fact. Five options are not used.",
+      "answer": {
+        "0": 3,
+        "1": 7,
+        "2": 0
+      },
+      "hint": "Знайди варіант, який передає той самий факт із переказу іншими словами.",
+      "explanation": "Відповіді відрізняють факт про дитинство, культурний ефект і ще не ухвалене рішення.",
+      "detailed_explanation": {
+        "given": "Ще три твердження з авторського переказу про Донера та вісім можливих продовжень.",
+        "idea": "Зіставлення тверджень із перефразованими фактами тексту про Донера.",
+        "steps": [
+          "Перше твердження («He grew up speaking this language.») перегукується з текстом «grew up speaking English» і збігається з «a language he used from childhood» (індекс 3).",
+          "Друге твердження описує ширший ефект вивчення мов, що в тексті сформульовано так: «Doner says language learning also opens a window onto culture.» — це відповідає «it opens access to a wider culture» (індекс 7).",
+          "Третє твердження («He has not decided where he will continue studying.») прямо повторює «He has not yet decided where to attend college.» і веде до «where he hopes to study after school» (індекс 0)."
+        ],
+        "answer": "20–D, 21–H, 22–A.",
+        "check": "Ключі №20–22 відповідають сторінці 8 офіційного PDF.",
+        "common_mistake": "Побачивши згадку про Афганістан у тексті, учні інколи підставляють «the official language of Afghanistan» до першого твердження, хоча з дитинства він говорив англійською.",
+        "wrong_options": {
+          "0": "У пункті 20 йдеться про мову з дитинства; місце майбутнього навчання є відповіддю для іншого пункту.",
+          "1": "Пункт 21 питає про культурний ефект мов; аудиторія відео описує іншу подію в житті Донера.",
+          "2": "У пункті 22 він ще не визначився з коледжем; згадка про Pashto цього рішення не уточнює."
+        },
+        "distractor_notes": {
+          "0": "У пункті 20 йдеться про мову з дитинства; місце майбутнього навчання є відповіддю для іншого пункту.",
+          "1": "Пункт 21 питає про культурний ефект мов; аудиторія відео описує іншу подію в житті Донера.",
+          "2": "У пункті 22 він ще не визначився з коледжем; згадка про Pashto цього рішення не уточнює."
+        },
+        "explanation_source": "gemini-vektor-OE2, цитати звірено з нашим текстом, Claude 2026-11-16",
+        "tempting_pairs": {
+          "0_6": "Пушту є державною мовою Афганістану («Pashto, is Afghanistan’s official language»), але з дитинства Донер розмовляв саме англійською.",
+          "1_4": "Рідкісність багатомовності у США є окремим фактом («Speaking many languages is unusual in the United States.»), а не поясненням культурної цінності мови."
+        }
+      },
+      "error": "Не перевірити зміст уривка або граматичний сигнал у контексті.",
+      "error_type": "eng.reading_evidence",
+      "purposes": [
+        "practice"
+      ],
+      "source": "ucocyao-nmt-2026-english-demo",
+      "status": "draft",
+      "reviewed_at": null,
+      "transcription": {
+        "pdf_page": 6,
+        "answer_key_pdf_page": 8,
+        "checked_by": "codex",
+        "method": "adapted_from_page_image",
+        "complete_choices": true,
+        "adaptation_note": "Авторська навчальна адаптація за зображенням офіційної сторінки; відповідь звірено з ключем УЦОЯО."
+      },
+      "pilot_scope": false,
+      "left": [
+        "He grew up speaking this language.",
+        "Learning a language can teach you about much more than vocabulary.",
+        "He has not decided where he will continue studying."
+      ],
+      "right": [
+        "where he hopes to study after school",
+        "the videos brought him a much larger audience",
+        "whether the talent is natural or learned",
+        "a language he used from childhood",
+        "the ability is exceptionally rare in the United States",
+        "when subjects are taught without real-life context",
+        "the official language of Afghanistan",
+        "it opens access to a wider culture"
+      ],
+      "original_numbers": [
+        20,
+        21,
+        22
+      ],
+      "stimulus_id": "official-nmt26-eng-stimulus-doner-adapted"
+    },
+    {
+      "id": "official-nmt26-english-23",
+      "original_number": 23,
+      "format_year": 2026,
+      "points": 1,
+      "max_score": 1,
+      "verified": "key_only",
+      "topic": "eng.vocabulary",
+      "skills": [],
+      "skills_source": "codex_estimate",
+      "difficulty": {
+        "level": "середній",
+        "source": "codex_estimate"
+      },
+      "type": "cloze_choice",
+      "prompt": "Which noun completes blank 23?",
+      "answer": 3,
+      "hint": "Віднови сталу конструкцію в частині have no ___ but to.",
+      "explanation": "У сталому сполученні have no choice but to означає «не мати іншого вибору, крім як».",
+      "detailed_explanation": {
+        "given": "Заповнити пропуск 23 у короткому авторському тексті про загубленого собаку.",
+        "idea": "Знання фразеологічної моделі «have no choice but to do something».",
+        "steps": [
+          "Перше речення тексту: «Many owners have no (23) ____ but to use identification technology for a pet.»",
+          "Стійкий вираз «не мати іншого вибору, окрім як...» в англійській мові передається виключно через іменник «choice» — «have no choice but to»."
+        ],
+        "answer": "D. choice.",
+        "check": "Ключ до позиції 23 звірено з таблицею УЦОЯО на сторінці 8.",
+        "common_mistake": "Учні часто обирають «opportunity» або «selection» як близькі за словниковим перекладом слова, які не утворюють звороту з «but to».",
+        "wrong_options": {
+          "0": "«preference» означає особисту перевагу й не формує ідіому «have no ... but to».",
+          "1": "«opportunity» (можливість) уживається зі структурою «have no opportunity to», без протиставного «but».",
+          "2": "«selection» позначає добірку чи процес відбору товарів/даних, а не вимушений вибір у конструкції «no choice but to»."
+        },
+        "distractor_notes": {
+          "0": "«preference» означає особисту перевагу й не формує ідіому «have no ... but to».",
+          "1": "«opportunity» (можливість) уживається зі структурою «have no opportunity to», без протиставного «but».",
+          "2": "«selection» позначає добірку чи процес відбору товарів/даних, а не вимушений вибір у конструкції «no choice but to»."
+        },
+        "explanation_source": "gemini-vektor-OE2, цитати звірено з нашим текстом, Claude 2026-11-16"
+      },
+      "error": "Не перевірити зміст уривка або граматичний сигнал у контексті.",
+      "error_type": "eng.vocabulary_context",
+      "purposes": [
+        "practice"
+      ],
+      "source": "ucocyao-nmt-2026-english-demo",
+      "status": "draft",
+      "reviewed_at": null,
+      "transcription": {
+        "pdf_page": 7,
+        "answer_key_pdf_page": 8,
+        "checked_by": "codex",
+        "method": "adapted_from_page_image",
+        "complete_choices": true,
+        "adaptation_note": "Авторська навчальна адаптація за зображенням офіційної сторінки; відповідь звірено з ключем УЦОЯО."
+      },
+      "pilot_scope": false,
+      "choices": [
+        "preference",
+        "opportunity",
+        "selection",
+        "choice"
+      ],
+      "stimulus_id": "official-nmt26-eng-stimulus-cloze-adapted"
+    },
+    {
+      "id": "official-nmt26-english-24",
+      "original_number": 24,
+      "format_year": 2026,
+      "points": 1,
+      "max_score": 1,
+      "verified": "key_only",
+      "topic": "eng.vocabulary",
+      "skills": [],
+      "skills_source": "codex_estimate",
+      "difficulty": {
+        "level": "середній",
+        "source": "codex_estimate"
+      },
+      "type": "cloze_choice",
+      "prompt": "Which phrasal verb completes blank 24?",
+      "answer": 0,
+      "hint": "Перед their case files потрібна сполука зі значенням «переглянули (документи)».",
+      "explanation": "Поліцейські переглянули свої матеріали (looked through their case files), шукаючи повідомлення про зниклого собаку. Правильний варіант — A.",
+      "detailed_explanation": {
+        "given": "Заповнити пропуск 24 у короткому авторському тексті про загубленого собаку.",
+        "idea": "Значення фразових дієслів із «look» («look through» — переглядати документи/файли).",
+        "steps": [
+          "У тексті сказано: «When officers found a missing dog, they (24) ____ their case files.»",
+          "Переглянути документи чи записи по справі («case files») означає фразове дієслово «looked through» (переглянули)."
+        ],
+        "answer": "A. looked through.",
+        "check": "Ключ до позиції 24 звірено з таблицею УЦОЯО на сторінці 8.",
+        "common_mistake": "Сплутати «look through» (переглядати) з «look out» (виглядати / бути обережним).",
+        "wrong_options": {
+          "1": "«looked about» означає роззирнутися навколо, що не поєднується з прямим додатком «their case files».",
+          "2": "«looked down» без прийменника «on» означає дивитися вниз і не має значення перегляду паперів.",
+          "3": "«looked out» уживається як застереження або вигляд у вікно, а не як робота з картотекою справ."
+        },
+        "distractor_notes": {
+          "1": "«looked about» означає роззирнутися навколо, що не поєднується з прямим додатком «their case files».",
+          "2": "«looked down» без прийменника «on» означає дивитися вниз і не має значення перегляду паперів.",
+          "3": "«looked out» уживається як застереження або вигляд у вікно, а не як робота з картотекою справ."
+        },
+        "explanation_source": "gemini-vektor-OE2, цитати звірено з нашим текстом, Claude 2026-11-16"
+      },
+      "error": "Не перевірити зміст уривка або граматичний сигнал у контексті.",
+      "error_type": "eng.vocabulary_context",
+      "purposes": [
+        "practice"
+      ],
+      "source": "ucocyao-nmt-2026-english-demo",
+      "status": "draft",
+      "reviewed_at": null,
+      "transcription": {
+        "pdf_page": 7,
+        "answer_key_pdf_page": 8,
+        "checked_by": "codex",
+        "method": "adapted_from_page_image",
+        "complete_choices": true,
+        "adaptation_note": "Авторська навчальна адаптація за зображенням офіційної сторінки; відповідь звірено з ключем УЦОЯО."
+      },
+      "pilot_scope": false,
+      "choices": [
+        "looked through",
+        "looked about",
+        "looked down",
+        "looked out"
+      ],
+      "stimulus_id": "official-nmt26-eng-stimulus-cloze-adapted"
+    },
+    {
+      "id": "official-nmt26-english-25",
+      "original_number": 25,
+      "format_year": 2026,
+      "points": 1,
+      "max_score": 1,
+      "verified": "key_only",
+      "topic": "eng.vocabulary",
+      "skills": [],
+      "skills_source": "codex_estimate",
+      "difficulty": {
+        "level": "середній",
+        "source": "codex_estimate"
+      },
+      "type": "cloze_choice",
+      "prompt": "Which phrase completes blank 25?",
+      "answer": 1,
+      "hint": "Власник зробив інше, ніж негайно їхати до дільниці.",
+      "explanation": "Instead of + -ing вводить дію, якої власник не зробив: замість поїздки до відділку він попросив увімкнути мелодії. Правильний варіант — B.",
+      "detailed_explanation": {
+        "given": "Заповнити пропуск 25 у короткому авторському тексті про загубленого собаку.",
+        "idea": "Вибір прийменника «instead of» для вираження альтернативної дії.",
+        "steps": [
+          "Речення з тексту: «(25) ____ rushing straight to the station, the dog’s owner asked them by phone to play familiar television melodies.»",
+          "Замість того, щоб одразу мчати до відділку, власник попросив телефоном увімкнути знайомі мелодії — цю заміну однієї дії іншою передає «instead of»."
+        ],
+        "answer": "B. instead of.",
+        "check": "Ключ до позиції 25 звірено з таблицею УЦОЯО на сторінці 8.",
+        "common_mistake": "Іноді обирають «aside from» або «except for» («окрім»), не помічаючи, що перша дія взагалі не відбулася — її замінили іншою.",
+        "wrong_options": {
+          "0": "«except for» виключає елемент із загального ряду, тоді як тут одну дію замінили на іншу.",
+          "2": "«owing to» вказує на причину («через те, що»), що руйнує логіку прохання власника.",
+          "3": "«aside from» означає «крім того» або «не рахуючи», що не підкреслює заміну поїздки до відділку прослуховуванням мелодій."
+        },
+        "distractor_notes": {
+          "0": "«except for» виключає елемент із загального ряду, тоді як тут одну дію замінили на іншу.",
+          "2": "«owing to» вказує на причину («через те, що»), що руйнує логіку прохання власника.",
+          "3": "«aside from» означає «крім того» або «не рахуючи», що не підкреслює заміну поїздки до відділку прослуховуванням мелодій."
+        },
+        "explanation_source": "gemini-vektor-OE2, цитати звірено з нашим текстом, Claude 2026-11-16"
+      },
+      "error": "Не перевірити зміст уривка або граматичний сигнал у контексті.",
+      "error_type": "eng.vocabulary_context",
+      "purposes": [
+        "practice"
+      ],
+      "source": "ucocyao-nmt-2026-english-demo",
+      "status": "draft",
+      "reviewed_at": null,
+      "transcription": {
+        "pdf_page": 7,
+        "answer_key_pdf_page": 8,
+        "checked_by": "codex",
+        "method": "adapted_from_page_image",
+        "complete_choices": true,
+        "adaptation_note": "Авторська навчальна адаптація за зображенням офіційної сторінки; відповідь звірено з ключем УЦОЯО."
+      },
+      "pilot_scope": false,
+      "choices": [
+        "except for",
+        "instead of",
+        "owing to",
+        "aside from"
+      ],
+      "stimulus_id": "official-nmt26-eng-stimulus-cloze-adapted",
+      "content_fix": {
+        "problem": "У переказі було «taking the animal straight to the station, its owner asked…»: власник не мав собаки при собі, тож дієприслівниковий зворот був нелогічним і заважав зрозуміти, яку дію замінено.",
+        "fix": "Речення переказу (official-nmt26-eng-stimulus-cloze-adapted) змінено на «rushing straight to the station, the dog’s owner asked them by phone…», як в офіційному тексті; ключ B не змінено.",
+        "by": "claude-agent",
+        "date": "2026-11-18"
+      }
+    },
+    {
+      "id": "official-nmt26-english-26",
+      "original_number": 26,
+      "format_year": 2026,
+      "points": 1,
+      "max_score": 1,
+      "verified": "key_only",
+      "topic": "eng.vocabulary",
+      "skills": [],
+      "skills_source": "codex_estimate",
+      "difficulty": {
+        "level": "середній",
+        "source": "codex_estimate"
+      },
+      "type": "cloze_choice",
+      "prompt": "Which gerund completes blank 26?",
+      "answer": 0,
+      "hint": "Зверни увагу на конструкцію після upon і на спосіб сприйняття мелодії.",
+      "explanation": "Після upon потрібен герундій із прямим додатком: upon hearing one tune — «почувши одну мелодію»; listening вимагав би to. Правильний варіант — A.",
+      "detailed_explanation": {
+        "given": "Заповнити пропуск 26 у короткому авторському тексті про загубленого собаку.",
+        "idea": "Розрізнення дієслів сприйняття «hear» (почути мимовільно/одразу) та «listen» (слухати) без прийменника «to».",
+        "steps": [
+          "У тексті читаємо: «Upon (26) ____ one tune, the dog began to howl.»",
+          "Після «Upon» потрібен герундій із прямим додатком «one tune» без прийменника «to». Дієслово «hear» є перехідним, тому «hearing one tune» (почувши одну мелодію) граматично бездоганне."
+        ],
+        "answer": "A. hearing.",
+        "check": "Ключ до позиції 26 звірено з таблицею УЦОЯО на сторінці 8.",
+        "common_mistake": "Учні нерідко обирають «listening», забуваючи, що «listen» потребує прийменника «to» перед додатком («listening to one tune»).",
+        "wrong_options": {
+          "1": "«listening» не може приєднувати «one tune» напряму без прийменника «to».",
+          "2": "«observing» означає зорове спостереження й не застосовується до звукової мелодії.",
+          "3": "«picking» не має значення сприйняття звуку на слух."
+        },
+        "distractor_notes": {
+          "1": "«listening» не може приєднувати «one tune» напряму без прийменника «to».",
+          "2": "«observing» означає зорове спостереження й не застосовується до звукової мелодії.",
+          "3": "«picking» не має значення сприйняття звуку на слух."
+        },
+        "explanation_source": "gemini-vektor-OE2, цитати звірено з нашим текстом, Claude 2026-11-16"
+      },
+      "error": "Не перевірити зміст уривка або граматичний сигнал у контексті.",
+      "error_type": "eng.vocabulary_context",
+      "purposes": [
+        "practice"
+      ],
+      "source": "ucocyao-nmt-2026-english-demo",
+      "status": "draft",
+      "reviewed_at": null,
+      "transcription": {
+        "pdf_page": 7,
+        "answer_key_pdf_page": 8,
+        "checked_by": "codex",
+        "method": "adapted_from_page_image",
+        "complete_choices": true,
+        "adaptation_note": "Авторська навчальна адаптація за зображенням офіційної сторінки; відповідь звірено з ключем УЦОЯО."
+      },
+      "pilot_scope": false,
+      "choices": [
+        "hearing",
+        "listening",
+        "observing",
+        "picking"
+      ],
+      "stimulus_id": "official-nmt26-eng-stimulus-cloze-adapted"
+    },
+    {
+      "id": "official-nmt26-english-27",
+      "original_number": 27,
+      "format_year": 2026,
+      "points": 1,
+      "max_score": 1,
+      "verified": "key_only",
+      "topic": "eng.vocabulary",
+      "skills": [],
+      "skills_source": "codex_estimate",
+      "difficulty": {
+        "level": "середній",
+        "source": "codex_estimate"
+      },
+      "type": "cloze_choice",
+      "prompt": "Which verb completes blank 27?",
+      "answer": 3,
+      "hint": "Зверни увагу на distinctive voice: власник почув голос, який знав і раніше.",
+      "explanation": "Recognised означає розпізнати вже знайомий звук.",
+      "detailed_explanation": {
+        "given": "Заповнити пропуск 27 у короткому авторському тексті про загубленого собаку.",
+        "idea": "Лексичне значення дієслова «recognise» (упізнати знайомий голос).",
+        "steps": [
+          "Останнє речення тексту: «The owner (27) ____ the pet’s distinctive voice over the phone.»",
+          "Упізнати характерний голос улюбленця телефоном точно передає дієслово «recognised» у минулому простому часі."
+        ],
+        "answer": "D. recognised.",
+        "check": "Ключ до позиції 27 звірено з таблицею УЦОЯО на сторінці 8.",
+        "common_mistake": "Часто плутають «remembered» (пригадав) та «recognised» (упізнав на слух у момент розмови).",
+        "wrong_options": {
+          "0": "«remembered» означає пригадати в пам’яті, але не ідентифікувати живий голос у слухавці.",
+          "1": "«approved» (схвалив) не поєднується за змістом із голосом зниклого собаки.",
+          "2": "«realised» (усвідомив) потребує підрядного речення або абстрактного факту, а не просто іменника «voice»."
+        },
+        "distractor_notes": {
+          "0": "«remembered» означає пригадати в пам’яті, але не ідентифікувати живий голос у слухавці.",
+          "1": "«approved» (схвалив) не поєднується за змістом із голосом зниклого собаки.",
+          "2": "«realised» (усвідомив) потребує підрядного речення або абстрактного факту, а не просто іменника «voice»."
+        },
+        "explanation_source": "gemini-vektor-OE2, цитати звірено з нашим текстом, Claude 2026-11-16"
+      },
+      "error": "Не перевірити зміст уривка або граматичний сигнал у контексті.",
+      "error_type": "eng.vocabulary_context",
+      "purposes": [
+        "practice"
+      ],
+      "source": "ucocyao-nmt-2026-english-demo",
+      "status": "draft",
+      "reviewed_at": null,
+      "transcription": {
+        "pdf_page": 7,
+        "answer_key_pdf_page": 8,
+        "checked_by": "codex",
+        "method": "adapted_from_page_image",
+        "complete_choices": true,
+        "adaptation_note": "Авторська навчальна адаптація за зображенням офіційної сторінки; відповідь звірено з ключем УЦОЯО."
+      },
+      "pilot_scope": false,
+      "choices": [
+        "remembered",
+        "approved",
+        "realised",
+        "recognised"
+      ],
+      "stimulus_id": "official-nmt26-eng-stimulus-cloze-adapted"
+    },
+    {
+      "id": "official-nmt26-english-28",
+      "original_number": 28,
+      "format_year": 2026,
+      "points": 1,
+      "max_score": 1,
+      "verified": "key_only",
+      "topic": "eng.tenses",
+      "skills": [],
+      "skills_source": "codex_estimate",
+      "difficulty": {
+        "level": "середній",
+        "source": "codex_estimate"
+      },
+      "type": "cloze_choice",
+      "prompt": "Which determiner completes blank 28?",
+      "answer": 1,
+      "hint": "Чиє це призначення? Визнач число й рід іменника machine, до якого належить пропуск.",
+      "explanation": "Machine — іменник в однині, тому потрібний присвійний займенник its.",
+      "detailed_explanation": {
+        "given": "Заповнити пропуск 28 в авторському пояснювальному тексті про роботів.",
+        "idea": "Узгодження присвійного займенника з неістотою в однині («its»).",
+        "steps": [
+          "Перше речення: «A machine’s appearance depends on (28) ____ purpose.»",
+          "Іменник «A machine» стоїть в однині та є неістотою, тому належне йому призначення позначається присвійним займенником «its»."
+        ],
+        "answer": "B. its.",
+        "check": "Ключ до позиції 28 звірено з офіційною таблицею УЦОЯО на сторінці 8.",
+        "common_mistake": "Плутанина з «their» (якщо думати про машини загалом) або з «his»/«her».",
+        "wrong_options": {
+          "0": "«their» уживається для множини («machines»), тоді як підмет «A machine’s appearance» стоїть в однині.",
+          "2": "«his» використовується для осіб чоловічої статі, а не для механізму.",
+          "3": "«her» позначає належність особі жіночої статі й не пасує до «A machine»."
+        },
+        "distractor_notes": {
+          "0": "«their» уживається для множини («machines»), тоді як підмет «A machine’s appearance» стоїть в однині.",
+          "2": "«his» використовується для осіб чоловічої статі, а не для механізму.",
+          "3": "«her» позначає належність особі жіночої статі й не пасує до «A machine»."
+        },
+        "explanation_source": "gemini-vektor-OE2, цитати звірено з нашим текстом, Claude 2026-11-16"
+      },
+      "error": "Не перевірити зміст уривка або граматичний сигнал у контексті.",
+      "error_type": "eng.grammar_form",
+      "purposes": [
+        "practice"
+      ],
+      "source": "ucocyao-nmt-2026-english-demo",
+      "status": "draft",
+      "reviewed_at": null,
+      "transcription": {
+        "pdf_page": 7,
+        "answer_key_pdf_page": 8,
+        "checked_by": "codex",
+        "method": "adapted_from_page_image",
+        "complete_choices": true,
+        "adaptation_note": "Авторська навчальна адаптація за зображенням офіційної сторінки; відповідь звірено з ключем УЦОЯО."
+      },
+      "pilot_scope": false,
+      "choices": [
+        "their",
+        "its",
+        "his",
+        "her"
+      ],
+      "stimulus_id": "official-nmt26-eng-stimulus-robot-cloze-adapted"
+    },
+    {
+      "id": "official-nmt26-english-29",
+      "original_number": 29,
+      "format_year": 2026,
+      "points": 1,
+      "max_score": 1,
+      "verified": "key_only",
+      "topic": "eng.tenses",
+      "skills": [],
+      "skills_source": "codex_estimate",
+      "difficulty": {
+        "level": "середній",
+        "source": "codex_estimate"
+      },
+      "type": "cloze_choice",
+      "prompt": "Which modal verb completes blank 29?",
+      "answer": 2,
+      "hint": "Речення описує можливий вигляд літальних машин, а не обов’язок чи потребу.",
+      "explanation": "Might виражає можливість: пристрої можуть бути схожими на гелікоптери.",
+      "detailed_explanation": {
+        "given": "Заповнити пропуск 29 в авторському пояснювальному тексті про роботів.",
+        "idea": "Вживання модального дієслова «might» без частки «to» для вираження можливості.",
+        "steps": [
+          "У тексті сказано: «Small flying devices (29) ____ resemble helicopters.»",
+          "Дієслово «resemble» стоїть без частки «to», а речення описує можливий вигляд пристроїв — отже, підходить модальне дієслово «might»."
+        ],
+        "answer": "C. might.",
+        "check": "Ключ до позиції 29 звірено з офіційною таблицею УЦОЯО на сторінці 8.",
+        "common_mistake": "Дехто обирає «ought» або «have», не перевіряючи, що після них перед «resemble» обов’язково стояла б частка «to».",
+        "wrong_options": {
+          "0": "«have» у модальному значенні вимагає конструкції «have to resemble», але частки «to» в реченні немає.",
+          "1": "«need» у стверджувальному реченні цього типу також потребує частки «to» («need to resemble»).",
+          "3": "«ought» завжди вживається з інфінітивом із «to» («ought to resemble»)."
+        },
+        "distractor_notes": {
+          "0": "«have» у модальному значенні вимагає конструкції «have to resemble», але частки «to» в реченні немає.",
+          "1": "«need» у стверджувальному реченні цього типу також потребує частки «to» («need to resemble»).",
+          "3": "«ought» завжди вживається з інфінітивом із «to» («ought to resemble»)."
+        },
+        "explanation_source": "gemini-vektor-OE2, цитати звірено з нашим текстом, Claude 2026-11-16"
+      },
+      "error": "Не перевірити зміст уривка або граматичний сигнал у контексті.",
+      "error_type": "eng.grammar_form",
+      "purposes": [
+        "practice"
+      ],
+      "source": "ucocyao-nmt-2026-english-demo",
+      "status": "draft",
+      "reviewed_at": null,
+      "transcription": {
+        "pdf_page": 7,
+        "answer_key_pdf_page": 8,
+        "checked_by": "codex",
+        "method": "adapted_from_page_image",
+        "complete_choices": true,
+        "adaptation_note": "Авторська навчальна адаптація за зображенням офіційної сторінки; відповідь звірено з ключем УЦОЯО."
+      },
+      "pilot_scope": false,
+      "choices": [
+        "have",
+        "need",
+        "might",
+        "ought"
+      ],
+      "stimulus_id": "official-nmt26-eng-stimulus-robot-cloze-adapted"
+    },
+    {
+      "id": "official-nmt26-english-30",
+      "original_number": 30,
+      "format_year": 2026,
+      "points": 1,
+      "max_score": 1,
+      "verified": "key_only",
+      "topic": "eng.tenses",
+      "skills": [],
+      "skills_source": "codex_estimate",
+      "difficulty": {
+        "level": "середній",
+        "source": "codex_estimate"
+      },
+      "type": "cloze_choice",
+      "prompt": "Which phrase completes blank 30?",
+      "answer": 0,
+      "hint": "Після «that» потрібен присудок; машини не самі мають намір — їх для чогось призначили.",
+      "explanation": "Machines that are meant to communicate — «машини, призначені для спілкування»: пасивна конструкція be meant to з дієсловом у множині. Правильний варіант — A.",
+      "detailed_explanation": {
+        "given": "Заповнити пропуск 30 в авторському пояснювальному тексті про роботів.",
+        "idea": "Пасивне значення конструкції «be meant to do something» («бути призначеним для»).",
+        "steps": [
+          "У реченні «Machines that (30) ____ to communicate with people often have faces.» після «that» потрібен присудок підрядного речення.",
+          "Машини не самі «мають намір» спілкуватися — їх для цього створили, тому потрібна пасивна конструкція «be meant to» («бути призначеним для»).",
+          "Підмет «Machines» стоїть у множині, отже правильна форма — «are meant»."
+        ],
+        "answer": "A. are meant.",
+        "check": "Ключ до позиції 30 звірено з офіційною таблицею УЦОЯО на сторінці 8.",
+        "common_mistake": "Обрати «meant» через схожість із «be meant to» і не помітити, що після «that» потрібна повна форма з дієсловом «are».",
+        "wrong_options": {
+          "1": "«mean» — активна форма: вийшло б, що машини самі мають намір спілкуватися, а йдеться про призначення, яке їм дали люди.",
+          "2": "«meant» після «that» виглядає як дієслово минулого часу в активі («які мали намір»), а текст описує, як роботи влаштовані зараз.",
+          "3": "«have meant» — теперішній доконаний час в активі («мали на увазі»), що не передає призначення машин."
+        },
+        "distractor_notes": {
+          "1": "«mean» — активна форма: вийшло б, що машини самі мають намір спілкуватися, а йдеться про призначення, яке їм дали люди.",
+          "2": "«meant» після «that» виглядає як дієслово минулого часу в активі («які мали намір»), а текст описує, як роботи влаштовані зараз.",
+          "3": "«have meant» — теперішній доконаний час в активі («мали на увазі»), що не передає призначення машин."
+        },
+        "explanation_source": "gemini-vektor-OE2, цитати звірено з нашим текстом, Claude 2026-11-16",
+        "content_fix": "Claude 2026-11-16: умову/текст узгоджено з нашим переказом (зауваження Gemini OE2); ключ не змінено."
+      },
+      "error": "Не перевірити зміст уривка або граматичний сигнал у контексті.",
+      "error_type": "eng.grammar_form",
+      "purposes": [
+        "practice"
+      ],
+      "source": "ucocyao-nmt-2026-english-demo",
+      "status": "draft",
+      "reviewed_at": null,
+      "transcription": {
+        "pdf_page": 7,
+        "answer_key_pdf_page": 8,
+        "checked_by": "codex",
+        "method": "adapted_from_page_image",
+        "complete_choices": true,
+        "adaptation_note": "Авторська навчальна адаптація за зображенням офіційної сторінки; відповідь звірено з ключем УЦОЯО."
+      },
+      "pilot_scope": false,
+      "choices": [
+        "are meant",
+        "mean",
+        "meant",
+        "have meant"
+      ],
+      "stimulus_id": "official-nmt26-eng-stimulus-robot-cloze-adapted"
+    },
+    {
+      "id": "official-nmt26-english-31",
+      "original_number": 31,
+      "format_year": 2026,
+      "points": 1,
+      "max_score": 1,
+      "verified": "key_only",
+      "topic": "eng.tenses",
+      "skills": [],
+      "skills_source": "codex_estimate",
+      "difficulty": {
+        "level": "середній",
+        "source": "codex_estimate"
+      },
+      "type": "cloze_choice",
+      "prompt": "Which conjunction completes blank 31?",
+      "answer": 3,
+      "hint": "Визнач, яка парна конструкція охоплює обидві можливості.",
+      "explanation": "Whether поєднується з or not і охоплює обидві можливості.",
+      "detailed_explanation": {
+        "given": "Заповнити пропуск 31 в авторському пояснювальному тексті про роботів.",
+        "idea": "Парний допустовий сполучник «Whether ... or not».",
+        "steps": [
+          "У фінальному реченні читаємо: «(31) ____ they look like humans or not, sensors, actuators and programs (32) ____ a robot.»",
+          "Наявність альтернативи «or not» однозначно вимагає сполучника «Whether» — «Whether they look like humans or not» («Незалежно від того, схожі вони на людей чи ні»)."
+        ],
+        "answer": "D. Whether.",
+        "check": "Ключ до позиції 31 звірено з офіційною таблицею УЦОЯО на сторінці 8.",
+        "common_mistake": "Іноді обирають «While» (тоді як), не дочитавши кінцівку «or not», яка працює лише в парі з «Whether».",
+        "wrong_options": {
+          "0": "«When» означає час («коли») і не поєднується зі структурою «... or not» у допустовому значенні.",
+          "1": "«Why» вводить запитання або причину («чому»), що суперечить будові речення з «or not».",
+          "2": "«While» передає протиставлення або одночасність («поки»), але не утворює пари з «or not»."
+        },
+        "distractor_notes": {
+          "0": "«When» означає час («коли») і не поєднується зі структурою «... or not» у допустовому значенні.",
+          "1": "«Why» вводить запитання або причину («чому»), що суперечить будові речення з «or not».",
+          "2": "«While» передає протиставлення або одночасність («поки»), але не утворює пари з «or not»."
+        },
+        "explanation_source": "gemini-vektor-OE2, цитати звірено з нашим текстом, Claude 2026-11-16"
+      },
+      "error": "Не перевірити зміст уривка або граматичний сигнал у контексті.",
+      "error_type": "eng.grammar_form",
+      "purposes": [
+        "practice"
+      ],
+      "source": "ucocyao-nmt-2026-english-demo",
+      "status": "draft",
+      "reviewed_at": null,
+      "transcription": {
+        "pdf_page": 7,
+        "answer_key_pdf_page": 8,
+        "checked_by": "codex",
+        "method": "adapted_from_page_image",
+        "complete_choices": true,
+        "adaptation_note": "Авторська навчальна адаптація за зображенням офіційної сторінки; відповідь звірено з ключем УЦОЯО."
+      },
+      "pilot_scope": false,
+      "choices": [
+        "When",
+        "Why",
+        "While",
+        "Whether"
+      ],
+      "stimulus_id": "official-nmt26-eng-stimulus-robot-cloze-adapted"
+    },
+    {
+      "id": "official-nmt26-english-32",
+      "original_number": 32,
+      "format_year": 2026,
+      "points": 1,
+      "max_score": 1,
+      "verified": "key_only",
+      "topic": "eng.tenses",
+      "skills": [],
+      "skills_source": "codex_estimate",
+      "difficulty": {
+        "level": "середній",
+        "source": "codex_estimate"
+      },
+      "type": "cloze_choice",
+      "prompt": "Which verb completes blank 32?",
+      "answer": 1,
+      "hint": "Узгодь присудок із підметом у множині.",
+      "explanation": "Підмет sensors, actuators and programs стоїть у множині, тому присудок у Present Simple має форму make. Правильний варіант — B.",
+      "detailed_explanation": {
+        "given": "Заповнити пропуск 32 в авторському пояснювальному тексті про роботів.",
+        "idea": "Узгодження присудка теперішнього простого часу з підметом у множині.",
+        "steps": [
+          "У другій частині речення сказано: «sensors, actuators and programs (32) ____ a robot.»",
+          "Три іменники, з’єднані сполучником «and» («sensors, actuators and programs»), утворюють підмет у множині.",
+          "У теперішньому простому часі з множиною вживається форма без закінчення «-s» — «make»."
+        ],
+        "answer": "B. make.",
+        "check": "Ключ до позиції 32 звірено з офіційною таблицею УЦОЯО на сторінці 8.",
+        "common_mistake": "Плутають узгодження підмета й присудка, дивлячись на однину «a robot» або помилково ставлячи форму «makes».",
+        "wrong_options": {
+          "0": "«making» без допоміжного дієслова «are» не може бути самостійним присудком.",
+          "2": "«makes» є формою 3-ї особи однини, яка не узгоджується з множинним підметом «sensors, actuators and programs».",
+          "3": "«is making» поєднує однину й тривалий час, що не підходить ні за числом підмета, ні за загальним характером твердження."
+        },
+        "distractor_notes": {
+          "0": "«making» без допоміжного дієслова «are» не може бути самостійним присудком.",
+          "2": "«makes» є формою 3-ї особи однини, яка не узгоджується з множинним підметом «sensors, actuators and programs».",
+          "3": "«is making» поєднує однину й тривалий час, що не підходить ні за числом підмета, ні за загальним характером твердження."
+        },
+        "explanation_source": "gemini-vektor-OE2, цитати звірено з нашим текстом, Claude 2026-11-16"
+      },
+      "error": "Не перевірити зміст уривка або граматичний сигнал у контексті.",
+      "error_type": "eng.grammar_form",
+      "purposes": [
+        "practice"
+      ],
+      "source": "ucocyao-nmt-2026-english-demo",
+      "status": "draft",
+      "reviewed_at": null,
+      "transcription": {
+        "pdf_page": 7,
+        "answer_key_pdf_page": 8,
+        "checked_by": "codex",
+        "method": "adapted_from_page_image",
+        "complete_choices": true,
+        "adaptation_note": "Авторська навчальна адаптація за зображенням офіційної сторінки; відповідь звірено з ключем УЦОЯО."
+      },
+      "pilot_scope": false,
+      "choices": [
+        "making",
+        "make",
+        "makes",
+        "is making"
+      ],
+      "stimulus_id": "official-nmt26-eng-stimulus-robot-cloze-adapted"
+    }
+  ],
+  "omitted": []
+}

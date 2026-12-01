@@ -1,0 +1,269 @@
+{
+  "id": "eng.grammar_b1.05",
+  "subject_id": "english",
+  "module_id": "grammar_b1",
+  "title": "Майбутні плани й передбачення",
+  "status": "draft",
+  "source_refs": [
+    "eng.program.grammar_b1"
+  ],
+  "estimated_minutes": 30,
+  "goal": "Ти зможеш розрізняти базові способи говорити про рішення, плани й передбачення.",
+  "why_this_matters": "Will, going to й Present Continuous для майбутнього — пастка НМТ: усі три граматично можливі, але значення різне.",
+  "theory": [
+    {
+      "heading": "Will для спонтанних рішень",
+      "text": "Will вживаємо, коли рішення ухвалюємо в момент мовлення: «It’s cold. I’ll close the window»."
+    },
+    {
+      "heading": "Will для передбачень",
+      "text": "Will виражає передбачення, засноване на думці: «I think it will rain tomorrow». Часто з think, probably, I’m sure."
+    },
+    {
+      "heading": "Going to для намірів",
+      "text": "Be going to виражає план, ухвалений заздалегідь: «I’m going to study medicine»."
+    },
+    {
+      "heading": "Going to за ознаками",
+      "text": "Going to вживаємо, коли передбачення спирається на очевидну ознаку: «Look at those clouds! It’s going to rain»."
+    },
+    {
+      "heading": "Present Continuous для домовленостей",
+      "text": "Present Continuous описує домовленість на конкретний час: «I’m meeting Olena at six»."
+    },
+    {
+      "heading": "Present Simple для розкладів",
+      "text": "Розклади й графіки — Present Simple: «The train leaves at 7:15», «The film starts at eight»."
+    },
+    {
+      "heading": "Підрядні часу й умови",
+      "text": "Після when, if, as soon as, until у значенні майбутнього вживаємо Present Simple: «I’ll call you when I arrive», а не «when I will arrive»."
+    },
+    {
+      "heading": "Як вибрати",
+      "text": "Запитай: це рішення зараз (will), план (going to), домовленість (Continuous) чи розклад (Present Simple)?"
+    }
+  ],
+  "worked_examples": [
+    {
+      "prompt": "Оберіть форму: The phone is ringing. — I ___ answer it.",
+      "solution": "I’ll answer it.",
+      "explanation": "Рішення ухвалено щойно — will."
+    },
+    {
+      "prompt": "Чому «It’s going to rain», якщо небо чорне?",
+      "solution": "Бо передбачення спирається на очевидну ознаку.",
+      "explanation": "Хмари — доказ; going to передає таке передбачення."
+    },
+    {
+      "prompt": "Виправте: «I’ll phone you when I will get home».",
+      "solution": "I’ll phone you when I get home.",
+      "explanation": "Після when у значенні майбутнього — Present Simple."
+    }
+  ],
+  "common_traps": [
+    {
+      "trap": "Вживати will після when/if",
+      "fix": "When I arrive, а не «when I will arrive»."
+    },
+    {
+      "trap": "Плутати план і спонтанне рішення",
+      "fix": "План — going to; рішення зараз — will."
+    },
+    {
+      "trap": "Вживати will для розкладу",
+      "fix": "The train leaves at 7:15 — Present Simple."
+    }
+  ],
+  "mini_test": [
+    {
+      "id": "eng.grammar_b1.05.check.01",
+      "prompt": "— We’ve run out of milk. — Don’t worry, I ___ some.",
+      "choices": [
+        "am going to buy",
+        "’ll buy",
+        "buy",
+        "am buying"
+      ],
+      "answer": 1,
+      "hint": "Рішення ухвалено в момент розмови.",
+      "explanation": {
+        "idea": "Спонтанне рішення — will.",
+        "steps": [
+          "Людина щойно дізналася про молоко.",
+          "Вирішує зараз — will."
+        ],
+        "answer": "Правильна відповідь: ’ll buy.",
+        "wrong_options": [
+          "«am going to buy» — going to — план, задуманий заздалегідь",
+          "«buy» — Present Simple не виражає рішення про майбутнє",
+          "«am buying» — Continuous — домовленість на певний час, а не раптове рішення"
+        ]
+      }
+    },
+    {
+      "id": "eng.grammar_b1.05.check.02",
+      "prompt": "Look at that boy on the tree! He ___ fall.",
+      "choices": [
+        "will",
+        "is going to",
+        "falls",
+        "is falling to"
+      ],
+      "answer": 1,
+      "hint": "Передбачення за очевидною ознакою.",
+      "explanation": {
+        "idea": "Бачимо ознаку — going to.",
+        "steps": [
+          "Хлопець ось-ось упаде — це видно.",
+          "Going to."
+        ],
+        "answer": "Правильна відповідь: is going to.",
+        "wrong_options": [
+          "«will» — передбачення на основі думки, а не видимої ознаки",
+          "«falls» — Present Simple не виражає передбачення",
+          "«is falling to» — конструкції «is falling to» не існує"
+        ]
+      }
+    },
+    {
+      "id": "eng.grammar_b1.05.check.03",
+      "prompt": "Our train ___ at 6:40 tomorrow morning.",
+      "choices": [
+        "leaves",
+        "is leaving to",
+        "will leaving",
+        "leave"
+      ],
+      "answer": 0,
+      "hint": "Йдеться про розклад.",
+      "explanation": {
+        "idea": "Розклад — Present Simple.",
+        "steps": [
+          "Час відправлення — з розкладу.",
+          "Leaves."
+        ],
+        "answer": "Правильна відповідь: leaves.",
+        "wrong_options": [
+          "«is leaving to» — такої конструкції в англійській немає",
+          "«will leaving» — після will — початкова форма без -ing",
+          "«leave» — для train (it) потрібне закінчення -s"
+        ]
+      }
+    },
+    {
+      "id": "eng.grammar_b1.05.check.04",
+      "prompt": "I ___ my grandparents this Saturday — I’ve already bought the tickets.",
+      "choices": [
+        "am visiting",
+        "visit",
+        "will visit to",
+        "visited"
+      ],
+      "answer": 0,
+      "hint": "Домовленість, квитки куплено.",
+      "explanation": {
+        "idea": "Домовленість на конкретний час — Present Continuous.",
+        "steps": [
+          "Квитки вже є.",
+          "Am visiting."
+        ],
+        "answer": "Правильна відповідь: am visiting.",
+        "wrong_options": [
+          "«visit» — Present Simple вживаємо для розкладу, а не для особистої домовленості",
+          "«will visit to» — після will не ставимо to",
+          "«visited» — минулий час суперечить this Saturday"
+        ]
+      }
+    },
+    {
+      "id": "eng.grammar_b1.05.check.05",
+      "prompt": "I’ll tell you everything when I ___ you.",
+      "choices": [
+        "will see",
+        "am going to see",
+        "see",
+        "saw"
+      ],
+      "answer": 2,
+      "hint": "Підрядне речення часу.",
+      "explanation": {
+        "idea": "Після when — Present Simple.",
+        "steps": [
+          "When вводить підрядне часу.",
+          "У ньому майбутнє передаємо Present Simple."
+        ],
+        "answer": "Правильна відповідь: see.",
+        "wrong_options": [
+          "«will see» — will після when у підрядному часу не вживаємо",
+          "«am going to see» — going to після when теж не вживаємо",
+          "«saw» — минулий час суперечить I’ll tell"
+        ]
+      }
+    },
+    {
+      "id": "eng.grammar_b1.05.check.06",
+      "prompt": "I think people ___ on Mars one day.",
+      "choices": [
+        "are living",
+        "live",
+        "are going to living",
+        "will live"
+      ],
+      "answer": 3,
+      "hint": "Передбачення на основі думки.",
+      "explanation": {
+        "idea": "I think + will.",
+        "steps": [
+          "Це думка мовця, не план.",
+          "Will live."
+        ],
+        "answer": "Правильна відповідь: will live.",
+        "wrong_options": [
+          "«are living» — Continuous означав би домовленість чи процес зараз",
+          "«live» — Present Simple тут описав би звичку, а не майбутнє",
+          "«are going to living» — після going to — початкова форма без -ing"
+        ]
+      }
+    }
+  ],
+  "summary": [
+    "Will — спонтанне рішення або передбачення-думка.",
+    "Going to — план або передбачення за очевидною ознакою.",
+    "Present Continuous — домовленість на конкретний час.",
+    "Present Simple — розклади й графіки.",
+    "Після when, if, as soon as — Present Simple.",
+    "Обирай форму за значенням, а не за звучанням."
+  ],
+  "cards": [
+    {
+      "front": "I’ll close the window",
+      "back": "Спонтанне рішення — will."
+    },
+    {
+      "front": "It’s going to rain (хмари)",
+      "back": "Передбачення за ознакою."
+    },
+    {
+      "front": "I’m meeting Olena at six",
+      "back": "Домовленість — Present Continuous."
+    },
+    {
+      "front": "The train leaves at 7:15",
+      "back": "Розклад — Present Simple."
+    },
+    {
+      "front": "when I ___ (arrive)",
+      "back": "arrive (не will arrive)."
+    },
+    {
+      "front": "I’m going to study medicine",
+      "back": "Намір, план."
+    }
+  ],
+  "review_note": "Claude Code 28.11.2026 (задача 66): урок написано за планом курсу; статус draft — потребує перевірки вчителем.",
+  "prerequisites": [
+    "eng.grammar_b1.04"
+  ],
+  "course_quality": "claude_written"
+}

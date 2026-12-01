@@ -1,0 +1,1703 @@
+{
+  "format": "vektor-official-english",
+  "version": 1,
+  "source": {
+    "id": "ucocyao-nmt-2024-english-demo",
+    "title": "НМТ-2024: демонстраційний варіант (english)",
+    "org": "Український центр оцінювання якості освіти",
+    "exam": "НМТ",
+    "year": 2024,
+    "session": "демонстраційний варіант",
+    "variant": "основний",
+    "url": "https://testportal.gov.ua/wp-content/uploads/2024/02/NMT_2024-Angl_mova-Demo_sajt.pdf",
+    "answer_key_url": "https://testportal.gov.ua/wp-content/uploads/2024/02/NMT_2024-Angl_mova-Demo_sajt.pdf",
+    "rights": "Офіційні завдання атрибутовано; пояснення авторські; статус draft.",
+    "status": "draft",
+    "reviewed_at": null
+  },
+  "questions": [
+    {
+      "id": "official-nmt24-english-01",
+      "original_number": 1,
+      "format_year": 2024,
+      "points": 5,
+      "max_score": 5,
+      "verified": "key_only",
+      "topic": "eng.reading",
+      "skills": [],
+      "skills_source": "codex_estimate",
+      "difficulty": {
+        "level": "середній",
+        "source": "codex_estimate"
+      },
+      "type": "matching",
+      "prompt": "Read the five advertisement summaries. Match each one (1–5) with its subject (A–H). Three options are not used.",
+      "answer": {
+        "0": 4,
+        "1": 6,
+        "2": 7,
+        "3": 2,
+        "4": 1
+      },
+      "hint": "Зістав опис із тим, що відвідувач може там поїсти, побачити або зробити.",
+      "source": "ucocyao-nmt-2024-english-demo",
+      "status": "draft",
+      "reviewed_at": null,
+      "purposes": [
+        "practice"
+      ],
+      "error_type": "eng.reading_evidence",
+      "transcription": {
+        "pdf_page": 2,
+        "answer_key_pdf_page": 8,
+        "checked_by": "codex",
+        "method": "adapted_from_page_image",
+        "adaptation_note": "Авторський перефразований навчальний варіант; правильну літеру звірено з офіційною таблицею УЦОЯО.",
+        "complete_choices": true,
+        "source_choice_count": 8
+      },
+      "pilot_scope": false,
+      "original_numbers": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "left": [
+        "1. A country inn advertises a changing menu, seasonal dishes and lighter lunch choices.",
+        "2. A leisure centre promotes exercise rooms, a swimming pool and places to relax.",
+        "3. A venue presents itself as a friendly place for moviegoers and highlights its historic screening rooms.",
+        "4. An art gallery represents contemporary painters, sculptors and photographers.",
+        "5. A theatre announces a new musical about influential women and its performance dates."
+      ],
+      "right": [
+        "a fruit farm",
+        "a theatrical performance",
+        "an exhibition",
+        "a book shop",
+        "a restaurant",
+        "a conference",
+        "a health spa",
+        "a cinema"
+      ],
+      "explanation": "П’ять коротких авторських описів відповідають ресторану, спа-центру, кінотеатру, виставці та театральній виставі.",
+      "detailed_explanation": {
+        "given": "Установити відповідність між п’ятьма рекламними описами та їхньою головною темою.",
+        "idea": "Визначення основної сфери послуг за ключовими словами в оголошенні.",
+        "steps": [
+          "Опис 1 («A country inn advertises a changing menu, seasonal dishes and lighter lunch choices.») відповідає «a restaurant» (індекс 4).",
+          "Опис 2 («A leisure centre promotes exercise rooms, a swimming pool and places to relax.») відповідає «a health spa» (індекс 6), а опис 3 («highlights its historic screening rooms») — «a cinema» (індекс 7).",
+          "Опис 4 («An art gallery represents contemporary painters, sculptors and photographers.») поєднується з «an exhibition» (індекс 2), а опис 5 («announces a new musical about influential women») — з «a theatrical performance» (індекс 1)."
+        ],
+        "answer": "1–E, 2–G, 3–H, 4–C, 5–B.",
+        "check": "Відповідність E, G, H, C, B звірено з таблицею відповідей УЦОЯО на сторінці 8.",
+        "common_mistake": "В оголошенні 1 слово «country inn» часто збиває учнів із пантелику, через що вони шукають готель або ферму замість ресторану з меню.",
+        "distractor_notes": {
+          "0": "Меню, сезонні страви й обідні пропозиції показують, що перше оголошення рекламує місце, де готують їжу.",
+          "1": "Басейн і зони відпочинку в другому описі вказують на спа-центр, а не на сценічну виставу.",
+          "2": "Третє оголошення запрошує на перегляд фільмів у кінотеатрі.",
+          "3": "Четвертий опис представляє твори художників і фотографів, отже йдеться про виставку.",
+          "4": "Анонс мюзиклу в п’ятому описі означає театральну виставу."
+        },
+        "wrong_options": {
+          "0": "Меню, сезонні страви й обідні пропозиції показують, що перше оголошення рекламує місце, де готують їжу.",
+          "1": "Басейн і зони відпочинку в другому описі вказують на спа-центр, а не на сценічну виставу.",
+          "2": "Третє оголошення запрошує на перегляд фільмів у кінотеатрі.",
+          "3": "Четвертий опис представляє твори художників і фотографів, отже йдеться про виставку.",
+          "4": "Анонс мюзиклу в п’ятому описі означає театральну виставу."
+        },
+        "explanation_source": "gemini-vektor-OE2, цитати звірено з нашим текстом, Claude 2026-11-16",
+        "tempting_pairs": {
+          "0_0": "Сезонні страви та ланчі в першому оголошенні описують заклад харчування, а не фруктову ферму («a fruit farm»).",
+          "4_7": "Мюзикл із п’ятого оголошення показують на театральній сцені, а не на кіноекрані, тому це «a theatrical performance», а не «a cinema»."
+        }
+      },
+      "stimulus_id": "official-nmt24-english-stimulus-ads-adapted",
+      "error": "Переплутати тип рекламованої послуги або події за другорядною деталлю."
+    },
+    {
+      "id": "official-nmt24-english-06",
+      "original_number": 6,
+      "format_year": 2024,
+      "points": 1,
+      "max_score": 1,
+      "verified": "key_only",
+      "topic": "eng.reading",
+      "skills": [],
+      "skills_source": "codex_estimate",
+      "difficulty": {
+        "level": "середній",
+        "source": "codex_estimate"
+      },
+      "type": "single_choice",
+      "prompt": "What lesson can other applicants draw from her story?",
+      "answer": 2,
+      "hint": "Подумай, чим саме її есе запам’яталося комісії: темою чи тим, як звичайну тему подано.",
+      "source": "ucocyao-nmt-2024-english-demo",
+      "status": "draft",
+      "reviewed_at": null,
+      "purposes": [
+        "practice"
+      ],
+      "error_type": "eng.reading_evidence",
+      "transcription": {
+        "pdf_page": 3,
+        "answer_key_pdf_page": 8,
+        "checked_by": "codex",
+        "method": "adapted_from_page_image",
+        "adaptation_note": "Авторський перефразований навчальний варіант; правильну літеру звірено з офіційною таблицею УЦОЯО."
+      },
+      "pilot_scope": false,
+      "stimulus_id": "official-nmt24-english-stimulus-yale-adapted",
+      "choices": [
+        "Adopt a healthier eating routine before applying.",
+        "Rearrange the timetable for every week of study.",
+        "Approach an ordinary task in an original way.",
+        "Find an unconventional method to cover tuition costs."
+      ],
+      "detailed_explanation": {
+        "given": "What lesson can other applicants draw from her story?",
+        "idea": "Розуміння головної ідеї незвичайної заявки до університету.",
+        "steps": [
+          "Дівчина отримала пропозицію від Єлю після есе про буденне заняття: «writing about a favourite everyday activity: ordering pizza».",
+          "Комісія запам’ятала саме цей текст: «The admissions staff found her essay memorable».",
+          "Висновок для інших вступників: навіть звичайну тему можна подати так оригінально, що це вирізнить заявку."
+        ],
+        "answer": "C. Approach an ordinary task in an original way.",
+        "check": "Ключ звірено з офіційною таблицею УЦОЯО на сторінці 8; текст переказаний автором.",
+        "common_mistake": "Учні іноді сприймають згадку про піцу буквально й обирають варіант про зміну харчових звичок.",
+        "distractor_notes": {
+          "0": "У тексті не радять переходити на здорове харчування перед вступом — піца була темою успішного есе.",
+          "1": "Про зміну щотижневого розкладу навчання в розповіді немає жодного слова.",
+          "3": "Дівчина писала не про спосіб оплати навчання, а про буденну звичку, яка принесла їй запрошення від Єлю."
+        },
+        "wrong_options": {
+          "0": "У тексті не радять переходити на здорове харчування перед вступом — піца була темою успішного есе.",
+          "1": "Про зміну щотижневого розкладу навчання в розповіді немає жодного слова.",
+          "3": "Дівчина писала не про спосіб оплати навчання, а про буденну звичку, яка принесла їй запрошення від Єлю."
+        },
+        "explanation_source": "gemini-vektor-OE2, цитати звірено з нашим текстом, Claude 2026-11-16",
+        "content_fix": "Claude 2026-11-16: умову/текст узгоджено з нашим переказом (зауваження Gemini OE2); ключ не змінено."
+      },
+      "explanation": "Вона написала есе про звичайне заняття — замовлення піци, і комісія визнала його незабутнім. Урок для інших: звичайну тему можна подати оригінально. Правильний варіант — C.",
+      "error": "Сприйняти сталий вислів буквально або перенести його на тему їжі."
+    },
+    {
+      "id": "official-nmt24-english-07",
+      "original_number": 7,
+      "format_year": 2024,
+      "points": 1,
+      "max_score": 1,
+      "verified": "key_only",
+      "topic": "eng.reading",
+      "skills": [],
+      "skills_source": "codex_estimate",
+      "difficulty": {
+        "level": "середній",
+        "source": "codex_estimate"
+      },
+      "type": "single_choice",
+      "prompt": "How did the pizza company’s founder respond to Carolina’s post?",
+      "answer": 0,
+      "hint": "Знайди, що засновник піцерії запропонував після допису, і відділи це від інших подарунків.",
+      "source": "ucocyao-nmt-2024-english-demo",
+      "status": "draft",
+      "reviewed_at": null,
+      "purposes": [
+        "practice"
+      ],
+      "error_type": "eng.reading_evidence",
+      "transcription": {
+        "pdf_page": 3,
+        "answer_key_pdf_page": 8,
+        "checked_by": "codex",
+        "method": "adapted_from_page_image",
+        "adaptation_note": "Авторський перефразований навчальний варіант; правильну літеру звірено з офіційною таблицею УЦОЯО."
+      },
+      "pilot_scope": false,
+      "stimulus_id": "official-nmt24-english-stimulus-yale-adapted",
+      "choices": [
+        "He offered pizza for a gathering with students in her dorm.",
+        "He paid her for online posts promoting the pizza brand.",
+        "He arranged an academic scholarship covering one full year.",
+        "He gave her a lifetime discount on every future order."
+      ],
+      "detailed_explanation": {
+        "given": "How did the pizza company’s founder respond to Carolina’s post?",
+        "idea": "Пошук конкретної деталі про подарунок від компанії в першому абзаці.",
+        "steps": [
+          "У кінці першого абзацу сказано: «After she posted about it online, the founder of a pizza company offered her several gifts, including food for a dorm gathering.»",
+          "Згадка про їжу для зустрічі в гуртожитку («food for a dorm gathering») прямо підтверджує ключ «He offered pizza for a gathering with students in her dorm.»"
+        ],
+        "answer": "A. He offered pizza for a gathering with students in her dorm.",
+        "check": "Ключ звірено з офіційною таблицею УЦОЯО на сторінці 8; текст переказаний автором.",
+        "common_mistake": "Спокусливо обрати довічну знижку або стипендію, якщо побіжно прочитати фразу «offered her several gifts».",
+        "distractor_notes": {
+          "1": "Компанія подарувала частування, а не платила за рекламні дописи в соцмережах.",
+          "2": "Про річну академічну стипендію від піцерії в тексті не згадується.",
+          "3": "У тексті йдеться про кілька подарунків і їжу для вечірки в гуртожитку, а не про довічну знижку на замовлення."
+        },
+        "wrong_options": {
+          "1": "Компанія подарувала частування, а не платила за рекламні дописи в соцмережах.",
+          "2": "Про річну академічну стипендію від піцерії в тексті не згадується.",
+          "3": "У тексті йдеться про кілька подарунків і їжу для вечірки в гуртожитку, а не про довічну знижку на замовлення."
+        },
+        "explanation_source": "gemini-vektor-OE2, цитати звірено з нашим текстом, Claude 2026-11-16"
+      },
+      "explanation": "Після допису засновник запропонував, серед інших подарунків, піцу для вечірки в гуртожитку. Правильний варіант — A. Зістав пропозицію засновника з вечіркою в гуртожитку; навчання та реклама бренду тут ні до чого.",
+      "error": "Змішати одну з кількох запропонованих винагород із грошовою підтримкою навчання.",
+      "content_fix": {
+        "problem": "Умова питала про засновника піцерії та допис Кароліни, але в адаптованому переказі не було ні імені, ні допису, ні засновника — відповідь не випливала з тексту.",
+        "fix": "У переказ (seed_content.json, official-nmt24-english-stimulus-yale-adapted) додано ім’я Carolina та речення про допис і засновника піцерії; ключ A не змінено.",
+        "by": "claude-agent",
+        "date": "2026-11-18"
+      }
+    },
+    {
+      "id": "official-nmt24-english-08",
+      "original_number": 8,
+      "format_year": 2024,
+      "points": 1,
+      "max_score": 1,
+      "verified": "key_only",
+      "topic": "eng.reading",
+      "skills": [],
+      "skills_source": "codex_estimate",
+      "difficulty": {
+        "level": "середній",
+        "source": "codex_estimate"
+      },
+      "type": "single_choice",
+      "prompt": "Why did Carolina write about ordering pizza?",
+      "answer": 1,
+      "hint": "Повернися до причини, з якої Carolina обрала саме тему замовлення піци для есе.",
+      "source": "ucocyao-nmt-2024-english-demo",
+      "status": "draft",
+      "reviewed_at": null,
+      "purposes": [
+        "practice"
+      ],
+      "error_type": "eng.reading_evidence",
+      "transcription": {
+        "pdf_page": 3,
+        "answer_key_pdf_page": 8,
+        "checked_by": "codex",
+        "method": "adapted_from_page_image",
+        "adaptation_note": "Авторський перефразований навчальний варіант; правильну літеру звірено з офіційною таблицею УЦОЯО."
+      },
+      "pilot_scope": false,
+      "stimulus_id": "official-nmt24-english-stimulus-yale-adapted",
+      "choices": [
+        "To impress her classmates.",
+        "To describe something she genuinely enjoyed.",
+        "To promote the pizza company.",
+        "To entertain her social-media audience."
+      ],
+      "detailed_explanation": {
+        "given": "Why did Carolina write about ordering pizza?",
+        "idea": "Виявлення мотивації героїні за прямим формулюванням тексту.",
+        "steps": [
+          "Перше речення чітко називає її мотив: «writing about a favourite everyday activity: ordering pizza.»",
+          "Оскільки це була її улюблена повсякденна справа («favourite everyday activity»), правильним є варіант «To describe something she genuinely enjoyed.»"
+        ],
+        "answer": "B. To describe something she genuinely enjoyed.",
+        "check": "Ключ звірено з офіційною таблицею УЦОЯО на сторінці 8; текст переказаний автором.",
+        "common_mistake": "Дехто вважає, що есе писалося заради реклами піцерії або розваги підписників, плутаючи причину написання з подальшим розголосом.",
+        "distractor_notes": {
+          "0": "Вона подавала текст приймальній комісії університету, а не намагалася вразити однокласників.",
+          "2": "Компанія звернула на неї увагу вже згодом, тож есе не створювалося як рекламна акція.",
+          "3": "У тексті не йдеться про намір розважити аудиторію в соціальних мережах."
+        },
+        "wrong_options": {
+          "0": "Вона подавала текст приймальній комісії університету, а не намагалася вразити однокласників.",
+          "2": "Компанія звернула на неї увагу вже згодом, тож есе не створювалося як рекламна акція.",
+          "3": "У тексті не йдеться про намір розважити аудиторію в соціальних мережах."
+        },
+        "explanation_source": "gemini-vektor-OE2, цитати звірено з нашим текстом, Claude 2026-11-16"
+      },
+      "explanation": "Їй запропонували написати про те, що вона любить; вона справді любила замовляти піцу. Отже, варіант B. Відокрем особисту причину вибору теми від реакції читачів: Кароліна писала про те, що їй справді подобалося.",
+      "error": "Плутати реакцію інших людей із мотивом авторки."
+    },
+    {
+      "id": "official-nmt24-english-09",
+      "original_number": 9,
+      "format_year": 2024,
+      "points": 1,
+      "max_score": 1,
+      "verified": "key_only",
+      "topic": "eng.reading",
+      "skills": [],
+      "skills_source": "codex_estimate",
+      "difficulty": {
+        "level": "середній",
+        "source": "codex_estimate"
+      },
+      "type": "single_choice",
+      "prompt": "Which part of Carolina’s application is NOT mentioned in the passage?",
+      "answer": 2,
+      "hint": "Перевір перелік у заявці Carolina і знайди компонент, про який авторський переказ мовчить.",
+      "source": "ucocyao-nmt-2024-english-demo",
+      "status": "draft",
+      "reviewed_at": null,
+      "purposes": [
+        "practice"
+      ],
+      "error_type": "eng.reading_evidence",
+      "transcription": {
+        "pdf_page": 3,
+        "answer_key_pdf_page": 8,
+        "checked_by": "codex",
+        "method": "adapted_from_page_image",
+        "adaptation_note": "Авторський перефразований навчальний варіант; правильну літеру звірено з офіційною таблицею УЦОЯО."
+      },
+      "pilot_scope": false,
+      "stimulus_id": "official-nmt24-english-stimulus-yale-adapted",
+      "choices": [
+        "Her school results.",
+        "Her volunteer work.",
+        "A job she had held.",
+        "The essay she submitted."
+      ],
+      "detailed_explanation": {
+        "given": "Which part of Carolina’s application is NOT mentioned in the passage?",
+        "idea": "Перевірка списку фактів у тексті для пошуку відсутнього елемента.",
+        "steps": [
+          "Другий абзац перелічує складники заявки: «Her application also included strong grades, volunteer activities and school clubs.»",
+          "У першому абзаці згадане й саме есе: «The admissions staff found her essay memorable and welcomed her application.»",
+          "Натомість про досвід роботи («A job she had held.») у тексті нічого не сказано."
+        ],
+        "answer": "C. A job she had held.",
+        "check": "Ключ звірено з офіційною таблицею УЦОЯО на сторінці 8; текст переказаний автором.",
+        "common_mistake": "Учні іноді пропускають слово «NOT» у питанні та обирають «volunteer work» або «school results».",
+        "distractor_notes": {
+          "0": "Успішність у школі прямо названа словами «strong grades».",
+          "1": "Волонтерська діяльність зазначена в переліку як «volunteer activities».",
+          "3": "Есе про піцу є центральною темою першого абзацу."
+        },
+        "wrong_options": {
+          "0": "Успішність у школі прямо названа словами «strong grades».",
+          "1": "Волонтерська діяльність зазначена в переліку як «volunteer activities».",
+          "3": "Есе про піцу є центральною темою першого абзацу."
+        },
+        "explanation_source": "gemini-vektor-OE2, цитати звірено з нашим текстом, Claude 2026-11-16"
+      },
+      "explanation": "У переказі названо оцінки, волонтерську діяльність і саме есе, але не попередню роботу. Варіант C. Перевір кожну деталь заявки: оцінки, волонтерство й есе згадані, а попередня робота — ні.",
+      "error": "Обрати правдоподібну деталь, якої в тексті немає, не звіривши інші."
+    },
+    {
+      "id": "official-nmt24-english-10",
+      "original_number": 10,
+      "format_year": 2024,
+      "points": 1,
+      "max_score": 1,
+      "verified": "key_only",
+      "topic": "eng.reading",
+      "skills": [],
+      "skills_source": "codex_estimate",
+      "difficulty": {
+        "level": "середній",
+        "source": "codex_estimate"
+      },
+      "type": "single_choice",
+      "prompt": "What most influenced Carolina’s final choice of Auburn?",
+      "answer": 3,
+      "hint": "Порівняй відчуття Carolina під час відвідин Auburn із практичною обставиною, яка схилила її до вибору.",
+      "source": "ucocyao-nmt-2024-english-demo",
+      "status": "draft",
+      "reviewed_at": null,
+      "purposes": [
+        "practice"
+      ],
+      "error_type": "eng.reading_evidence",
+      "transcription": {
+        "pdf_page": 3,
+        "answer_key_pdf_page": 8,
+        "checked_by": "codex",
+        "method": "adapted_from_page_image",
+        "adaptation_note": "Авторський перефразований навчальний варіант; правильну літеру звірено з офіційною таблицею УЦОЯО."
+      },
+      "pilot_scope": false,
+      "stimulus_id": "official-nmt24-english-stimulus-yale-adapted",
+      "choices": [
+        "Its facilities.",
+        "Its academic programme.",
+        "Its reputation.",
+        "Its closeness to home."
+      ],
+      "detailed_explanation": {
+        "given": "What most influenced Carolina’s final choice of Auburn?",
+        "idea": "Розуміння особистих аргументів героїні у фінальному абзаці.",
+        "steps": [
+          "У другому абзаці читаємо: «Although she had been admitted to Yale, she chose Auburn University in Alabama.»",
+          "Причина такого рішення подана в наступному реченні: «She said that campus felt like home and was nearer to her family.»",
+          "Близькість до родини («nearer to her family») безпосередньо відповідає «Its closeness to home.»"
+        ],
+        "answer": "D. Its closeness to home.",
+        "check": "Ключ звірено з офіційною таблицею УЦОЯО на сторінці 8; текст переказаний автором.",
+        "common_mistake": "Останнє речення згадує «She planned to study business and economics.», через що дехто помилково обирає академічну програму.",
+        "distractor_notes": {
+          "0": "Інфраструктура чи обладнання кампусу не називаються причиною переходу до Оберна.",
+          "1": "Навчальний напрям (бізнес та економіка) — це її майбутня спеціальність, а не пояснення переваги Оберна над Єлем.",
+          "2": "Репутація університету в тексті не порівнюється — вирішальним стало відчуття дому й близькість до сім’ї."
+        },
+        "wrong_options": {
+          "0": "Інфраструктура чи обладнання кампусу не називаються причиною переходу до Оберна.",
+          "1": "Навчальний напрям (бізнес та економіка) — це її майбутня спеціальність, а не пояснення переваги Оберна над Єлем.",
+          "2": "Репутація університету в тексті не порівнюється — вирішальним стало відчуття дому й близькість до сім’ї."
+        },
+        "explanation_source": "gemini-vektor-OE2, цитати звірено з нашим текстом, Claude 2026-11-16"
+      },
+      "explanation": "Вона почувалася в Auburn як удома, а університет був значно ближче до родини. Варіант D. Зістав її відчуття, що в Auburn вона почувалася як удома, з вирішальним чинником — близькістю до родини.",
+      "error": "Переплутати відому назву університету з реальною причиною рішення."
+    },
+    {
+      "id": "official-nmt24-english-11-13",
+      "original_number": 11,
+      "format_year": 2024,
+      "points": 3,
+      "max_score": 3,
+      "verified": "key_only",
+      "topic": "eng.reading",
+      "skills": [],
+      "skills_source": "codex_estimate",
+      "difficulty": {
+        "level": "середній",
+        "source": "codex_estimate"
+      },
+      "type": "matching",
+      "prompt": "Match the first three library descriptions (items 11–13) with features A–H.",
+      "answer": {
+        "0": 1,
+        "1": 6,
+        "2": 2
+      },
+      "hint": "Шукай конкретну відмінність: функцію, споруду, колекцію чи зображення на банкноті.",
+      "source": "ucocyao-nmt-2024-english-demo",
+      "status": "draft",
+      "reviewed_at": null,
+      "purposes": [
+        "practice"
+      ],
+      "error_type": "eng.reading_evidence",
+      "transcription": {
+        "pdf_page": 4,
+        "answer_key_pdf_page": 8,
+        "checked_by": "codex",
+        "method": "adapted_from_page_image",
+        "adaptation_note": "Авторський перефразований навчальний варіант; правильну літеру звірено з офіційною таблицею УЦОЯО."
+      },
+      "pilot_scope": false,
+      "original_numbers": [
+        11,
+        12,
+        13
+      ],
+      "left": [
+        "11. A national library makes selected books and documents available to other institutions if they cannot obtain them elsewhere.",
+        "12. A university library’s round reading room has been used as a setting in several well-known films.",
+        "13. A rare-book library uses glass and controlled lighting to shield its collection from damaging light."
+      ],
+      "right": [
+        "It appears on a country’s banknote.",
+        "It lends material to other libraries when needed.",
+        "It protects rare books with a specially designed interior.",
+        "It hosts changing exhibitions.",
+        "It preserves ancient writing records.",
+        "It has a famous collection of recorded music.",
+        "It has appeared in several films.",
+        "It was the setting for a national music festival."
+      ],
+      "explanation": "№11 описує обмін матеріалами, №12 — появу будівлі у фільмах, №13 — захисний дизайн для книжок.",
+      "stimulus_id": "official-nmt24-english-stimulus-libraries-adapted",
+      "detailed_explanation": {
+        "given": "Зіставити три описи бібліотек із відповідними характеристиками.",
+        "idea": "Пошук відповідників між описом функцій бібліотек у тексті та переліком ознак.",
+        "steps": [
+          "Опис 11 узгоджується з текстом («The U.S. Library of Congress makes some material available to other libraries when they cannot find it elsewhere.») і відповідає «It lends material to other libraries when needed.» (індекс 1).",
+          "Опис 12 про зйомки фільмів («its Radcliffe Camera has appeared in several films.») прямо збігається з «It has appeared in several films.» (індекс 6).",
+          "Опис 13 про захист раритетів («Yale’s Beinecke building uses glass and controlled light to protect rare books.») відповідає «It protects rare books with a specially designed interior.» (індекс 2)."
+        ],
+        "answer": "11–B: обмін фондами; 12–G: поява в кіно; 13–C: скляний захист книжок.",
+        "check": "Відповідності звірено з офіційною таблицею відповідей УЦОЯО на сторінці 8; описи перефразовані.",
+        "common_mistake": "Легко сплутати «historic works» з описів інших бібліотек і приписати їм збереження стародавніх записів на кістках (пункт 15).",
+        "distractor_notes": {
+          "0": "Опис №11 говорить про передавання ресурсів, а не про валютне зображення.",
+          "1": "Для №12 важливі фільми, у яких з’являлася будівля; це не обмін фондами.",
+          "2": "Скляні стіни та контрольоване освітлення в №13 призначені захищати рідкісні книжки."
+        },
+        "wrong_options": {
+          "0": "Опис №11 говорить про передавання ресурсів, а не про валютне зображення.",
+          "1": "Для №12 важливі фільми, у яких з’являлася будівля; це не обмін фондами.",
+          "2": "Скляні стіни та контрольоване освітлення в №13 призначені захищати рідкісні книжки."
+        },
+        "explanation_source": "gemini-vektor-OE2, цитати звірено з нашим текстом, Claude 2026-11-16",
+        "tempting_pairs": {
+          "1_7": "Кругла читальна зала згадується у зв’язку з кінозйомками («appeared in several films»), а не з музичним фестивалем («national music festival»).",
+          "2_4": "Будівля Бейнеке захищає рідкісні книжки склом і світлом, а не спеціалізується на записах на кістках чи мушлях."
+        }
+      },
+      "error": "Зіставлення виконано за загальною темою, а не за конкретною ознакою."
+    },
+    {
+      "id": "official-nmt24-english-14-16",
+      "original_number": 14,
+      "format_year": 2024,
+      "points": 3,
+      "max_score": 3,
+      "verified": "key_only",
+      "topic": "eng.reading",
+      "skills": [],
+      "skills_source": "codex_estimate",
+      "difficulty": {
+        "level": "середній",
+        "source": "codex_estimate"
+      },
+      "type": "matching",
+      "prompt": "Match the final three library descriptions (items 14–16) with features A–H.",
+      "answer": {
+        "0": 3,
+        "1": 4,
+        "2": 0
+      },
+      "hint": "Шукай конкретну відмінність: функцію, споруду, колекцію чи зображення на банкноті.",
+      "source": "ucocyao-nmt-2024-english-demo",
+      "status": "draft",
+      "reviewed_at": null,
+      "purposes": [
+        "practice"
+      ],
+      "error_type": "eng.reading_evidence",
+      "transcription": {
+        "pdf_page": 5,
+        "answer_key_pdf_page": 8,
+        "checked_by": "codex",
+        "method": "adapted_from_page_image",
+        "adaptation_note": "Авторський перефразований навчальний варіант; правильну літеру звірено з офіційною таблицею УЦОЯО."
+      },
+      "pilot_scope": false,
+      "original_numbers": [
+        14,
+        15,
+        16
+      ],
+      "left": [
+        "14. A museum reading room now holds a curated collection and presents seasonal displays on different subjects.",
+        "15. A national library in Beijing keeps historic records, including inscriptions on oracle bones and shells.",
+        "16. A parliamentary library in Ottawa is pictured on a Canadian banknote."
+      ],
+      "right": [
+        "It appears on a country’s banknote.",
+        "It lends material to other libraries when needed.",
+        "It protects rare books with a specially designed interior.",
+        "It hosts changing exhibitions.",
+        "It preserves ancient writing records.",
+        "It has a famous collection of recorded music.",
+        "It has appeared in several films.",
+        "It was the setting for a national music festival."
+      ],
+      "explanation": "Останні три бібліотеки розрізняються за виставками, давніми написами та появою будівлі на банкноті.",
+      "stimulus_id": "official-nmt24-english-stimulus-libraries-adapted",
+      "detailed_explanation": {
+        "given": "Зіставити три описи бібліотек із відповідними характеристиками.",
+        "idea": "Точне зіставлення унікальних рис читальної зали, національної та парламентської бібліотек.",
+        "steps": [
+          "Опис 14 спирається на речення «The British Museum’s Reading Room now hosts seasonal exhibitions.» і відповідає «It hosts changing exhibitions.» (індекс 3).",
+          "Опис 15 про давню писемність («China’s national library preserves ancient records, including inscriptions on bones and shells.») збігається з «It preserves ancient writing records.» (індекс 4).",
+          "Опис 16 про купюру («Canada’s parliamentary library is depicted on a ten-dollar banknote.») точно відповідає «It appears on a country’s banknote.» (індекс 0)."
+        ],
+        "answer": "14–D: сезонні експозиції; 15–E: давні написи; 16–A: зображення на банкноті.",
+        "check": "Відповідності звірено з офіційною таблицею відповідей УЦОЯО на сторінці 8; описи перефразовані.",
+        "common_mistake": "У 14 описі вираз «seasonal displays» може здатися менш очевидним, ніж «changing exhibitions», якщо не звернути увагу на синонімічність сезонних і змінних виставок.",
+        "distractor_notes": {
+          "0": "У №14 згадано змінні сезонні виставки, а не друк будівлі на валюті.",
+          "1": "Давні написи та матеріали в №15 відповідають збереженню зразків письма.",
+          "2": "Зображення на канадській банкноті однозначно стосується №16."
+        },
+        "wrong_options": {
+          "0": "У №14 згадано змінні сезонні виставки, а не друк будівлі на валюті.",
+          "1": "Давні написи та матеріали в №15 відповідають збереженню зразків письма.",
+          "2": "Зображення на канадській банкноті однозначно стосується №16."
+        },
+        "explanation_source": "gemini-vektor-OE2, цитати звірено з нашим текстом, Claude 2026-11-16",
+        "tempting_pairs": {
+          "0_2": "У читальній залі Британського музею відбуваються сезонні виставки, а не спеціальний захист рідкісних книг склом.",
+          "1_5": "Китайська національна бібліотека зберігає давні написи, а не колекцію музичних записів («recorded music»)."
+        }
+      },
+      "error": "Зіставлення виконано за загальною темою, а не за конкретною ознакою."
+    },
+    {
+      "id": "official-nmt24-english-17",
+      "original_number": 17,
+      "format_year": 2024,
+      "points": 1,
+      "max_score": 1,
+      "verified": "key_only",
+      "topic": "eng.reading",
+      "skills": [],
+      "skills_source": "codex_estimate",
+      "difficulty": {
+        "level": "середній",
+        "source": "codex_estimate"
+      },
+      "type": "cloze_choice",
+      "prompt": "Which phrase completes gap 17 in the Brian May passage?",
+      "answer": 2,
+      "hint": "Для пропуску 17 перевір, яка інформація про навчання Браяна Мея логічно продовжує речення про його освіту.",
+      "source": "ucocyao-nmt-2024-english-demo",
+      "status": "draft",
+      "reviewed_at": null,
+      "purposes": [
+        "practice"
+      ],
+      "error_type": "eng.reading_evidence",
+      "transcription": {
+        "pdf_page": 5,
+        "answer_key_pdf_page": 8,
+        "checked_by": "codex",
+        "method": "adapted_from_page_image",
+        "adaptation_note": "Авторський перефразований навчальний варіант; правильну літеру звірено з офіційною таблицею УЦОЯО."
+      },
+      "pilot_scope": false,
+      "stimulus_id": "official-nmt24-english-stimulus-brian-may-adapted",
+      "choices": [
+        "Queen later became a major international rock group",
+        "he did not complete the degree until 2007",
+        "he studied mathematics and physics in London",
+        "he joined a university after his first tour"
+      ],
+      "detailed_explanation": {
+        "given": "Which phrase completes gap 17 in the Brian May passage?",
+        "idea": "Доповнення означального підрядного речення після сполучного слова «where».",
+        "steps": [
+          "Початок тексту: «Before he became one of the best-known rock guitarists in the world, Brian May was a serious science student at Imperial College, where (17) ______.»",
+          "Після «where» потрібне завершене речення про те, що саме він там вивчав: «he studied mathematics and physics in London».",
+          "Ця частина пояснює статус «serious science student» і граматично узгоджується з місцем «Imperial College»."
+        ],
+        "answer": "C. he studied mathematics and physics in London.",
+        "check": "Ключ звірено з офіційною таблицею УЦОЯО на сторінці 8; уривок перефразовано.",
+        "common_mistake": "Обирають варіант «he joined a university after his first tour», хоча вступ до коледжу був до початку його рок-кар’єри («Before he became...»).",
+        "distractor_notes": {
+          "0": "Успіх гурту «Queen later became a major international rock group» не описує, що Браян Мей робив в Імперському коледжі.",
+          "1": "Фраза «he did not complete the degree until 2007» перестрибує на десятиліття вперед, хоча речення описує студентські роки до слави («Before he became one of the best-known rock guitarists»), а історію незавершеного дослідження текст розповідає лише далі.",
+          "3": "Твердження про вступ після першого туру суперечить хронології «Before he became one of the best-known rock guitarists»."
+        },
+        "wrong_options": {
+          "0": "Успіх гурту «Queen later became a major international rock group» не описує, що Браян Мей робив в Імперському коледжі.",
+          "1": "Фраза «he did not complete the degree until 2007» перестрибує на десятиліття вперед, хоча речення описує студентські роки до слави («Before he became one of the best-known rock guitarists»), а історію незавершеного дослідження текст розповідає лише далі.",
+          "3": "Твердження про вступ після першого туру суперечить хронології «Before he became one of the best-known rock guitarists»."
+        },
+        "explanation_source": "gemini-vektor-OE2, цитати звірено з нашим текстом, Claude 2026-11-16"
+      },
+      "explanation": "З речення видно, де Мей навчався; правильне продовження називає математику й фізику в лондонському коледжі. У першій частині біографії названо місце навчання; пропуск має уточнити, що саме Мей вивчав у Лондоні.",
+      "error": "Не розрізнити відомості про освіту та пізніші події кар’єри.",
+      "review_note": "Claude 2026-11-16: у тексті відновлено пропуски (N); у 17–22 варіанти перемішано (ключ був завжди A)."
+    },
+    {
+      "id": "official-nmt24-english-18",
+      "original_number": 18,
+      "format_year": 2024,
+      "points": 1,
+      "max_score": 1,
+      "verified": "key_only",
+      "topic": "eng.reading",
+      "skills": [],
+      "skills_source": "codex_estimate",
+      "difficulty": {
+        "level": "середній",
+        "source": "codex_estimate"
+      },
+      "type": "cloze_choice",
+      "prompt": "Which phrase completes gap 18 in the Brian May passage?",
+      "answer": 3,
+      "hint": "У пропуску 18 зістав тривалість між початком роботи над науковим ступенем і моментом його завершення.",
+      "source": "ucocyao-nmt-2024-english-demo",
+      "status": "draft",
+      "reviewed_at": null,
+      "purposes": [
+        "practice"
+      ],
+      "error_type": "eng.reading_evidence",
+      "transcription": {
+        "pdf_page": 5,
+        "answer_key_pdf_page": 8,
+        "checked_by": "codex",
+        "method": "adapted_from_page_image",
+        "adaptation_note": "Авторський перефразований навчальний варіант; правильну літеру звірено з офіційною таблицею УЦОЯО."
+      },
+      "pilot_scope": false,
+      "stimulus_id": "official-nmt24-english-stimulus-brian-may-adapted",
+      "choices": [
+        "he studied mathematics and physics in London",
+        "the singer suggested a new name for the group",
+        "he had to choose between university and touring with the band",
+        "he did not complete the degree until 2007"
+      ],
+      "detailed_explanation": {
+        "given": "Which phrase completes gap 18 in the Brian May passage?",
+        "idea": "Побудова логічного контрасту після сполучника «although».",
+        "steps": [
+          "У тексті сказано: «In the early 1970s he started research in astronomy, but although he collected data for his thesis, (18) ______.»",
+          "Сполучник «although» вимагає контрастного результату: дані він зібрав, але «he did not complete the degree until 2007».",
+          "Граматично ця головна частина має підмет «he» і присудок у минулому часі, що ідеально закриває речення."
+        ],
+        "answer": "D. he did not complete the degree until 2007.",
+        "check": "Ключ звірено з офіційною таблицею УЦОЯО на сторінці 8; уривок перефразовано.",
+        "common_mistake": "Плутанина з вибором між музикою та наукою (пропуск 19), хоча вибір — це вже причина («The reason was simple»), описана в наступному реченні.",
+        "distractor_notes": {
+          "0": "Вивчення математики й фізики стосується бакалаврату в попередньому реченні, а не контрасту до збору даних для дисертації.",
+          "1": "Перейменування гурту ніяк не протиставляється збору астрономічних даних («although he collected data»).",
+          "2": "Необхідність обирати між університетом і турами пояснюється далі як причина («The reason was simple»), а не як протиставлення до збору даних."
+        },
+        "wrong_options": {
+          "0": "Вивчення математики й фізики стосується бакалаврату в попередньому реченні, а не контрасту до збору даних для дисертації.",
+          "1": "Перейменування гурту ніяк не протиставляється збору астрономічних даних («although he collected data»).",
+          "2": "Необхідність обирати між університетом і турами пояснюється далі як причина («The reason was simple»), а не як протиставлення до збору даних."
+        },
+        "explanation_source": "gemini-vektor-OE2, цитати звірено з нашим текстом, Claude 2026-11-16"
+      },
+      "explanation": "Контраст між початком навчання й роком здобуття ступеня показує, що докторський ступінь він отримав лише у 2007 році. Зістав тривалу перерву в навчанні з датою завершення дослідження: ступінь він здобув лише 2007 року.",
+      "error": "Вибрати загальну біографічну інформацію, не пояснивши часовий контраст.",
+      "review_note": "Claude 2026-11-16: у тексті відновлено пропуски (N); у 17–22 варіанти перемішано (ключ був завжди A)."
+    },
+    {
+      "id": "official-nmt24-english-19",
+      "original_number": 19,
+      "format_year": 2024,
+      "points": 1,
+      "max_score": 1,
+      "verified": "key_only",
+      "topic": "eng.reading",
+      "skills": [],
+      "skills_source": "codex_estimate",
+      "difficulty": {
+        "level": "середній",
+        "source": "codex_estimate"
+      },
+      "type": "cloze_choice",
+      "prompt": "Which phrase completes gap 19 in the Brian May passage?",
+      "answer": 1,
+      "hint": "У пропуску 19 йдеться про конфлікт між двома заняттями, коли музичний гурт почав активно виступати.",
+      "source": "ucocyao-nmt-2024-english-demo",
+      "status": "draft",
+      "reviewed_at": null,
+      "purposes": [
+        "practice"
+      ],
+      "error_type": "eng.reading_evidence",
+      "transcription": {
+        "pdf_page": 5,
+        "answer_key_pdf_page": 8,
+        "checked_by": "codex",
+        "method": "adapted_from_page_image",
+        "adaptation_note": "Авторський перефразований навчальний варіант; правильну літеру звірено з офіційною таблицею УЦОЯО."
+      },
+      "pilot_scope": false,
+      "stimulus_id": "official-nmt24-english-stimulus-brian-may-adapted",
+      "choices": [
+        "he studied mathematics and physics in London",
+        "he had to choose between university and touring with the band",
+        "Queen later became a major international rock group",
+        "the group’s lead singer proposed calling it Queen"
+      ],
+      "detailed_explanation": {
+        "given": "Which phrase completes gap 19 in the Brian May passage?",
+        "idea": "Встановлення причинно-наслідкового зв’язку після двокрапки та «as».",
+        "steps": [
+          "Читаємо контекст: «The reason was simple: as the band's concerts and recordings took more and more of his time, (19) ______.»",
+          "Наслідком дефіциту часу стала потреба визначитися з пріоритетами: «he had to choose between university and touring with the band».",
+          "Після підрядної частини з «as» головна частина з «he had to choose...» завершує пояснення, чому дисертацію відклали."
+        ],
+        "answer": "B. he had to choose between university and touring with the band.",
+        "check": "Ключ звірено з офіційною таблицею УЦОЯО на сторінці 8; уривок перефразовано.",
+        "common_mistake": "Дехто ставить у пропуск 19 фразу про 2007 рік, не помічаючи, що про незавершений ступінь уже йшлося в попередньому реченні.",
+        "distractor_notes": {
+          "0": "Навчання в Лондоні відбувалося раніше й не є наслідком зростання кількості концертів і записів.",
+          "2": "Міжнародна слава Queen описується пізніше — уже після зміни назви гурту.",
+          "3": "Пропозиція нової назви не випливає з того, що концерти забирали в Мея дедалі більше часу."
+        },
+        "wrong_options": {
+          "0": "Навчання в Лондоні відбувалося раніше й не є наслідком зростання кількості концертів і записів.",
+          "2": "Міжнародна слава Queen описується пізніше — уже після зміни назви гурту.",
+          "3": "Пропозиція нової назви не випливає з того, що концерти забирали в Мея дедалі більше часу."
+        },
+        "explanation_source": "gemini-vektor-OE2, цитати звірено з нашим текстом, Claude 2026-11-16"
+      },
+      "explanation": "Гурт ставав дедалі зайнятішим, тому Мей мусив обрати між навчанням і музичними гастролями. Після слова so прочитай наслідок щільного графіка гурту: Мей мусив вибирати між університетом і гастролями.",
+      "error": "Переплутати причину рішення з пізнішим результатом кар’єри.",
+      "review_note": "Claude 2026-11-16: у тексті відновлено пропуски (N); у 17–22 варіанти перемішано (ключ був завжди A)."
+    },
+    {
+      "id": "official-nmt24-english-20",
+      "original_number": 20,
+      "format_year": 2024,
+      "points": 1,
+      "max_score": 1,
+      "verified": "key_only",
+      "topic": "eng.reading",
+      "skills": [],
+      "skills_source": "codex_estimate",
+      "difficulty": {
+        "level": "середній",
+        "source": "codex_estimate"
+      },
+      "type": "cloze_choice",
+      "prompt": "Which phrase completes gap 20 in the Brian May passage?",
+      "answer": 3,
+      "hint": "Для пропуску 20 встанови, хто саме запропонував нову назву гурту Smile.",
+      "source": "ucocyao-nmt-2024-english-demo",
+      "status": "draft",
+      "reviewed_at": null,
+      "purposes": [
+        "practice"
+      ],
+      "error_type": "eng.reading_evidence",
+      "transcription": {
+        "pdf_page": 5,
+        "answer_key_pdf_page": 8,
+        "checked_by": "codex",
+        "method": "adapted_from_page_image",
+        "adaptation_note": "Авторський перефразований навчальний варіант; правильну літеру звірено з офіційною таблицею УЦОЯО."
+      },
+      "pilot_scope": false,
+      "stimulus_id": "official-nmt24-english-stimulus-brian-may-adapted",
+      "choices": [
+        "he did not complete the degree until 2007",
+        "he joined a university after his first tour",
+        "he worked out the audience rhythm in “We Will Rock You”",
+        "the group’s lead singer proposed calling it Queen"
+      ],
+      "detailed_explanation": {
+        "given": "Which phrase completes gap 20 in the Brian May passage?",
+        "idea": "Логічна зв’язність тексту через посилання «The new name stayed» у наступному реченні.",
+        "steps": [
+          "У тексті зазначено: «The group was first called Smile, but after it was reorganised, (20) ______. The new name stayed...»",
+          "Оскільки далі згадано «The new name stayed», у пропуску (20) має з’явитися сама нова назва: «the group’s lead singer proposed calling it Queen».",
+          "Це точно поєднує колишню назву «Smile» із появою назви «Queen»."
+        ],
+        "answer": "D. the group’s lead singer proposed calling it Queen.",
+        "check": "Ключ звірено з офіційною таблицею УЦОЯО на сторінці 8; уривок перефразовано.",
+        "common_mistake": "Дехто обирає варіант про 2007 рік або про навчання, не помітивши, що наступне речення «The new name stayed» вимагає, щоб у пропуску з’явилася нова назва гурту.",
+        "distractor_notes": {
+          "0": "Завершення наукового ступеня в 2007 році не пов’язане з реорганізацією гурту «Smile».",
+          "1": "Фраза «he joined a university after his first tour» не називає нової назви гурту, тож наступне речення «The new name stayed» втрачає зв’язок; до того ж Мей навчався ще до слави.",
+          "2": "Ритм пісні «We Will Rock You» є прикладом наукового мислення Мея в кінці абзацу, а не подією реорганізації «Smile»."
+        },
+        "wrong_options": {
+          "0": "Завершення наукового ступеня в 2007 році не пов’язане з реорганізацією гурту «Smile».",
+          "1": "Фраза «he joined a university after his first tour» не називає нової назви гурту, тож наступне речення «The new name stayed» втрачає зв’язок; до того ж Мей навчався ще до слави.",
+          "2": "Ритм пісні «We Will Rock You» є прикладом наукового мислення Мея в кінці абзацу, а не подією реорганізації «Smile»."
+        },
+        "explanation_source": "gemini-vektor-OE2, цитати звірено з нашим текстом, Claude 2026-11-16"
+      },
+      "explanation": "Після реорганізації гурту Smile його вокаліст запропонував назву Queen, а наступне речення «The new name stayed» підтверджує, що в пропуску має з’явитися нова назва. Правильний варіант — D.",
+      "error": "Пов’язати зміну назви з успіхом гурту, а не з конкретною пропозицією.",
+      "review_note": "Claude 2026-11-16: у тексті відновлено пропуски (N); у 17–22 варіанти перемішано (ключ був завжди A).",
+      "content_fix": {
+        "problem": "Дистрактор «the singer suggested a new name for the group» граматично й логічно підходив до пропуску 20 разом із наступним реченням «The new name stayed», тобто завдання мало дві правильні відповіді.",
+        "fix": "Цей дистрактор замінено на «he joined a university after his first tour», який не вводить нової назви; ключ D не змінено.",
+        "by": "claude-agent",
+        "date": "2026-11-18"
+      }
+    },
+    {
+      "id": "official-nmt24-english-21",
+      "original_number": 21,
+      "format_year": 2024,
+      "points": 1,
+      "max_score": 1,
+      "verified": "key_only",
+      "topic": "eng.reading",
+      "skills": [],
+      "skills_source": "codex_estimate",
+      "difficulty": {
+        "level": "середній",
+        "source": "codex_estimate"
+      },
+      "type": "cloze_choice",
+      "prompt": "Which phrase completes gap 21 in the Brian May passage?",
+      "answer": 2,
+      "hint": "У пропуску 21 знайди продовження історії гурту після перейменування.",
+      "source": "ucocyao-nmt-2024-english-demo",
+      "status": "draft",
+      "reviewed_at": null,
+      "purposes": [
+        "practice"
+      ],
+      "error_type": "eng.reading_evidence",
+      "transcription": {
+        "pdf_page": 6,
+        "answer_key_pdf_page": 8,
+        "checked_by": "codex",
+        "method": "adapted_from_page_image",
+        "adaptation_note": "Авторський перефразований навчальний варіант; правильну літеру звірено з офіційною таблицею УЦОЯО."
+      },
+      "pilot_scope": false,
+      "stimulus_id": "official-nmt24-english-stimulus-brian-may-adapted",
+      "choices": [
+        "the singer suggested a new name for the group",
+        "he worked out the audience rhythm in “We Will Rock You”",
+        "Queen later became a major international rock group",
+        "he had to choose between university and touring with the band"
+      ],
+      "detailed_explanation": {
+        "given": "Which phrase completes gap 21 in the Brian May passage?",
+        "idea": "Хронологічне розгортання подій після обставин часу «over the following years».",
+        "steps": [
+          "Речення з тексту: «The new name stayed, and over the following years (21) ______.»",
+          "Часовий орієнтир «over the following years» вимагає опису тривалого успіху гурту: «Queen later became a major international rock group».",
+          "Разом це логічно переходить до впливу Мея вже в межах відомого рок-гурту."
+        ],
+        "answer": "C. Queen later became a major international rock group.",
+        "check": "Ключ звірено з офіційною таблицею УЦОЯО на сторінці 8; уривок перефразовано.",
+        "common_mistake": "Помилковий вибір загальної фрази про нову назву («the singer suggested...»), яка дублює вже сказане.",
+        "distractor_notes": {
+          "0": "Пропозиція назви вже відбулася перед словами «The new name stayed».",
+          "1": "Ритм однієї композиції «We Will Rock You» є окремим прикладом, який вводиться лише в наступному реченні після слів «for example».",
+          "3": "Дилема між університетом і гастролями належить до раннього періоду, а не до років після утвердження назви."
+        },
+        "wrong_options": {
+          "0": "Пропозиція назви вже відбулася перед словами «The new name stayed».",
+          "1": "Ритм однієї композиції «We Will Rock You» є окремим прикладом, який вводиться лише в наступному реченні після слів «for example».",
+          "3": "Дилема між університетом і гастролями належить до раннього періоду, а не до років після утвердження назви."
+        },
+        "explanation_source": "gemini-vektor-OE2, цитати звірено з нашим текстом, Claude 2026-11-16"
+      },
+      "explanation": "Після зміни назви гурт Queen став одним із провідних рок-гуртів; це відповідає варіанту C. Після зміни назви в тексті йдеться про подальшу міжнародну популярність гурту.",
+      "error": "Повторити попередню подію замість завершити послідовність результатом.",
+      "review_note": "Claude 2026-11-16: у тексті відновлено пропуски (N); у 17–22 варіанти перемішано (ключ був завжди A)."
+    },
+    {
+      "id": "official-nmt24-english-22",
+      "original_number": 22,
+      "format_year": 2024,
+      "points": 1,
+      "max_score": 1,
+      "verified": "key_only",
+      "topic": "eng.reading",
+      "skills": [],
+      "skills_source": "codex_estimate",
+      "difficulty": {
+        "level": "середній",
+        "source": "codex_estimate"
+      },
+      "type": "cloze_choice",
+      "prompt": "Which phrase completes gap 22 in the Brian May passage?",
+      "answer": 1,
+      "hint": "У пропуску 22 пов’яжи наукові знання Мея з конкретним ритмом, який слухачі виконують разом.",
+      "source": "ucocyao-nmt-2024-english-demo",
+      "status": "draft",
+      "reviewed_at": null,
+      "purposes": [
+        "practice"
+      ],
+      "error_type": "eng.reading_evidence",
+      "transcription": {
+        "pdf_page": 6,
+        "answer_key_pdf_page": 8,
+        "checked_by": "codex",
+        "method": "adapted_from_page_image",
+        "adaptation_note": "Авторський перефразований навчальний варіант; правильну літеру звірено з офіційною таблицею УЦОЯО."
+      },
+      "pilot_scope": false,
+      "stimulus_id": "official-nmt24-english-stimulus-brian-may-adapted",
+      "choices": [
+        "he had to choose between university and touring with the band",
+        "he worked out the audience rhythm in “We Will Rock You”",
+        "he joined a university after his first tour",
+        "he studied mathematics and physics in London"
+      ],
+      "detailed_explanation": {
+        "given": "Which phrase completes gap 22 in the Brian May passage?",
+        "idea": "Добір конкретного прикладу після вставної конструкції «for example».",
+        "steps": [
+          "Фінальне речення: «Even in music May's scientific mind proved useful: for example, (22) ______.»",
+          "Після «for example» потрібна ілюстрація застосування його математичних/фізичних знань у творчості: «he worked out the audience rhythm in “We Will Rock You”».",
+          "Граматично це повне просте речення, яке чудово завершує абзац."
+        ],
+        "answer": "B. he worked out the audience rhythm in “We Will Rock You”.",
+        "check": "Ключ звірено з офіційною таблицею УЦОЯО на сторінці 8; уривок перефразовано.",
+        "common_mistake": "Складнощі виникають, якщо не простежити зв’язок між «scientific mind» і розрахунком ритму стадіонної композиції.",
+        "distractor_notes": {
+          "0": "Вибір між університетом і туром — це життєва дилема, а не приклад користі наукового мислення в музиці.",
+          "2": "Вступ до університету після туру не відповідає дійсній послідовності подій у тексті.",
+          "3": "Навчання математики й фізики в Лондоні описує студентські роки, а не музичний приклад."
+        },
+        "wrong_options": {
+          "0": "Вибір між університетом і туром — це життєва дилема, а не приклад користі наукового мислення в музиці.",
+          "2": "Вступ до університету після туру не відповідає дійсній послідовності подій у тексті.",
+          "3": "Навчання математики й фізики в Лондоні описує студентські роки, а не музичний приклад."
+        },
+        "explanation_source": "gemini-vektor-OE2, цитати звірено з нашим текстом, Claude 2026-11-16"
+      },
+      "explanation": "Науковий досвід став у пригоді, коли Мей розрахував ритмічний ефект із пісні “We Will Rock You”. Приклад із фізикою стосується ритму пісні We Will Rock You, а не навчання чи гастролей Мея.",
+      "error": "Не пов’язати приклад із безпосередньою згадкою про розрахунки.",
+      "review_note": "Claude 2026-11-16: у тексті відновлено пропуски (N); у 17–22 варіанти перемішано (ключ був завжди A)."
+    },
+    {
+      "id": "official-nmt24-english-23",
+      "original_number": 23,
+      "format_year": 2024,
+      "points": 1,
+      "max_score": 1,
+      "verified": "key_only",
+      "topic": "eng.reading",
+      "skills": [],
+      "skills_source": "codex_estimate",
+      "difficulty": {
+        "level": "середній",
+        "source": "codex_estimate"
+      },
+      "type": "cloze_choice",
+      "prompt": "Choose the correct word for gap 23.",
+      "answer": 0,
+      "hint": "Перевір, чи речення описує популярність футболки зараз, чи лише її минулу історію.",
+      "source": "ucocyao-nmt-2024-english-demo",
+      "status": "draft",
+      "reviewed_at": null,
+      "purposes": [
+        "practice"
+      ],
+      "error_type": "eng.reading_evidence",
+      "transcription": {
+        "pdf_page": 6,
+        "answer_key_pdf_page": 8,
+        "checked_by": "codex",
+        "method": "adapted_from_page_image",
+        "adaptation_note": "Авторський перефразований навчальний варіант; правильну літеру звірено з офіційною таблицею УЦОЯО."
+      },
+      "pilot_scope": false,
+      "stimulus_id": "official-nmt24-english-stimulus-tshirt-adapted",
+      "choices": [
+        "remains",
+        "goes",
+        "continues",
+        "leaves"
+      ],
+      "detailed_explanation": {
+        "given": "Choose the correct word for gap 23.",
+        "idea": "Граматичне поєднання дієслова-зв’язки з іменною частиною «one of the most popular pieces of clothing».",
+        "steps": [
+          "У тексті сказано: «The T-shirt (23) ______ one of the most popular pieces of clothing today.»",
+          "Перед іменниковою групою «one of the most popular pieces...» без прийменника потрібне дієслово-зв’язка в теперішньому часі — «remains» (залишається).",
+          "Форма «remains» узгоджується з підметом в однині «The T-shirt» та прислівником «today»."
+        ],
+        "answer": "A. remains.",
+        "check": "Ключ звірено з офіційною таблицею УЦОЯО на сторінці 8; текст переказаний.",
+        "common_mistake": "Учні іноді обирають «continues», забуваючи, що після «continues» зазвичай іде інфінітив із «to» («continues to be»), а не одразу «one of...».",
+        "distractor_notes": {
+          "1": "«goes» не вживається як дієслово-зв’язка перед «one of the most popular pieces».",
+          "2": "«continues» без частки «to be» не керує іменною групою статусу в цьому контексті.",
+          "3": "«leaves» (залишає/йде) вимагає іншого змісту та прямого додатка, що не пасує до «one of the most popular»."
+        },
+        "wrong_options": {
+          "1": "«goes» не вживається як дієслово-зв’язка перед «one of the most popular pieces».",
+          "2": "«continues» без частки «to be» не керує іменною групою статусу в цьому контексті.",
+          "3": "«leaves» (залишає/йде) вимагає іншого змісту та прямого додатка, що не пасує до «one of the most popular»."
+        },
+        "explanation_source": "gemini-vektor-OE2, цитати звірено з нашим текстом, Claude 2026-11-16"
+      },
+      "explanation": "Футболка й сьогодні залишається одним із найпопулярніших предметів одягу. Перед іменною групою one of the most popular pieces of clothing потрібне дієслово-зв’язка remains («залишається»); continues вимагало б to be. Правильний варіант — A.",
+      "error": "Підставити слово за загальною темою одягу, не перевіривши граматичну конструкцію та сполучуваність.",
+      "review_note": "Claude 2026-11-16: у тексті відновлено пропуски (N); у 17–22 варіанти перемішано (ключ був завжди A)."
+    },
+    {
+      "id": "official-nmt24-english-24",
+      "original_number": 24,
+      "format_year": 2024,
+      "points": 1,
+      "max_score": 1,
+      "verified": "key_only",
+      "topic": "eng.reading",
+      "skills": [],
+      "skills_source": "codex_estimate",
+      "difficulty": {
+        "level": "середній",
+        "source": "codex_estimate"
+      },
+      "type": "cloze_choice",
+      "prompt": "Choose the correct word to complete gap 24.",
+      "answer": 2,
+      "hint": "Перед пропуском названо Першу світову війну; визнач, як англійська позначає подію, що відбувалася в цей період.",
+      "source": "ucocyao-nmt-2024-english-demo",
+      "status": "draft",
+      "reviewed_at": null,
+      "purposes": [
+        "practice"
+      ],
+      "error_type": "eng.reading_evidence",
+      "transcription": {
+        "pdf_page": 6,
+        "answer_key_pdf_page": 8,
+        "checked_by": "codex",
+        "method": "adapted_from_page_image",
+        "adaptation_note": "Авторський перефразований навчальний варіант; правильну літеру звірено з офіційною таблицею УЦОЯО."
+      },
+      "pilot_scope": false,
+      "stimulus_id": "official-nmt24-english-stimulus-tshirt-adapted",
+      "choices": [
+        "at",
+        "on",
+        "during",
+        "for"
+      ],
+      "detailed_explanation": {
+        "given": "Choose the correct word to complete gap 24.",
+        "idea": "Уживання прийменника «during» із тривалими історичними періодами.",
+        "steps": [
+          "Контекст першого речення: «Its American story began (24) ______ the First World War, when soldiers found a light cotton undershirt more comfortable in hot weather than wool.»",
+          "Для позначення періоду, упродовж якого розгорталася подія («the First World War»), нормативним є прийменник «during» (під час)."
+        ],
+        "answer": "C. during.",
+        "check": "Ключ звірено з офіційною таблицею УЦОЯО на сторінці 8; текст переказаний.",
+        "common_mistake": "Плутанина з прийменником «for», який вказує на тривалість («for four years»), а не на назву події.",
+        "distractor_notes": {
+          "0": "«at» використовується з точним часом або короткими святами («at Christmas»), а не з багаторічною війною.",
+          "1": "«on» поєднується з днями та датами, тому перед «the First World War» не ставиться.",
+          "3": "«for» передає тривалість дії (скільки часу), а не відповідь на питання «коли саме»."
+        },
+        "wrong_options": {
+          "0": "«at» використовується з точним часом або короткими святами («at Christmas»), а не з багаторічною війною.",
+          "1": "«on» поєднується з днями та датами, тому перед «the First World War» не ставиться.",
+          "3": "«for» передає тривалість дії (скільки часу), а не відповідь на питання «коли саме»."
+        },
+        "explanation_source": "gemini-vektor-OE2, цитати звірено з нашим текстом, Claude 2026-11-16"
+      },
+      "explanation": "Уривок пов’язує розвиток футболки у США з періодом Першої світової війни. Для позначення періоду після began потрібен прийменник during. Йдеться про часовий проміжок, а не конкретну дату чи тривалість; тому обираємо during.",
+      "error": "Підставити слово за загальною темою одягу, не перевіривши граматичну конструкцію та сполучуваність.",
+      "review_note": "Claude 2026-11-16: у тексті відновлено пропуски (N); у 17–22 варіанти перемішано (ключ був завжди A)."
+    },
+    {
+      "id": "official-nmt24-english-25",
+      "original_number": 25,
+      "format_year": 2024,
+      "points": 1,
+      "max_score": 1,
+      "verified": "key_only",
+      "topic": "eng.reading",
+      "skills": [],
+      "skills_source": "codex_estimate",
+      "difficulty": {
+        "level": "середній",
+        "source": "codex_estimate"
+      },
+      "type": "cloze_choice",
+      "prompt": "Choose the correct word for gap 25.",
+      "answer": 1,
+      "hint": "У реченні про футболку шукай слово, яке називає її характерну особливість або зовнішній задум.",
+      "source": "ucocyao-nmt-2024-english-demo",
+      "status": "draft",
+      "reviewed_at": null,
+      "purposes": [
+        "practice"
+      ],
+      "error_type": "eng.reading_evidence",
+      "transcription": {
+        "pdf_page": 6,
+        "answer_key_pdf_page": 8,
+        "checked_by": "codex",
+        "method": "adapted_from_page_image",
+        "adaptation_note": "Авторський перефразований навчальний варіант; правильну літеру звірено з офіційною таблицею УЦОЯО."
+      },
+      "pilot_scope": false,
+      "stimulus_id": "official-nmt24-english-stimulus-tshirt-adapted",
+      "choices": [
+        "colour",
+        "design",
+        "fashion",
+        "print"
+      ],
+      "detailed_explanation": {
+        "given": "Choose the correct word for gap 25.",
+        "idea": "Лексична точність: слово, яке описує форму та крій одягу.",
+        "steps": [
+          "У тексті зазначено: «The simple (25) ______ of the garment, which looks like the letter T, gave it its name.»",
+          "Оскільки йдеться про вигляд виробу («looks like the letter T»), правильним іменником є «design» (крій/конструкція).",
+          "Саме простий Т-подібний крій дав речі її назву."
+        ],
+        "answer": "B. design.",
+        "check": "Ключ звірено з офіційною таблицею УЦОЯО на сторінці 8; текст переказаний.",
+        "common_mistake": "Інколи обирають «fashion», але слово «fashion» означає моду загалом, а не силует конкретного предмета одягу.",
+        "distractor_notes": {
+          "0": "«colour» (колір) не пояснює, чому одяг нагадує літеру T.",
+          "2": "«fashion» стосується стилю й тенденцій, а не геометричної форми сорочки.",
+          "3": "«print» (малюнок на тканині) з’являється пізніше в тексті («screen printing»), а не визначає Т-подібний силует."
+        },
+        "wrong_options": {
+          "0": "«colour» (колір) не пояснює, чому одяг нагадує літеру T.",
+          "2": "«fashion» стосується стилю й тенденцій, а не геометричної форми сорочки.",
+          "3": "«print» (малюнок на тканині) з’являється пізніше в тексті («screen printing»), а не визначає Т-подібний силует."
+        },
+        "explanation_source": "gemini-vektor-OE2, цитати звірено з нашим текстом, Claude 2026-11-16"
+      },
+      "explanation": "Простий крій пояснює назву футболки: потрібне слово design — «дизайн, конструкція». Обери назву форми й конструкції виробу; текст пояснює назву саме його простим кроєм.",
+      "error": "Підставити слово за загальною темою одягу, не перевіривши граматичну конструкцію та сполучуваність.",
+      "review_note": "Claude 2026-11-16: у тексті відновлено пропуски (N); у 17–22 варіанти перемішано (ключ був завжди A)."
+    },
+    {
+      "id": "official-nmt24-english-26",
+      "original_number": 26,
+      "format_year": 2024,
+      "points": 1,
+      "max_score": 1,
+      "verified": "key_only",
+      "topic": "eng.reading",
+      "skills": [],
+      "skills_source": "codex_estimate",
+      "difficulty": {
+        "level": "середній",
+        "source": "codex_estimate"
+      },
+      "type": "cloze_choice",
+      "prompt": "Choose the correct word for gap 26.",
+      "answer": 0,
+      "hint": "Яке слово утворює з commercial стале сполучення про вдалий результат на ринку й може стояти після артикля a?",
+      "source": "ucocyao-nmt-2024-english-demo",
+      "status": "draft",
+      "reviewed_at": null,
+      "purposes": [
+        "practice"
+      ],
+      "error_type": "eng.reading_evidence",
+      "transcription": {
+        "pdf_page": 6,
+        "answer_key_pdf_page": 8,
+        "checked_by": "codex",
+        "method": "adapted_from_page_image",
+        "adaptation_note": "Авторський перефразований навчальний варіант; правильну літеру звірено з офіційною таблицею УЦОЯО."
+      },
+      "pilot_scope": false,
+      "stimulus_id": "official-nmt24-english-stimulus-tshirt-adapted",
+      "choices": [
+        "success",
+        "profit",
+        "income",
+        "progress"
+      ],
+      "detailed_explanation": {
+        "given": "Choose the correct word for gap 26.",
+        "idea": "Колокація «commercial success» для опису ринкового результату.",
+        "steps": [
+          "Читаємо в тексті: «Later, tie-dye and screen printing turned the shirt into a commercial (26) ______.»",
+          "Після прикметника «commercial» та артикля «a» вживається злічуваний у цьому контексті іменник «success» — «a commercial success» (комерційний успіх).",
+          "Конструкція «turn something into a commercial success» є усталеною в англійській мові."
+        ],
+        "answer": "A. success.",
+        "check": "Ключ звірено з офіційною таблицею УЦОЯО на сторінці 8; текст переказаний.",
+        "common_mistake": "Часто обирають «profit» або «income» через слово «commercial», але з «a commercial ...» усталеним є саме «success».",
+        "distractor_notes": {
+          "1": "«profit» (прибуток) зазвичай не поєднується з «turned the shirt into a commercial...» для характеристики явища.",
+          "2": "«income» (дохід) позначає надходження грошей людини чи компанії, а не статус популярного товару.",
+          "3": "«progress» є незлічуваним іменником і не вживається після неозначеного артикля «a»."
+        },
+        "wrong_options": {
+          "1": "«profit» (прибуток) зазвичай не поєднується з «turned the shirt into a commercial...» для характеристики явища.",
+          "2": "«income» (дохід) позначає надходження грошей людини чи компанії, а не статус популярного товару.",
+          "3": "«progress» є незлічуваним іменником і не вживається після неозначеного артикля «a»."
+        },
+        "explanation_source": "gemini-vektor-OE2, цитати звірено з нашим текстом, Claude 2026-11-16"
+      },
+      "explanation": "Друк і фарбування сприяли комерційному успіху футболки; у пропуску потрібне success. Відрізни успіх товару на ринку від прибутку, доходу чи загального поступу.",
+      "error": "Підставити слово за загальною темою одягу, не перевіривши граматичну конструкцію та сполучуваність.",
+      "review_note": "Claude 2026-11-16: у тексті відновлено пропуски (N); у 17–22 варіанти перемішано (ключ був завжди A)."
+    },
+    {
+      "id": "official-nmt24-english-27",
+      "original_number": 27,
+      "format_year": 2024,
+      "points": 1,
+      "max_score": 1,
+      "verified": "key_only",
+      "topic": "eng.reading",
+      "skills": [],
+      "skills_source": "codex_estimate",
+      "difficulty": {
+        "level": "середній",
+        "source": "codex_estimate"
+      },
+      "type": "cloze_choice",
+      "prompt": "Choose the correct word for gap 27.",
+      "answer": 1,
+      "hint": "Після пропуску стоїть into fashion: яке дієслово утворює з цими словами сталий вислів «увійти в моду»?",
+      "source": "ucocyao-nmt-2024-english-demo",
+      "status": "draft",
+      "reviewed_at": null,
+      "purposes": [
+        "practice"
+      ],
+      "error_type": "eng.reading_evidence",
+      "transcription": {
+        "pdf_page": 6,
+        "answer_key_pdf_page": 8,
+        "checked_by": "codex",
+        "method": "adapted_from_page_image",
+        "adaptation_note": "Авторський перефразований навчальний варіант; правильну літеру звірено з офіційною таблицею УЦОЯО."
+      },
+      "pilot_scope": false,
+      "stimulus_id": "official-nmt24-english-stimulus-tshirt-adapted",
+      "choices": [
+        "went",
+        "came",
+        "moved",
+        "entered"
+      ],
+      "detailed_explanation": {
+        "given": "Choose the correct word for gap 27.",
+        "idea": "Знання фразової колокації «come into fashion» (увійти в моду).",
+        "steps": [
+          "Останнє речення тексту: «New printing techniques led to many variations, and sleeveless and V-neck styles soon (27) ______ into fashion.»",
+          "Для позначення того, що стиль став модним, в англійській мові використовується вираз «come into fashion» (у минулому часі — «came into fashion»)."
+        ],
+        "answer": "B. came.",
+        "check": "Ключ звірено з офіційною таблицею УЦОЯО на сторінці 8; текст переказаний.",
+        "common_mistake": "Під впливом українського «увійшли в моду» учні часто обирають «entered», не помічаючи прийменник «into» після пропуску.",
+        "distractor_notes": {
+          "0": "«went» утворює протилежний вираз «go out of fashion» (вийти з моди), але не поєднується з «into fashion».",
+          "2": "«moved» не використовується у сталому словосполученні зі словами «into fashion».",
+          "3": "«entered» вимагає прямого додатка без прийменника «into» у прямому вживанні й не є стандартною колокацією з «fashion»."
+        },
+        "wrong_options": {
+          "0": "«went» утворює протилежний вираз «go out of fashion» (вийти з моди), але не поєднується з «into fashion».",
+          "2": "«moved» не використовується у сталому словосполученні зі словами «into fashion».",
+          "3": "«entered» вимагає прямого додатка без прийменника «into» у прямому вживанні й не є стандартною колокацією з «fashion»."
+        },
+        "explanation_source": "gemini-vektor-OE2, цитати звірено з нашим текстом, Claude 2026-11-16"
+      },
+      "explanation": "У сталому вислові came into fashion слово came означає «увійшло в моду». Перевір усталену сполуку came into fashion; інші дієслова не утворюють тут природного вислову.",
+      "error": "Підставити слово за загальною темою одягу, не перевіривши граматичну конструкцію та сполучуваність.",
+      "review_note": "Claude 2026-11-16: у тексті відновлено пропуски (N); у 17–22 варіанти перемішано (ключ був завжди A)."
+    },
+    {
+      "id": "official-nmt24-english-28",
+      "original_number": 28,
+      "format_year": 2024,
+      "points": 1,
+      "max_score": 1,
+      "verified": "key_only",
+      "topic": "eng.reading",
+      "skills": [],
+      "skills_source": "codex_estimate",
+      "difficulty": {
+        "level": "середній",
+        "source": "codex_estimate"
+      },
+      "type": "cloze_choice",
+      "prompt": "In the lighthouse passage, which form fits gap 28?",
+      "answer": 1,
+      "hint": "Обставина In the nineteenth century називає завершений період у минулому; визнач, яка форма може бути присудком.",
+      "source": "ucocyao-nmt-2024-english-demo",
+      "status": "draft",
+      "reviewed_at": null,
+      "purposes": [
+        "practice"
+      ],
+      "error_type": "eng.reading_evidence",
+      "transcription": {
+        "pdf_page": 7,
+        "answer_key_pdf_page": 8,
+        "checked_by": "codex",
+        "method": "adapted_from_page_image",
+        "adaptation_note": "Авторський перефразований навчальний варіант; правильну літеру звірено з офіційною таблицею УЦОЯО."
+      },
+      "pilot_scope": false,
+      "stimulus_id": "official-nmt24-english-stimulus-lighthouse-adapted",
+      "choices": [
+        "has looked",
+        "looked",
+        "looks",
+        "looking"
+      ],
+      "detailed_explanation": {
+        "given": "In the lighthouse passage, which form fits gap 28?",
+        "idea": "Вибір минулого простого часу за наявності точного вказівника минулого періоду.",
+        "steps": [
+          "Перше речення: «In the nineteenth century, the engineer Robert Stevenson (28) ______ for a way to make his lighthouse different from a nearby one.»",
+          "Обставина «In the nineteenth century» чітко фіксує завершений минулий період, тому потрібна форма минулого простого часу — «looked»."
+        ],
+        "answer": "B. looked.",
+        "check": "Відповідь звірено з офіційним ключем УЦОЯО на сторінці 8; текст перефразовано.",
+        "common_mistake": "Плутанина між «looked» та «has looked» у тих, хто не звертає уваги на закритий часовий маркер XIX століття.",
+        "distractor_notes": {
+          "0": "«has looked» (теперішній доконаний час) не можна вживати із завершеним минулим часом «In the nineteenth century».",
+          "2": "«looks» позначає теперішній час, що суперечить даті події в XIX столітті.",
+          "3": "«looking» без допоміжного дієслова не може виступати самостійним присудком речення."
+        },
+        "wrong_options": {
+          "0": "«has looked» (теперішній доконаний час) не можна вживати із завершеним минулим часом «In the nineteenth century».",
+          "2": "«looks» позначає теперішній час, що суперечить даті події в XIX столітті.",
+          "3": "«looking» без допоміжного дієслова не може виступати самостійним присудком речення."
+        },
+        "explanation_source": "gemini-vektor-OE2, цитати звірено з нашим текстом, Claude 2026-11-16"
+      },
+      "explanation": "Уривок описує пошуки інженера в XIX столітті — завершену подію в минулому. Тому потрібна форма looked. Часовий орієнтир указує на Past Simple; обери особову форму дієслова.",
+      "error": "Вибрати граматичну форму за окремим словом, не врахувавши роль підмета та структуру речення.",
+      "review_note": "Claude 2026-11-16: у тексті відновлено пропуски (N); у 17–22 варіанти перемішано (ключ був завжди A)."
+    },
+    {
+      "id": "official-nmt24-english-29",
+      "original_number": 29,
+      "format_year": 2024,
+      "points": 1,
+      "max_score": 1,
+      "verified": "key_only",
+      "topic": "eng.reading",
+      "skills": [],
+      "skills_source": "codex_estimate",
+      "difficulty": {
+        "level": "середній",
+        "source": "codex_estimate"
+      },
+      "type": "cloze_choice",
+      "prompt": "In the lighthouse passage, which form fits gap 29?",
+      "answer": 3,
+      "hint": "Пропуск стоїть перед glass filters: потрібне означення, яке описує вже забарвлене скло.",
+      "source": "ucocyao-nmt-2024-english-demo",
+      "status": "draft",
+      "reviewed_at": null,
+      "purposes": [
+        "practice"
+      ],
+      "error_type": "eng.reading_evidence",
+      "transcription": {
+        "pdf_page": 7,
+        "answer_key_pdf_page": 8,
+        "checked_by": "codex",
+        "method": "adapted_from_page_image",
+        "adaptation_note": "Авторський перефразований навчальний варіант; правильну літеру звірено з офіційною таблицею УЦОЯО."
+      },
+      "pilot_scope": false,
+      "stimulus_id": "official-nmt24-english-stimulus-lighthouse-adapted",
+      "choices": [
+        "colourant",
+        "colours",
+        "colouring",
+        "coloured"
+      ],
+      "detailed_explanation": {
+        "given": "In the lighthouse passage, which form fits gap 29?",
+        "idea": "Утворення прикметника від дієслова/іменника за допомогою дієприкметника минулого часу.",
+        "steps": [
+          "Речення з тексту: «He tested several (29) ______ glass filters and found that red light could (30) ______ from the greatest distance.»",
+          "Перед іменниковою групою «glass filters» потрібне означення, яке описує забарвлене скло — прикметниковий дієприкметник «coloured» (кольорові/забарвлені)."
+        ],
+        "answer": "D. coloured.",
+        "check": "Відповідь звірено з офіційним ключем УЦОЯО на сторінці 8; текст перефразовано.",
+        "common_mistake": "Спроба поставити іменник у множині «colours» перед «glass filters».",
+        "distractor_notes": {
+          "0": "«colourant» означає барвник (речовину), а не властивість скляних фільтрів.",
+          "1": "«colours» — іменник у множині, який у позиції означення перед «glass filters» граматично не вживається.",
+          "2": "«colouring» вказує на процес забарвлення або засіб для нього, а не на готові кольорові фільтри."
+        },
+        "wrong_options": {
+          "0": "«colourant» означає барвник (речовину), а не властивість скляних фільтрів.",
+          "1": "«colours» — іменник у множині, який у позиції означення перед «glass filters» граматично не вживається.",
+          "2": "«colouring» вказує на процес забарвлення або засіб для нього, а не на готові кольорові фільтри."
+        },
+        "explanation_source": "gemini-vektor-OE2, цитати звірено з нашим текстом, Claude 2026-11-16"
+      },
+      "explanation": "Перед glass filters потрібне означення-прикметник coloured — «кольорові, забарвлені»; інші слова позначають речовину, процес або є іменником у множині. Правильний варіант — D.",
+      "error": "Вибрати граматичну форму за окремим словом, не врахувавши роль підмета та структуру речення.",
+      "review_note": "Claude 2026-11-16: у тексті відновлено пропуски (N); у 17–22 варіанти перемішано (ключ був завжди A)."
+    },
+    {
+      "id": "official-nmt24-english-30",
+      "original_number": 30,
+      "format_year": 2024,
+      "points": 1,
+      "max_score": 1,
+      "verified": "key_only",
+      "topic": "eng.reading",
+      "skills": [],
+      "skills_source": "codex_estimate",
+      "difficulty": {
+        "level": "середній",
+        "source": "codex_estimate"
+      },
+      "type": "cloze_choice",
+      "prompt": "In the lighthouse passage, which form fits gap 30?",
+      "answer": 1,
+      "hint": "Після модального could визнач, чи червоне світло саме бачить, чи його бачать здалеку.",
+      "source": "ucocyao-nmt-2024-english-demo",
+      "status": "draft",
+      "reviewed_at": null,
+      "purposes": [
+        "practice"
+      ],
+      "error_type": "eng.reading_evidence",
+      "transcription": {
+        "pdf_page": 7,
+        "answer_key_pdf_page": 8,
+        "checked_by": "codex",
+        "method": "adapted_from_page_image",
+        "adaptation_note": "Авторський перефразований навчальний варіант; правильну літеру звірено з офіційною таблицею УЦОЯО."
+      },
+      "pilot_scope": false,
+      "stimulus_id": "official-nmt24-english-stimulus-lighthouse-adapted",
+      "choices": [
+        "see",
+        "be seen",
+        "have seen",
+        "be seeing"
+      ],
+      "detailed_explanation": {
+        "given": "In the lighthouse passage, which form fits gap 30?",
+        "idea": "Вживання пасивного інфінітива після модального дієслова.",
+        "steps": [
+          "У другій частині речення сказано: «found that red light could (30) ______ from the greatest distance.»",
+          "Підмет «red light» не може сам нікого бачити — його бачать здалеку. Тому після «could» потрібен пасивний інфінітив без «to»: «be seen»."
+        ],
+        "answer": "B. be seen.",
+        "check": "Відповідь звірено з офіційним ключем УЦОЯО на сторінці 8; текст перефразовано.",
+        "common_mistake": "Нерідко обирають активну форму «see», не перевіряючи, чи виконує підмет «red light» дію сам.",
+        "distractor_notes": {
+          "0": "«see» є активним станом і означало б, що червоне світло саме дивиться.",
+          "2": "«have seen» також має активний стан і позначає минулу дію, що не пасує до «red light».",
+          "3": "«be seeing» — тривалий активний інфінітив, який неможливий для неістоти «red light»."
+        },
+        "wrong_options": {
+          "0": "«see» є активним станом і означало б, що червоне світло саме дивиться.",
+          "2": "«have seen» також має активний стан і позначає минулу дію, що не пасує до «red light».",
+          "3": "«be seeing» — тривалий активний інфінітив, який неможливий для неістоти «red light»."
+        },
+        "explanation_source": "gemini-vektor-OE2, цитати звірено з нашим текстом, Claude 2026-11-16"
+      },
+      "explanation": "Світло можуть бачити моряки: воно саме є об’єктом спостереження. Після could потрібен пасивний інфінітив be seen. Оскільки світло не спостерігає, а його спостерігають, обирай пасивну форму.",
+      "error": "Вибрати граматичну форму за окремим словом, не врахувавши роль підмета та структуру речення.",
+      "review_note": "Claude 2026-11-16: у тексті відновлено пропуски (N); у 17–22 варіанти перемішано (ключ був завжди A)."
+    },
+    {
+      "id": "official-nmt24-english-31",
+      "original_number": 31,
+      "format_year": 2024,
+      "points": 1,
+      "max_score": 1,
+      "verified": "key_only",
+      "topic": "eng.reading",
+      "skills": [],
+      "skills_source": "codex_estimate",
+      "difficulty": {
+        "level": "середній",
+        "source": "codex_estimate"
+      },
+      "type": "cloze_choice",
+      "prompt": "In the lighthouse passage, which form fits gap 31?",
+      "answer": 0,
+      "hint": "Після chose red треба пояснити, навіщо обрали цей колір: яка форма дієслова виражає мету («щоб позначити»)?",
+      "source": "ucocyao-nmt-2024-english-demo",
+      "status": "draft",
+      "reviewed_at": null,
+      "purposes": [
+        "practice"
+      ],
+      "error_type": "eng.reading_evidence",
+      "transcription": {
+        "pdf_page": 7,
+        "answer_key_pdf_page": 8,
+        "checked_by": "codex",
+        "method": "adapted_from_page_image",
+        "adaptation_note": "Авторський перефразований навчальний варіант; правильну літеру звірено з офіційною таблицею УЦОЯО."
+      },
+      "pilot_scope": false,
+      "stimulus_id": "official-nmt24-english-stimulus-lighthouse-adapted",
+      "choices": [
+        "to mark",
+        "marked",
+        "mark",
+        "was marked"
+      ],
+      "detailed_explanation": {
+        "given": "In the lighthouse passage, which form fits gap 31?",
+        "idea": "Вираження мети за допомогою інфінітива з часткою «to».",
+        "steps": [
+          "Читаємо речення: «Later, maritime authorities chose red (31) ______ the left, or port, side of ships, and green for the right, or starboard, side.»",
+          "Щоб пояснити, навіщо обрали червоний колір (для позначення лівого борту), вживається інфінітив мети з часткою «to» — «to mark»."
+        ],
+        "answer": "A. to mark.",
+        "check": "Відповідь звірено з офіційним ключем УЦОЯО на сторінці 8; текст перефразовано.",
+        "common_mistake": "Учні іноді ставлять «marked» або голий інфінітив «mark», пропускаючи необхідний показник мети «to».",
+        "distractor_notes": {
+          "1": "«marked» може бути минулим часом або пасивним дієприкметником, але не виражає мету після «chose red».",
+          "2": "«mark» без частки «to» не приєднується до «chose red» у ролі обставини мети.",
+          "3": "«was marked» має власне особове дієслово в пасиві, яке не може стояти без сполучника після прямого додатка «red»."
+        },
+        "wrong_options": {
+          "1": "«marked» може бути минулим часом або пасивним дієприкметником, але не виражає мету після «chose red».",
+          "2": "«mark» без частки «to» не приєднується до «chose red» у ролі обставини мети.",
+          "3": "«was marked» має власне особове дієслово в пасиві, яке не може стояти без сполучника після прямого додатка «red»."
+        },
+        "explanation_source": "gemini-vektor-OE2, цитати звірено з нашим текстом, Claude 2026-11-16"
+      },
+      "explanation": "Сигнал запровадили, щоб позначити лівий борт. Мета дії виражається інфінітивом to mark. Після опису мети потрібен інфінітив із to.",
+      "error": "Вибрати граматичну форму за окремим словом, не врахувавши роль підмета та структуру речення.",
+      "review_note": "Claude 2026-11-16: у тексті відновлено пропуски (N); у 17–22 варіанти перемішано (ключ був завжди A)."
+    },
+    {
+      "id": "official-nmt24-english-32",
+      "original_number": 32,
+      "format_year": 2024,
+      "points": 1,
+      "max_score": 1,
+      "verified": "key_only",
+      "topic": "eng.reading",
+      "skills": [],
+      "skills_source": "codex_estimate",
+      "difficulty": {
+        "level": "середній",
+        "source": "codex_estimate"
+      },
+      "type": "cloze_choice",
+      "prompt": "For blank 32 in the lighthouse passage, select the suitable determiner.",
+      "answer": 1,
+      "hint": "Після пропуску стоїть іменник у множині transport systems: яке слово може стояти перед ним як означення «інші»?",
+      "source": "ucocyao-nmt-2024-english-demo",
+      "status": "draft",
+      "reviewed_at": null,
+      "purposes": [
+        "practice"
+      ],
+      "error_type": "eng.reading_evidence",
+      "transcription": {
+        "pdf_page": 7,
+        "answer_key_pdf_page": 8,
+        "checked_by": "codex",
+        "method": "adapted_from_page_image",
+        "adaptation_note": "Авторський перефразований навчальний варіант; правильну літеру звірено з офіційною таблицею УЦОЯО."
+      },
+      "pilot_scope": false,
+      "stimulus_id": "official-nmt24-english-stimulus-lighthouse-adapted",
+      "choices": [
+        "others",
+        "other",
+        "another",
+        "the others"
+      ],
+      "detailed_explanation": {
+        "given": "For blank 32 in the lighthouse passage, select the suitable determiner.",
+        "idea": "Розрізнення «other», «others», «another» та «the others» перед іменниками у множині.",
+        "steps": [
+          "Останнє речення тексту: «Railways adopted similar colours, and (32) ______ transport systems, including road traffic, followed later.»",
+          "Перед іменником у множині «transport systems» у загальному значенні («інші транспортні системи») вживається прикметниковий займенник «other»."
+        ],
+        "answer": "B. other.",
+        "check": "Відповідь звірено з офіційним ключем УЦОЯО на сторінці 8; текст перефразовано.",
+        "common_mistake": "Часто плутають «other» і «others», додаючи закінчення «-s» навіть тоді, коли далі стоїть іменник.",
+        "distractor_notes": {
+          "0": "«others» уживається самостійно замість іменника і ніколи не ставиться безпосередньо перед «transport systems».",
+          "2": "«another» поєднується лише зі злічуваними іменниками в однині, а не з множиною «systems».",
+          "3": "«the others» також є самостійним займенником (без наступного іменника) й позначає решту з визначеної групи."
+        },
+        "wrong_options": {
+          "0": "«others» уживається самостійно замість іменника і ніколи не ставиться безпосередньо перед «transport systems».",
+          "2": "«another» поєднується лише зі злічуваними іменниками в однині, а не з множиною «systems».",
+          "3": "«the others» також є самостійним займенником (без наступного іменника) й позначає решту з визначеної групи."
+        },
+        "explanation_source": "gemini-vektor-OE2, цитати звірено з нашим текстом, Claude 2026-11-16"
+      },
+      "explanation": "Перед іменником у множині transport systems потрібне означення other («інші»); others і the others уживаються без іменника, а another — лише з одниною. Правильний варіант — B.",
+      "error": "Вибрати граматичну форму за окремим словом, не врахувавши роль підмета та структуру речення.",
+      "review_note": "Claude 2026-11-16: у тексті відновлено пропуски (N); у 17–22 варіанти перемішано (ключ був завжди A)."
+    }
+  ],
+  "omitted": []
+}

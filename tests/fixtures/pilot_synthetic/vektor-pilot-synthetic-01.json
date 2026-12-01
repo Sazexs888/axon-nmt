@@ -1,0 +1,411 @@
+{
+  "format": "vektor-pilot",
+  "version": 1,
+  "participantId": "synthetic-01",
+  "exportedAt": "2026-11-01T00:00:00Z",
+  "variant": "frequency",
+  "contentVersion": "synthetic",
+  "bktVersion": "bkt-v0-assumed",
+  "consentAt": "2026-11-01T00:00:00Z",
+  "pilotStartedAt": "2026-11-01T00:00:00Z",
+  "appVersion": "fixture",
+  "attempts": [
+    {
+      "id": "synthetic-01-a1",
+      "participantId": "synthetic-01",
+      "subject_id": "math",
+      "topic_id": "math.linear_equations",
+      "question_id": "fixture-0",
+      "response": 0,
+      "correct": true,
+      "mode": "learn",
+      "timestamp_utc": "2026-11-01T00:03:00Z",
+      "seconds": 20,
+      "content_version": "synthetic",
+      "skills": [
+        "math.skill.linear_transposition"
+      ]
+    },
+    {
+      "id": "synthetic-01-a2",
+      "participantId": "synthetic-01",
+      "subject_id": "math",
+      "topic_id": "math.linear_equations",
+      "question_id": "fixture-1",
+      "response": 1,
+      "correct": true,
+      "mode": "learn",
+      "timestamp_utc": "2026-11-01T00:04:00Z",
+      "seconds": 21,
+      "content_version": "synthetic",
+      "skills": [
+        "math.skill.linear_transposition"
+      ]
+    },
+    {
+      "id": "synthetic-01-a3",
+      "participantId": "synthetic-01",
+      "subject_id": "math",
+      "topic_id": "math.linear_equations",
+      "question_id": "fixture-2",
+      "response": 2,
+      "correct": false,
+      "mode": "learn",
+      "timestamp_utc": "2026-11-01T00:05:00Z",
+      "seconds": 22,
+      "content_version": "synthetic",
+      "skills": [
+        "math.skill.linear_transposition"
+      ]
+    },
+    {
+      "id": "synthetic-01-a4",
+      "participantId": "synthetic-01",
+      "subject_id": "math",
+      "topic_id": "math.linear_equations",
+      "question_id": "fixture-3",
+      "response": 3,
+      "correct": true,
+      "mode": "learn",
+      "timestamp_utc": "2026-11-01T00:06:00Z",
+      "seconds": 23,
+      "content_version": "synthetic",
+      "skills": [
+        "math.skill.linear_transposition"
+      ]
+    },
+    {
+      "id": "synthetic-01-a5",
+      "participantId": "synthetic-01",
+      "subject_id": "math",
+      "topic_id": "math.linear_equations",
+      "question_id": "fixture-0",
+      "response": 0,
+      "correct": true,
+      "mode": "learn",
+      "timestamp_utc": "2026-11-01T00:07:00Z",
+      "seconds": 24,
+      "content_version": "synthetic",
+      "skills": [
+        "math.skill.linear_transposition"
+      ]
+    },
+    {
+      "id": "synthetic-01-a6",
+      "participantId": "synthetic-01",
+      "subject_id": "math",
+      "topic_id": "math.linear_equations",
+      "question_id": "fixture-1",
+      "response": 1,
+      "correct": false,
+      "mode": "learn",
+      "timestamp_utc": "2026-11-01T00:08:00Z",
+      "seconds": 25,
+      "content_version": "synthetic",
+      "skills": [
+        "math.skill.linear_transposition"
+      ]
+    },
+    {
+      "id": "synthetic-01-a7",
+      "participantId": "synthetic-01",
+      "subject_id": "math",
+      "topic_id": "math.linear_equations",
+      "question_id": "fixture-2",
+      "response": 2,
+      "correct": true,
+      "mode": "learn",
+      "timestamp_utc": "2026-11-01T00:09:00Z",
+      "seconds": 26,
+      "content_version": "synthetic",
+      "skills": [
+        "math.skill.linear_transposition"
+      ]
+    },
+    {
+      "id": "synthetic-01-a8",
+      "participantId": "synthetic-01",
+      "subject_id": "math",
+      "topic_id": "math.linear_equations",
+      "question_id": "fixture-3",
+      "response": 3,
+      "correct": true,
+      "mode": "learn",
+      "timestamp_utc": "2026-11-01T00:10:00Z",
+      "seconds": 27,
+      "content_version": "synthetic",
+      "skills": [
+        "math.skill.linear_transposition"
+      ]
+    },
+    {
+      "id": "synthetic-01-a9",
+      "participantId": "synthetic-01",
+      "subject_id": "math",
+      "topic_id": "math.linear_equations",
+      "question_id": "fixture-0",
+      "response": 0,
+      "correct": false,
+      "mode": "learn",
+      "timestamp_utc": "2026-11-01T00:11:00Z",
+      "seconds": 28,
+      "content_version": "synthetic",
+      "skills": [
+        "math.skill.linear_transposition"
+      ]
+    },
+    {
+      "id": "synthetic-01-a10",
+      "participantId": "synthetic-01",
+      "subject_id": "math",
+      "topic_id": "math.linear_equations",
+      "question_id": "fixture-1",
+      "response": 1,
+      "correct": true,
+      "mode": "learn",
+      "timestamp_utc": "2026-11-01T00:12:00Z",
+      "seconds": 29,
+      "content_version": "synthetic",
+      "skills": [
+        "math.skill.linear_transposition"
+      ]
+    },
+    {
+      "id": "synthetic-01-a11",
+      "participantId": "synthetic-01",
+      "subject_id": "math",
+      "topic_id": "math.linear_equations",
+      "question_id": "fixture-2",
+      "response": 2,
+      "correct": true,
+      "mode": "learn",
+      "timestamp_utc": "2026-11-01T00:13:00Z",
+      "seconds": 30,
+      "content_version": "synthetic",
+      "skills": [
+        "math.skill.linear_transposition"
+      ]
+    },
+    {
+      "id": "synthetic-01-a12",
+      "participantId": "synthetic-01",
+      "subject_id": "math",
+      "topic_id": "math.linear_equations",
+      "question_id": "fixture-3",
+      "response": 3,
+      "correct": false,
+      "mode": "learn",
+      "timestamp_utc": "2026-11-01T00:14:00Z",
+      "seconds": 31,
+      "content_version": "synthetic",
+      "skills": [
+        "math.skill.linear_transposition"
+      ]
+    },
+    {
+      "id": "synthetic-01-a13",
+      "participantId": "synthetic-01",
+      "subject_id": "math",
+      "topic_id": "math.linear_equations",
+      "question_id": "fixture-0",
+      "response": 0,
+      "correct": true,
+      "mode": "learn",
+      "timestamp_utc": "2026-11-02T00:15:00Z",
+      "seconds": 32,
+      "content_version": "synthetic",
+      "skills": [
+        "math.skill.linear_transposition"
+      ]
+    },
+    {
+      "id": "synthetic-01-a14",
+      "participantId": "synthetic-01",
+      "subject_id": "math",
+      "topic_id": "math.linear_equations",
+      "question_id": "fixture-1",
+      "response": 1,
+      "correct": true,
+      "mode": "learn",
+      "timestamp_utc": "2026-11-02T00:16:00Z",
+      "seconds": 33,
+      "content_version": "synthetic",
+      "skills": [
+        "math.skill.linear_transposition"
+      ]
+    },
+    {
+      "id": "synthetic-01-a15",
+      "participantId": "synthetic-01",
+      "subject_id": "math",
+      "topic_id": "math.linear_equations",
+      "question_id": "fixture-2",
+      "response": 2,
+      "correct": false,
+      "mode": "learn",
+      "timestamp_utc": "2026-11-02T00:17:00Z",
+      "seconds": 34,
+      "content_version": "synthetic",
+      "skills": [
+        "math.skill.linear_transposition"
+      ]
+    },
+    {
+      "id": "synthetic-01-a16",
+      "participantId": "synthetic-01",
+      "subject_id": "math",
+      "topic_id": "math.linear_equations",
+      "question_id": "fixture-3",
+      "response": 3,
+      "correct": true,
+      "mode": "learn",
+      "timestamp_utc": "2026-11-02T00:18:00Z",
+      "seconds": 35,
+      "content_version": "synthetic",
+      "skills": [
+        "math.skill.linear_transposition"
+      ]
+    },
+    {
+      "id": "synthetic-01-a17",
+      "participantId": "synthetic-01",
+      "subject_id": "math",
+      "topic_id": "math.linear_equations",
+      "question_id": "fixture-0",
+      "response": 0,
+      "correct": true,
+      "mode": "learn",
+      "timestamp_utc": "2026-11-02T00:19:00Z",
+      "seconds": 36,
+      "content_version": "synthetic",
+      "skills": [
+        "math.skill.linear_transposition"
+      ]
+    },
+    {
+      "id": "synthetic-01-a18",
+      "participantId": "synthetic-01",
+      "subject_id": "math",
+      "topic_id": "math.linear_equations",
+      "question_id": "fixture-1",
+      "response": 1,
+      "correct": false,
+      "mode": "learn",
+      "timestamp_utc": "2026-11-02T00:20:00Z",
+      "seconds": 37,
+      "content_version": "synthetic",
+      "skills": [
+        "math.skill.linear_transposition"
+      ]
+    },
+    {
+      "id": "synthetic-01-a19",
+      "participantId": "synthetic-01",
+      "subject_id": "math",
+      "topic_id": "math.linear_equations",
+      "question_id": "fixture-2",
+      "response": 2,
+      "correct": true,
+      "mode": "learn",
+      "timestamp_utc": "2026-11-02T00:21:00Z",
+      "seconds": 38,
+      "content_version": "synthetic",
+      "skills": [
+        "math.skill.linear_transposition"
+      ]
+    },
+    {
+      "id": "synthetic-01-a20",
+      "participantId": "synthetic-01",
+      "subject_id": "math",
+      "topic_id": "math.linear_equations",
+      "question_id": "fixture-3",
+      "response": 3,
+      "correct": true,
+      "mode": "learn",
+      "timestamp_utc": "2026-11-02T00:22:00Z",
+      "seconds": 39,
+      "content_version": "synthetic",
+      "skills": [
+        "math.skill.linear_transposition"
+      ]
+    },
+    {
+      "id": "synthetic-01-a21",
+      "participantId": "synthetic-01",
+      "subject_id": "math",
+      "topic_id": "math.linear_equations",
+      "question_id": "fixture-0",
+      "response": 0,
+      "correct": false,
+      "mode": "learn",
+      "timestamp_utc": "2026-11-02T00:23:00Z",
+      "seconds": 40,
+      "content_version": "synthetic",
+      "skills": [
+        "math.skill.linear_transposition"
+      ]
+    },
+    {
+      "id": "synthetic-01-a22",
+      "participantId": "synthetic-01",
+      "subject_id": "math",
+      "topic_id": "math.linear_equations",
+      "question_id": "fixture-1",
+      "response": 1,
+      "correct": true,
+      "mode": "learn",
+      "timestamp_utc": "2026-11-02T00:24:00Z",
+      "seconds": 41,
+      "content_version": "synthetic",
+      "skills": [
+        "math.skill.linear_transposition"
+      ]
+    },
+    {
+      "id": "synthetic-01-a23",
+      "participantId": "synthetic-01",
+      "subject_id": "math",
+      "topic_id": "math.linear_equations",
+      "question_id": "fixture-2",
+      "response": 2,
+      "correct": true,
+      "mode": "learn",
+      "timestamp_utc": "2026-11-02T00:25:00Z",
+      "seconds": 42,
+      "content_version": "synthetic",
+      "skills": [
+        "math.skill.linear_transposition"
+      ]
+    },
+    {
+      "id": "synthetic-01-a24",
+      "participantId": "synthetic-01",
+      "subject_id": "math",
+      "topic_id": "math.linear_equations",
+      "question_id": "fixture-3",
+      "response": 3,
+      "correct": false,
+      "mode": "learn",
+      "timestamp_utc": "2026-11-02T00:26:00Z",
+      "seconds": 43,
+      "content_version": "synthetic",
+      "skills": [
+        "math.skill.linear_transposition"
+      ]
+    }
+  ],
+  "recommendationEvents": [
+    {
+      "id": "synthetic-01-r1",
+      "participantId": "synthetic-01",
+      "timestamp": 1793491500000,
+      "variant": "frequency",
+      "contentVersion": "synthetic",
+      "action": "shown",
+      "shownTopicIds": [
+        "math.linear_equations"
+      ]
+    }
+  ]
+}

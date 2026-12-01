@@ -1,0 +1,269 @@
+{
+  "id": "eng.grammar_b1.08",
+  "subject_id": "english",
+  "module_id": "grammar_b1",
+  "title": "Займенники й присвійні форми",
+  "status": "draft",
+  "source_refs": [
+    "eng.program.grammar_b1"
+  ],
+  "estimated_minutes": 30,
+  "goal": "Ти зможеш обирати особовий, об’єктний і присвійний займенник за його роллю в реченні.",
+  "why_this_matters": "Вибір між I/me/my/mine залежить від ролі слова в реченні — це перевіряють і в граматиці, і в читанні.",
+  "theory": [
+    {
+      "heading": "Особові займенники (підмет)",
+      "text": "I, you, he, she, it, we, they стоять на місці підмета: «She lives here»."
+    },
+    {
+      "heading": "Об’єктні займенники",
+      "text": "Me, you, him, her, it, us, them — на місці додатка й після прийменника: «Call me», «with them»."
+    },
+    {
+      "heading": "Присвійні перед іменником",
+      "text": "My, your, his, her, its, our, their стоять перед іменником: «my bag», «their house»."
+    },
+    {
+      "heading": "Присвійні без іменника",
+      "text": "Mine, yours, his, hers, ours, theirs заміщують іменник: «This bag is mine», «Is this pen yours?»."
+    },
+    {
+      "heading": "Its і it’s",
+      "text": "Its — присвійний (its tail), it’s — скорочення it is / it has: «It’s raining». Апостроф тут означає пропущену букву, а не належність."
+    },
+    {
+      "heading": "Зворотні займенники",
+      "text": "Myself, yourself, himself, herself, itself, ourselves, yourselves, themselves — коли підмет і додаток та сама особа: «She hurt herself»."
+    },
+    {
+      "heading": "Every/each + займенник",
+      "text": "Після someone, everyone у розмовній мові часто вживають they/their: «Everyone has their own opinion»."
+    },
+    {
+      "heading": "Як обрати",
+      "text": "Запитай: це підмет? — I; додаток? — me; перед іменником? — my; замість іменника? — mine."
+    }
+  ],
+  "worked_examples": [
+    {
+      "prompt": "Оберіть: This is ___ book. It’s not ___. (your/yours)",
+      "solution": "This is your book. It’s not yours.",
+      "explanation": "Your — перед іменником; yours — без нього."
+    },
+    {
+      "prompt": "Виправте: «Me and my friend went to the park».",
+      "solution": "My friend and I went to the park.",
+      "explanation": "На місці підмета — I; ввічливо ставимо себе другим."
+    },
+    {
+      "prompt": "Its чи it’s: The dog wagged ___ tail.",
+      "solution": "its.",
+      "explanation": "Йдеться про належність, а не it is."
+    }
+  ],
+  "common_traps": [
+    {
+      "trap": "Плутати its і it’s",
+      "fix": "Its — присвійний; it’s — it is."
+    },
+    {
+      "trap": "Ставити me на місце підмета",
+      "fix": "My friend and I went..."
+    },
+    {
+      "trap": "Вживати my без іменника",
+      "fix": "The book is mine, а не «is my»."
+    }
+  ],
+  "mini_test": [
+    {
+      "id": "eng.grammar_b1.08.check.01",
+      "prompt": "Can you help ___ with this box?",
+      "choices": [
+        "me",
+        "I",
+        "my",
+        "mine"
+      ],
+      "answer": 0,
+      "hint": "Займенник — додаток після дієслова.",
+      "explanation": {
+        "idea": "Додаток — об’єктна форма me.",
+        "steps": [
+          "Help кого? — мене.",
+          "Об’єктна форма — me."
+        ],
+        "answer": "Правильна відповідь: me.",
+        "wrong_options": [
+          "«I» — форма підмета",
+          "«my» — стоїть лише перед іменником",
+          "«mine» — означає «мій» без іменника, а не «мене»"
+        ]
+      }
+    },
+    {
+      "id": "eng.grammar_b1.08.check.02",
+      "prompt": "These seats are ___; we booked them yesterday.",
+      "choices": [
+        "our",
+        "ours",
+        "us",
+        "we"
+      ],
+      "answer": 1,
+      "hint": "Займенник заміщує іменник.",
+      "explanation": {
+        "idea": "Без іменника — ours.",
+        "steps": [
+          "Іменника після займенника немає.",
+          "Ours."
+        ],
+        "answer": "Правильна відповідь: ours.",
+        "wrong_options": [
+          "«our» — потребує іменника після себе",
+          "«us» — об’єктна форма, а не присвійна",
+          "«we» — форма підмета"
+        ]
+      }
+    },
+    {
+      "id": "eng.grammar_b1.08.check.03",
+      "prompt": "The cat licked ___ paw.",
+      "choices": [
+        "it is",
+        "it",
+        "itself",
+        "its"
+      ],
+      "answer": 3,
+      "hint": "Належність, а не it is.",
+      "explanation": {
+        "idea": "Присвійний займенник — its.",
+        "steps": [
+          "Лапа належить коту.",
+          "Its без апострофа."
+        ],
+        "answer": "Правильна відповідь: its.",
+        "wrong_options": [
+          "«it is» — означає «воно є», а не належність",
+          "«it» — особова форма, а не присвійна",
+          "«itself» — зворотний займенник «себе»"
+        ]
+      }
+    },
+    {
+      "id": "eng.grammar_b1.08.check.04",
+      "prompt": "___ and I are going to the cinema.",
+      "choices": [
+        "Me",
+        "Her",
+        "My sister",
+        "Mine sister"
+      ],
+      "answer": 2,
+      "hint": "Тут потрібен підмет.",
+      "explanation": {
+        "idea": "My sister and I — підмет.",
+        "steps": [
+          "Речення потребує підмета.",
+          "My sister and I."
+        ],
+        "answer": "Правильна відповідь: My sister.",
+        "wrong_options": [
+          "«Me» — об’єктна форма, не підмет",
+          "«Her» — об’єктна або присвійна форма, не підмет",
+          "«Mine sister» — mine не ставимо перед іменником"
+        ]
+      }
+    },
+    {
+      "id": "eng.grammar_b1.08.check.05",
+      "prompt": "He cut ___ while he was cooking.",
+      "choices": [
+        "him",
+        "himself",
+        "his",
+        "hisself"
+      ],
+      "answer": 1,
+      "hint": "Підмет і додаток — та сама особа.",
+      "explanation": {
+        "idea": "Зворотний займенник — himself.",
+        "steps": [
+          "Порізав сам себе.",
+          "Himself."
+        ],
+        "answer": "Правильна відповідь: himself.",
+        "wrong_options": [
+          "«him» — означав би іншу особу",
+          "«his» — присвійний, потребує іменника",
+          "«hisself» — такої форми в нормі немає"
+        ]
+      }
+    },
+    {
+      "id": "eng.grammar_b1.08.check.06",
+      "prompt": "Is this umbrella ___? — Yes, it’s my umbrella.",
+      "choices": [
+        "yours",
+        "your",
+        "you",
+        "yourself"
+      ],
+      "answer": 0,
+      "hint": "Займенник стоїть без іменника.",
+      "explanation": {
+        "idea": "Без іменника — yours.",
+        "steps": [
+          "У питанні «Is this umbrella ___?» слово umbrella вже назване раніше.",
+          "Тому займенник стоїть сам і має форму yours."
+        ],
+        "answer": "Правильна відповідь: yours.",
+        "wrong_options": [
+          "«your» — потребує іменника",
+          "«you» — особова форма",
+          "«yourself» — зворотний займенник"
+        ]
+      }
+    }
+  ],
+  "summary": [
+    "Підмет: I, he, she, we, they.",
+    "Додаток і після прийменника: me, him, her, us, them.",
+    "Перед іменником: my, his, her, our, their.",
+    "Без іменника: mine, yours, hers, ours, theirs.",
+    "Its — присвійний; it’s — it is.",
+    "Зворотні: myself, himself, herself, themselves."
+  ],
+  "cards": [
+    {
+      "front": "Підмет чи додаток: help ___ (I/me)",
+      "back": "me."
+    },
+    {
+      "front": "This bag is ___ (my/mine)",
+      "back": "mine."
+    },
+    {
+      "front": "Its чи it’s: ___ raining",
+      "back": "It’s."
+    },
+    {
+      "front": "My sister and ___ (I/me) went",
+      "back": "I."
+    },
+    {
+      "front": "He hurt ___",
+      "back": "himself."
+    },
+    {
+      "front": "Ours / our",
+      "back": "Ours — без іменника; our — перед ним."
+    }
+  ],
+  "review_note": "Claude Code 28.11.2026 (задача 66): урок написано за планом курсу; статус draft — потребує перевірки вчителем.",
+  "prerequisites": [
+    "eng.grammar_b1.07"
+  ],
+  "course_quality": "claude_written"
+}

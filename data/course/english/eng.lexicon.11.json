@@ -1,0 +1,269 @@
+{
+  "id": "eng.lexicon.11",
+  "subject_id": "english",
+  "module_id": "lexicon",
+  "title": "Подорожі й транспорт",
+  "status": "draft",
+  "source_refs": [
+    "eng.program.lexicon"
+  ],
+  "estimated_minutes": 30,
+  "goal": "Ти зможеш знаходити потрібні деталі про маршрут, транспорт, документи й подорож.",
+  "why_this_matters": "Тексти НМТ про подорожі — розклади, квитки, оголошення в аеропорту; важливо не плутати trip, journey і travel.",
+  "theory": [
+    {
+      "heading": "Trip, journey, travel",
+      "text": "Trip — поїздка з поверненням (a school trip). Journey — переїзд з одного місця в інше (a long train journey). Travel — подорожування загалом, зазвичай без артикля."
+    },
+    {
+      "heading": "Транспорт",
+      "text": "By bus, by train, by plane, by ferry (пором), by underground / subway. Get on / get off (сісти / вийти з автобуса), get in / get out of (сісти в автомобіль / вийти)."
+    },
+    {
+      "heading": "Аеропорт",
+      "text": "Check in (зареєструватися), boarding pass (посадковий талон), gate (вихід), departure (відправлення), arrival (прибуття), delay (затримка), luggage (багаж)."
+    },
+    {
+      "heading": "Вокзал",
+      "text": "Platform, timetable (розклад), single ticket (в один бік), return ticket (туди й назад), carriage (вагон), the next train."
+    },
+    {
+      "heading": "Проживання",
+      "text": "Book a room, hostel, hotel, campsite, accommodation (житло), check out (виселитися), reception."
+    },
+    {
+      "heading": "Документи",
+      "text": "Passport, visa, ID card, border (кордон), customs (митниця)."
+    },
+    {
+      "heading": "Розваги в подорожі",
+      "text": "Sightseeing (огляд пам’яток), guidebook, tour guide, landmark (визначна пам’ятка), souvenir."
+    },
+    {
+      "heading": "Оголошення",
+      "text": "«The 14:30 train to Odesa is delayed by twenty minutes and will depart from platform 3» — шукай час, місце й зміну."
+    }
+  ],
+  "worked_examples": [
+    {
+      "prompt": "Оберіть: Our class went on a ___ to the museum. (trip / travel)",
+      "solution": "trip.",
+      "explanation": "Коротка поїздка з поверненням."
+    },
+    {
+      "prompt": "Що означає «return ticket»?",
+      "solution": "Квиток туди й назад.",
+      "explanation": "Single — в один бік."
+    },
+    {
+      "prompt": "Як сказати «вийти з автобуса»?",
+      "solution": "Get off the bus.",
+      "explanation": "Get on / off — громадський транспорт."
+    }
+  ],
+  "common_traps": [
+    {
+      "trap": "Казати «a travel»",
+      "fix": "A trip / a journey; travel — без артикля."
+    },
+    {
+      "trap": "Плутати get off і get out of",
+      "fix": "Get off the bus; get out of the car."
+    },
+    {
+      "trap": "Плутати departure і arrival",
+      "fix": "Departure — відправлення; arrival — прибуття."
+    }
+  ],
+  "mini_test": [
+    {
+      "id": "eng.lexicon.11.check.01",
+      "prompt": "The ___ from Kyiv to Lviv by train takes about five hours.",
+      "choices": [
+        "travel",
+        "journey",
+        "trip",
+        "tour guide"
+      ],
+      "answer": 1,
+      "hint": "Переїзд з одного міста в інше.",
+      "explanation": {
+        "idea": "Journey — переїзд.",
+        "steps": [
+          "Шлях з Києва до Львова.",
+          "Journey."
+        ],
+        "answer": "Правильна відповідь: journey.",
+        "wrong_options": [
+          "«travel» — як іменник з артиклем не вживаємо",
+          "«trip» — наголошує на поїздці з поверненням, а тут сам переїзд",
+          "«tour guide» — гід"
+        ]
+      }
+    },
+    {
+      "id": "eng.lexicon.11.check.02",
+      "prompt": "Please show your ___ at the gate before you get on the plane.",
+      "choices": [
+        "boarding pass",
+        "timetable",
+        "souvenir",
+        "single ticket"
+      ],
+      "answer": 0,
+      "hint": "Документ для посадки в літак.",
+      "explanation": {
+        "idea": "Boarding pass — посадковий талон.",
+        "steps": [
+          "At the gate.",
+          "Boarding pass."
+        ],
+        "answer": "Правильна відповідь: boarding pass.",
+        "wrong_options": [
+          "«timetable» — розклад не показують на посадці",
+          "«souvenir» — сувенір — пам’ятна річ",
+          "«single ticket» — квиток у потяг чи автобус"
+        ]
+      }
+    },
+    {
+      "id": "eng.lexicon.11.check.03",
+      "prompt": "We missed our stop and had to ___ the bus at the next one.",
+      "choices": [
+        "get out of",
+        "get in",
+        "check in",
+        "get off"
+      ],
+      "answer": 3,
+      "hint": "Вийти з автобуса.",
+      "explanation": {
+        "idea": "Get off the bus.",
+        "steps": [
+          "Громадський транспорт.",
+          "Get off."
+        ],
+        "answer": "Правильна відповідь: get off.",
+        "wrong_options": [
+          "«get out of» — вживаємо з автомобілем",
+          "«get in» — сісти в автомобіль",
+          "«check in» — зареєструватися"
+        ]
+      }
+    },
+    {
+      "id": "eng.lexicon.11.check.04",
+      "prompt": "Our flight has a two-hour ___ because of the storm.",
+      "choices": [
+        "arrival",
+        "platform",
+        "delay",
+        "border"
+      ],
+      "answer": 2,
+      "hint": "Затримка.",
+      "explanation": {
+        "idea": "Delay.",
+        "steps": [
+          "Because of the storm.",
+          "Delay."
+        ],
+        "answer": "Правильна відповідь: delay.",
+        "wrong_options": [
+          "«arrival» — прибуття, а не затримка",
+          "«platform» — на вокзалі",
+          "«border» — кордон"
+        ]
+      }
+    },
+    {
+      "id": "eng.lexicon.11.check.05",
+      "prompt": "I need a ___ ticket because I’m coming back on Sunday.",
+      "choices": [
+        "single",
+        "return",
+        "boarding",
+        "landmark"
+      ],
+      "answer": 1,
+      "hint": "Повертаюся.",
+      "explanation": {
+        "idea": "Return ticket — туди й назад.",
+        "steps": [
+          "Coming back.",
+          "Return ticket."
+        ],
+        "answer": "Правильна відповідь: return.",
+        "wrong_options": [
+          "«single» — лише в один бік",
+          "«boarding» — pass — посадковий талон, а не квиток туди й назад",
+          "«landmark» — визначна пам’ятка"
+        ]
+      }
+    },
+    {
+      "id": "eng.lexicon.11.check.06",
+      "prompt": "At the border, officers checked our bags at ___.",
+      "choices": [
+        "customs",
+        "reception",
+        "carriage",
+        "campsite"
+      ],
+      "answer": 0,
+      "hint": "Перевірка багажу на кордоні.",
+      "explanation": {
+        "idea": "Customs — митниця.",
+        "steps": [
+          "At the border.",
+          "Customs."
+        ],
+        "answer": "Правильна відповідь: customs.",
+        "wrong_options": [
+          "«reception» — у готелі",
+          "«carriage» — вагон",
+          "«campsite» — кемпінг"
+        ]
+      }
+    }
+  ],
+  "summary": [
+    "Trip — поїздка з поверненням; journey — переїзд; travel — без артикля.",
+    "Get on / off — автобус; get in / out of — автомобіль.",
+    "Аеропорт: check in, boarding pass, gate, departure, delay.",
+    "Вокзал: platform, timetable, single / return ticket.",
+    "Проживання: accommodation, book a room, check out.",
+    "Кордон: passport, visa, customs."
+  ],
+  "cards": [
+    {
+      "front": "Journey",
+      "back": "Переїзд."
+    },
+    {
+      "front": "Return ticket",
+      "back": "Туди й назад."
+    },
+    {
+      "front": "Boarding pass",
+      "back": "Посадковий талон."
+    },
+    {
+      "front": "Get off the bus",
+      "back": "Вийти з автобуса."
+    },
+    {
+      "front": "Delay",
+      "back": "Затримка."
+    },
+    {
+      "front": "Customs",
+      "back": "Митниця."
+    }
+  ],
+  "review_note": "Claude Code 28.11.2026 (задача 66): урок написано за планом курсу; статус draft — потребує перевірки вчителем.",
+  "prerequisites": [
+    "eng.lexicon.10"
+  ],
+  "course_quality": "claude_written"
+}

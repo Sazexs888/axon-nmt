@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="300" viewBox="0 0 900 300">
+<rect width="100%" height="100%" fill="white"/>
+<style>text{font-family:Arial,sans-serif;fill:#111}.axis{stroke:#555;stroke-width:1}.grid{stroke:#bbb;stroke-width:1;stroke-dasharray:3 4}</style>
+<text x="32" y="34" font-size="21" font-weight="bold">Зв’язки-передумови: різниця точності</text>
+<text x="32" y="60" font-size="15" font-weight="bold">СИНТЕТИЧНІ ДАНІ — НЕ РЕЗУЛЬТАТ ПІЛОТУ</text>
+<line x1="600" x2="600" y1="75" y2="245" stroke="#555"/>
+<text x="595" y="65" text-anchor="middle" font-size="12">0</text>
+<text x="80" y="135" font-size="16">Недостатньо даних для оцінювання зв’язків.</text>
+</svg>

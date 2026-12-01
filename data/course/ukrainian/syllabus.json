@@ -1,0 +1,676 @@
+{
+  "schema_version": 1,
+  "subject_id": "ukrainian",
+  "title": "Українська мова: план курсу від основ до НМТ",
+  "status": "draft",
+  "source": {
+    "title": "Програма ЗНО з української мови і літератури; опис блоку НМТ-2026",
+    "organization": "УЦОЯО",
+    "program_url": "https://testportal.gov.ua/programelit/",
+    "nmt_alignment_url": "https://testportal.gov.ua/ukrayinska-mova-2026/",
+    "note": "Офіційний опис НМТ називає сім розділів мовної програми та зазначає, що стилістика й розвиток мовлення мають меншу вагу. Пункти нижче — авторські навчальні уроки, не дослівне відтворення повної таблиці програми. Повне покриття не заявляється."
+  },
+  "program_refs": {
+    "ukr.program.phonetics": {
+      "label": "Фонетика. Графіка. Орфоепія. Орфографія",
+      "official_heading": true
+    },
+    "ukr.program.lexicology": {
+      "label": "Лексикологія. Фразеологія",
+      "official_heading": true
+    },
+    "ukr.program.word_formation": {
+      "label": "Будова слова. Словотвір",
+      "official_heading": true
+    },
+    "ukr.program.morphology": {
+      "label": "Морфологія",
+      "official_heading": true
+    },
+    "ukr.program.syntax": {
+      "label": "Синтаксис",
+      "official_heading": true
+    },
+    "ukr.program.style": {
+      "label": "Стилістика",
+      "official_heading": true
+    },
+    "ukr.program.speech": {
+      "label": "Розвиток мовлення",
+      "official_heading": true
+    }
+  },
+  "modules": [
+    {
+      "id": "phonetics",
+      "title": "Фонетика, графіка, орфоепія й орфографія",
+      "lessons": [
+        "ukrainian.phonetics.01",
+        "ukrainian.phonetics.02",
+        "ukrainian.phonetics.03",
+        "ukrainian.phonetics.04",
+        "ukrainian.phonetics.05",
+        "ukrainian.phonetics.06",
+        "ukrainian.phonetics.07",
+        "ukrainian.phonetics.08",
+        "ukrainian.phonetics.09"
+      ]
+    },
+    {
+      "id": "lexicology",
+      "title": "Лексикологія та фразеологія",
+      "lessons": [
+        "ukrainian.lexicology.01",
+        "ukrainian.lexicology.02",
+        "ukrainian.lexicology.03",
+        "ukrainian.lexicology.04",
+        "ukrainian.lexicology.05"
+      ]
+    },
+    {
+      "id": "word_formation",
+      "title": "Будова слова та словотвір",
+      "lessons": [
+        "ukrainian.word_formation.01",
+        "ukrainian.word_formation.02",
+        "ukrainian.word_formation.03",
+        "ukrainian.word_formation.04"
+      ]
+    },
+    {
+      "id": "morphology",
+      "title": "Морфологія",
+      "lessons": [
+        "ukrainian.morphology.01",
+        "ukrainian.morphology.02",
+        "ukrainian.morphology.03",
+        "ukrainian.morphology.04",
+        "ukrainian.morphology.05",
+        "ukrainian.morphology.06",
+        "ukrainian.morphology.07",
+        "ukrainian.morphology.08",
+        "ukrainian.morphology.09"
+      ]
+    },
+    {
+      "id": "syntax",
+      "title": "Синтаксис і пунктуація",
+      "lessons": [
+        "ukrainian.syntax.01",
+        "ukrainian.syntax.02",
+        "ukrainian.syntax.03",
+        "ukrainian.syntax.04",
+        "ukrainian.syntax.05",
+        "ukrainian.syntax.06",
+        "ukrainian.syntax.07",
+        "ukrainian.syntax.08",
+        "ukrainian.syntax.09",
+        "ukrainian.syntax.10"
+      ]
+    },
+    {
+      "id": "style",
+      "title": "Стилістика",
+      "lessons": [
+        "ukrainian.style.01",
+        "ukrainian.style.02"
+      ]
+    },
+    {
+      "id": "speech",
+      "title": "Розвиток мовлення та робота з текстом",
+      "lessons": [
+        "ukrainian.speech.01",
+        "ukrainian.speech.02",
+        "ukrainian.speech.03"
+      ]
+    }
+  ],
+  "lessons": [
+    {
+      "id": "ukrainian.phonetics.01",
+      "title": "Звуки й букви",
+      "goal": "Розрізняти звуки та букви й пояснювати, чому їхня кількість може не збігатися.",
+      "prerequisites": [],
+      "program_refs": [
+        "ukr.program.phonetics"
+      ],
+      "estimated_minutes": 30,
+      "status": "draft"
+    },
+    {
+      "id": "ukrainian.phonetics.02",
+      "title": "Голосні та приголосні",
+      "goal": "Класифікувати звуки української мови та впізнавати їхні основні ознаки.",
+      "prerequisites": [
+        "ukrainian.phonetics.01"
+      ],
+      "program_refs": [
+        "ukr.program.phonetics"
+      ],
+      "estimated_minutes": 30,
+      "status": "draft"
+    },
+    {
+      "id": "ukrainian.phonetics.03",
+      "title": "Наголос у слові",
+      "goal": "Знаходити наголошений склад і перевіряти нормативний наголос за словником.",
+      "prerequisites": [
+        "ukrainian.phonetics.02"
+      ],
+      "program_refs": [
+        "ukr.program.phonetics"
+      ],
+      "estimated_minutes": 30,
+      "status": "draft"
+    },
+    {
+      "id": "ukrainian.phonetics.04",
+      "title": "Спрощення в групах приголосних",
+      "goal": "Визначати, коли спрощення відбивається на письмі, а коли слово є винятком.",
+      "prerequisites": [
+        "ukrainian.phonetics.03"
+      ],
+      "program_refs": [
+        "ukr.program.phonetics"
+      ],
+      "estimated_minutes": 30,
+      "status": "draft"
+    },
+    {
+      "id": "ukrainian.phonetics.05",
+      "title": "Чергування звуків",
+      "goal": "Пояснювати типові чергування голосних і приголосних у споріднених формах.",
+      "prerequisites": [
+        "ukrainian.phonetics.04"
+      ],
+      "program_refs": [
+        "ukr.program.phonetics"
+      ],
+      "estimated_minutes": 30,
+      "status": "draft"
+    },
+    {
+      "id": "ukrainian.phonetics.06",
+      "title": "Апостроф",
+      "goal": "Застосовувати умови написання апострофа після губних, р та префіксів.",
+      "prerequisites": [
+        "ukrainian.phonetics.05"
+      ],
+      "program_refs": [
+        "ukr.program.phonetics"
+      ],
+      "estimated_minutes": 30,
+      "status": "draft"
+    },
+    {
+      "id": "ukrainian.phonetics.07",
+      "title": "М’який знак",
+      "goal": "Визначати позиції, у яких м’який знак позначає м’якість приголосного.",
+      "prerequisites": [
+        "ukrainian.phonetics.06"
+      ],
+      "program_refs": [
+        "ukr.program.phonetics"
+      ],
+      "estimated_minutes": 30,
+      "status": "draft"
+    },
+    {
+      "id": "ukrainian.phonetics.08",
+      "title": "Подвоєння букв",
+      "goal": "Розрізняти подвоєння на межі морфем і подовження приголосних.",
+      "prerequisites": [
+        "ukrainian.phonetics.07"
+      ],
+      "program_refs": [
+        "ukr.program.phonetics"
+      ],
+      "estimated_minutes": 30,
+      "status": "draft"
+    },
+    {
+      "id": "ukrainian.phonetics.09",
+      "title": "Правопис слів іншомовного походження",
+      "goal": "Перевіряти типові орфограми в іншомовних словах за чинним правописом.",
+      "prerequisites": [
+        "ukrainian.phonetics.08"
+      ],
+      "program_refs": [
+        "ukr.program.phonetics"
+      ],
+      "estimated_minutes": 30,
+      "status": "draft"
+    },
+    {
+      "id": "ukrainian.lexicology.01",
+      "title": "Лексичне значення слова",
+      "goal": "Добирати значення слова відповідно до контексту.",
+      "prerequisites": [
+        "ukrainian.phonetics.09"
+      ],
+      "program_refs": [
+        "ukr.program.lexicology"
+      ],
+      "estimated_minutes": 30,
+      "status": "draft"
+    },
+    {
+      "id": "ukrainian.lexicology.02",
+      "title": "Пряме й переносне значення",
+      "goal": "Розрізняти пряме значення та образне вживання слова.",
+      "prerequisites": [
+        "ukrainian.lexicology.01"
+      ],
+      "program_refs": [
+        "ukr.program.lexicology"
+      ],
+      "estimated_minutes": 30,
+      "status": "draft"
+    },
+    {
+      "id": "ukrainian.lexicology.03",
+      "title": "Синоніми, антоніми, омоніми",
+      "goal": "Визначати смислові відношення між словами й уникати підміни контексту.",
+      "prerequisites": [
+        "ukrainian.lexicology.02"
+      ],
+      "program_refs": [
+        "ukr.program.lexicology"
+      ],
+      "estimated_minutes": 30,
+      "status": "draft"
+    },
+    {
+      "id": "ukrainian.lexicology.04",
+      "title": "Пароніми",
+      "goal": "Розрізняти близькі за звучанням слова за значенням і сполучуваністю.",
+      "prerequisites": [
+        "ukrainian.lexicology.03"
+      ],
+      "program_refs": [
+        "ukr.program.lexicology"
+      ],
+      "estimated_minutes": 30,
+      "status": "draft"
+    },
+    {
+      "id": "ukrainian.lexicology.05",
+      "title": "Фразеологізми",
+      "goal": "Тлумачити стійкі сполуки й добирати доречний відповідник.",
+      "prerequisites": [
+        "ukrainian.lexicology.04"
+      ],
+      "program_refs": [
+        "ukr.program.lexicology"
+      ],
+      "estimated_minutes": 30,
+      "status": "draft"
+    },
+    {
+      "id": "ukrainian.word_formation.01",
+      "title": "Корінь і спільнокореневі слова",
+      "goal": "Знаходити корінь через добір спільнокореневих слів, а не лише форм слова.",
+      "prerequisites": [
+        "ukrainian.lexicology.05"
+      ],
+      "program_refs": [
+        "ukr.program.word_formation"
+      ],
+      "estimated_minutes": 30,
+      "status": "draft"
+    },
+    {
+      "id": "ukrainian.word_formation.02",
+      "title": "Префікс, суфікс, закінчення",
+      "goal": "Розбирати слово за будовою та пояснювати роль кожної морфеми.",
+      "prerequisites": [
+        "ukrainian.word_formation.01"
+      ],
+      "program_refs": [
+        "ukr.program.word_formation"
+      ],
+      "estimated_minutes": 30,
+      "status": "draft"
+    },
+    {
+      "id": "ukrainian.word_formation.03",
+      "title": "Способи словотворення",
+      "goal": "Визначати, як утворено слово: префіксальним, суфіксальним чи іншим способом.",
+      "prerequisites": [
+        "ukrainian.word_formation.02"
+      ],
+      "program_refs": [
+        "ukr.program.word_formation"
+      ],
+      "estimated_minutes": 30,
+      "status": "draft"
+    },
+    {
+      "id": "ukrainian.word_formation.04",
+      "title": "Правопис префіксів",
+      "goal": "Обирати написання префікса з-/с-, роз-/без-, пре-/при-/прі- за правилом.",
+      "prerequisites": [
+        "ukrainian.word_formation.03"
+      ],
+      "program_refs": [
+        "ukr.program.word_formation"
+      ],
+      "estimated_minutes": 30,
+      "status": "draft"
+    },
+    {
+      "id": "ukrainian.morphology.01",
+      "title": "Іменник: рід і число",
+      "goal": "Визначати граматичні ознаки іменника та узгоджувати його з іншими словами.",
+      "prerequisites": [
+        "ukrainian.word_formation.04"
+      ],
+      "program_refs": [
+        "ukr.program.morphology"
+      ],
+      "estimated_minutes": 30,
+      "status": "draft"
+    },
+    {
+      "id": "ukrainian.morphology.02",
+      "title": "Відмінювання іменників",
+      "goal": "Добирати правильну відмінкову форму за значенням і керуванням.",
+      "prerequisites": [
+        "ukrainian.morphology.01"
+      ],
+      "program_refs": [
+        "ukr.program.morphology"
+      ],
+      "estimated_minutes": 30,
+      "status": "draft"
+    },
+    {
+      "id": "ukrainian.morphology.03",
+      "title": "Прикметник і ступені порівняння",
+      "goal": "Утворювати нормативні форми прикметників і розпізнавати помилкове подвійне порівняння.",
+      "prerequisites": [
+        "ukrainian.morphology.02"
+      ],
+      "program_refs": [
+        "ukr.program.morphology"
+      ],
+      "estimated_minutes": 30,
+      "status": "draft"
+    },
+    {
+      "id": "ukrainian.morphology.04",
+      "title": "Числівник у тексті",
+      "goal": "Правильно відмінювати числівники та узгоджувати їх з іменниками.",
+      "prerequisites": [
+        "ukrainian.morphology.03"
+      ],
+      "program_refs": [
+        "ukr.program.morphology"
+      ],
+      "estimated_minutes": 30,
+      "status": "draft"
+    },
+    {
+      "id": "ukrainian.morphology.05",
+      "title": "Займенники",
+      "goal": "Визначати розряд займенника й добирати форму відповідно до синтаксичної ролі.",
+      "prerequisites": [
+        "ukrainian.morphology.04"
+      ],
+      "program_refs": [
+        "ukr.program.morphology"
+      ],
+      "estimated_minutes": 30,
+      "status": "draft"
+    },
+    {
+      "id": "ukrainian.morphology.06",
+      "title": "Дієслово: вид, час, спосіб",
+      "goal": "Розрізняти граматичні значення дієслова за формою та контекстом.",
+      "prerequisites": [
+        "ukrainian.morphology.05"
+      ],
+      "program_refs": [
+        "ukr.program.morphology"
+      ],
+      "estimated_minutes": 30,
+      "status": "draft"
+    },
+    {
+      "id": "ukrainian.morphology.07",
+      "title": "Дієприкметник і дієприслівник",
+      "goal": "Розрізняти особливі форми дієслова та правильно будувати звороти.",
+      "prerequisites": [
+        "ukrainian.morphology.06"
+      ],
+      "program_refs": [
+        "ukr.program.morphology"
+      ],
+      "estimated_minutes": 30,
+      "status": "draft"
+    },
+    {
+      "id": "ukrainian.morphology.08",
+      "title": "Прислівник",
+      "goal": "Розпізнавати прислівники та застосовувати правила їхнього написання.",
+      "prerequisites": [
+        "ukrainian.morphology.07"
+      ],
+      "program_refs": [
+        "ukr.program.morphology"
+      ],
+      "estimated_minutes": 30,
+      "status": "draft"
+    },
+    {
+      "id": "ukrainian.morphology.09",
+      "title": "Службові частини мови",
+      "goal": "Розрізняти прийменники, сполучники й частки та писати їх за нормою.",
+      "prerequisites": [
+        "ukrainian.morphology.08"
+      ],
+      "program_refs": [
+        "ukr.program.morphology"
+      ],
+      "estimated_minutes": 30,
+      "status": "draft"
+    },
+    {
+      "id": "ukrainian.syntax.01",
+      "title": "Словосполучення",
+      "goal": "Відрізняти словосполучення від граматичної основи та знаходити головне слово.",
+      "prerequisites": [
+        "ukrainian.morphology.09"
+      ],
+      "program_refs": [
+        "ukr.program.syntax"
+      ],
+      "estimated_minutes": 30,
+      "status": "draft"
+    },
+    {
+      "id": "ukrainian.syntax.02",
+      "title": "Граматична основа речення",
+      "goal": "Визначати підмет і присудок та типи присудка.",
+      "prerequisites": [
+        "ukrainian.syntax.01"
+      ],
+      "program_refs": [
+        "ukr.program.syntax"
+      ],
+      "estimated_minutes": 30,
+      "status": "draft"
+    },
+    {
+      "id": "ukrainian.syntax.03",
+      "title": "Односкладні речення",
+      "goal": "Розрізняти типи односкладних речень і не домислювати відсутній підмет.",
+      "prerequisites": [
+        "ukrainian.syntax.02"
+      ],
+      "program_refs": [
+        "ukr.program.syntax"
+      ],
+      "estimated_minutes": 30,
+      "status": "draft"
+    },
+    {
+      "id": "ukrainian.syntax.04",
+      "title": "Однорідні члени",
+      "goal": "Розставляти розділові знаки між однорідними членами з урахуванням сполучників.",
+      "prerequisites": [
+        "ukrainian.syntax.03"
+      ],
+      "program_refs": [
+        "ukr.program.syntax"
+      ],
+      "estimated_minutes": 30,
+      "status": "draft"
+    },
+    {
+      "id": "ukrainian.syntax.05",
+      "title": "Звертання й вставні слова",
+      "goal": "Відокремлювати звертання та вставні конструкції комами.",
+      "prerequisites": [
+        "ukrainian.syntax.04"
+      ],
+      "program_refs": [
+        "ukr.program.syntax"
+      ],
+      "estimated_minutes": 30,
+      "status": "draft"
+    },
+    {
+      "id": "ukrainian.syntax.06",
+      "title": "Відокремлені члени речення",
+      "goal": "Визначати умови відокремлення означень, прикладок і обставин.",
+      "prerequisites": [
+        "ukrainian.syntax.05"
+      ],
+      "program_refs": [
+        "ukr.program.syntax"
+      ],
+      "estimated_minutes": 30,
+      "status": "draft"
+    },
+    {
+      "id": "ukrainian.syntax.07",
+      "title": "Складносурядне речення",
+      "goal": "Знаходити частини складносурядного речення та обґрунтовувати кому.",
+      "prerequisites": [
+        "ukrainian.syntax.06"
+      ],
+      "program_refs": [
+        "ukr.program.syntax"
+      ],
+      "estimated_minutes": 30,
+      "status": "draft"
+    },
+    {
+      "id": "ukrainian.syntax.08",
+      "title": "Складнопідрядне речення",
+      "goal": "Визначати головну й підрядну частини та місце розділового знака.",
+      "prerequisites": [
+        "ukrainian.syntax.07"
+      ],
+      "program_refs": [
+        "ukr.program.syntax"
+      ],
+      "estimated_minutes": 30,
+      "status": "draft"
+    },
+    {
+      "id": "ukrainian.syntax.09",
+      "title": "Безсполучникове речення",
+      "goal": "Пов’язувати вибір коми, двокрапки чи тире зі смисловими відношеннями.",
+      "prerequisites": [
+        "ukrainian.syntax.08"
+      ],
+      "program_refs": [
+        "ukr.program.syntax"
+      ],
+      "estimated_minutes": 30,
+      "status": "draft"
+    },
+    {
+      "id": "ukrainian.syntax.10",
+      "title": "Пряма мова й цитата",
+      "goal": "Оформлювати пряму мову, діалог і цитату за схемою.",
+      "prerequisites": [
+        "ukrainian.syntax.09"
+      ],
+      "program_refs": [
+        "ukr.program.syntax"
+      ],
+      "estimated_minutes": 30,
+      "status": "draft"
+    },
+    {
+      "id": "ukrainian.style.01",
+      "title": "Стилі мовлення",
+      "goal": "Визначати стиль за метою, адресатом і мовними ознаками тексту.",
+      "prerequisites": [
+        "ukrainian.syntax.10"
+      ],
+      "program_refs": [
+        "ukr.program.style"
+      ],
+      "estimated_minutes": 30,
+      "status": "draft"
+    },
+    {
+      "id": "ukrainian.style.02",
+      "title": "Мовна доречність",
+      "goal": "Добирати нормативне слово й конструкцію відповідно до ситуації спілкування.",
+      "prerequisites": [
+        "ukrainian.style.01"
+      ],
+      "program_refs": [
+        "ukr.program.style"
+      ],
+      "estimated_minutes": 30,
+      "status": "draft"
+    },
+    {
+      "id": "ukrainian.speech.01",
+      "title": "Тема й головна думка тексту",
+      "goal": "Відрізняти тему від головної думки та знаходити речення, що її підтверджує.",
+      "prerequisites": [
+        "ukrainian.style.02"
+      ],
+      "program_refs": [
+        "ukr.program.speech"
+      ],
+      "estimated_minutes": 30,
+      "status": "draft"
+    },
+    {
+      "id": "ukrainian.speech.02",
+      "title": "Зв’язність тексту",
+      "goal": "Відновлювати логічну послідовність речень за зв’язками між ними.",
+      "prerequisites": [
+        "ukrainian.speech.01"
+      ],
+      "program_refs": [
+        "ukr.program.speech"
+      ],
+      "estimated_minutes": 30,
+      "status": "draft"
+    },
+    {
+      "id": "ukrainian.speech.03",
+      "title": "Редагування мовних помилок",
+      "goal": "Знаходити порушення лексичної, граматичної або стилістичної норми в контексті.",
+      "prerequisites": [
+        "ukrainian.speech.02"
+      ],
+      "program_refs": [
+        "ukr.program.speech"
+      ],
+      "estimated_minutes": 30,
+      "status": "draft"
+    }
+  ],
+  "coverage_status": "partial_official_heading_level"
+}

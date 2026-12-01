@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="500" viewBox="0 0 900 500">
+<rect width="100%" height="100%" fill="white"/>
+<style>text{font-family:Arial,sans-serif;fill:#111}.axis{stroke:#555;stroke-width:1}.grid{stroke:#bbb;stroke-width:1;stroke-dasharray:3 4}</style>
+<text x="32" y="34" font-size="21" font-weight="bold">Приклад послідовного оновлення BKT</text>
+<text x="32" y="60" font-size="15" font-weight="bold">СИНТЕТИЧНІ ДАНІ — НЕ РЕЗУЛЬТАТ ПІЛОТУ</text>
+<line class="grid" x1="80" x2="840" y1="405.0" y2="405.0"/>
+<text x="38" y="410.0" font-size="12">0.0</text>
+<line class="grid" x1="80" x2="840" y1="345.0" y2="345.0"/>
+<text x="38" y="350.0" font-size="12">0.2</text>
+<line class="grid" x1="80" x2="840" y1="285.0" y2="285.0"/>
+<text x="38" y="290.0" font-size="12">0.4</text>
+<line class="grid" x1="80" x2="840" y1="225.0" y2="225.0"/>
+<text x="38" y="230.0" font-size="12">0.6</text>
+<line class="grid" x1="80" x2="840" y1="165.0" y2="165.0"/>
+<text x="38" y="170.0" font-size="12">0.8</text>
+<line class="grid" x1="80" x2="840" y1="105.0" y2="105.0"/>
+<text x="38" y="110.0" font-size="12">1.0</text>
+<polyline fill="none" stroke="#222" stroke-width="3" points="80.0,330.0 111.7,205.8 143.3,130.5 175.0,212.4 206.7,132.8 238.3,110.6 270.0,138.2 301.7,111.8 333.3,106.3 365.0,113.4 396.7,106.6 428.3,105.3 460.0,107.0 491.7,105.4 523.3,105.1 555.0,105.5 586.7,105.1 618.3,105.0 650.0,105.1 681.7,105.0 713.3,105.0 745.0,105.0 776.7,105.0 808.3,105.0 840.0,105.0"/>
+<circle cx="80.0" cy="330.0" r="4" fill="#222" stroke="#111" stroke-width="2"><title>Початкове p: 0.250</title></circle>
+<circle cx="111.7" cy="205.8" r="4" fill="#111" stroke="#111" stroke-width="2"><title>Правильно: 0.664</title></circle>
+<circle cx="143.3" cy="130.5" r="4" fill="#111" stroke="#111" stroke-width="2"><title>Правильно: 0.915</title></circle>
+<circle cx="175.0" cy="212.4" r="4" fill="white" stroke="#111" stroke-width="2"><title>Помилка: 0.642</title></circle>
+<circle cx="206.7" cy="132.8" r="4" fill="#111" stroke="#111" stroke-width="2"><title>Правильно: 0.907</title></circle>
+<circle cx="238.3" cy="110.6" r="4" fill="#111" stroke="#111" stroke-width="2"><title>Правильно: 0.981</title></circle>
+<circle cx="270.0" cy="138.2" r="4" fill="white" stroke="#111" stroke-width="2"><title>Помилка: 0.889</title></circle>
+<circle cx="301.7" cy="111.8" r="4" fill="#111" stroke="#111" stroke-width="2"><title>Правильно: 0.977</title></circle>
+<circle cx="333.3" cy="106.3" r="4" fill="#111" stroke="#111" stroke-width="2"><title>Правильно: 0.996</title></circle>
+<circle cx="365.0" cy="113.4" r="4" fill="white" stroke="#111" stroke-width="2"><title>Помилка: 0.972</title></circle>
+<circle cx="396.7" cy="106.6" r="4" fill="#111" stroke="#111" stroke-width="2"><title>Правильно: 0.995</title></circle>
+<circle cx="428.3" cy="105.3" r="4" fill="#111" stroke="#111" stroke-width="2"><title>Правильно: 0.999</title></circle>
+<circle cx="460.0" cy="107.0" r="4" fill="white" stroke="#111" stroke-width="2"><title>Помилка: 0.993</title></circle>
+<circle cx="491.7" cy="105.4" r="4" fill="#111" stroke="#111" stroke-width="2"><title>Правильно: 0.999</title></circle>
+<circle cx="523.3" cy="105.1" r="4" fill="#111" stroke="#111" stroke-width="2"><title>Правильно: 1.000</title></circle>
+<circle cx="555.0" cy="105.5" r="4" fill="white" stroke="#111" stroke-width="2"><title>Помилка: 0.998</title></circle>
+<circle cx="586.7" cy="105.1" r="4" fill="#111" stroke="#111" stroke-width="2"><title>Правильно: 1.000</title></circle>
+<circle cx="618.3" cy="105.0" r="4" fill="#111" stroke="#111" stroke-width="2"><title>Правильно: 1.000</title></circle>
+<circle cx="650.0" cy="105.1" r="4" fill="white" stroke="#111" stroke-width="2"><title>Помилка: 1.000</title></circle>
+<circle cx="681.7" cy="105.0" r="4" fill="#111" stroke="#111" stroke-width="2"><title>Правильно: 1.000</title></circle>
+<circle cx="713.3" cy="105.0" r="4" fill="#111" stroke="#111" stroke-width="2"><title>Правильно: 1.000</title></circle>
+<circle cx="745.0" cy="105.0" r="4" fill="white" stroke="#111" stroke-width="2"><title>Помилка: 1.000</title></circle>
+<circle cx="776.7" cy="105.0" r="4" fill="#111" stroke="#111" stroke-width="2"><title>Правильно: 1.000</title></circle>
+<circle cx="808.3" cy="105.0" r="4" fill="#111" stroke="#111" stroke-width="2"><title>Правильно: 1.000</title></circle>
+<circle cx="840.0" cy="105.0" r="4" fill="white" stroke="#111" stroke-width="2"><title>Помилка: 1.000</title></circle>
+<text x="80" y="460" font-size="13">Учасник synthetic-01, тема math.linear_equations; коло заповнене — правильна відповідь, порожнє — помилка.</text>
+</svg>

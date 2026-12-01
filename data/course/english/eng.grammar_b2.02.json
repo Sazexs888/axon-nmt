@@ -1,0 +1,269 @@
+{
+  "id": "eng.grammar_b2.02",
+  "subject_id": "english",
+  "module_id": "grammar_b2",
+  "title": "Умови, припущення й шкодування",
+  "status": "draft",
+  "source_refs": [
+    "eng.program.grammar_b2"
+  ],
+  "estimated_minutes": 30,
+  "goal": "Ти зможеш розпізнавати розширені умовні конструкції, якщо їх вимагає контекст.",
+  "why_this_matters": "Умовні речення різних типів перевіряють у граматичних пропусках НМТ: важливо бачити, реальна чи уявна ситуація.",
+  "theory": [
+    {
+      "heading": "Нульовий тип",
+      "text": "Загальні факти: if + Present Simple, Present Simple. «If you heat ice, it melts»."
+    },
+    {
+      "heading": "Перший тип",
+      "text": "Реальна майбутня умова: if + Present Simple, will + V. «If it rains, we will stay home»."
+    },
+    {
+      "heading": "Другий тип",
+      "text": "Уявна теперішня чи майбутня ситуація: if + Past Simple, would + V. «If I had a car, I would drive to work». З be вживаємо were: «If I were you…»."
+    },
+    {
+      "heading": "Третій тип",
+      "text": "Уявна минула ситуація, якої вже не змінити: if + Past Perfect, would have + V3. «If you had studied, you would have passed»."
+    },
+    {
+      "heading": "Змішаний тип",
+      "text": "Минула умова з теперішнім наслідком: if + Past Perfect, would + V. «If I had taken the map, we wouldn’t be lost now»."
+    },
+    {
+      "heading": "Unless",
+      "text": "Unless означає if not: «I won’t go unless you come with me»."
+    },
+    {
+      "heading": "Wish",
+      "text": "Wish + Past Simple — жаль про теперішнє: «I wish I knew the answer». Wish + Past Perfect — жаль про минуле: «I wish I had listened»."
+    },
+    {
+      "heading": "Як визначити тип",
+      "text": "Запитай: це факт, реальна можливість, уява про тепер чи жаль про минуле? Форма в обох частинах має відповідати типу."
+    }
+  ],
+  "worked_examples": [
+    {
+      "prompt": "Утворіть другий тип: I don’t have time, so I can’t help you.",
+      "solution": "If I had time, I would help you.",
+      "explanation": "Уявна теперішня ситуація — Past Simple + would."
+    },
+    {
+      "prompt": "Утворіть третій тип: She didn’t take an umbrella, so she got wet.",
+      "solution": "If she had taken an umbrella, she wouldn’t have got wet.",
+      "explanation": "Минуле, яке не змінити, — Past Perfect + would have."
+    },
+    {
+      "prompt": "Чому «If I were you», а не «If I was you»?",
+      "solution": "У другому типі з be вживаємо were для всіх осіб.",
+      "explanation": "Це традиційна форма умовного способу, особливо в порадах."
+    }
+  ],
+  "common_traps": [
+    {
+      "trap": "Ставити will в частині з if",
+      "fix": "If it rains, а не «if it will rain»."
+    },
+    {
+      "trap": "Плутати другий і третій тип",
+      "fix": "Другий — would + V; третій — would have + V3."
+    },
+    {
+      "trap": "Казати «I wish I know»",
+      "fix": "I wish I knew."
+    }
+  ],
+  "mini_test": [
+    {
+      "id": "eng.grammar_b2.02.check.01",
+      "prompt": "If you mix red and white, you ___ pink.",
+      "choices": [
+        "get",
+        "will got",
+        "would get",
+        "got"
+      ],
+      "answer": 0,
+      "hint": "Загальний факт.",
+      "explanation": {
+        "idea": "Нульовий тип: Present Simple в обох частинах.",
+        "steps": [
+          "Змішування фарб завжди дає рожевий.",
+          "Present Simple — get."
+        ],
+        "answer": "Правильна відповідь: get.",
+        "wrong_options": [
+          "«will got» — після will — початкова форма без -ed",
+          "«would get» — would робить ситуацію уявною, а це факт",
+          "«got» — минулий час не передає загального факту"
+        ]
+      }
+    },
+    {
+      "id": "eng.grammar_b2.02.check.02",
+      "prompt": "If I ___ more money, I would travel around the world.",
+      "choices": [
+        "have",
+        "will have",
+        "had",
+        "had had"
+      ],
+      "answer": 2,
+      "hint": "Уявна теперішня ситуація з would.",
+      "explanation": {
+        "idea": "Другий тип: if + Past Simple.",
+        "steps": [
+          "Головна частина — would travel.",
+          "У частині з if — Past Simple: had."
+        ],
+        "answer": "Правильна відповідь: had.",
+        "wrong_options": [
+          "«have» — Present Simple вживаємо в першому типі з will",
+          "«will have» — will не ставимо в частині з if",
+          "«had had» — минуле минулого вимагало б у головній частині форми з would і V3, а там would travel"
+        ]
+      }
+    },
+    {
+      "id": "eng.grammar_b2.02.check.03",
+      "prompt": "If she had left earlier, she ___ the train.",
+      "choices": [
+        "would catch",
+        "will catch",
+        "caught",
+        "would have caught"
+      ],
+      "answer": 3,
+      "hint": "Умова в Past Perfect — минуле.",
+      "explanation": {
+        "idea": "Третій тип: would have + V3.",
+        "steps": [
+          "Had left — уявне минуле.",
+          "Наслідок — would have caught."
+        ],
+        "answer": "Правильна відповідь: would have caught.",
+        "wrong_options": [
+          "«would catch» — наслідок для теперішнього, а потяг уже пішов",
+          "«will catch» — will — для реальної майбутньої умови",
+          "«caught» — Past Simple не утворює наслідку умовного речення"
+        ]
+      }
+    },
+    {
+      "id": "eng.grammar_b2.02.check.04",
+      "prompt": "I won’t go to the party ___ you come with me.",
+      "choices": [
+        "unless",
+        "if",
+        "when",
+        "so"
+      ],
+      "answer": 0,
+      "hint": "Не піду, якщо ти не підеш.",
+      "explanation": {
+        "idea": "Unless = if not.",
+        "steps": [
+          "Умова із запереченням.",
+          "Unless you come."
+        ],
+        "answer": "Правильна відповідь: unless.",
+        "wrong_options": [
+          "«if» — змінило б зміст на протилежний",
+          "«when» — означає час, а не умову із запереченням",
+          "«so» — вводить наслідок"
+        ]
+      }
+    },
+    {
+      "id": "eng.grammar_b2.02.check.05",
+      "prompt": "I wish I ___ the answer to this question.",
+      "choices": [
+        "know",
+        "knew",
+        "will know",
+        "would know"
+      ],
+      "answer": 1,
+      "hint": "Жаль про теперішнє.",
+      "explanation": {
+        "idea": "Wish + Past Simple.",
+        "steps": [
+          "Зараз відповіді не знаю.",
+          "I wish I knew."
+        ],
+        "answer": "Правильна відповідь: knew.",
+        "wrong_options": [
+          "«know» — після wish для теперішнього вживаємо Past Simple",
+          "«will know» — will не вживаємо після wish у цьому значенні",
+          "«would know» — після I wish щодо себе звучить ненормативно"
+        ]
+      }
+    },
+    {
+      "id": "eng.grammar_b2.02.check.06",
+      "prompt": "If I hadn’t eaten so much, I ___ sick now.",
+      "choices": [
+        "wouldn’t have felt",
+        "wouldn’t feel",
+        "won’t feel",
+        "didn’t feel"
+      ],
+      "answer": 1,
+      "hint": "Минула причина, теперішній наслідок (now).",
+      "explanation": {
+        "idea": "Змішаний тип: would + V.",
+        "steps": [
+          "Причина — у минулому (hadn’t eaten).",
+          "Наслідок — зараз: wouldn’t feel."
+        ],
+        "answer": "Правильна відповідь: wouldn’t feel.",
+        "wrong_options": [
+          "«wouldn’t have felt» — would have felt стосувалося б минулого, а є слово now",
+          "«won’t feel» — will — для реальної майбутньої умови",
+          "«didn’t feel» — Past Simple не утворює наслідку умови"
+        ]
+      }
+    }
+  ],
+  "summary": [
+    "Нульовий: if + Present, Present — факти.",
+    "Перший: if + Present, will + V — реальне майбутнє.",
+    "Другий: if + Past, would + V — уява про тепер (If I were you).",
+    "Третій: if + Past Perfect, would have + V3 — уява про минуле.",
+    "Змішаний: if + Past Perfect, would + V — минула причина, теперішній наслідок.",
+    "Unless = if not; wish + Past / Past Perfect."
+  ],
+  "cards": [
+    {
+      "front": "If it ___ (rain), we will stay",
+      "back": "rains."
+    },
+    {
+      "front": "If I ___ (have) a car, I would…",
+      "back": "had."
+    },
+    {
+      "front": "If she had studied, she ___ (pass)",
+      "back": "would have passed."
+    },
+    {
+      "front": "If I were you",
+      "back": "Другий тип, порада."
+    },
+    {
+      "front": "I wish I ___ (know)",
+      "back": "knew."
+    },
+    {
+      "front": "Unless",
+      "back": "= if not."
+    }
+  ],
+  "review_note": "Claude Code 28.11.2026 (задача 66): урок написано за планом курсу; статус draft — потребує перевірки вчителем.",
+  "prerequisites": [
+    "eng.grammar_b2.01"
+  ],
+  "course_quality": "claude_written"
+}

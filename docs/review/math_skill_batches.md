@@ -1,0 +1,100 @@
+# Партії ручної перевірки навичок математики
+
+Опрацьовано 1440 завдань у партіях по 50 (останній залишок 40).
+- Партія 01: 50 завдань; **змінено/переглянуто вручну 50**; primary: math.skill.exponent_product (2), math.skill.factorization (2), math.skill.fraction_operations (11), math.skill.number_representation (6), math.skill.percent (8), math.skill.proportion (5), math.skill.rational_exponent (2), math.skill.rational_simplification (4), math.skill.root_properties (5), math.skill.word_problem (5)
+- Партія 02: 50 завдань; **змінено/переглянуто вручну 50**; primary: math.skill.exponent_product (7), math.skill.factorization (1), math.skill.fraction_operations (10), math.skill.number_representation (6), math.skill.percent (3), math.skill.rational_exponent (5), math.skill.rational_simplification (6), math.skill.root_properties (11), math.skill.word_problem (1)
+- Партія 03: 50 завдань; **змінено/переглянуто вручну 50**; primary: math.skill.fraction_operations (8), math.skill.number_representation (6), math.skill.percent (24), math.skill.proportion (6), math.skill.word_problem (6)
+- Партія 04: 50 завдань; **змінено/переглянуто вручну 50**; primary: math.skill.exponent_product (22), math.skill.rational_exponent (8), math.skill.rational_simplification (6), math.skill.root_properties (14)
+- Партія 05: 50 завдань; **змінено/переглянуто вручну 50**; primary: math.skill.biquadratic_equation (1), math.skill.domain_restriction (1), math.skill.factorization (6), math.skill.irrational_equation (2), math.skill.number_representation (8), math.skill.quadratic_equation (1), math.skill.rational_equation (2), math.skill.rational_simplification (18), math.skill.root_properties (8), math.skill.vieta_equation (3)
+- Партія 06: 50 завдань; **змінено/переглянуто вручну 50**; primary: math.skill.absolute_value (14), math.skill.biquadratic_equation (1), math.skill.interval_method (5), math.skill.irrational_equation (7), math.skill.quadratic_equation (6), math.skill.rational_equation (3), math.skill.systems (5), math.skill.vieta_equation (5), math.skill.word_problem (4)
+- Партія 07: 50 завдань; **змінено/переглянуто вручну 50**; primary: math.skill.biquadratic_equation (3), math.skill.interval_method (10), math.skill.quadratic_equation (11), math.skill.systems (10), math.skill.vieta_equation (6), math.skill.word_problem (10)
+- Партія 08: 50 завдань; **змінено/переглянуто вручну 50**; primary: math.skill.absolute_value (18), math.skill.biquadratic_equation (1), math.skill.irrational_equation (14), math.skill.quadratic_equation (2), math.skill.rational_equation (11), math.skill.vieta_equation (4)
+- Партія 09: 50 завдань; **змінено/переглянуто вручну 50**; primary: math.skill.absolute_value (4), math.skill.interval_method (25), math.skill.systems (20), math.skill.vieta_equation (1)
+- Партія 10: 50 завдань; **змінено/переглянуто вручну 50**; primary: math.skill.function_graph (6), math.skill.function_properties (6), math.skill.logarithm_definition (1), math.skill.progression_term (6), math.skill.rational_exponent (1), math.skill.solid_volume (1), math.skill.systems (5), math.skill.word_problem (24)
+- Партія 11: 50 завдань; **змінено/переглянуто вручну 50**; primary: math.skill.exponential_equations (3), math.skill.function_graph (12), math.skill.function_properties (12), math.skill.logarithm_definition (5), math.skill.logarithmic_equations (3), math.skill.progression_term (12), math.skill.rational_exponent (3)
+- Партія 12: 50 завдань; **змінено/переглянуто вручну 50**; primary: math.skill.exponent_product (2), math.skill.exponential_equations (6), math.skill.function_properties (30), math.skill.logarithm_definition (5), math.skill.logarithmic_equations (6), math.skill.rational_exponent (1)
+- Партія 13: 50 завдань; **змінено/переглянуто вручну 50**; primary: math.skill.function_graph (30), math.skill.progression_term (20)
+- Партія 14: 50 завдань; **змінено/переглянуто вручну 50**; primary: math.skill.exponent_product (3), math.skill.exponential_equations (7), math.skill.logarithm_definition (19), math.skill.logarithmic_equations (3), math.skill.progression_term (10), math.skill.rational_exponent (8)
+- Партія 15: 50 завдань; **змінено/переглянуто вручну 50**; primary: math.skill.antiderivative (4), math.skill.definite_integral (2), math.skill.derivative_application (3), math.skill.derivative_power_rule (3), math.skill.domain_range (1), math.skill.exponential_equations (9), math.skill.irrational_equation (2), math.skill.logarithmic_equations (11), math.skill.trig_equation (2), math.skill.trig_identity (8), math.skill.trig_radian (1), math.skill.trig_values (4)
+- Партія 16: 50 завдань; **змінено/переглянуто вручну 50**; primary: math.skill.definite_integral (2), math.skill.derivative_application (8), math.skill.derivative_power_rule (3), math.skill.domain_range (2), math.skill.domain_restriction (1), math.skill.function_properties (1), math.skill.irrational_equation (3), math.skill.trig_equation (5), math.skill.trig_identity (15), math.skill.trig_radian (2), math.skill.trig_values (8)
+- Партія 17: 50 завдань; **змінено/переглянуто вручну 50**; primary: math.skill.antiderivative (1), math.skill.definite_integral (9), math.skill.domain_range (6), math.skill.function_properties (1), math.skill.trig_equation (1), math.skill.trig_identity (11), math.skill.trig_radian (8), math.skill.trig_values (13)
+- Партія 18: 50 завдань; **змінено/переглянуто вручну 50**; primary: math.skill.domain_restriction (3), math.skill.irrational_equation (5), math.skill.trig_equation (13), math.skill.trig_identity (29)
+- Партія 19: 50 завдань; **змінено/переглянуто вручну 50**; primary: math.skill.antiderivative (9), math.skill.definite_integral (11), math.skill.derivative_application (17), math.skill.derivative_power_rule (10), math.skill.function_properties (3)
+- Партія 20: 50 завдань; **змінено/переглянуто вручну 50**; primary: math.skill.antiderivative (1), math.skill.area (4), math.skill.circle_geometry (6), math.skill.coordinate_geometry (2), math.skill.definite_integral (9), math.skill.geometry_model (3), math.skill.quadrilateral_geometry (5), math.skill.triangle_geometry (17), math.skill.vector_collinearity (1), math.skill.vector_coordinates (1), math.skill.vector_dot_product (1)
+- Партія 21: 50 завдань; **змінено/переглянуто вручну 50**; primary: math.skill.area (9), math.skill.circle_geometry (14), math.skill.coordinate_geometry (2), math.skill.geometry_model (3), math.skill.quadrilateral_geometry (12), math.skill.triangle_geometry (4), math.skill.vector_collinearity (1), math.skill.vector_coordinates (1), math.skill.vector_dot_product (4)
+- Партія 22: 50 завдань; **змінено/переглянуто вручну 50**; primary: math.skill.geometry_model (2), math.skill.quadrilateral_geometry (19), math.skill.triangle_geometry (29)
+- Партія 23: 50 завдань; **змінено/переглянуто вручну 50**; primary: math.skill.area (8), math.skill.circle_geometry (24), math.skill.geometry_model (6), math.skill.quadrilateral_geometry (10), math.skill.triangle_geometry (2)
+- Партія 24: 50 завдань; **змінено/переглянуто вручну 50**; primary: math.skill.area (18), math.skill.circle_geometry (6), math.skill.coordinate_geometry (12), math.skill.vector_collinearity (1), math.skill.vector_coordinates (6), math.skill.vector_dot_product (7)
+- Партія 25: 50 завдань; **змінено/переглянуто вручну 50**; primary: math.skill.combinatorics (6), math.skill.cone_unfolding_angle (1), math.skill.independent_probability (1), math.skill.median (1), math.skill.probability_basics (3), math.skill.solid_units (8), math.skill.solid_volume (21), math.skill.spatial_coordinates (2), math.skill.spatial_vectors (1), math.skill.statistics (1), math.skill.surface_area (4), math.skill.vector_dot_product (1)
+- Партія 26: 50 завдань; **змінено/переглянуто вручну 50**; primary: math.skill.combinatorics (11), math.skill.independent_probability (2), math.skill.median (1), math.skill.mode (2), math.skill.number_representation (1), math.skill.probability_basics (3), math.skill.range (1), math.skill.solid_units (4), math.skill.solid_volume (9), math.skill.spatial_coordinates (2), math.skill.spatial_vectors (3), math.skill.statistics (3), math.skill.surface_area (6), math.skill.vector_collinearity (1), math.skill.vector_dot_product (1)
+- Партія 27: 50 завдань; **змінено/переглянуто вручну 50**; primary: math.skill.cone_unfolding_angle (1), math.skill.solid_units (10), math.skill.solid_volume (31), math.skill.surface_area (8)
+- Партія 28: 50 завдань; **змінено/переглянуто вручну 50**; primary: math.skill.combinatorics (19), math.skill.number_representation (1), math.skill.solid_units (4), math.skill.solid_volume (9), math.skill.spatial_coordinates (8), math.skill.spatial_vectors (5), math.skill.vector_collinearity (1), math.skill.vector_dot_product (3)
+- Партія 29: 40 завдань; **змінено/переглянуто вручну 40**; primary: math.skill.combinatorics (8), math.skill.independent_probability (2), math.skill.median (4), math.skill.mode (1), math.skill.number_representation (2), math.skill.probability_basics (16), math.skill.range (1), math.skill.statistics (6)
+
+Покриття primary/secondary:
+
+- `math.skill.absolute_value` — 46
+- `math.skill.antiderivative` — 15
+- `math.skill.area` — 42
+- `math.skill.arithmetic_progression` — 22
+- `math.skill.biquadratic_equation` — 6
+- `math.skill.circle_geometry` — 59
+- `math.skill.combinatorics` — 48
+- `math.skill.cone_unfolding_angle` — 3
+- `math.skill.coordinate_geometry` — 30
+- `math.skill.definite_integral` — 33
+- `math.skill.derivative_application` — 28
+- `math.skill.derivative_power_rule` — 19
+- `math.skill.domain_range` — 36
+- `math.skill.domain_restriction` — 21
+- `math.skill.exponent_product` — 36
+- `math.skill.exponential_equations` — 25
+- `math.skill.factorization` — 17
+- `math.skill.fraction_operations` — 29
+- `math.skill.function_graph` — 48
+- `math.skill.function_properties` — 54
+- `math.skill.geometric_progression` — 26
+- `math.skill.geometry_model` — 17
+- `math.skill.independent_probability` — 7
+- `math.skill.interval_method` — 40
+- `math.skill.irrational_equation` — 41
+- `math.skill.linear_inequality` — 7
+- `math.skill.linear_transposition` — 7
+- `math.skill.logarithm_definition` — 48
+- `math.skill.logarithm_properties` — 29
+- `math.skill.logarithmic_equations` — 48
+- `math.skill.median` — 6
+- `math.skill.mode` — 3
+- `math.skill.number_representation` — 40
+- `math.skill.parameter_equation` — 22
+- `math.skill.percent` — 41
+- `math.skill.probability_basics` — 27
+- `math.skill.progression_term` — 48
+- `math.skill.proportion` — 11
+- `math.skill.quadratic_equation` — 40
+- `math.skill.quadratic_inequality` — 12
+- `math.skill.quadrilateral_geometry` — 56
+- `math.skill.range` — 2
+- `math.skill.rational_equation` — 21
+- `math.skill.rational_exponent` — 28
+- `math.skill.rational_simplification` — 34
+- `math.skill.root_properties` — 38
+- `math.skill.solid_angles` — 1
+- `math.skill.solid_units` — 79
+- `math.skill.solid_volume` — 71
+- `math.skill.spatial_coordinates` — 12
+- `math.skill.spatial_vectors` — 18
+- `math.skill.statistics` — 21
+- `math.skill.surface_area` — 49
+- `math.skill.systems` — 44
+- `math.skill.triangle_geometry` — 81
+- `math.skill.trig_equation` — 21
+- `math.skill.trig_identity` — 63
+- `math.skill.trig_radian` — 11
+- `math.skill.trig_values` — 36
+- `math.skill.vector_collinearity` — 5
+- `math.skill.vector_coordinates` — 17
+- `math.skill.vector_dot_product` — 18
+- `math.skill.vieta_equation` — 20
+- `math.skill.volume_of_revolution` — 5
+- `math.skill.word_problem` — 58

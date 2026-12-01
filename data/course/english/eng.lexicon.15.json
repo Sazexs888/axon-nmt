@@ -1,0 +1,269 @@
+{
+  "id": "eng.lexicon.15",
+  "subject_id": "english",
+  "module_id": "lexicon",
+  "title": "Школа, освіта й майбутня професія",
+  "status": "draft",
+  "source_refs": [
+    "eng.program.lexicon"
+  ],
+  "estimated_minutes": 30,
+  "goal": "Ти зможеш розуміти тексти про навчання, іспити, професії та плани на майбутнє.",
+  "why_this_matters": "Тексти НМТ про школу, іспити й професії близькі учням, але мають пастки: pass і take an exam, career і job.",
+  "theory": [
+    {
+      "heading": "Шкільні предмети й люди",
+      "text": "Subjects: maths, literature, biology, history, PE (фізкультура). Head teacher (директор), classmate, tutor (репетитор)."
+    },
+    {
+      "heading": "Іспити",
+      "text": "Take / sit an exam (складати), pass an exam (скласти успішно), fail an exam (провалити), revise (повторювати), mark / grade (оцінка), results."
+    },
+    {
+      "heading": "Take і pass",
+      "text": "Take an exam — писати іспит; pass — скласти успішно. «I took the exam yesterday, and I passed!»."
+    },
+    {
+      "heading": "Навчання",
+      "text": "Attend classes (відвідувати), homework, assignment (завдання), skip a lesson (прогуляти), take notes, memorise."
+    },
+    {
+      "heading": "Вища освіта",
+      "text": "University, degree (ступінь), apply for (подавати заявку), scholarship (стипендія), graduate (закінчити навчання), entrance exam."
+    },
+    {
+      "heading": "Професії",
+      "text": "Engineer, lawyer, nurse, programmer, architect, vet (ветеринар), accountant (бухгалтер), journalist."
+    },
+    {
+      "heading": "Робота",
+      "text": "Job (конкретна робота), career (кар’єра, професійний шлях), salary (зарплата), apply for a job, interview, experience, full-time, part-time."
+    },
+    {
+      "heading": "Плани на майбутнє",
+      "text": "I’m going to study…, I’d like to become…, My dream is to…, I want to work as… Розповідаючи про плани, пояснюй причину: «I’d like to become a nurse because I enjoy helping people»."
+    }
+  ],
+  "worked_examples": [
+    {
+      "prompt": "Оберіть: I ___ the exam on Monday and got the results on Friday — I passed! (took / passed)",
+      "solution": "took.",
+      "explanation": "Take — писати; pass — скласти успішно."
+    },
+    {
+      "prompt": "Чим job відрізняється від career?",
+      "solution": "Job — конкретна робота; career — шлях у професії.",
+      "explanation": "A summer job, але a career in medicine."
+    },
+    {
+      "prompt": "Що означає «apply for a scholarship»?",
+      "solution": "Подати заявку на стипендію.",
+      "explanation": "Apply for — подавати заявку."
+    }
+  ],
+  "common_traps": [
+    {
+      "trap": "Плутати take і pass an exam",
+      "fix": "Take — писати; pass — успішно скласти."
+    },
+    {
+      "trap": "Плутати salary і scholarship",
+      "fix": "Salary — зарплата; scholarship — стипендія."
+    },
+    {
+      "trap": "Плутати job і career",
+      "fix": "Job — посада; career — професійний шлях."
+    }
+  ],
+  "mini_test": [
+    {
+      "id": "eng.lexicon.15.check.01",
+      "prompt": "She studied hard and ___ all her exams with top marks.",
+      "choices": [
+        "passed",
+        "failed",
+        "skipped",
+        "took notes"
+      ],
+      "answer": 0,
+      "hint": "Top marks — успішно.",
+      "explanation": {
+        "idea": "Успішно скласти — pass.",
+        "steps": [
+          "Найвищі оцінки.",
+          "Passed."
+        ],
+        "answer": "Правильна відповідь: passed.",
+        "wrong_options": [
+          "«failed» — провалила, суперечить top marks",
+          "«skipped» — skip — прогуляти урок, з іспитами в такому значенні не вживаємо",
+          "«took notes» — take notes — робити нотатки"
+        ]
+      }
+    },
+    {
+      "id": "eng.lexicon.15.check.02",
+      "prompt": "Before the test, I always ___ my notes.",
+      "choices": [
+        "graduate",
+        "apply",
+        "fail",
+        "revise"
+      ],
+      "answer": 3,
+      "hint": "Повторювати матеріал.",
+      "explanation": {
+        "idea": "Revise — повторювати.",
+        "steps": [
+          "Before the test.",
+          "Revise."
+        ],
+        "answer": "Правильна відповідь: revise.",
+        "wrong_options": [
+          "«graduate» — закінчити навчальний заклад",
+          "«apply» — вимагає for і означає подати заявку",
+          "«fail» — провалити"
+        ]
+      }
+    },
+    {
+      "id": "eng.lexicon.15.check.03",
+      "prompt": "My cousin wants to treat sick animals, so she plans to become a ___.",
+      "choices": [
+        "lawyer",
+        "vet",
+        "accountant",
+        "architect"
+      ],
+      "answer": 1,
+      "hint": "Лікує тварин.",
+      "explanation": {
+        "idea": "Vet — ветеринар.",
+        "steps": [
+          "Sick animals.",
+          "Vet."
+        ],
+        "answer": "Правильна відповідь: vet.",
+        "wrong_options": [
+          "«lawyer» — юрист працює з законами",
+          "«accountant» — бухгалтер працює з фінансами",
+          "«architect» — архітектор проєктує будівлі"
+        ]
+      }
+    },
+    {
+      "id": "eng.lexicon.15.check.04",
+      "prompt": "He won a ___, so he doesn’t have to pay for his studies.",
+      "choices": [
+        "salary",
+        "scholarship",
+        "degree",
+        "interview"
+      ],
+      "answer": 1,
+      "hint": "Гроші на навчання.",
+      "explanation": {
+        "idea": "Scholarship — стипендія.",
+        "steps": [
+          "Doesn’t have to pay for studies.",
+          "Scholarship."
+        ],
+        "answer": "Правильна відповідь: scholarship.",
+        "wrong_options": [
+          "«salary» — зарплата за роботу",
+          "«degree» — науковий ступінь",
+          "«interview» — співбесіда"
+        ]
+      }
+    },
+    {
+      "id": "eng.lexicon.15.check.05",
+      "prompt": "Teaching is not just a job for her; it is her ___.",
+      "choices": [
+        "salary",
+        "assignment",
+        "career",
+        "classmate"
+      ],
+      "answer": 2,
+      "hint": "Професійний шлях.",
+      "explanation": {
+        "idea": "Career — кар’єра.",
+        "steps": [
+          "Не просто робота.",
+          "Career."
+        ],
+        "answer": "Правильна відповідь: career.",
+        "wrong_options": [
+          "«salary» — зарплата, а не шлях",
+          "«assignment» — окреме завдання",
+          "«classmate» — однокласник"
+        ]
+      }
+    },
+    {
+      "id": "eng.lexicon.15.check.06",
+      "prompt": "To study at university, you need to ___ for a place before July.",
+      "choices": [
+        "apply",
+        "attend",
+        "revise",
+        "graduate"
+      ],
+      "answer": 0,
+      "hint": "Подати заявку.",
+      "explanation": {
+        "idea": "Apply for a place.",
+        "steps": [
+          "Потрібно подати документи.",
+          "Apply."
+        ],
+        "answer": "Правильна відповідь: apply.",
+        "wrong_options": [
+          "«attend» — відвідувати заняття",
+          "«revise» — повторювати",
+          "«graduate» — закінчити навчання"
+        ]
+      }
+    }
+  ],
+  "summary": [
+    "Take an exam — писати; pass — скласти; fail — провалити; revise — повторювати.",
+    "Attend classes, take notes, assignment.",
+    "University: apply for, degree, scholarship, graduate.",
+    "Професії: engineer, lawyer, nurse, vet, accountant, architect.",
+    "Job — робота; career — професійний шлях; salary — зарплата.",
+    "Плани: I’d like to become…, My dream is to…"
+  ],
+  "cards": [
+    {
+      "front": "Take / pass an exam",
+      "back": "Писати / успішно скласти."
+    },
+    {
+      "front": "Revise",
+      "back": "Повторювати матеріал."
+    },
+    {
+      "front": "Scholarship",
+      "back": "Стипендія."
+    },
+    {
+      "front": "Salary",
+      "back": "Зарплата."
+    },
+    {
+      "front": "Career",
+      "back": "Кар’єра."
+    },
+    {
+      "front": "Vet",
+      "back": "Ветеринар."
+    }
+  ],
+  "review_note": "Claude Code 28.11.2026 (задача 66): урок написано за планом курсу; статус draft — потребує перевірки вчителем.",
+  "prerequisites": [
+    "eng.lexicon.14"
+  ],
+  "course_quality": "claude_written"
+}

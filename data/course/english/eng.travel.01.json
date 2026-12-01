@@ -1,0 +1,223 @@
+{
+  "id": "eng.travel.01",
+  "subject_id": "english",
+  "module_id": "travel",
+  "title": "Англійська для подорожей: аеропорт, кордон, готель і транспорт",
+  "status": "draft",
+  "source_refs": [
+    "eng.program.communication",
+    "eng.program.lexicon"
+  ],
+  "estimated_minutes": 25,
+  "goal": "Ти знатимеш ключові фрази й діалоги для реєстрації на рейс, паспортного контролю, заселення в готель та купівлі квитків.",
+  "why_this_matters": "Практична база для впевнених поїздок за кордон без мовного бар’єру.",
+  "theory": [
+    {
+      "heading": "Аеропорт і паспортний контроль",
+      "text": "Корисні фрази: «Where is the check-in counter for...?» (Де стійка реєстрації на...?), «I’d like a window/aisle seat, please» (Місце біля вікна/проходу), «Here is my passport and boarding pass» (Ось паспорт і посадковий талон). На контролі часто питають: «What is the purpose of your visit?» — відповідай: «Tourism / Vacation / Business. I’m staying for 5 days»."
+    },
+    {
+      "heading": "Реєстрація на рейс (Check-in)",
+      "text": "Заселення: «I have a reservation under the name...» (У мене бронювання на ім’я...), «Is breakfast included?» (Сніданок включено?), «What time is check-out?» (О котрій виселення?). Транспорт: «A single / return (round-trip) ticket to..., please», «Which platform does the train leave from?»."
+    },
+    {
+      "heading": "Митниця та типові запитання",
+      "text": "На стійці реєстрації скажи: «I’d like to check in for my flight to Warsaw. Can I have a window / aisle seat, please?». Корисні слова: boarding pass (посадковий талон), carry-on / hand luggage (ручна поклажа), checked baggage (зданий багаж), overweight fee (доплата за перевагу)."
+    },
+    {
+      "heading": "Заселення в готель",
+      "text": "Типові запитання прикордонника: «What is the purpose of your visit?» (Яка мета візиту? — Tourism / Business), «How long are you staying?» (На скільки ви? — For five days), «Where are you staying?» (Де зупиняєтесь? — At a hotel in the city center)."
+    },
+    {
+      "heading": "Поїзди та квитки на вокзалі",
+      "text": "Ключові фрази: «I have a reservation under the name Koval», «Is breakfast included?», «What time is check-out?», «Could I get a key card / the Wi-Fi password?». Якщо в номері проблема: «The air conditioning isn’t working. Could we change rooms?»."
+    },
+    {
+      "heading": "Міський транспорт і таксі",
+      "text": "На вокзалі: «A single / return ticket to Krakow, please», «Which platform does the train leave from?», «Do I need to validate my ticket?», «Does this bus go to the city center?». Для таксі: «Could you drop me off at the main entrance?»."
+    }
+  ],
+  "worked_examples": [
+    {
+      "prompt": "Як ввічливо попросити місце біля вікна на реєстрації?",
+      "solution": "Could I have a window seat, please?",
+      "explanation": "Ввічливе прохання «Could I have..., please?» — стандарт у подорожах."
+    },
+    {
+      "prompt": "Що відповісти на питання прикордонника «What is the purpose of your visit?»",
+      "solution": "I’m here on holiday / for tourism. I’m staying for five days.",
+      "explanation": "Коротка, чітка відповідь із назвою мети та тривалості поїздки."
+    },
+    {
+      "prompt": "Як запитати на рецепції готелю, чи входить сніданок і о котрій виселення?",
+      "solution": "Is breakfast included, and what time is check-out?",
+      "explanation": "Дві базові фрази: breakfast included (сніданок включено) та check-out (виселення)."
+    }
+  ],
+  "common_traps": [
+    {
+      "trap": "Плутати check-in (заселення/реєстрація) і check-out (виселення) або aisle [aɪl] (прохід) і island.",
+      "fix": "Check in = заїхати; Check out = виїхати; Aisle вимовляється як [айл]."
+    },
+    {
+      "trap": "Плутанина між single ticket і return ticket.",
+      "fix": "Single = в один кінець; return = туди й назад."
+    }
+  ],
+  "summary": [
+    "Check-in / Check-out — реєстрація/заселення й виселення.",
+    "Boarding pass, gate, baggage claim, customs — базові слова в аеропорту.",
+    "Ввічлива формула прохання: «Could I have..., please?» / «I’d like...».",
+    "У готелі: reservation (бронь), key card (ключ-картка), check-out (виселення).",
+    "На вокзалі: single ticket (в один бік), return ticket (туди й назад), platform (перон)."
+  ],
+  "cards": [
+    {
+      "front": "boarding pass / baggage claim",
+      "back": "посадковий талон / отримання багажу"
+    },
+    {
+      "front": "What is the purpose of your visit?",
+      "back": "Яка мета вашого візиту? (Tourism / Business)"
+    },
+    {
+      "front": "Квиток туди й назад",
+      "back": "A return ticket, please."
+    },
+    {
+      "front": "Бронювання на прізвище",
+      "back": "I have a reservation under the name..."
+    }
+  ],
+  "prerequisites": [
+    "eng.foundation.02"
+  ],
+  "course_quality": "claude_written",
+  "mini_test": [
+    {
+      "id": "eng.travel.01.check.01",
+      "prompt": "At a hotel reception: «Hello, I have a ___ under the name Maksym Kozachuk.»",
+      "choices": [
+        "luggage",
+        "boarding pass",
+        "platform",
+        "reservation"
+      ],
+      "answer": 3,
+      "hint": "Мова про заброньований номер у готелі.",
+      "explanation": {
+        "idea": "Бронювання = reservation (або booking).",
+        "steps": [
+          "На ресепшені називаємо бронювання.",
+          "Reservation = бронювання."
+        ],
+        "answer": "Правильна відповідь: reservation.",
+        "wrong_options": [
+          "«luggage» — багаж",
+          "«boarding pass» — посадковий талон на літак",
+          "«platform» — перон на вокзалі"
+        ]
+      }
+    },
+    {
+      "id": "eng.travel.01.check.02",
+      "prompt": "Which question asks about the flight exit door at the airport?",
+      "choices": [
+        "Where is the baggage claim?",
+        "Which gate does the flight depart from?",
+        "Is breakfast included?",
+        "How much is a one-way ticket?"
+      ],
+      "answer": 1,
+      "hint": "Вихід на посадку в аеропорту називається gate.",
+      "explanation": {
+        "idea": "Gate = вихід на посадку; depart = відправлятися.",
+        "steps": [
+          "Пошук виходу на посадку → gate.",
+          "Depart from = відправлятися з."
+        ],
+        "answer": "Правильна відповідь: Which gate does the flight depart from?.",
+        "wrong_options": [
+          "«Where is the baggage claim?» — видача багажу",
+          "«Is breakfast included?» — готель",
+          "«How much is a one-way ticket?» — квиток в один бік"
+        ]
+      }
+    },
+    {
+      "id": "eng.travel.01.check.03",
+      "prompt": "Officer: «What is the ___ of your visit?» — Traveller: «Tourism.»",
+      "choices": [
+        "purpose",
+        "refund",
+        "receipt",
+        "delay"
+      ],
+      "answer": 0,
+      "hint": "Питання на кордоні про мету поїздки.",
+      "explanation": {
+        "idea": "Purpose of your visit = мета вашого візиту.",
+        "steps": [
+          "Відповідь «Tourism» пояснює мету.",
+          "Purpose = мета."
+        ],
+        "answer": "Правильна відповідь: purpose.",
+        "wrong_options": [
+          "«refund» — чек",
+          "«receipt» — затримка",
+          "«delay» — повернення коштів"
+        ]
+      }
+    },
+    {
+      "id": "eng.travel.01.check.04",
+      "prompt": "At the train station, if you want a ticket there and back, you ask for a ___.",
+      "choices": [
+        "single ticket",
+        "boarding pass",
+        "return ticket",
+        "platform ticket"
+      ],
+      "answer": 2,
+      "hint": "Туди й назад — це квиток в обидва боки.",
+      "explanation": {
+        "idea": "Single ticket = в один бік; return ticket = туди й назад.",
+        "steps": [
+          "Шукаємо відповідник для «квиток в обидва боки».",
+          "У британській та міжнародній англійській це return ticket."
+        ],
+        "answer": "Правильна відповідь: return ticket.",
+        "wrong_options": [
+          "«single ticket» — лише в один бік",
+          "«boarding pass» — посадковий талон на літак",
+          "«platform ticket» — квиток на перон"
+        ]
+      }
+    },
+    {
+      "id": "eng.travel.01.check.05",
+      "prompt": "Choose the best phrase to check into a hotel:",
+      "choices": [
+        "I need a return ticket.",
+        "Give me room now.",
+        "Where is my flight gate?",
+        "I have a reservation under the name Shevchenko."
+      ],
+      "answer": 3,
+      "hint": "Бронювання на прізвище передають конструкцією under the name...",
+      "explanation": {
+        "idea": "Ввічливий початок діалогу на рецепції готелю.",
+        "steps": [
+          "На рецепції називаємо наявність броні та прізвище.",
+          "Точна природна фраза: I have a reservation under the name..."
+        ],
+        "answer": "Правильна відповідь: I have a reservation under the name Shevchenko.",
+        "wrong_options": [
+          "«I need a return ticket.» — фраза для залізничного або автобусного вокзалу",
+          "«Give me room now.» — звучить різко й пропущено артикль перед іменником",
+          "«Where is my flight gate?» — запитання в аеропорту перед посадкою на літак"
+        ]
+      }
+    }
+  ]
+}

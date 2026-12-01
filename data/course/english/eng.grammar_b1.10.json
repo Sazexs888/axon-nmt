@@ -1,0 +1,269 @@
+{
+  "id": "eng.grammar_b1.10",
+  "subject_id": "english",
+  "module_id": "grammar_b1",
+  "title": "Модальні дієслова",
+  "status": "draft",
+  "source_refs": [
+    "eng.program.grammar_b1"
+  ],
+  "estimated_minutes": 30,
+  "goal": "Ти зможеш виражати вміння, дозвіл, пораду, обов’язок і ймовірність базовими модальними формами.",
+  "why_this_matters": "Модальні дієслова змінюють зміст речення: mustn’t і don’t have to звучать схоже, але означають протилежне — улюблена пастка НМТ.",
+  "theory": [
+    {
+      "heading": "Що таке модальні дієслова",
+      "text": "Модальні дієслова виражають ставлення до дії: уміння, дозвіл, обов’язок, ймовірність. Після них стоїть інфінітив без to: «She can swim», «You must go»."
+    },
+    {
+      "heading": "Can і could",
+      "text": "Can — уміння й дозвіл у теперішньому: «I can ride a bike», «Can I sit here?». Could — уміння в минулому та ввічливе прохання: «Could you help me?»."
+    },
+    {
+      "heading": "May і might",
+      "text": "May — офіційний дозвіл і ймовірність: «May I come in?». Might — менш певна ймовірність: «It might rain later»."
+    },
+    {
+      "heading": "Must і have to",
+      "text": "Must — внутрішній обов’язок чи переконання мовця: «I must study harder». Have to — обов’язок ззовні (правила): «We have to wear a uniform»."
+    },
+    {
+      "heading": "Mustn’t і don’t have to",
+      "text": "Mustn’t — заборона: «You mustn’t smoke here». Don’t have to — немає потреби: «You don’t have to come, it’s optional»."
+    },
+    {
+      "heading": "Should",
+      "text": "Should — порада: «You should see a doctor». Заперечна форма shouldn’t — порада чогось не робити."
+    },
+    {
+      "heading": "Логічні висновки",
+      "text": "Must також означає впевнений висновок: «He must be tired — he worked all day». Can’t — упевненість, що щось неможливо: «That can’t be true»."
+    },
+    {
+      "heading": "Форма без -s і без do",
+      "text": "Модальні дієслова не мають -s у третій особі й будують питання без do: «She can», «Can she?», а не «She cans» чи «Does she can?»."
+    }
+  ],
+  "worked_examples": [
+    {
+      "prompt": "Оберіть: Students ___ use phones during the exam — it’s forbidden. (mustn’t / don’t have to)",
+      "solution": "mustn’t.",
+      "explanation": "Йдеться про заборону."
+    },
+    {
+      "prompt": "Чим відрізняються «You don’t have to pay» і «You mustn’t pay»?",
+      "solution": "Перше — платити не обов’язково, друге — платити заборонено.",
+      "explanation": "Don’t have to знімає потребу, mustn’t забороняє."
+    },
+    {
+      "prompt": "Оберіть: He ___ be at home — the lights are on. (must / should)",
+      "solution": "must.",
+      "explanation": "Упевнений висновок на основі ознаки."
+    }
+  ],
+  "common_traps": [
+    {
+      "trap": "Плутати mustn’t і don’t have to",
+      "fix": "Mustn’t — заборона; don’t have to — немає потреби."
+    },
+    {
+      "trap": "Ставити to після модального",
+      "fix": "She can swim, а не «can to swim»."
+    },
+    {
+      "trap": "Додавати -s чи do",
+      "fix": "She can; Can she? — без -s і без do."
+    }
+  ],
+  "mini_test": [
+    {
+      "id": "eng.grammar_b1.10.check.01",
+      "prompt": "You ___ bring food — lunch is included in the price.",
+      "choices": [
+        "don’t have to",
+        "mustn’t",
+        "can’t",
+        "shouldn’t to"
+      ],
+      "answer": 0,
+      "hint": "Приносити не потрібно, але й не заборонено.",
+      "explanation": {
+        "idea": "Немає потреби — don’t have to.",
+        "steps": [
+          "Обід уже входить у ціну.",
+          "Отже, приносити їжу не обов’язково."
+        ],
+        "answer": "Правильна відповідь: don’t have to.",
+        "wrong_options": [
+          "«mustn’t» — означало б заборону приносити їжу",
+          "«can’t» — означало б неможливість, а не відсутність потреби",
+          "«shouldn’t to» — після shouldn’t не ставимо to"
+        ]
+      }
+    },
+    {
+      "id": "eng.grammar_b1.10.check.02",
+      "prompt": "___ I open the window? It’s very hot in here.",
+      "choices": [
+        "Must",
+        "Can",
+        "Should to",
+        "Have"
+      ],
+      "answer": 1,
+      "hint": "Людина просить дозволу.",
+      "explanation": {
+        "idea": "Прохання дозволу — Can I…?",
+        "steps": [
+          "Мовець питає дозволу.",
+          "Can I open…?"
+        ],
+        "answer": "Правильна відповідь: Can.",
+        "wrong_options": [
+          "«Must» — у питанні означає обов’язок, а не прохання",
+          "«Should to» — після should не ставимо to",
+          "«Have» — без to й допоміжного не утворює такого питання"
+        ]
+      }
+    },
+    {
+      "id": "eng.grammar_b1.10.check.03",
+      "prompt": "You look really pale. You ___ see a doctor.",
+      "choices": [
+        "should",
+        "mustn’t",
+        "can’t",
+        "don’t have to"
+      ],
+      "answer": 0,
+      "hint": "Мовець дає пораду.",
+      "explanation": {
+        "idea": "Порада — should.",
+        "steps": [
+          "Співрозмовник виглядає хворим.",
+          "Мовець радить — should."
+        ],
+        "answer": "Правильна відповідь: should.",
+        "wrong_options": [
+          "«mustn’t» — забороняв би йти до лікаря",
+          "«can’t» — означало б неможливість",
+          "«don’t have to» — означало б, що це зайве"
+        ]
+      }
+    },
+    {
+      "id": "eng.grammar_b1.10.check.04",
+      "prompt": "That ___ be Anna — she is in Kyiv today.",
+      "choices": [
+        "must",
+        "can’t",
+        "should",
+        "has to"
+      ],
+      "answer": 1,
+      "hint": "Мовець упевнений, що це неможливо.",
+      "explanation": {
+        "idea": "Упевненість у неможливості — can’t.",
+        "steps": [
+          "Анна в Києві.",
+          "Отже, це не може бути вона — can’t."
+        ],
+        "answer": "Правильна відповідь: can’t.",
+        "wrong_options": [
+          "«must» — означав би впевненість, що це вона",
+          "«should» — означає пораду чи очікування",
+          "«has to» — означає обов’язок, а не логічний висновок"
+        ]
+      }
+    },
+    {
+      "id": "eng.grammar_b1.10.check.05",
+      "prompt": "In our school we ___ wear a uniform. It’s the rule.",
+      "choices": [
+        "can",
+        "might",
+        "should to",
+        "have to"
+      ],
+      "answer": 3,
+      "hint": "Обов’язок установлено правилами.",
+      "explanation": {
+        "idea": "Зовнішнє правило — have to.",
+        "steps": [
+          "Обов’язок іде від правил школи.",
+          "Have to."
+        ],
+        "answer": "Правильна відповідь: have to.",
+        "wrong_options": [
+          "«can» — означає можливість, а не обов’язок",
+          "«might» — лише невпевнена ймовірність",
+          "«should to» — після should не ставимо to"
+        ]
+      }
+    },
+    {
+      "id": "eng.grammar_b1.10.check.06",
+      "prompt": "Choose the correct sentence.",
+      "choices": [
+        "She cans play the guitar.",
+        "She can to play the guitar.",
+        "She can play the guitar.",
+        "She can plays the guitar."
+      ],
+      "answer": 2,
+      "hint": "Після модального — інфінітив без to, без -s.",
+      "explanation": {
+        "idea": "She can play.",
+        "steps": [
+          "Модальне дієслово не має -s.",
+          "Після нього — play без to."
+        ],
+        "answer": "Правильна відповідь: She can play the guitar.",
+        "wrong_options": [
+          "«She cans play the guitar.» — модальні дієслова не отримують -s",
+          "«She can to play the guitar.» — після can не ставимо to",
+          "«She can plays the guitar.» — основне дієслово після can — без -s"
+        ]
+      }
+    }
+  ],
+  "summary": [
+    "Після модальних — інфінітив без to; без -s і без do.",
+    "Can/could — уміння, дозвіл; may/might — дозвіл, ймовірність.",
+    "Must — внутрішній обов’язок, have to — зовнішній.",
+    "Mustn’t — заборона; don’t have to — немає потреби.",
+    "Should — порада.",
+    "Must be — впевнений висновок; can’t be — упевненість у неможливості."
+  ],
+  "cards": [
+    {
+      "front": "Mustn’t",
+      "back": "Заборона."
+    },
+    {
+      "front": "Don’t have to",
+      "back": "Немає потреби."
+    },
+    {
+      "front": "Should",
+      "back": "Порада."
+    },
+    {
+      "front": "He must be tired",
+      "back": "Упевнений висновок."
+    },
+    {
+      "front": "That can’t be true",
+      "back": "Упевненість у неможливості."
+    },
+    {
+      "front": "She can ___ (play/to play)",
+      "back": "play."
+    }
+  ],
+  "review_note": "Claude Code 28.11.2026 (задача 66): урок написано за планом курсу; статус draft — потребує перевірки вчителем.",
+  "prerequisites": [
+    "eng.grammar_b1.09"
+  ],
+  "course_quality": "claude_written"
+}

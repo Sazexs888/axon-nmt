@@ -1,0 +1,269 @@
+{
+  "id": "eng.grammar_b1.07",
+  "subject_id": "english",
+  "module_id": "grammar_b1",
+  "title": "Злічувані й незлічувані іменники",
+  "status": "draft",
+  "source_refs": [
+    "eng.program.grammar_b1"
+  ],
+  "estimated_minutes": 30,
+  "goal": "Ти зможеш правильно узгоджувати іменник із many/much, a few/a little та формою дієслова.",
+  "why_this_matters": "Злічувані й незлічувані іменники визначають вибір many/much, a few/a little й форму дієслова — постійні завдання НМТ.",
+  "theory": [
+    {
+      "heading": "Злічувані іменники",
+      "text": "Злічувані іменники можна порахувати: one apple, two apples. В однині вони потребують артикля чи іншого визначника: an apple, my book."
+    },
+    {
+      "heading": "Незлічувані іменники",
+      "text": "Незлічувані іменники не мають множини: water, information, advice, furniture, money, news. Дієслово після них — в однині: «The news is good»."
+    },
+    {
+      "heading": "Many і much",
+      "text": "Many — зі злічуваними в множині: many books. Much — з незлічуваними: much time. У ствердженні частіше кажемо a lot of: a lot of friends, a lot of water."
+    },
+    {
+      "heading": "A few і a little",
+      "text": "A few — кілька (зі злічуваними): a few friends. A little — трохи (з незлічуваними): a little sugar."
+    },
+    {
+      "heading": "Few і little",
+      "text": "Без артикля few і little мають відтінок «замало»: «Few students came» — прийшло мало, менше, ніж хотілося."
+    },
+    {
+      "heading": "Some і any",
+      "text": "Some — у ствердженнях і проханнях: some tea, some apples. Any — у запереченнях і питаннях: «Have you got any milk?»."
+    },
+    {
+      "heading": "Одиниці виміру",
+      "text": "Щоб порахувати незлічуване, використовуємо одиниці: a piece of advice, a loaf of bread, a bottle of water, a cup of coffee."
+    },
+    {
+      "heading": "Пастки з українською",
+      "text": "Information, advice, furniture, news в англійській незлічувані, хоча українською кажемо «інформації», «поради». Тому не можна «informations» чи «an advice»."
+    }
+  ],
+  "worked_examples": [
+    {
+      "prompt": "Оберіть: How ___ water do you drink? (many/much)",
+      "solution": "much.",
+      "explanation": "Water — незлічуваний іменник."
+    },
+    {
+      "prompt": "Виправте: «She gave me an advice».",
+      "solution": "She gave me some advice (або: a piece of advice).",
+      "explanation": "Advice незлічуваний, артикль a не вживаємо."
+    },
+    {
+      "prompt": "Чим відрізняються «a few friends» і «few friends»?",
+      "solution": "A few — кілька (достатньо), few — замало.",
+      "explanation": "Артикль a знімає відтінок нестачі."
+    }
+  ],
+  "common_traps": [
+    {
+      "trap": "Казати «informations», «advices»",
+      "fix": "Information, advice — незлічувані, без множини."
+    },
+    {
+      "trap": "Поєднувати much зі злічуваними",
+      "fix": "Many books, а не «much books»."
+    },
+    {
+      "trap": "Ставити дієслово в множину після news",
+      "fix": "The news is good."
+    }
+  ],
+  "mini_test": [
+    {
+      "id": "eng.grammar_b1.07.check.01",
+      "prompt": "There aren’t ___ apples left in the bowl.",
+      "choices": [
+        "much",
+        "a little",
+        "little",
+        "many"
+      ],
+      "answer": 3,
+      "hint": "Apples — злічуваний у множині.",
+      "explanation": {
+        "idea": "Злічувані в множині — many.",
+        "steps": [
+          "Apples можна порахувати.",
+          "У запереченні — many."
+        ],
+        "answer": "Правильна відповідь: many.",
+        "wrong_options": [
+          "«much» — лише з незлічуваними",
+          "«a little» — з незлічуваними",
+          "«little» — з незлічуваними й має відтінок нестачі"
+        ]
+      }
+    },
+    {
+      "id": "eng.grammar_b1.07.check.02",
+      "prompt": "Could you give me ___ information about the course?",
+      "choices": [
+        "an",
+        "a few",
+        "some",
+        "many"
+      ],
+      "answer": 2,
+      "hint": "Information — незлічуваний іменник.",
+      "explanation": {
+        "idea": "У проханні з незлічуваним — some.",
+        "steps": [
+          "Information не має множини.",
+          "Some підходить до незлічуваних у проханнях."
+        ],
+        "answer": "Правильна відповідь: some.",
+        "wrong_options": [
+          "«an» — артикль an не вживаємо з незлічуваними",
+          "«a few» — лише зі злічуваними",
+          "«many» — лише зі злічуваними в множині"
+        ]
+      }
+    },
+    {
+      "id": "eng.grammar_b1.07.check.03",
+      "prompt": "The news ___ very surprising.",
+      "choices": [
+        "was",
+        "were",
+        "are",
+        "have been"
+      ],
+      "answer": 0,
+      "hint": "News — незлічуваний іменник з -s.",
+      "explanation": {
+        "idea": "Після news — дієслово в однині.",
+        "steps": [
+          "News, попри -s, незлічуваний.",
+          "Дієслово — was."
+        ],
+        "answer": "Правильна відповідь: was.",
+        "wrong_options": [
+          "«were» — множина, а news вимагає однини",
+          "«are» — множина, а news вимагає однини",
+          "«have been» — have — форма множини, потрібне has been"
+        ]
+      }
+    },
+    {
+      "id": "eng.grammar_b1.07.check.04",
+      "prompt": "I need ___ sugar for this cake, just a spoonful.",
+      "choices": [
+        "a few",
+        "a little",
+        "many",
+        "few"
+      ],
+      "answer": 1,
+      "hint": "Sugar — незлічуваний; «трохи».",
+      "explanation": {
+        "idea": "Трохи незлічуваного — a little.",
+        "steps": [
+          "Sugar не рахуємо поштучно.",
+          "A little — трохи."
+        ],
+        "answer": "Правильна відповідь: a little.",
+        "wrong_options": [
+          "«a few» — для злічуваних",
+          "«many» — для злічуваних у множині",
+          "«few» — для злічуваних і означає «замало»"
+        ]
+      }
+    },
+    {
+      "id": "eng.grammar_b1.07.check.05",
+      "prompt": "Which phrase is correct?",
+      "choices": [
+        "an advice",
+        "a piece of advice",
+        "two advices",
+        "a advices"
+      ],
+      "answer": 1,
+      "hint": "Advice незлічуваний.",
+      "explanation": {
+        "idea": "Одну пораду передаємо a piece of advice.",
+        "steps": [
+          "Advice не має множини.",
+          "Для однієї поради — a piece of."
+        ],
+        "answer": "Правильна відповідь: a piece of advice.",
+        "wrong_options": [
+          "«an advice» — з незлічуваним іменником артикль an не вживаємо",
+          "«two advices» — advice не має форми множини",
+          "«a advices» — і артикль неправильний, і множини не буває"
+        ]
+      }
+    },
+    {
+      "id": "eng.grammar_b1.07.check.06",
+      "prompt": "Only ___ people came to the meeting, so it was cancelled.",
+      "choices": [
+        "a few",
+        "a little",
+        "much",
+        "a lot of water"
+      ],
+      "answer": 0,
+      "hint": "People — злічуваний у множині; мало людей.",
+      "explanation": {
+        "idea": "Кілька людей — a few.",
+        "steps": [
+          "People рахуємо.",
+          "A few — кілька."
+        ],
+        "answer": "Правильна відповідь: a few.",
+        "wrong_options": [
+          "«a little» — для незлічуваних",
+          "«much» — для незлічуваних",
+          "«a lot of water» — сполучення про воду не стосується людей"
+        ]
+      }
+    }
+  ],
+  "summary": [
+    "Злічувані мають множину й в однині потребують визначника.",
+    "Незлічувані (water, information, advice, news) — без множини, дієслово в однині.",
+    "Many — злічувані, much — незлічувані; a lot of — з обома.",
+    "A few — злічувані, a little — незлічувані; few, little — «замало».",
+    "Some — ствердження й прохання, any — заперечення й питання.",
+    "A piece of advice, a loaf of bread — одиниці для незлічуваних."
+  ],
+  "cards": [
+    {
+      "front": "Many чи much: ___ books",
+      "back": "many books."
+    },
+    {
+      "front": "Many чи much: ___ time",
+      "back": "much time."
+    },
+    {
+      "front": "An advice?",
+      "back": "Ні: some advice / a piece of advice."
+    },
+    {
+      "front": "The news ___ (is/are) good",
+      "back": "is."
+    },
+    {
+      "front": "A few чи a little: ___ sugar",
+      "back": "a little sugar."
+    },
+    {
+      "front": "Some чи any: Have you got ___ milk?",
+      "back": "any."
+    }
+  ],
+  "review_note": "Claude Code 28.11.2026 (задача 66): урок написано за планом курсу; статус draft — потребує перевірки вчителем.",
+  "prerequisites": [
+    "eng.grammar_b1.06"
+  ],
+  "course_quality": "claude_written"
+}

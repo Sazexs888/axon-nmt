@@ -1,0 +1,269 @@
+{
+  "id": "eng.grammar_b1.16",
+  "subject_id": "english",
+  "module_id": "grammar_b1",
+  "title": "Словотвір: префікси й суфікси",
+  "status": "draft",
+  "source_refs": [
+    "eng.program.grammar_b1"
+  ],
+  "estimated_minutes": 30,
+  "goal": "Ти зможеш визначити потрібну частину мови та утворити поширену похідну форму слова.",
+  "why_this_matters": "У завданнях на словотвір НМТ треба утворити потрібну частину мови від слова в дужках; помилка в суфіксі — втрачений бал.",
+  "theory": [
+    {
+      "heading": "Частина мови за місцем",
+      "text": "Після артикля чи прикметника потрібен іменник (a good decision), перед іменником — прикметник (a useful tool), біля дієслова — прислівник (speak clearly)."
+    },
+    {
+      "heading": "Суфікси іменників",
+      "text": "-tion/-sion (decide → decision, inform → information), -ment (develop → development), -ness (happy → happiness), -ity (active → activity), -er/-or (teach → teacher, act → actor)."
+    },
+    {
+      "heading": "Суфікси прикметників",
+      "text": "-ful (help → helpful), -less (care → careless), -ous (danger → dangerous), -able (comfort → comfortable), -ive (create → creative), -al (nature → natural)."
+    },
+    {
+      "heading": "Прислівники",
+      "text": "Прислівник зазвичай утворюємо від прикметника суфіксом -ly: quick → quickly, careful → carefully, easy → easily."
+    },
+    {
+      "heading": "Дієслова",
+      "text": "-ize/-ise (modern → modernize), -en (wide → widen, short → shorten)."
+    },
+    {
+      "heading": "Заперечні префікси",
+      "text": "Un- (happy → unhappy), in- (correct → incorrect), im- перед p, m (possible → impossible), il- перед l (legal → illegal), ir- перед r (regular → irregular), dis- (agree → disagree)."
+    },
+    {
+      "heading": "Зміни при творенні",
+      "text": "Інколи змінюється основа: decide → decision, explain → explanation, able → ability, happy → happiness (y → i)."
+    },
+    {
+      "heading": "Алгоритм",
+      "text": "Визнач частину мови за місцем у реченні, вибери суфікс, перевір заперечне значення й форму (однина, множина)."
+    }
+  ],
+  "worked_examples": [
+    {
+      "prompt": "Утворіть слово: It was a difficult ___ (decide).",
+      "solution": "decision.",
+      "explanation": "Після прикметника — іменник: decide → decision."
+    },
+    {
+      "prompt": "Утворіть слово: The instructions were very ___ (help).",
+      "solution": "helpful.",
+      "explanation": "Після very — прикметник: help → helpful."
+    },
+    {
+      "prompt": "Утворіть слово: It is ___ (possible) to finish in an hour — we need three.",
+      "solution": "impossible.",
+      "explanation": "Зміст вимагає заперечення; перед p — префікс im-."
+    }
+  ],
+  "common_traps": [
+    {
+      "trap": "Ставити прикметник біля дієслова",
+      "fix": "She speaks clearly, а не «clear»."
+    },
+    {
+      "trap": "Писати «unpossible»",
+      "fix": "Impossible: перед p — im-."
+    },
+    {
+      "trap": "Забувати зміну основи",
+      "fix": "Decide → decision, explain → explanation."
+    }
+  ],
+  "mini_test": [
+    {
+      "id": "eng.grammar_b1.16.check.01",
+      "prompt": "Her ___ (kind) surprised everyone.",
+      "choices": [
+        "kindly",
+        "kindness",
+        "kinder",
+        "unkind"
+      ],
+      "answer": 1,
+      "hint": "Після her потрібен іменник.",
+      "explanation": {
+        "idea": "Kind → kindness.",
+        "steps": [
+          "Присвійне her вимагає після себе іменника-підмета.",
+          "Від kind іменник утворюємо суфіксом -ness: kindness."
+        ],
+        "answer": "Правильна відповідь: kindness.",
+        "wrong_options": [
+          "«kindly» — прислівник, не підмет",
+          "«kinder» — вищий ступінь прикметника",
+          "«unkind» — заперечний прикметник, не іменник"
+        ]
+      }
+    },
+    {
+      "id": "eng.grammar_b1.16.check.02",
+      "prompt": "Please drive ___ (careful).",
+      "choices": [
+        "careful",
+        "careless",
+        "carefully",
+        "carefulness"
+      ],
+      "answer": 2,
+      "hint": "Слово описує дію drive.",
+      "explanation": {
+        "idea": "Прислівник — carefully.",
+        "steps": [
+          "Drive як?",
+          "Careful + -ly."
+        ],
+        "answer": "Правильна відповідь: carefully.",
+        "wrong_options": [
+          "«careful» — прикметник не описує дієслова",
+          "«careless» — змінює зміст на протилежний",
+          "«carefulness» — іменник не підходить до дієслова"
+        ]
+      }
+    },
+    {
+      "id": "eng.grammar_b1.16.check.03",
+      "prompt": "Climbing without ropes is ___ (danger).",
+      "choices": [
+        "dangerous",
+        "danger",
+        "dangerously",
+        "endanger"
+      ],
+      "answer": 0,
+      "hint": "Після is — прикметник.",
+      "explanation": {
+        "idea": "Danger → dangerous.",
+        "steps": [
+          "Після is описуємо, яким є лазіння без мотузок.",
+          "Від danger ознаку дає суфікс -ous: dangerous."
+        ],
+        "answer": "Правильна відповідь: dangerous.",
+        "wrong_options": [
+          "«danger» — іменник «небезпека» не описує дію як ознаку",
+          "«dangerously» — прислівник не стоїть після is у такій ролі",
+          "«endanger» — дієслово «наражати»"
+        ]
+      }
+    },
+    {
+      "id": "eng.grammar_b1.16.check.04",
+      "prompt": "It’s ___ (legal) to park here.",
+      "choices": [
+        "illegal",
+        "unlegal",
+        "inlegal",
+        "dislegal"
+      ],
+      "answer": 0,
+      "hint": "Заперечення; слово починається з l.",
+      "explanation": {
+        "idea": "Перед l — префікс il-.",
+        "steps": [
+          "Потрібне «незаконно».",
+          "Legal → illegal."
+        ],
+        "answer": "Правильна відповідь: illegal.",
+        "wrong_options": [
+          "«unlegal» — перед l префікс un- не вживаємо в цьому слові",
+          "«inlegal» — in- перед l переходить в il-",
+          "«dislegal» — dis- з legal не поєднується"
+        ]
+      }
+    },
+    {
+      "id": "eng.grammar_b1.16.check.05",
+      "prompt": "The ___ (develop) of the city took ten years.",
+      "choices": [
+        "developer",
+        "development",
+        "developing",
+        "developed"
+      ],
+      "answer": 1,
+      "hint": "Після the — іменник зі значенням процесу.",
+      "explanation": {
+        "idea": "Develop → development.",
+        "steps": [
+          "Перед of стоїть назва процесу з артиклем the.",
+          "Develop + -ment = development."
+        ],
+        "answer": "Правильна відповідь: development.",
+        "wrong_options": [
+          "«developer» — людина чи фірма, а не процес",
+          "«developing» — -ing-форма тут звучить ненормативно після the й перед of",
+          "«developed» — дієприкметник"
+        ]
+      }
+    },
+    {
+      "id": "eng.grammar_b1.16.check.06",
+      "prompt": "This sofa is very ___ (comfort).",
+      "choices": [
+        "comfort",
+        "comfortably",
+        "discomfort",
+        "comfortable"
+      ],
+      "answer": 3,
+      "hint": "Після very — прикметник.",
+      "explanation": {
+        "idea": "Comfort → comfortable.",
+        "steps": [
+          "Слово very підсилює ознаку дивана.",
+          "Comfort + -able = comfortable."
+        ],
+        "answer": "Правильна відповідь: comfortable.",
+        "wrong_options": [
+          "«comfort» — іменник після very не вживаємо",
+          "«comfortably» — прислівник описує дію, а не предмет",
+          "«discomfort» — іменник із протилежним значенням"
+        ]
+      }
+    }
+  ],
+  "summary": [
+    "Частину мови визначаємо за місцем у реченні.",
+    "Іменники: -tion, -ment, -ness, -ity, -er/-or.",
+    "Прикметники: -ful, -less, -ous, -able, -ive, -al.",
+    "Прислівники: -ly; дієслова: -ize, -en.",
+    "Заперечення: un-, in-, im- (p, m), il- (l), ir- (r), dis-.",
+    "Стеж за зміною основи: decide → decision."
+  ],
+  "cards": [
+    {
+      "front": "Decide → іменник",
+      "back": "decision."
+    },
+    {
+      "front": "Help → прикметник",
+      "back": "helpful."
+    },
+    {
+      "front": "Careful → прислівник",
+      "back": "carefully."
+    },
+    {
+      "front": "Possible → заперечення",
+      "back": "impossible."
+    },
+    {
+      "front": "Legal → заперечення",
+      "back": "illegal."
+    },
+    {
+      "front": "Happy → іменник",
+      "back": "happiness."
+    }
+  ],
+  "review_note": "Claude Code 28.11.2026 (задача 66): урок написано за планом курсу; статус draft — потребує перевірки вчителем.",
+  "prerequisites": [
+    "eng.grammar_b1.15"
+  ],
+  "course_quality": "claude_written"
+}

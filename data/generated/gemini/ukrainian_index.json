@@ -1,0 +1,49 @@
+{
+  "format": "vektor-gemini-subject-index",
+  "version": 1,
+  "subject": "ukrainian",
+  "source": {
+    "id": "gemini-2-pack2",
+    "label": "Gemini 2 package 2",
+    "org": "Gemini",
+    "status": "draft"
+  },
+  "chunks": {
+    "ukr.lexis": {
+      "file": "ukrainian/ukr_lexis.json",
+      "count": 176,
+      "bytes": 360350
+    },
+    "ukr.morphology": {
+      "file": "ukrainian/ukr_morphology.json",
+      "count": 301,
+      "bytes": 641063
+    },
+    "ukr.phonetics": {
+      "file": "ukrainian/ukr_phonetics.json",
+      "count": 240,
+      "bytes": 491818
+    },
+    "ukr.punctuation": {
+      "file": "ukrainian/ukr_punctuation.json",
+      "count": 75,
+      "bytes": 165750
+    },
+    "ukr.spelling": {
+      "file": "ukrainian/ukr_spelling.json",
+      "count": 454,
+      "bytes": 1061629
+    },
+    "ukr.syntax": {
+      "file": "ukrainian/ukr_syntax.json",
+      "count": 692,
+      "bytes": 1649479
+    },
+    "ukr.word_formation": {
+      "file": "ukrainian/ukr_word_formation.json",
+      "count": 42,
+      "bytes": 98776
+    }
+  },
+  "count": 1980
+}

@@ -1,0 +1,269 @@
+{
+  "id": "eng.lexicon.14",
+  "subject_id": "english",
+  "module_id": "lexicon",
+  "title": "Україна та країни, мови яких вивчають",
+  "status": "draft",
+  "source_refs": [
+    "eng.program.lexicon"
+  ],
+  "estimated_minutes": 30,
+  "goal": "Ти зможеш знаходити географічні, культурні та суспільні факти в короткому тексті.",
+  "why_this_matters": "Тексти НМТ розповідають про Україну й англомовні країни; треба розуміти географічні й культурні факти англійською.",
+  "theory": [
+    {
+      "heading": "Країни й національності",
+      "text": "Ukraine — Ukrainian, the United Kingdom (Britain) — British, the USA — American, Canada — Canadian, Australia — Australian, Ireland — Irish."
+    },
+    {
+      "heading": "Артикль the з назвами",
+      "text": "The вживаємо з назвами-сполученнями й множиною: the United Kingdom, the USA, the Netherlands, the Carpathians, the Dnipro. Без артикля: Ukraine, Canada, Kyiv."
+    },
+    {
+      "heading": "Географія",
+      "text": "Capital, population, border, coast, island, mountain range (гірський хребет), official language, currency (валюта)."
+    },
+    {
+      "heading": "Україна англійською",
+      "text": "Kyiv is the capital of Ukraine. The hryvnia is the national currency. The Carpathians are in the west, the Black Sea is in the south."
+    },
+    {
+      "heading": "Велика Британія",
+      "text": "The UK consists of England, Scotland, Wales and Northern Ireland. The capital is London; the currency is the pound sterling."
+    },
+    {
+      "heading": "США й Канада",
+      "text": "The USA has fifty states; its capital is Washington, D.C. Canada’s capital is Ottawa, and its official languages are English and French."
+    },
+    {
+      "heading": "Культура й традиції",
+      "text": "Customs, heritage (спадщина), national symbols, cuisine (кухня), landmark. «The Tower of London is a famous landmark»."
+    },
+    {
+      "heading": "Порівняння культур",
+      "text": "Для порівняння вживаємо whereas, while, unlike: «Unlike Ukraine, Canada has two official languages»."
+    }
+  ],
+  "worked_examples": [
+    {
+      "prompt": "Як правильно: «the Ukraine» чи «Ukraine»?",
+      "solution": "Ukraine.",
+      "explanation": "Назва держави — без артикля."
+    },
+    {
+      "prompt": "Із яких частин складається the UK?",
+      "solution": "England, Scotland, Wales, Northern Ireland.",
+      "explanation": "Чотири частини Сполученого Королівства."
+    },
+    {
+      "prompt": "Яка столиця Канади?",
+      "solution": "Ottawa.",
+      "explanation": "Не Toronto й не Vancouver."
+    }
+  ],
+  "common_traps": [
+    {
+      "trap": "Казати «the Ukraine»",
+      "fix": "Ukraine — без артикля."
+    },
+    {
+      "trap": "Вважати Лондон столицею всієї Британії й Ірландії",
+      "fix": "Ірландія — окрема держава зі столицею Dublin."
+    },
+    {
+      "trap": "Пропускати the з the USA, the Carpathians",
+      "fix": "The USA, the Carpathians."
+    }
+  ],
+  "mini_test": [
+    {
+      "id": "eng.lexicon.14.check.01",
+      "prompt": "___ is the capital of Canada.",
+      "choices": [
+        "Toronto",
+        "Vancouver",
+        "Montreal",
+        "Ottawa"
+      ],
+      "answer": 3,
+      "hint": "Не найбільше місто країни.",
+      "explanation": {
+        "idea": "Столиця Канади — Ottawa.",
+        "steps": [
+          "Столиця не завжди найбільше місто.",
+          "Ottawa."
+        ],
+        "answer": "Правильна відповідь: Ottawa.",
+        "wrong_options": [
+          "«Toronto» — найбільше місто Канади, але не столиця",
+          "«Vancouver» — місто на західному узбережжі, не столиця",
+          "«Montreal» — велике місто у франкомовній провінції, не столиця"
+        ]
+      }
+    },
+    {
+      "id": "eng.lexicon.14.check.02",
+      "prompt": "Choose the correct phrase.",
+      "choices": [
+        "the Carpathians",
+        "the Ukraine",
+        "the Kyiv",
+        "the Canada"
+      ],
+      "answer": 0,
+      "hint": "Гори в множині — з the.",
+      "explanation": {
+        "idea": "Гірські хребти — з артиклем.",
+        "steps": [
+          "Назва гірського хребта.",
+          "The Carpathians."
+        ],
+        "answer": "Правильна відповідь: the Carpathians.",
+        "wrong_options": [
+          "«the Ukraine» — назву держави Ukraine вживаємо без артикля",
+          "«the Kyiv» — назви міст без артикля",
+          "«the Canada» — Canada — без артикля"
+        ]
+      }
+    },
+    {
+      "id": "eng.lexicon.14.check.03",
+      "prompt": "The UK consists of England, Scotland, Wales and ___.",
+      "choices": [
+        "Ireland",
+        "Northern Ireland",
+        "Australia",
+        "Canada"
+      ],
+      "answer": 1,
+      "hint": "Четверта частина королівства.",
+      "explanation": {
+        "idea": "Northern Ireland.",
+        "steps": [
+          "Три частини названо.",
+          "Четверта — Northern Ireland."
+        ],
+        "answer": "Правильна відповідь: Northern Ireland.",
+        "wrong_options": [
+          "«Ireland» — Ірландія — окрема незалежна держава",
+          "«Australia» — Австралія — окрема держава",
+          "«Canada» — Канада — окрема держава"
+        ]
+      }
+    },
+    {
+      "id": "eng.lexicon.14.check.04",
+      "prompt": "The national ___ of Ukraine is the hryvnia.",
+      "choices": [
+        "capital",
+        "currency",
+        "border",
+        "heritage"
+      ],
+      "answer": 1,
+      "hint": "Гроші країни.",
+      "explanation": {
+        "idea": "Currency — валюта.",
+        "steps": [
+          "Hryvnia — гроші.",
+          "Currency."
+        ],
+        "answer": "Правильна відповідь: currency.",
+        "wrong_options": [
+          "«capital» — столиця",
+          "«border» — кордон",
+          "«heritage» — спадщина"
+        ]
+      }
+    },
+    {
+      "id": "eng.lexicon.14.check.05",
+      "prompt": "___ Ukraine, Canada has two official languages.",
+      "choices": [
+        "Like",
+        "Because",
+        "Unlike",
+        "Therefore"
+      ],
+      "answer": 2,
+      "hint": "Протиставлення.",
+      "explanation": {
+        "idea": "Unlike — на відміну від.",
+        "steps": [
+          "В Україні одна державна мова.",
+          "Unlike — протиставлення."
+        ],
+        "answer": "Правильна відповідь: Unlike.",
+        "wrong_options": [
+          "«Like» — означав би схожість, а її немає",
+          "«Because» — вводить причину й вимагає речення",
+          "«Therefore» — вводить наслідок"
+        ]
+      }
+    },
+    {
+      "id": "eng.lexicon.14.check.06",
+      "prompt": "People from Ireland are ___.",
+      "choices": [
+        "Irish",
+        "Irelandish",
+        "Irishes",
+        "Irelander"
+      ],
+      "answer": 0,
+      "hint": "Назва національності.",
+      "explanation": {
+        "idea": "Ireland — Irish.",
+        "steps": [
+          "Назва національності від Ireland.",
+          "Irish."
+        ],
+        "answer": "Правильна відповідь: Irish.",
+        "wrong_options": [
+          "«Irelandish» — суфікс -ish не додаємо до повної назви країни",
+          "«Irishes» — назви національностей на -ish не мають множини з -es",
+          "«Irelander» — суфікс -er у назвах жителів тут не вживається"
+        ]
+      }
+    }
+  ],
+  "summary": [
+    "Ukrainian, British, American, Canadian, Australian, Irish.",
+    "Ukraine, Canada, Kyiv — без артикля; the UK, the USA, the Carpathians — з the.",
+    "The UK: England, Scotland, Wales, Northern Ireland.",
+    "Столиці: London, Washington, D.C., Ottawa, Dublin.",
+    "Currency, population, official language, heritage.",
+    "Unlike, whereas — для порівняння культур."
+  ],
+  "cards": [
+    {
+      "front": "Ukraine чи the Ukraine?",
+      "back": "Ukraine."
+    },
+    {
+      "front": "Столиця Канади",
+      "back": "Ottawa."
+    },
+    {
+      "front": "Частини the UK",
+      "back": "England, Scotland, Wales, Northern Ireland."
+    },
+    {
+      "front": "Currency",
+      "back": "Валюта."
+    },
+    {
+      "front": "Irish",
+      "back": "Ірландці; ірландський."
+    },
+    {
+      "front": "Unlike",
+      "back": "На відміну від."
+    }
+  ],
+  "review_note": "Claude Code 28.11.2026 (задача 66): урок написано за планом курсу; статус draft — потребує перевірки вчителем.",
+  "prerequisites": [
+    "eng.lexicon.13"
+  ],
+  "course_quality": "claude_written"
+}

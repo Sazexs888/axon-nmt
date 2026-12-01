@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="520" viewBox="0 0 900 520">
+<rect width="100%" height="100%" fill="white"/>
+<style>text{font-family:Arial,sans-serif;fill:#111}.axis{stroke:#555;stroke-width:1}.grid{stroke:#bbb;stroke-width:1;stroke-dasharray:3 4}</style>
+<text x="32" y="34" font-size="21" font-weight="bold">Десятка тем із найбільшою кількістю помилок</text>
+<text x="32" y="60" font-size="15" font-weight="bold">СИНТЕТИЧНІ ДАНІ — НЕ РЕЗУЛЬТАТ ПІЛОТУ</text>
+<text x="28" y="122" font-size="13">Лінійні рівняння</text>
+<rect x="380" y="105" width="520" height="22" fill="#222" stroke="#111"/>
+<text x="910" y="122" font-size="13">40</text>
+</svg>

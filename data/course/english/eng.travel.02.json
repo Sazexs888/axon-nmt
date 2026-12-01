@@ -1,0 +1,222 @@
+{
+  "id": "eng.travel.02",
+  "subject_id": "english",
+  "module_id": "travel",
+  "title": "Англійська для подорожей: кафе, покупки, місто та екстрені ситуації",
+  "status": "draft",
+  "source_refs": [
+    "eng.program.communication",
+    "eng.program.lexicon"
+  ],
+  "estimated_minutes": 25,
+  "goal": "Ти зможеш замовляти їжу, запитувати дорогу, оплачувати покупки й пояснити проблему в аптеці чи поліції.",
+  "why_this_matters": "Найпотрібніші живі сценарії, з якими стикаєшся щодня в будь-якій країні.",
+  "theory": [
+    {
+      "heading": "У кафе та ресторані",
+      "text": "«A table for two, please», «Could I see the menu?», «I’m allergic to nuts» (У мене алергія на горіхи), «Could we have the bill, please?» (Рахунок, будь ласка). У магазині: «Can I pay by card / contactless?», «Could I have a receipt?» (Чек), «Can I get a refund?» (Повернення коштів)."
+    },
+    {
+      "heading": "Замовлення їжі й рахунок",
+      "text": "«Excuse me, how do I get to the subway station?» (Як дістатися до метро?), «Go straight ahead and turn left at the traffic lights» (Прямо і наліво на світлофорі). Екстрено: «I need a doctor / pharmacy», «I lost my passport — where is the nearest police station / embassy?»."
+    },
+    {
+      "heading": "Покупки та оплата карткою",
+      "text": "Замовлення: «A table for two, please», «Could we see the menu?», «I’ll have the grilled salmon and sparkling water», «Could we get the bill / check, please?». Про алергію чи вподобання: «I’m allergic to nuts», «Is service included?»."
+    },
+    {
+      "heading": "Як запитати дорогу в місті",
+      "text": "Корисні фрази: «How much is this?», «Can I try this on?» (Можна приміряти?), «Do you have this in a medium size?», «Can I pay by card / contactless?», «Could I have a receipt, please?» (Можна чек?)."
+    },
+    {
+      "heading": "Аптека та самопочуття",
+      "text": "Починай з ввічливого: «Excuse me, how do I get to the museum?» або «Is the subway station far from here?». Орієнтири у відповідях: go straight ahead (прямо), turn left / right (поверніть), at the traffic lights (на світлофорі), across from (навпроти)."
+    },
+    {
+      "heading": "Екстрені ситуації й допомога",
+      "text": "Якщо щось сталося: «I’ve lost my passport / wallet», «Could you call an ambulance / the police?», «I need something for a headache / fever» (Мені потрібне щось від головного болю / температури), «Does my travel insurance cover this?»."
+    }
+  ],
+  "worked_examples": [
+    {
+      "prompt": "Як попросити рахунок і попередити про оплату карткою?",
+      "solution": "Could we have the bill, please? Can I pay by card?",
+      "explanation": "Bill (або check у США) — рахунок; pay by card — оплата карткою."
+    },
+    {
+      "prompt": "Як попросити рахунок у ресторані?",
+      "solution": "Excuse me, could we have the bill, please?",
+      "explanation": "У Європі частіше кажуть the bill, у США — the check."
+    },
+    {
+      "prompt": "Як запитати, де найближча аптека?",
+      "solution": "Excuse me, where is the nearest pharmacy?",
+      "explanation": "Найближчий = the nearest; аптека = pharmacy (UK/US) або chemist’s (UK)."
+    }
+  ],
+  "common_traps": [
+    {
+      "trap": "«How to get to...?» без дієслова або «pay with card» замість «pay by card».",
+      "fix": "Правильно: «How do I get to...?» та «pay by card / in cash»."
+    },
+    {
+      "trap": "«pay with card» або «pay on card».",
+      "fix": "Усталений вираз в англійській — «pay by card» (або «pay in cash»)."
+    }
+  ],
+  "summary": [
+    "Кафе: menu, bill, allergic to, takeaway.",
+    "Оплата: pay by card / in cash, receipt, refund.",
+    "Навігація: how do I get to..., go straight, turn left/right.",
+    "Оплата карткою: pay by card / contactless; чек: receipt.",
+    "Аптека: pharmacy; страховка: travel insurance; екстрена допомога: ambulance / police."
+  ],
+  "cards": [
+    {
+      "front": "pay ___ card / ___ cash",
+      "back": "pay by card / pay in cash"
+    },
+    {
+      "front": "receipt vs refund",
+      "back": "receipt — чек; refund — повернення грошей"
+    },
+    {
+      "front": "Чи можу я приміряти це?",
+      "back": "Can I try this on?"
+    },
+    {
+      "front": "Де найближча аптека?",
+      "back": "Where is the nearest pharmacy?"
+    }
+  ],
+  "prerequisites": [
+    "eng.travel.01"
+  ],
+  "course_quality": "claude_written",
+  "mini_test": [
+    {
+      "id": "eng.travel.02.check.01",
+      "prompt": "In a restaurant, you want to pay. You say: «Could we have the ___, please?»",
+      "choices": [
+        "menu",
+        "bill",
+        "tip",
+        "luggage"
+      ],
+      "answer": 1,
+      "hint": "Ви хочете отримати рахунок.",
+      "explanation": {
+        "idea": "Bill = рахунок у ресторані.",
+        "steps": [
+          "Просимо рахунок після їжі.",
+          "Bill = рахунок."
+        ],
+        "answer": "Правильна відповідь: bill.",
+        "wrong_options": [
+          "«menu» — меню (на початку)",
+          "«tip» — чайові",
+          "«luggage» — багаж"
+        ]
+      }
+    },
+    {
+      "id": "eng.travel.02.check.02",
+      "prompt": "How do you ask for directions politely?",
+      "choices": [
+        "I want go subway.",
+        "Where metro is?",
+        "Show me subway!",
+        "Excuse me, how do I get to the subway station?"
+      ],
+      "answer": 3,
+      "hint": "Ввічливе запитання з QUASM: how do I get to...?",
+      "explanation": {
+        "idea": "Стандартна фраза: Excuse me, how do I get to...?",
+        "steps": [
+          "Excuse me — ввічливий початок.",
+          "how do I get to — правильна граматика."
+        ],
+        "answer": "Правильна відповідь: Excuse me, how do I get to the subway station?.",
+        "wrong_options": [
+          "«I want go subway.» — пропущено частку to та ввічливе звертання",
+          "«Where metro is?» — неправильний порядок слів у питанні",
+          "«Show me subway!» — наказовий спосіб звучить занадто різко для перехожого"
+        ]
+      }
+    },
+    {
+      "id": "eng.travel.02.check.03",
+      "prompt": "At a shop: «Can I pay ___ card, or do you only take cash?»",
+      "choices": [
+        "with",
+        "for",
+        "by",
+        "on"
+      ],
+      "answer": 2,
+      "hint": "Стала прийменникова фраза для способу оплати.",
+      "explanation": {
+        "idea": "Завжди: pay by card / pay in cash.",
+        "steps": [
+          "Засіб оплати — прийменник by."
+        ],
+        "answer": "Правильна відповідь: by.",
+        "wrong_options": [
+          "«with» — позначає інструмент, але зі способом оплати вживаємо інший прийменник",
+          "«for» — вказує на мету чи обмін, а не спосіб розрахунку карткою",
+          "«on» — не утворює сталого виразу зі словом card при оплаті"
+        ]
+      }
+    },
+    {
+      "id": "eng.travel.02.check.04",
+      "prompt": "In a clothing shop, you want to see if a jacket fits you. You say:",
+      "choices": [
+        "Can I try this on?",
+        "Can I pay by card?",
+        "Can I have the bill?",
+        "Is breakfast included?"
+      ],
+      "answer": 0,
+      "hint": "Приміряти одяг англійською — try on.",
+      "explanation": {
+        "idea": "Фразове дієслово try on означає «приміряти».",
+        "steps": [
+          "Ситуація: перевірити, чи пасує куртка.",
+          "Обираємо «Can I try this on?»."
+        ],
+        "answer": "Правильна відповідь: Can I try this on?",
+        "wrong_options": [
+          "«Can I pay by card?» — оплатити карткою",
+          "«Can I have the bill?» — просити рахунок у ресторані",
+          "«Is breakfast included?» — питання в готелі"
+        ]
+      }
+    },
+    {
+      "id": "eng.travel.02.check.05",
+      "prompt": "If you feel unwell and need medicine in another country, you go to a ___.",
+      "choices": [
+        "platform",
+        "pharmacy",
+        "customs",
+        "gate"
+      ],
+      "answer": 1,
+      "hint": "Місце, де продають ліки.",
+      "explanation": {
+        "idea": "Pharmacy — аптека.",
+        "steps": [
+          "Шукаємо слово зі значенням «аптека».",
+          "Це pharmacy."
+        ],
+        "answer": "Правильна відповідь: pharmacy.",
+        "wrong_options": [
+          "«platform» — перон",
+          "«customs» — митниця",
+          "«gate» — вихід на посадку"
+        ]
+      }
+    }
+  ]
+}

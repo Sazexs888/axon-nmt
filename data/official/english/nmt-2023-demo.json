@@ -1,0 +1,1702 @@
+{
+  "format": "vektor-official-english",
+  "version": 1,
+  "source": {
+    "id": "ucocyao-nmt-2023-english-demo",
+    "title": "Демонстраційний варіант НМТ-2023 з англійської мови",
+    "org": "Український центр оцінювання якості освіти",
+    "exam": "НМТ",
+    "year": 2023,
+    "session": "демонстраційний варіант",
+    "variant": "основний",
+    "url": "https://testportal.gov.ua/wp-content/uploads/2023/03/NMT_2023_Anglijska-mova_demo-1.pdf",
+    "answer_key_url": "https://testportal.gov.ua/wp-content/uploads/2023/03/NMT_2023_Anglijska-mova_demo-1.pdf",
+    "rights": "Матеріали УЦОЯО атрибутовано; пояснення авторські; право на подальше розповсюдження окремо перевіряє керівник.",
+    "status": "draft",
+    "reviewed_at": null
+  },
+  "questions": [
+    {
+      "id": "official-nmt23-english-01",
+      "original_number": 1,
+      "format_year": 2023,
+      "points": 5,
+      "max_score": 5,
+      "verified": "key_only",
+      "topic": "eng.reading",
+      "skills": [],
+      "skills_source": "codex_estimate",
+      "difficulty": {
+        "level": "середній",
+        "source": "codex_estimate"
+      },
+      "type": "matching",
+      "prompt": "Read the texts below. Match choices (A–H) to (1–5). There are three choices you do not need to use.",
+      "left": [
+        "1. “It’s Been a Long Day… Come Home to a Clean Place!” House cleaning, bathroom and kitchen cleaning, floors and laundry; free estimates and service in the local area.",
+        "2. “GYM SALE NOW ON.” A fitness club advertises a discount for new members, a free gift, no joining fee and a free personal training session.",
+        "3. “The Book of Mormon,” from the creators of South Park: an advertisement for a musical comedy about two teenage missionaries in Uganda.",
+        "4. “WANTED LADY TEACHERS.” A school invites qualified candidates to teach mathematics and attend a walk-in interview.",
+        "5. “The Making of Harry Potter.” Warner Bros. Studio Tour London invites visitors to see sets, costumes and props from the films."
+      ],
+      "right": [
+        "sightseeing",
+        "reading books",
+        "theatregoing",
+        "travelling",
+        "doing sports",
+        "housekeeping",
+        "schooling",
+        "job hunting"
+      ],
+      "answer": {
+        "0": 5,
+        "1": 4,
+        "2": 2,
+        "3": 7,
+        "4": 0
+      },
+      "hint": "Знайди в кожному оголошенні слова, що називають послугу, подію або мету повідомлення.",
+      "explanation": "Оголошення описують прибирання, пропозицію спортзалу, мюзикл, вакансію вчителя та екскурсію студією. Офіційний ключ: 1–F, 2–E, 3–C, 4–H, 5–A.",
+      "detailed_explanation": {
+        "given": "Прочитай оголошення. Установи відповідність між кожним оголошенням (1–5) і його основною метою (A–H). Три варіанти зайві.",
+        "idea": "Зістав кожне оголошення з його головною метою, а не з випадковим словом у тексті.",
+        "steps": [
+          "Перше оголошення пропонує прибирання, миття підлоги та прання: це домашнє господарство (F).",
+          "Друге рекламує абонемент до спортзалу й тренування: це заняття спортом (E). Текст про мюзикл відповідає відвідуванню театру (C).",
+          "Оголошення про вакансію вчителя стосується пошуку роботи (H), а екскурсія студією Warner Bros. — огляду визначних місць (A)."
+        ],
+        "answer": "1–F; 2–E; 3–C; 4–H; 5–A.",
+        "check": "У таблиці правильних відповідей офіційного PDF на сторінці 8 для завдань 1–5 наведено F, E, C, H, A; це відповідає змісту п’яти оголошень.",
+        "common_mistake": "Орієнтуватися на одне випадкове слово, а не на основну мету оголошення.",
+        "distractor_notes": {
+          "0": "Оголошення пропонує прибирання оселі, миття підлоги та прання — це домашнє господарство.",
+          "1": "Оголошення спортзалу пропонує абонементи й тренування, тому йдеться про заняття спортом.",
+          "2": "У тексті сказано про мюзикл і театральну виставу — це відвідування театру.",
+          "3": "Слова про вакансію, вимоги до кандидатів і співбесіду вказують на пошук роботи.",
+          "4": "Екскурсія студією дає змогу побачити декорації та реквізит, тобто оглянути цікаве місце."
+        }
+      },
+      "error": "Переплутати основну мету оголошення з окремою деталлю в ньому.",
+      "error_type": "eng.reading_evidence",
+      "purposes": [
+        "practice"
+      ],
+      "source": "ucocyao-nmt-2023-english-demo",
+      "status": "draft",
+      "reviewed_at": null,
+      "transcription": {
+        "pdf_page": 2,
+        "answer_key_pdf_page": 8,
+        "checked_by": "codex",
+        "method": "adapted_from_page_image",
+        "complete_choices": true,
+        "source_choice_count": 8,
+        "adaptation_note": "П’ять рекламних зображень перетворено на короткі авторські описи; ключ звірено з офіційною таблицею."
+      },
+      "pilot_scope": false,
+      "original_numbers": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ]
+    },
+    {
+      "id": "official-nmt23-english-06",
+      "original_number": 6,
+      "format_year": 2023,
+      "points": 1,
+      "max_score": 1,
+      "verified": "key_only",
+      "topic": "eng.reading",
+      "skills": [],
+      "skills_source": "codex_estimate",
+      "difficulty": {
+        "level": "середній",
+        "source": "codex_estimate"
+      },
+      "type": "single_choice",
+      "prompt": "Which fact about Pressler is stated in the second paragraph?",
+      "choices": [
+        "She was hired as the school’s cook before the course began.",
+        "The parent association first asked her to design the course.",
+        "Her volunteer work earned recognition.",
+        "Her children created the course materials."
+      ],
+      "answer": 2,
+      "hint": "Прочитай другий абзац: відокрем згадку про визнання її праці від переліку витрат і того, хто їх покриває.",
+      "explanation": "Другий абзац починається реченням «The school community recognised Pressler’s volunteer work.» — її волонтерську працю визнала шкільна спільнота. Отже, правильний варіант — C.",
+      "detailed_explanation": {
+        "given": "Which fact about Pressler is stated in the second paragraph?",
+        "idea": "Пошук конкретної деталі про волонтерську ініціативу та її визнання в тексті.",
+        "steps": [
+          "Питання стосується другого абзацу, тож шукаємо факт саме там, а не в розповіді про початок курсу з першого абзацу.",
+          "Другий абзац відкривається реченням «The school community recognised Pressler’s volunteer work.»",
+          "Слово «recognised» означає, що її волонтерську працю помітили й оцінили, — це і є варіант про визнання."
+        ],
+        "answer": "C. Her volunteer work earned recognition.",
+        "check": "Ключ до завдання звірено з таблицею відповідей УЦОЯО на сторінці 8; формулювання завдання й текст тут подані як авторський адаптований переказ.",
+        "common_mistake": "Поширена помилка — переплутати власну ініціативу матері з проханням батьківського комітету або роботою кухарем.",
+        "wrong_options": {
+          "0": "У тексті вона не наймалася кухарем, а сама започаткувала курс, щоб долучитися до навчання дітей.",
+          "1": "Батьківська асоціація лише допомагає покривати витрати («support from the parent association»), а не ініціювала створення курсу.",
+          "3": "Діти виступають учнями на уроках, а матеріали готує й купує сама Пресслер («She spends many hours planning lessons, buying materials and teaching.»)."
+        },
+        "distractor_notes": {
+          "0": "У тексті вона не наймалася кухарем, а сама започаткувала курс, щоб долучитися до навчання дітей.",
+          "1": "Батьківська асоціація лише допомагає покривати витрати («support from the parent association»), а не ініціювала створення курсу.",
+          "3": "Діти виступають учнями на уроках, а матеріали готує й купує сама Пресслер («She spends many hours planning lessons, buying materials and teaching.»)."
+        },
+        "explanation_source": "gemini-vektor-OE2, цитати звірено з нашим текстом, Claude 2026-11-16",
+        "content_fix": "Claude 2026-11-16: умову/текст узгоджено з нашим переказом (зауваження Gemini OE2); ключ не змінено."
+      },
+      "error": "Звернути увагу на прямо наведений факт про визнання волонтерської роботи.",
+      "error_type": "eng.reading_evidence",
+      "purposes": [
+        "practice"
+      ],
+      "source": "ucocyao-nmt-2023-english-demo",
+      "status": "draft",
+      "reviewed_at": null,
+      "stimulus_id": "official-nmt23-english-stimulus-pressler-adapted",
+      "transcription": {
+        "pdf_page": 4,
+        "answer_key_pdf_page": 8,
+        "checked_by": "codex",
+        "method": "adapted_from_page_image",
+        "complete_choices": true,
+        "adaptation_note": "Запитання та текст переформульовано автором; ключі звірено з офіційною таблицею."
+      },
+      "pilot_scope": false
+    },
+    {
+      "id": "official-nmt23-english-07",
+      "original_number": 7,
+      "format_year": 2023,
+      "points": 1,
+      "max_score": 1,
+      "verified": "key_only",
+      "topic": "eng.reading",
+      "skills": [],
+      "skills_source": "codex_estimate",
+      "difficulty": {
+        "level": "середній",
+        "source": "codex_estimate"
+      },
+      "type": "single_choice",
+      "prompt": "What does the passage suggest about the course for pupils?",
+      "choices": [
+        "It develops useful hands-on abilities.",
+        "Its main goal is to train quick decision-making.",
+        "Every class is free for families.",
+        "It is designed for only one school grade."
+      ],
+      "answer": 0,
+      "hint": "Збери приклади того, що учні роблять на заняттях, і визнач, яке практичне вміння це розвиває.",
+      "explanation": "Діти готують їжу, працюють із вимірюваннями та інгредієнтами — це практичні навички. Правильний варіант — A.",
+      "detailed_explanation": {
+        "given": "What does the passage suggest about the course for pupils?",
+        "idea": "Розуміння загального змісту та практичної спрямованості занять.",
+        "steps": [
+          "У першому абзаці описано поєднання кулінарії з науками: «Its lessons connect food preparation with subjects such as mathematics, science, history and geography.»",
+          "У третьому абзаці показано практичні дії дітей на уроках: «Children handle ingredients, make pasta and take part in a noodle-length contest.»",
+          "Тому правильний висновок — курс розвиває корисні практичні навички («It develops useful hands-on abilities.»)."
+        ],
+        "answer": "A. It develops useful hands-on abilities.",
+        "check": "Ключ до завдання звірено з таблицею відповідей УЦОЯО на сторінці 8; формулювання завдання й текст тут подані як авторський адаптований переказ.",
+        "common_mistake": "Часто учні вважають курс безкоштовним для всіх сімей через волонтерський статус викладачки, хоча в тексті згадані внески.",
+        "wrong_options": {
+          "1": "Швидкість ухвалення рішень у тексті не згадується як мета занять.",
+          "2": "Заняття не є повністю безкоштовними, адже витрати частково покривають внески («Fees, support from the parent association and occasional personal contributions help cover the costs.»).",
+          "3": "Курс охоплює одразу кілька класів, а не один: «The programme now serves pupils from kindergarten to grade six.»"
+        },
+        "distractor_notes": {
+          "1": "Швидкість ухвалення рішень у тексті не згадується як мета занять.",
+          "2": "Заняття не є повністю безкоштовними, адже витрати частково покривають внески («Fees, support from the parent association and occasional personal contributions help cover the costs.»).",
+          "3": "Курс охоплює одразу кілька класів, а не один: «The programme now serves pupils from kindergarten to grade six.»"
+        },
+        "explanation_source": "gemini-vektor-OE2, цитати звірено з нашим текстом, Claude 2026-11-16"
+      },
+      "error": "Відрізняти висновок, який підтверджують приклади з тексту, від твердження про головну мету.",
+      "error_type": "eng.reading_evidence",
+      "purposes": [
+        "practice"
+      ],
+      "source": "ucocyao-nmt-2023-english-demo",
+      "status": "draft",
+      "reviewed_at": null,
+      "stimulus_id": "official-nmt23-english-stimulus-pressler-adapted",
+      "transcription": {
+        "pdf_page": 4,
+        "answer_key_pdf_page": 8,
+        "checked_by": "codex",
+        "method": "adapted_from_page_image",
+        "complete_choices": true,
+        "adaptation_note": "Запитання та текст переформульовано автором; ключі звірено з офіційною таблицею."
+      },
+      "pilot_scope": false
+    },
+    {
+      "id": "official-nmt23-english-08",
+      "original_number": 8,
+      "format_year": 2023,
+      "points": 1,
+      "max_score": 1,
+      "verified": "key_only",
+      "topic": "eng.reading",
+      "skills": [],
+      "skills_source": "codex_estimate",
+      "difficulty": {
+        "level": "середній",
+        "source": "codex_estimate"
+      },
+      "type": "single_choice",
+      "prompt": "What difficulty is mentioned in connection with running the course?",
+      "choices": [
+        "Planning menus for individual classes.",
+        "Securing extra money as the programme grows.",
+        "Buying specialist ingredients for lessons.",
+        "Finding enough time to organise the course."
+      ],
+      "answer": 1,
+      "hint": "Знайди в тексті, що саме стало складнішим після того, як навчальна програма розрослася.",
+      "explanation": "Програма зросла, і Пресслер шукає гранти та інші джерела фінансування. Правильний варіант — B.",
+      "detailed_explanation": {
+        "given": "What difficulty is mentioned in connection with running the course?",
+        "idea": "Виділення причинно-наслідкових зв’язків щодо фінансування програми.",
+        "steps": [
+          "У другому абзаці описано джерела фінансування: «Fees, support from the parent association and occasional personal contributions help cover the costs.»",
+          "Далі зазначено нову потребу через розширення: «As the programme has grown, she has started seeking grants and other funding.»",
+          "Це прямо вказує на необхідність залучення додаткових коштів у міру зростання курсу."
+        ],
+        "answer": "B. Securing extra money as the programme grows.",
+        "check": "Ключ до завдання звірено з таблицею відповідей УЦОЯО на сторінці 8; формулювання завдання й текст тут подані як авторський адаптований переказ.",
+        "common_mistake": "Дехто обирає нестачу часу, бо в тексті згадано «many hours», хоча там описано звичний обсяг підготовки, а не проблему.",
+        "wrong_options": {
+          "0": "Складання меню згадане як навчальне завдання для старших учнів («older pupils prepare menus linked to local history»), а не як перешкода.",
+          "2": "Про дефіцит чи складність закупівлі особливих продуктів у тексті не йдеться.",
+          "3": "Затрачений час подано як факт волонтерської відданості («She spends many hours planning lessons, buying materials and teaching.»), а не як кризу організації."
+        },
+        "distractor_notes": {
+          "0": "Складання меню згадане як навчальне завдання для старших учнів («older pupils prepare menus linked to local history»), а не як перешкода.",
+          "2": "Про дефіцит чи складність закупівлі особливих продуктів у тексті не йдеться.",
+          "3": "Затрачений час подано як факт волонтерської відданості («She spends many hours planning lessons, buying materials and teaching.»), а не як кризу організації."
+        },
+        "explanation_source": "gemini-vektor-OE2, цитати звірено з нашим текстом, Claude 2026-11-16"
+      },
+      "error": "Знайти в тексті не просто дію, а саме прямо зазначену проблему.",
+      "error_type": "eng.reading_evidence",
+      "purposes": [
+        "practice"
+      ],
+      "source": "ucocyao-nmt-2023-english-demo",
+      "status": "draft",
+      "reviewed_at": null,
+      "stimulus_id": "official-nmt23-english-stimulus-pressler-adapted",
+      "transcription": {
+        "pdf_page": 4,
+        "answer_key_pdf_page": 8,
+        "checked_by": "codex",
+        "method": "adapted_from_page_image",
+        "complete_choices": true,
+        "adaptation_note": "Запитання й варіанти переформульовано автором; ключ звірено з офіційною таблицею."
+      },
+      "pilot_scope": false
+    },
+    {
+      "id": "official-nmt23-english-09",
+      "original_number": 9,
+      "format_year": 2023,
+      "points": 1,
+      "max_score": 1,
+      "verified": "key_only",
+      "topic": "eng.reading",
+      "skills": [],
+      "skills_source": "codex_estimate",
+      "difficulty": {
+        "level": "середній",
+        "source": "codex_estimate"
+      },
+      "type": "single_choice",
+      "prompt": "Which statement about Pressler’s teaching is NOT supported by the passage?",
+      "choices": [
+        "She uses varied material to keep pupils interested.",
+        "Some lessons include a class contest.",
+        "She connects cooking with several school subjects.",
+        "She teaches the classes outdoors."
+      ],
+      "answer": 3,
+      "hint": "Для заперечного запитання перевір кожне твердження про викладання: потрібного факту текст не підтверджує.",
+      "explanation": "Переказ ніде не згадує, що заняття відбуваються просто неба. Інші три твердження текст підтверджує: карти, плакати й демонстрації, конкурс на найдовшу локшину та зв’язок кулінарії зі шкільними предметами. Отже, правильний варіант — D.",
+      "detailed_explanation": {
+        "given": "Which statement about Pressler’s teaching is NOT supported by the passage?",
+        "idea": "Перевірка заперечних фактів у тексті (завдання формату «NOT supported»).",
+        "steps": [
+          "Використання різних матеріалів підтверджується фразою: «During lessons she uses maps, posters and demonstrations to keep pupils involved.»",
+          "Конкурс і зв’язок із предметами також згадані: «take part in a noodle-length contest» та «connect food preparation with subjects such as mathematics, science, history and geography.»",
+          "Натомість про проведення уроків просто неба в тексті немає жодної згадки."
+        ],
+        "answer": "D. She teaches the classes outdoors.",
+        "check": "Ключ до завдання звірено з таблицею відповідей УЦОЯО на сторінці 8; формулювання завдання й текст тут подані як авторський адаптований переказ.",
+        "common_mistake": "Через неуважність до частки «NOT» учні часто обирають перший же правдивий факт із тексту.",
+        "wrong_options": {
+          "0": "Цей факт підтверджено згадкою про карти, плакати й демонстрації на заняттях.",
+          "1": "У третьому абзаці прямо описано змагання на найдовшу локшину.",
+          "2": "У першому абзаці перелічено математику, природознавство, історію та географію."
+        },
+        "distractor_notes": {
+          "0": "Цей факт підтверджено згадкою про карти, плакати й демонстрації на заняттях.",
+          "1": "У третьому абзаці прямо описано змагання на найдовшу локшину.",
+          "2": "У першому абзаці перелічено математику, природознавство, історію та географію."
+        },
+        "explanation_source": "gemini-vektor-OE2, цитати звірено з нашим текстом, Claude 2026-11-16"
+      },
+      "error": "Для запитання NOT TRUE перевірити кожне твердження і вибрати те, якого текст не підтверджує.",
+      "error_type": "eng.reading_evidence",
+      "purposes": [
+        "practice"
+      ],
+      "source": "ucocyao-nmt-2023-english-demo",
+      "status": "draft",
+      "reviewed_at": null,
+      "stimulus_id": "official-nmt23-english-stimulus-pressler-adapted",
+      "transcription": {
+        "pdf_page": 4,
+        "answer_key_pdf_page": 8,
+        "checked_by": "codex",
+        "method": "adapted_from_page_image",
+        "complete_choices": true,
+        "adaptation_note": "Запитання та текст переформульовано автором; ключі звірено з офіційною таблицею."
+      },
+      "pilot_scope": false
+    },
+    {
+      "id": "official-nmt23-english-10",
+      "original_number": 10,
+      "format_year": 2023,
+      "points": 1,
+      "max_score": 1,
+      "verified": "key_only",
+      "topic": "eng.reading",
+      "skills": [],
+      "skills_source": "codex_estimate",
+      "difficulty": {
+        "level": "середній",
+        "source": "codex_estimate"
+      },
+      "type": "single_choice",
+      "prompt": "What does Pressler hope to do in the future?",
+      "choices": [
+        "Open a bakery of her own.",
+        "Return to university for another degree.",
+        "Bring the programme to a wider group of learners.",
+        "Publish a collection of original recipes."
+      ],
+      "answer": 2,
+      "hint": "Порівняй заключну мету Пресслер із нинішнім масштабом її навчальної програми.",
+      "explanation": "Пресслер сподівається охопити більше учнів — в інших школах або через телебачення. Правильний варіант — C.",
+      "detailed_explanation": {
+        "given": "What does Pressler hope to do in the future?",
+        "idea": "Розуміння намірів і перспектив у фінальному реченні тексту.",
+        "steps": [
+          "Останнє речення третього абзацу розкриває її мрію: «Pressler hopes to bring the programme to more pupils, possibly at other schools or through television.»",
+          "Фраза «bring the programme to more pupils» безпосередньо відповідає варіанту «Bring the programme to a wider group of learners.»"
+        ],
+        "answer": "C. Bring the programme to a wider group of learners.",
+        "check": "Ключ до завдання звірено з таблицею відповідей УЦОЯО на сторінці 8; формулювання завдання й текст тут подані як авторський адаптований переказ.",
+        "common_mistake": "Спокусливо обрати книгу рецептів або власну пекарню як логічне продовження кулінарної теми, хоча текст говорить про масштабування навчання.",
+        "wrong_options": {
+          "0": "У тексті немає жодного слова про відкриття приватної пекарні.",
+          "1": "Пресслер не планує здобувати ще одну університетську освіту.",
+          "3": "Ідея публікації збірника рецептів у тексті не фігурує — ідеться лише про інші школи й телебачення."
+        },
+        "distractor_notes": {
+          "0": "У тексті немає жодного слова про відкриття приватної пекарні.",
+          "1": "Пресслер не планує здобувати ще одну університетську освіту.",
+          "3": "Ідея публікації збірника рецептів у тексті не фігурує — ідеться лише про інші школи й телебачення."
+        },
+        "explanation_source": "gemini-vektor-OE2, цитати звірено з нашим текстом, Claude 2026-11-16"
+      },
+      "error": "Шукати речення про майбутні плани, а не переносити на них минулу освіту чи роботу.",
+      "error_type": "eng.reading_evidence",
+      "purposes": [
+        "practice"
+      ],
+      "source": "ucocyao-nmt-2023-english-demo",
+      "status": "draft",
+      "reviewed_at": null,
+      "stimulus_id": "official-nmt23-english-stimulus-pressler-adapted",
+      "transcription": {
+        "pdf_page": 4,
+        "answer_key_pdf_page": 8,
+        "checked_by": "codex",
+        "method": "adapted_from_page_image",
+        "complete_choices": true,
+        "adaptation_note": "Запитання та текст переформульовано автором; ключі звірено з офіційною таблицею."
+      },
+      "pilot_scope": false
+    },
+    {
+      "id": "official-nmt23-english-11-13",
+      "original_number": 11,
+      "original_numbers": [
+        11,
+        12,
+        13
+      ],
+      "format_year": 2023,
+      "points": 3,
+      "max_score": 3,
+      "verified": "key_only",
+      "topic": "eng.reading",
+      "skills": [],
+      "skills_source": "codex_estimate",
+      "difficulty": {
+        "level": "середній",
+        "source": "codex_estimate"
+      },
+      "type": "matching",
+      "prompt": "Read the descriptions. Match each bookshop (shown by its original number) with the feature (A–H).",
+      "left": [
+        "11. У дитячій книгарні є кілька тварин і невеликі дверцята, якими діти можуть заходити самостійно.",
+        "12. Книгарня кулінарної тематики загортає придбані книжки без додаткової плати.",
+        "13. Родинний магазин починався як газетний кіоск, а згодом розширив асортимент."
+      ],
+      "right": [
+        "It appeared in a detective story.",
+        "It provides wrapping at no extra cost.",
+        "It once offered overnight accommodation to travellers.",
+        "It holds a varied programme of events.",
+        "It used to sell newspapers.",
+        "It has a child-friendly entrance.",
+        "It gives visitors a chance to buy a pet.",
+        "It stages cooking demonstrations."
+      ],
+      "answer": {
+        "0": 5,
+        "1": 1,
+        "2": 4
+      },
+      "hint": "Знайди унікальну ознаку: послугу, історію магазину або подію.",
+      "explanation": "Перші три описи відрізняються дитячим входом, безоплатним пакуванням та історією газетної крамниці.",
+      "detailed_explanation": {
+        "given": "Зіставити три описи книгарень із відповідними характеристиками.",
+        "idea": "Пошук синонімічних перефразувань між українським описом і англійською характеристикою.",
+        "steps": [
+          "Опис 11 («невеликі дверцята, якими діти можуть заходити самостійно») поєднується з «It has a child-friendly entrance.» (варіант F, індекс 5).",
+          "Опис 12 («загортає придбані книжки без додаткової плати») відповідає «It provides wrapping at no extra cost.» (варіант B, індекс 1).",
+          "Опис 13 («починався як газетний кіоск») точно передає «It used to sell newspapers.» (варіант E, індекс 4)."
+        ],
+        "answer": "11–F; 12–B; 13–E.",
+        "check": "Відповідності звірено з офіційною таблицею УЦОЯО на сторінці 8; описи та формулювання характеристик перефразовано автором.",
+        "common_mistake": "У пункті 11 згадується «є кілька тварин», що штовхає учнів помилково обрати «gives visitors a chance to buy a pet», хоча тварин там не продають.",
+        "distractor_notes": {
+          "0": "Деталь про окремі дитячі дверцята відповідає характеристиці F.",
+          "1": "Безкоштовне пакування прямо вказує на характеристику B.",
+          "2": "Початок роботи як продавця газет відповідає характеристиці E."
+        },
+        "wrong_options": {
+          "0": "Деталь про окремі дитячі дверцята відповідає характеристиці F.",
+          "1": "Безкоштовне пакування прямо вказує на характеристику B.",
+          "2": "Початок роботи як продавця газет відповідає характеристиці E."
+        },
+        "explanation_source": "gemini-vektor-OE2, цитати звірено з нашим текстом, Claude 2026-11-16",
+        "tempting_pairs": {
+          "0_6": "У 11 описі тварини просто живуть у книгарні, а не виставлені на продаж, як у «It gives visitors a chance to buy a pet.»",
+          "1_7": "Кулінарна тематика в 12 описі не означає проведення шоу — там ідеться саме про безкоштовне пакування."
+        }
+      },
+      "error": "Зіставлення зроблено за загальною темою, а не за конкретною ознакою опису.",
+      "error_type": "eng.reading_evidence",
+      "purposes": [
+        "practice"
+      ],
+      "source": "ucocyao-nmt-2023-english-demo",
+      "status": "draft",
+      "reviewed_at": null,
+      "transcription": {
+        "pdf_page": 4,
+        "answer_key_pdf_page": 8,
+        "checked_by": "codex",
+        "method": "adapted_from_page_image",
+        "complete_choices": true,
+        "adaptation_note": "Це авторський поділ офіційного шестирядкового завдання на дві вправи по три рядки; формулювання перефразовано."
+      },
+      "pilot_scope": false
+    },
+    {
+      "id": "official-nmt23-english-14-16",
+      "original_number": 14,
+      "original_numbers": [
+        14,
+        15,
+        16
+      ],
+      "format_year": 2023,
+      "points": 3,
+      "max_score": 3,
+      "verified": "key_only",
+      "topic": "eng.reading",
+      "skills": [],
+      "skills_source": "codex_estimate",
+      "difficulty": {
+        "level": "середній",
+        "source": "codex_estimate"
+      },
+      "type": "matching",
+      "prompt": "Read the final three bookshop descriptions. Match original items 14–16 with features A–H.",
+      "left": [
+        "14. Спеціалізована туристична книгарня має зв’язок із відомим детективним твором і продає карти та путівники.",
+        "15. Незалежна книгарня регулярно проводить зустрічі, презентації та дитячі заходи.",
+        "16. Місцевий магазин книжок також влаштовує кулінарні покази й продає музику."
+      ],
+      "right": [
+        "It appeared in a detective story.",
+        "It provides wrapping at no extra cost.",
+        "It once offered overnight accommodation to travellers.",
+        "It holds a varied programme of events.",
+        "It used to sell newspapers.",
+        "It has a child-friendly entrance.",
+        "It gives visitors a chance to buy a pet.",
+        "It stages cooking demonstrations."
+      ],
+      "answer": {
+        "0": 0,
+        "1": 3,
+        "2": 7
+      },
+      "hint": "Знайди унікальну ознаку: послугу, історію магазину або подію.",
+      "explanation": "У заключних описах ключі — детективний твір, різноманітні зустрічі та кулінарні покази.",
+      "detailed_explanation": {
+        "given": "Зіставити три описи книгарень із відповідними характеристиками.",
+        "idea": "Точне розрізнення деталей про заходи, кулінарні покази та літературний сюжет.",
+        "steps": [
+          "Опис 14 («має зв’язок із відомим детективним твором») збігається з «It appeared in a detective story.» (варіант A, індекс 0).",
+          "Опис 15 («регулярно проводить зустрічі, презентації та дитячі заходи») відповідає «It holds a varied programme of events.» (варіант D, індекс 3).",
+          "Опис 16 («влаштовує кулінарні покази») прямо перекладається як «It stages cooking demonstrations.» (варіант H, індекс 7)."
+        ],
+        "answer": "14–A; 15–D; 16–H.",
+        "check": "Відповідності звірено з офіційною таблицею УЦОЯО на сторінці 8; описи та формулювання характеристик перефразовано автором.",
+        "common_mistake": "У 14 описі легко не помітити детектив і сфокусуватися на туристичних картах, шукаючи неіснуючий варіант про подорожі.",
+        "distractor_notes": {
+          "0": "Зв’язок із детективним твором підтверджує характеристику A.",
+          "1": "Різні події та презентації відповідають характеристиці D.",
+          "2": "Кулінарні покази точно відповідають характеристиці H."
+        },
+        "wrong_options": {
+          "0": "Зв’язок із детективним твором підтверджує характеристику A.",
+          "1": "Різні події та презентації відповідають характеристиці D.",
+          "2": "Кулінарні покази точно відповідають характеристиці H."
+        },
+        "explanation_source": "gemini-vektor-OE2, цитати звірено з нашим текстом, Claude 2026-11-16",
+        "tempting_pairs": {
+          "0_2": "Зв’язок із детективом не має нічого спільного з ночівлею для мандрівників («It once offered overnight accommodation to travellers.»).",
+          "2_1": "Магазин із 16 опису проводить саме кулінарні покази, а безкоштовне загортання стосується іншого закладу."
+        }
+      },
+      "error": "Зіставлення зроблено за загальною темою, а не за конкретною ознакою опису.",
+      "error_type": "eng.reading_evidence",
+      "purposes": [
+        "practice"
+      ],
+      "source": "ucocyao-nmt-2023-english-demo",
+      "status": "draft",
+      "reviewed_at": null,
+      "transcription": {
+        "pdf_page": 5,
+        "answer_key_pdf_page": 8,
+        "checked_by": "codex",
+        "method": "adapted_from_page_image",
+        "complete_choices": true,
+        "adaptation_note": "Це авторський поділ офіційного шестирядкового завдання на дві вправи по три рядки; формулювання перефразовано."
+      },
+      "pilot_scope": false
+    },
+    {
+      "id": "official-nmt23-english-17",
+      "original_number": 17,
+      "format_year": 2023,
+      "points": 1,
+      "max_score": 1,
+      "verified": "key_only",
+      "topic": "eng.reading",
+      "skills": [],
+      "skills_source": "codex_estimate",
+      "difficulty": {
+        "level": "середній",
+        "source": "codex_estimate"
+      },
+      "type": "cloze_choice",
+      "prompt": "Which phrase completes gap 17 in the passage?",
+      "choices": [
+        "and will receive stronger protection under U.S. law",
+        "if governments fail to act immediately",
+        "that the loss of Arctic sea ice",
+        "that human activity is directly driving the change"
+      ],
+      "answer": 0,
+      "hint": "Після повідомлення про статус виду перевір, чи наступна частина пояснює практичний наслідок цього статусу.",
+      "explanation": "Речення повідомляє про внесення ведмедів до переліку видів під загрозою, після чого логічно додає наслідок — правовий захист. Правильний варіант — A.",
+      "detailed_explanation": {
+        "given": "Which phrase completes gap 17 in the passage?",
+        "idea": "Граматичне поєднання однорідних присудків через сполучник «and» та логічне продовження думки.",
+        "steps": [
+          "Речення має вигляд: «Polar bears have been included on a national list of wildlife at risk (17).»",
+          "Перед пропуском уже є підмет «Polar bears» і присудок «have been included», тому потрібен другий однорідний присудок, приєднаний сполучником «and»: «and will receive stronger protection under U.S. law».",
+          "Така конструкція граматично завершує речення й пояснює наслідок потрапляння до охоронного списку."
+        ],
+        "answer": "A. and will receive stronger protection under U.S. law.",
+        "check": "Літеру відповіді звірено з офіційною таблицею УЦОЯО на сторінці 8; текст і набір варіантів авторськи адаптовані.",
+        "common_mistake": "Учні часто ставлять підрядне зі сполучником «that», не враховуючи, що перед пропуском немає дієслова мовлення чи мислення.",
+        "distractor_notes": {
+          "1": "Умовне речення «if governments fail to act immediately» не узгоджується зі змістом: внесення до списку вже відбулося, а не залежить від бездіяльності урядів.",
+          "2": "Підрядна частина про втрату арктичного льоду («the loss of Arctic sea ice») позбавлена присудка й не поєднується з «wildlife at risk».",
+          "3": "Частина «that human activity is directly driving the change» потребує слів на кшталт «argue» або «say», яких у цьому реченні немає."
+        },
+        "wrong_options": {
+          "1": "Умовне речення «if governments fail to act immediately» не узгоджується зі змістом: внесення до списку вже відбулося, а не залежить від бездіяльності урядів.",
+          "2": "Підрядна частина про втрату арктичного льоду («the loss of Arctic sea ice») позбавлена присудка й не поєднується з «wildlife at risk».",
+          "3": "Частина «that human activity is directly driving the change» потребує слів на кшталт «argue» або «say», яких у цьому реченні немає."
+        },
+        "explanation_source": "gemini-vektor-OE2, цитати звірено з нашим текстом, Claude 2026-11-16"
+      },
+      "error": "Потрібно вибрати наслідок внесення виду до переліку, а не умову чи загальне твердження.",
+      "error_type": "eng.reading_evidence",
+      "purposes": [
+        "practice"
+      ],
+      "source": "ucocyao-nmt-2023-english-demo",
+      "status": "draft",
+      "reviewed_at": null,
+      "stimulus_id": "official-nmt23-english-stimulus-polar-bears-adapted",
+      "transcription": {
+        "pdf_page": 6,
+        "answer_key_pdf_page": 8,
+        "checked_by": "codex",
+        "method": "adapted_from_page_image",
+        "complete_choices": true,
+        "adaptation_note": "Для окремої адаптованої вправи залишено чотири змістово правдоподібні варіанти; правильний вибір відповідає офіційному ключу."
+      },
+      "pilot_scope": false
+    },
+    {
+      "id": "official-nmt23-english-18",
+      "original_number": 18,
+      "format_year": 2023,
+      "points": 1,
+      "max_score": 1,
+      "verified": "key_only",
+      "topic": "eng.reading",
+      "skills": [],
+      "skills_source": "codex_estimate",
+      "difficulty": {
+        "level": "середній",
+        "source": "codex_estimate"
+      },
+      "type": "cloze_choice",
+      "prompt": "Which phrase completes gap 18 in the passage?",
+      "choices": [
+        "that the loss of Arctic sea ice",
+        "and specialists expect this trend to continue for decades",
+        "and will receive stronger protection under U.S. law",
+        "and solves every problem caused by climate change"
+      ],
+      "answer": 0,
+      "hint": "Після дієслова say визнач, чого бракує реченню: перед is one of the main dangers немає підмета.",
+      "explanation": "Після слів Officials say потрібна підрядна частина, яка дає підмет для is: втрата арктичного морського льоду — одна з головних загроз. Правильний варіант — A.",
+      "detailed_explanation": {
+        "given": "Which phrase completes gap 18 in the passage?",
+        "idea": "Побудова підрядного з’ясувального речення після дієслова «say» з подальшим присудком «is».",
+        "steps": [
+          "У тексті читаємо: «Officials say (18) is one of the main dangers to the species.»",
+          "Після «say» потрібний сполучник «that» і підмет для дієслова «is» — цю роль виконує «that the loss of Arctic sea ice».",
+          "Разом утворюється граматично правильна конструкція про втрату морського льоду як головну загрозу."
+        ],
+        "answer": "A. that the loss of Arctic sea ice.",
+        "check": "Літеру відповіді звірено з офіційною таблицею УЦОЯО на сторінці 8; текст і набір варіантів авторськи адаптовані.",
+        "common_mistake": "Іноді обирають повне речення з власним дієсловом, через що «is one of the main dangers» залишається без підмета.",
+        "distractor_notes": {
+          "1": "Сурядна частина «and specialists expect this trend to continue for decades» граматично руйнує зв’язок між «Officials say» і дієсловом «is».",
+          "2": "Сурядна частина «and will receive stronger protection under U.S. law» після «Officials say» не дає підмета для «is» і робить речення безглуздим.",
+          "3": "Дієслово «solves» суперечить структурі з «say» та не поєднується з продовженням «is one of the main dangers»."
+        },
+        "wrong_options": {
+          "1": "Сурядна частина «and specialists expect this trend to continue for decades» граматично руйнує зв’язок між «Officials say» і дієсловом «is».",
+          "2": "Сурядна частина «and will receive stronger protection under U.S. law» після «Officials say» не дає підмета для «is» і робить речення безглуздим.",
+          "3": "Дієслово «solves» суперечить структурі з «say» та не поєднується з продовженням «is one of the main dangers»."
+        },
+        "explanation_source": "gemini-vektor-OE2, цитати звірено з нашим текстом, Claude 2026-11-16"
+      },
+      "error": "Не підставляй готовий наслідок або умову замість назви явища.",
+      "error_type": "eng.reading_evidence",
+      "purposes": [
+        "practice"
+      ],
+      "source": "ucocyao-nmt-2023-english-demo",
+      "status": "draft",
+      "reviewed_at": null,
+      "stimulus_id": "official-nmt23-english-stimulus-polar-bears-adapted",
+      "transcription": {
+        "pdf_page": 6,
+        "answer_key_pdf_page": 8,
+        "checked_by": "codex",
+        "method": "adapted_from_page_image",
+        "complete_choices": true,
+        "adaptation_note": "Для окремої адаптованої вправи залишено чотири змістово правдоподібні варіанти; правильний вибір відповідає офіційному ключу."
+      },
+      "pilot_scope": false
+    },
+    {
+      "id": "official-nmt23-english-19",
+      "original_number": 19,
+      "format_year": 2023,
+      "points": 1,
+      "max_score": 1,
+      "verified": "key_only",
+      "topic": "eng.reading",
+      "skills": [],
+      "skills_source": "codex_estimate",
+      "difficulty": {
+        "level": "середній",
+        "source": "codex_estimate"
+      },
+      "type": "cloze_choice",
+      "prompt": "Which phrase completes gap 19 in the passage?",
+      "choices": [
+        "if governments fail to act immediately",
+        "and specialists expect this trend to continue for decades",
+        "which may help some bear populations survive",
+        "and solves every problem caused by climate change"
+      ],
+      "answer": 1,
+      "hint": "Зістав сполучник після коми з попереднім твердженням про скорочення арктичного льоду.",
+      "explanation": "Після коми речення продовжує думку про танення криги: очікується, що тенденція триватиме десятиліттями. Правильний варіант — B.",
+      "detailed_explanation": {
+        "given": "Which phrase completes gap 19 in the passage?",
+        "idea": "Логічне й граматичне продовження складносурядного речення після коми.",
+        "steps": [
+          "У тексті сказано: «As the climate warms, that ice keeps shrinking, (19).»",
+          "Після опису поточного процесу танення логічно йде прогноз фахівців: «and specialists expect this trend to continue for decades».",
+          "Слова «this trend» точно відсилають до «that ice keeps shrinking»."
+        ],
+        "answer": "B. and specialists expect this trend to continue for decades.",
+        "check": "Літеру відповіді звірено з офіційною таблицею УЦОЯО на сторінці 8; текст і набір варіантів авторськи адаптовані.",
+        "common_mistake": "Можна переплутати з підрядним «which may help some bear populations survive», хоча скорочення льоду шкодить, а не допомагає ведмедям.",
+        "distractor_notes": {
+          "0": "Умовна частина «if governments fail to act immediately» не пояснює поточний процес потепління як тривалий прогноз.",
+          "2": "Танення льоду не може допомагати популяціям виживати, адже речення перед цим підкреслює залежність ведмедів від льоду.",
+          "3": "Твердження «and solves every problem caused by climate change» має протилежний за логікою зміст і не пасує до «keeps shrinking»."
+        },
+        "wrong_options": {
+          "0": "Умовна частина «if governments fail to act immediately» не пояснює поточний процес потепління як тривалий прогноз.",
+          "2": "Танення льоду не може допомагати популяціям виживати, адже речення перед цим підкреслює залежність ведмедів від льоду.",
+          "3": "Твердження «and solves every problem caused by climate change» має протилежний за логікою зміст і не пасує до «keeps shrinking»."
+        },
+        "explanation_source": "gemini-vektor-OE2, цитати звірено з нашим текстом, Claude 2026-11-16"
+      },
+      "error": "Зістав сполучник і займенникове посилання з попередньою частиною речення.",
+      "error_type": "eng.reading_evidence",
+      "purposes": [
+        "practice"
+      ],
+      "source": "ucocyao-nmt-2023-english-demo",
+      "status": "draft",
+      "reviewed_at": null,
+      "stimulus_id": "official-nmt23-english-stimulus-polar-bears-adapted",
+      "transcription": {
+        "pdf_page": 6,
+        "answer_key_pdf_page": 8,
+        "checked_by": "codex",
+        "method": "adapted_from_page_image",
+        "complete_choices": true,
+        "adaptation_note": "Для окремої адаптованої вправи залишено чотири змістово правдоподібні варіанти; правильний вибір відповідає офіційному ключу."
+      },
+      "pilot_scope": false
+    },
+    {
+      "id": "official-nmt23-english-20",
+      "original_number": 20,
+      "format_year": 2023,
+      "points": 1,
+      "max_score": 1,
+      "verified": "key_only",
+      "topic": "eng.reading",
+      "skills": [],
+      "skills_source": "codex_estimate",
+      "difficulty": {
+        "level": "середній",
+        "source": "codex_estimate"
+      },
+      "type": "cloze_choice",
+      "prompt": "Which phrase completes gap 20 in the passage?",
+      "choices": [
+        "that human activity is directly driving the change",
+        "that the loss of Arctic sea ice",
+        "and solves every problem caused by climate change",
+        "which may help some bear populations survive"
+      ],
+      "answer": 0,
+      "hint": "Відрізни причину зміни клімату від самого наслідку для крижаного покриву.",
+      "explanation": "Після Some researchers argue потрібне повне твердження з власним присудком; варіант A пов’язує зміни з діяльністю людей. Правильний варіант — A.",
+      "detailed_explanation": {
+        "given": "Which phrase completes gap 20 in the passage?",
+        "idea": "Вибір підрядного з’ясувального речення після дієслова «argue».",
+        "steps": [
+          "Контекст у другому абзаці: «Some researchers argue (20), while others stress that protecting the bears requires cooperation between countries.»",
+          "Дієслово «argue» вимагає завершеної думки зі сполучником «that»: «that human activity is directly driving the change».",
+          "Це створює чітке протиставлення між причиною змін і необхідністю міжнародної співпраці."
+        ],
+        "answer": "A. that human activity is directly driving the change.",
+        "check": "Літеру відповіді звірено з офіційною таблицею УЦОЯО на сторінці 8; текст і набір варіантів авторськи адаптовані.",
+        "common_mistake": "Плутанина з неповною групою підмета «that the loss of Arctic sea ice», у якій бракує власного присудка.",
+        "distractor_notes": {
+          "1": "Фраза «that the loss of Arctic sea ice» не має дієслова-присудка, тому після «argue» речення обривається.",
+          "2": "Сполучник «and» не приєднує пояснення до перехідного дієслова «argue», а зміст про вирішення всіх проблем нелогічний.",
+          "3": "Означальне «which may help...» потребує іменника-попередника, а не дієслова «argue»."
+        },
+        "wrong_options": {
+          "1": "Фраза «that the loss of Arctic sea ice» не має дієслова-присудка, тому після «argue» речення обривається.",
+          "2": "Сполучник «and» не приєднує пояснення до перехідного дієслова «argue», а зміст про вирішення всіх проблем нелогічний.",
+          "3": "Означальне «which may help...» потребує іменника-попередника, а не дієслова «argue»."
+        },
+        "explanation_source": "gemini-vektor-OE2, цитати звірено з нашим текстом, Claude 2026-11-16"
+      },
+      "error": "Визнач, яке твердження про причину підтримує граматичний сигнал і контекст.",
+      "error_type": "eng.reading_evidence",
+      "purposes": [
+        "practice"
+      ],
+      "source": "ucocyao-nmt-2023-english-demo",
+      "status": "draft",
+      "reviewed_at": null,
+      "stimulus_id": "official-nmt23-english-stimulus-polar-bears-adapted",
+      "transcription": {
+        "pdf_page": 6,
+        "answer_key_pdf_page": 8,
+        "checked_by": "codex",
+        "method": "adapted_from_page_image",
+        "complete_choices": true,
+        "adaptation_note": "Для окремої адаптованої вправи залишено чотири змістово правдоподібні варіанти; правильний вибір відповідає офіційному ключу."
+      },
+      "pilot_scope": false
+    },
+    {
+      "id": "official-nmt23-english-21",
+      "original_number": 21,
+      "format_year": 2023,
+      "points": 1,
+      "max_score": 1,
+      "verified": "key_only",
+      "topic": "eng.reading",
+      "skills": [],
+      "skills_source": "codex_estimate",
+      "difficulty": {
+        "level": "середній",
+        "source": "codex_estimate"
+      },
+      "type": "cloze_choice",
+      "prompt": "Which phrase completes gap 21 in the passage?",
+      "choices": [
+        "that protecting the species",
+        "which may help some bear populations survive",
+        "that the loss of Arctic sea ice",
+        "and will receive stronger protection under U.S. law"
+      ],
+      "answer": 0,
+      "hint": "Прочитай пропуск разом із cannot be achieved і перевір, яка граматична форма може бути його підметом.",
+      "explanation": "Після explained потрібна підрядна частина з темою подальшого присудка cannot be achieved; захист виду вимагає співпраці. Правильний варіант — A.",
+      "detailed_explanation": {
+        "given": "Which phrase completes gap 21 in the passage?",
+        "idea": "Підбір підмета у формі герундія в підрядній частині після «explained».",
+        "steps": [
+          "У тексті наведено думку експерта: «A wildlife specialist explained (21) cannot be achieved by one country alone.»",
+          "Після «explained» потрібні сполучник «that» і підмет у однині до «cannot be achieved» — ідеально підходить «that protecting the species».",
+          "Змістовно це перегукується з попереднім реченням про співпрацю між країнами."
+        ],
+        "answer": "A. that protecting the species.",
+        "check": "Літеру відповіді звірено з офіційною таблицею УЦОЯО на сторінці 8; текст і набір варіантів авторськи адаптовані.",
+        "common_mistake": "Через схожість конструкцій учні плутають підмет «that protecting the species» із «that the loss of Arctic sea ice».",
+        "distractor_notes": {
+          "1": "Частина «which may help some bear populations survive» вже містить власний присудок «may help» і не стикується з «cannot be achieved».",
+          "2": "Втрата льоду — це загроза, а не мета, яку прагнуть «досягти» («cannot be achieved»).",
+          "3": "Фраза «and will receive stronger protection...» не може виступати підметом після дієслова «explained»."
+        },
+        "wrong_options": {
+          "1": "Частина «which may help some bear populations survive» вже містить власний присудок «may help» і не стикується з «cannot be achieved».",
+          "2": "Втрата льоду — це загроза, а не мета, яку прагнуть «досягти» («cannot be achieved»).",
+          "3": "Фраза «and will receive stronger protection...» не може виступати підметом після дієслова «explained»."
+        },
+        "explanation_source": "gemini-vektor-OE2, цитати звірено з нашим текстом, Claude 2026-11-16"
+      },
+      "error": "Перевір граматичну роль пропущеної частини перед присудком.",
+      "error_type": "eng.reading_evidence",
+      "purposes": [
+        "practice"
+      ],
+      "source": "ucocyao-nmt-2023-english-demo",
+      "status": "draft",
+      "reviewed_at": null,
+      "stimulus_id": "official-nmt23-english-stimulus-polar-bears-adapted",
+      "transcription": {
+        "pdf_page": 6,
+        "answer_key_pdf_page": 8,
+        "checked_by": "codex",
+        "method": "adapted_from_page_image",
+        "complete_choices": true,
+        "adaptation_note": "Для окремої адаптованої вправи залишено чотири змістово правдоподібні варіанти; правильний вибір відповідає офіційному ключу."
+      },
+      "pilot_scope": false
+    },
+    {
+      "id": "official-nmt23-english-22",
+      "original_number": 22,
+      "format_year": 2023,
+      "points": 1,
+      "max_score": 1,
+      "verified": "key_only",
+      "topic": "eng.reading",
+      "skills": [],
+      "skills_source": "codex_estimate",
+      "difficulty": {
+        "level": "середній",
+        "source": "codex_estimate"
+      },
+      "type": "cloze_choice",
+      "prompt": "Which phrase completes gap 22 in the passage?",
+      "choices": [
+        "and may let some bear populations persist",
+        "and specialists expect this trend to continue for decades",
+        "that the loss of Arctic sea ice",
+        "that human activity is directly driving the change"
+      ],
+      "answer": 0,
+      "hint": "Пропуск іде після may remain refuges: знайди продовження з тим самим підметом, яке пояснює, що ці райони дадуть ведмедям.",
+      "explanation": "Після слова refuges потрібне уточнення, для кого ці місця можуть стати притулком: для частини популяцій ведмедів. Правильний варіант — A.",
+      "detailed_explanation": {
+        "given": "Which phrase completes gap 22 in the passage?",
+        "idea": "Приєднання другого однорідного присудка для опису можливого позитивного сценарію.",
+        "steps": [
+          "Фінальне речення тексту: «Parts of the Arctic may remain refuges (22) over the long term, especially if temperatures fall and sea ice returns.»",
+          "Після «may remain refuges» органічно додається другий модальний присудок: «and may let some bear populations persist».",
+          "Умовна частина про повернення льоду підтверджує позитивний прогноз виживання популяцій."
+        ],
+        "answer": "A. and may let some bear populations persist.",
+        "check": "Літеру відповіді звірено з офіційною таблицею УЦОЯО на сторінці 8; текст і набір варіантів авторськи адаптовані.",
+        "common_mistake": "Часто обирають варіант про продовження танення льоду, не помітивши умову «if temperatures fall and sea ice returns».",
+        "distractor_notes": {
+          "1": "Фраза «and specialists expect this trend to continue for decades» стосується зникнення льоду, а не збереження притулків за умов похолодання.",
+          "2": "Іменна група «that the loss...» граматично не вбудовується після «may remain refuges» без окремого дієслова.",
+          "3": "Конструкція «that human activity is directly driving the change» не приєднується до іменника «refuges»."
+        },
+        "wrong_options": {
+          "1": "Фраза «and specialists expect this trend to continue for decades» стосується зникнення льоду, а не збереження притулків за умов похолодання.",
+          "2": "Іменна група «that the loss...» граматично не вбудовується після «may remain refuges» без окремого дієслова.",
+          "3": "Конструкція «that human activity is directly driving the change» не приєднується до іменника «refuges»."
+        },
+        "explanation_source": "gemini-vektor-OE2, цитати звірено з нашим текстом, Claude 2026-11-16"
+      },
+      "error": "Не вибирай варіант про подальше танення льоду чи причини змін, коли речення описує можливий порятунок популяцій.",
+      "error_type": "eng.reading_evidence",
+      "purposes": [
+        "practice"
+      ],
+      "source": "ucocyao-nmt-2023-english-demo",
+      "status": "draft",
+      "reviewed_at": null,
+      "stimulus_id": "official-nmt23-english-stimulus-polar-bears-adapted",
+      "transcription": {
+        "pdf_page": 6,
+        "answer_key_pdf_page": 8,
+        "checked_by": "codex",
+        "method": "adapted_from_page_image",
+        "complete_choices": true,
+        "adaptation_note": "Для окремої адаптованої вправи залишено чотири змістово правдоподібні варіанти; правильний вибір відповідає офіційному ключу."
+      },
+      "pilot_scope": false
+    },
+    {
+      "id": "official-nmt23-english-23",
+      "original_number": 23,
+      "format_year": 2023,
+      "points": 1,
+      "max_score": 1,
+      "verified": "key_only",
+      "topic": "eng.vocabulary",
+      "skills": [],
+      "skills_source": "codex_estimate",
+      "difficulty": {
+        "level": "середній",
+        "source": "codex_estimate"
+      },
+      "type": "cloze_choice",
+      "prompt": "Which word completes gap 23?",
+      "choices": [
+        "tour",
+        "journey",
+        "cruise",
+        "travel"
+      ],
+      "answer": 0,
+      "hint": "У сполуці з walking і старим містом шукай назву організованої прогулянки для огляду місцевості.",
+      "explanation": "У цьому контексті природне словосполучення — walking tour of an old town: прогулянка містом як оглядова екскурсія. Правильна відповідь — A.",
+      "detailed_explanation": {
+        "given": "Which word completes gap 23?",
+        "idea": "Лексична сполучуваність у стійкому виразі для пішої екскурсії містом.",
+        "steps": [
+          "Речення з першого абзацу: «Few travellers want to take a walking (23) ____ around an old town while they have a headache.»",
+          "У значенні пішої прогулянки чи екскурсії старим містом («around an old town») вживається стале поєднання «take a walking tour».",
+          "Граматично «tour» є злічуваним іменником в однині, що узгоджується з артиклем «a»."
+        ],
+        "answer": "A. tour.",
+        "check": "Номер і ключ перевірено за офіційним PDF на сторінці 8; текст і варіанти переформульовані автором.",
+        "common_mistake": "Учні часто плутають «tour» і «journey», не зважаючи на прикметник «walking» і маршрут «around an old town».",
+        "distractor_notes": {
+          "1": "«journey» означає тривалу подорож з одного місця в інше; про коротку пішу оглядову прогулянку старим містом («around an old town») так не кажуть.",
+          "2": "«cruise» означає морську або річкову подорож на судні, що несумісно з пішою ходою («walking»).",
+          "3": "«travel» переважно є незлічуваним іменником і не вживається після артикля «a» в конструкції «a walking travel»."
+        },
+        "wrong_options": {
+          "1": "«journey» означає тривалу подорож з одного місця в інше; про коротку пішу оглядову прогулянку старим містом («around an old town») так не кажуть.",
+          "2": "«cruise» означає морську або річкову подорож на судні, що несумісно з пішою ходою («walking»).",
+          "3": "«travel» переважно є незлічуваним іменником і не вживається після артикля «a» в конструкції «a walking travel»."
+        },
+        "explanation_source": "gemini-vektor-OE2, цитати звірено з нашим текстом, Claude 2026-11-16"
+      },
+      "error": "Перекладати всі близькі слова одним українським словом «подорож» без перевірки сполучуваності.",
+      "error_type": "eng.vocabulary_context",
+      "purposes": [
+        "practice"
+      ],
+      "source": "ucocyao-nmt-2023-english-demo",
+      "status": "draft",
+      "reviewed_at": null,
+      "stimulus_id": "official-nmt23-english-stimulus-travel-adapted",
+      "transcription": {
+        "pdf_page": 7,
+        "answer_key_pdf_page": 8,
+        "checked_by": "codex",
+        "method": "adapted_from_page_image",
+        "complete_choices": true,
+        "adaptation_note": "Авторська адаптація завдання; відповідь зіставлена з офіційною літерою ключа."
+      },
+      "pilot_scope": false,
+      "content_fix": {
+        "problem": "Авторський дистрактор «trip» у реченні про пішу прогулянку старим містом дає спірний, але не відверто хибний варіант («walking trip» трапляється в мові), тож ключ «tour» не був єдино можливим.",
+        "fix": "Дистрактор «trip» замінено на «journey» з офіційного PDF; ключ «tour» не змінено.",
+        "by": "claude-agent",
+        "date": "2026-11-18"
+      }
+    },
+    {
+      "id": "official-nmt23-english-24",
+      "original_number": 24,
+      "format_year": 2023,
+      "points": 1,
+      "max_score": 1,
+      "verified": "key_only",
+      "topic": "eng.vocabulary",
+      "skills": [],
+      "skills_source": "codex_estimate",
+      "difficulty": {
+        "level": "середній",
+        "source": "codex_estimate"
+      },
+      "type": "cloze_choice",
+      "prompt": "Which word completes gap 24?",
+      "choices": [
+        "take",
+        "collect",
+        "perform",
+        "deliver"
+      ],
+      "answer": 0,
+      "hint": "У сталому словосполученні з precautions перевір, яке дієслово означає «вживати заходів».",
+      "explanation": "Англійською кажуть take precautions — вжити запобіжних заходів. Правильна відповідь — A.",
+      "detailed_explanation": {
+        "given": "Which word completes gap 24?",
+        "idea": "Знання дієслівної сполучуваності («take precautions»).",
+        "steps": [
+          "У тексті зазначено: «Before setting off, they can (24) ____ several precautions to stay well.»",
+          "З іменником «precautions» (запобіжні заходи) в англійській мові стандартно вживається дієслово «take» — «take precautions».",
+          "Після модального «can» ставиться початкова форма інфінітива без частки «to»."
+        ],
+        "answer": "A. take.",
+        "check": "Номер і ключ перевірено за офіційним PDF на сторінці 8; текст і варіанти переформульовані автором.",
+        "common_mistake": "Під впливом українського «робити/виконувати заходи» учні нерідко обирають «perform».",
+        "distractor_notes": {
+          "1": "«collect» означає збирати предмети чи дані й не поєднується із запобіжними заходами.",
+          "2": "«perform» уживається з діями на кшталт операцій чи виступів, але не в колокації з «precautions».",
+          "3": "«deliver» має значення доставляти або виголошувати промову, що не пасує до «precautions»."
+        },
+        "wrong_options": {
+          "1": "«collect» означає збирати предмети чи дані й не поєднується із запобіжними заходами.",
+          "2": "«perform» уживається з діями на кшталт операцій чи виступів, але не в колокації з «precautions».",
+          "3": "«deliver» має значення доставляти або виголошувати промову, що не пасує до «precautions»."
+        },
+        "explanation_source": "gemini-vektor-OE2, цитати звірено з нашим текстом, Claude 2026-11-16"
+      },
+      "error": "Зіставляти дієслово лише зі значенням, ігноруючи сталі словосполучення.",
+      "error_type": "eng.vocabulary_context",
+      "purposes": [
+        "practice"
+      ],
+      "source": "ucocyao-nmt-2023-english-demo",
+      "status": "draft",
+      "reviewed_at": null,
+      "stimulus_id": "official-nmt23-english-stimulus-travel-adapted",
+      "transcription": {
+        "pdf_page": 7,
+        "answer_key_pdf_page": 8,
+        "checked_by": "codex",
+        "method": "adapted_from_page_image",
+        "complete_choices": true,
+        "adaptation_note": "Авторська адаптація завдання; відповідь зіставлена з офіційною літерою ключа."
+      },
+      "pilot_scope": false
+    },
+    {
+      "id": "official-nmt23-english-25",
+      "original_number": 25,
+      "format_year": 2023,
+      "points": 1,
+      "max_score": 1,
+      "verified": "key_only",
+      "topic": "eng.vocabulary",
+      "skills": [],
+      "skills_source": "codex_estimate",
+      "difficulty": {
+        "level": "середній",
+        "source": "codex_estimate"
+      },
+      "type": "cloze_choice",
+      "prompt": "Which word completes gap 25?",
+      "choices": [
+        "do",
+        "make",
+        "put",
+        "give"
+      ],
+      "answer": 0,
+      "hint": "Згадай, яке дієслово стало поєднується з harm у значенні «заподіяти шкоду».",
+      "explanation": "У конструкції do harm to the body дієслово do утворює правильне сполучення зі словом harm. Правильна відповідь — A.",
+      "detailed_explanation": {
+        "given": "Which word completes gap 25?",
+        "idea": "Розрізнення базових дієслів «do» та «make» у стійких словосполученнях.",
+        "steps": [
+          "Останнє речення тексту: «Such habits can reduce the harm a traveller might (25) ____ to their body.»",
+          "З іменником «harm» (шкода) усталеним є вираз «do harm to...», тому після модального «might» потрібен інфінітив «do».",
+          "Повна конструкція «reduce the harm a traveller might do to their body» є граматично й лексично точною."
+        ],
+        "answer": "A. do.",
+        "check": "Номер і ключ перевірено за офіційним PDF на сторінці 8; текст і варіанти переформульовані автором.",
+        "common_mistake": "Найчастіше «do harm» плутають із «make harm», перекладаючи слово «робити» буквально.",
+        "distractor_notes": {
+          "1": "«make» зазвичай поєднується зі створенням чогось або помилками («make a mistake»), але з «harm» не вживається.",
+          "2": "«put» не утворює сполуки з «harm»: у реченні вийшло б неприродне «the harm a traveller might put to their body».",
+          "3": "«give» не використовується для позначення заподіяння шкоди організму."
+        },
+        "wrong_options": {
+          "1": "«make» зазвичай поєднується зі створенням чогось або помилками («make a mistake»), але з «harm» не вживається.",
+          "2": "«put» не утворює сполуки з «harm»: у реченні вийшло б неприродне «the harm a traveller might put to their body».",
+          "3": "«give» не використовується для позначення заподіяння шкоди організму."
+        },
+        "explanation_source": "gemini-vektor-OE2, цитати звірено з нашим текстом, Claude 2026-11-16"
+      },
+      "error": "Плутати близькі дієслова make, do, give та bring у сталих сполуках.",
+      "error_type": "eng.vocabulary_context",
+      "purposes": [
+        "practice"
+      ],
+      "source": "ucocyao-nmt-2023-english-demo",
+      "status": "draft",
+      "reviewed_at": null,
+      "stimulus_id": "official-nmt23-english-stimulus-travel-adapted",
+      "transcription": {
+        "pdf_page": 7,
+        "answer_key_pdf_page": 8,
+        "checked_by": "codex",
+        "method": "adapted_from_page_image",
+        "complete_choices": true,
+        "adaptation_note": "Авторська адаптація завдання; відповідь зіставлена з офіційною літерою ключа."
+      },
+      "pilot_scope": false,
+      "content_fix": {
+        "problem": "Авторський дистрактор «bring» утворює з «harm» уживану сполуку «bring harm to», тож речення з ним теж можна вважати правильним.",
+        "fix": "Дистрактор «bring» замінено на «put» (як в офіційному PDF); ключ «do» не змінено.",
+        "by": "claude-agent",
+        "date": "2026-11-18"
+      }
+    },
+    {
+      "id": "official-nmt23-english-26",
+      "original_number": 26,
+      "format_year": 2023,
+      "points": 1,
+      "max_score": 1,
+      "verified": "key_only",
+      "topic": "eng.vocabulary",
+      "skills": [],
+      "skills_source": "codex_estimate",
+      "difficulty": {
+        "level": "середній",
+        "source": "codex_estimate"
+      },
+      "type": "cloze_choice",
+      "prompt": "Which word completes gap 26?",
+      "choices": [
+        "classes",
+        "recipes",
+        "meals",
+        "snacks"
+      ],
+      "answer": 2,
+      "hint": "Перелік сніданку, обіду й вечері підказує загальну назву прийомів їжі.",
+      "explanation": "У контексті сніданку, обіду й вечері йдеться про meals — прийоми їжі. Правильна відповідь — C.",
+      "detailed_explanation": {
+        "given": "Which word completes gap 26?",
+        "idea": "Контекстуальна лексика про режим харчування.",
+        "steps": [
+          "У другому абзаці читаємо: «Skipping breakfast or lunch is another poor choice: avoid missing (26) ____ and choose lighter food earlier in the day.»",
+          "Оскільки попередня частина речення називає сніданок і обід, узагальнювальним словом для прийомів їжі є «meals».",
+          "У множині без артикля «missing meals» означає пропуск прийомів їжі загалом."
+        ],
+        "answer": "C. meals.",
+        "check": "Номер і ключ перевірено за офіційним PDF на сторінці 8; текст і варіанти переформульовані автором.",
+        "common_mistake": "Дехто обирає «snacks», забуваючи, що йшлося саме про повноцінні сніданок і обід («breakfast or lunch»).",
+        "distractor_notes": {
+          "0": "«classes» (заняття) ніяк не пов’язані з темою ресторанів та збалансованого харчування.",
+          "1": "«recipes» позначає інструкції з приготування страв, які не «пропускають» замість сніданку.",
+          "3": "«snacks» означає легкі перекуси, тоді як у першій частині речення названі основні прийоми їжі."
+        },
+        "wrong_options": {
+          "0": "«classes» (заняття) ніяк не пов’язані з темою ресторанів та збалансованого харчування.",
+          "1": "«recipes» позначає інструкції з приготування страв, які не «пропускають» замість сніданку.",
+          "3": "«snacks» означає легкі перекуси, тоді як у першій частині речення названі основні прийоми їжі."
+        },
+        "explanation_source": "gemini-vektor-OE2, цитати звірено з нашим текстом, Claude 2026-11-16"
+      },
+      "error": "Орієнтуватися на тему їжі, не звіривши значення слова з прикладами в реченні.",
+      "error_type": "eng.vocabulary_context",
+      "purposes": [
+        "practice"
+      ],
+      "source": "ucocyao-nmt-2023-english-demo",
+      "status": "draft",
+      "reviewed_at": null,
+      "stimulus_id": "official-nmt23-english-stimulus-travel-adapted",
+      "transcription": {
+        "pdf_page": 7,
+        "answer_key_pdf_page": 8,
+        "checked_by": "codex",
+        "method": "adapted_from_page_image",
+        "complete_choices": true,
+        "adaptation_note": "Авторська адаптація завдання; відповідь зіставлена з офіційною літерою ключа."
+      },
+      "pilot_scope": false
+    },
+    {
+      "id": "official-nmt23-english-27",
+      "original_number": 27,
+      "format_year": 2023,
+      "points": 1,
+      "max_score": 1,
+      "verified": "key_only",
+      "topic": "eng.vocabulary",
+      "skills": [],
+      "skills_source": "codex_estimate",
+      "difficulty": {
+        "level": "середній",
+        "source": "codex_estimate"
+      },
+      "type": "cloze_choice",
+      "prompt": "Which word completes gap 27?",
+      "choices": [
+        "reducing",
+        "offering",
+        "hiding",
+        "removing"
+      ],
+      "answer": 1,
+      "hint": "Знайди дієслово, яке природно описує, що заклад робить із новими позиціями меню для клієнтів.",
+      "explanation": "Зміст речення: заклади додають до меню легші страви, тобто пропонують їх клієнтам. Правильна відповідь — B.",
+      "detailed_explanation": {
+        "given": "Which word completes gap 27?",
+        "idea": "Розуміння конструкції «with + іменник + дієприкметник теперішнього часу» та лексики сфери послуг.",
+        "steps": [
+          "Речення з тексту: «Some restaurants now respond to health-conscious customers, with many (27) ____ lighter dishes with less fat and salt.»",
+          "Після «with many» (де мається на увазі багато ресторанів) потрібен активний дієприкметник, що описує пропозицію в меню — «offering».",
+          "Заклад пропонує відвідувачам легші страви («offering lighter dishes»)."
+        ],
+        "answer": "B. offering.",
+        "check": "Номер і ключ перевірено за офіційним PDF на сторінці 8; текст і варіанти переформульовані автором.",
+        "common_mistake": "Побачивши слова «less fat and salt», учні машинально обирають «reducing», хоча далі йдеться про самі страви («lighter dishes»).",
+        "distractor_notes": {
+          "0": "Ресторани зменшують вміст жиру й солі, а не кількість самих страв («reducing lighter dishes» суперечить здоровому попиту клієнтів).",
+          "2": "«hiding» (ховати) суперечить ідеї задоволення потреб клієнтів, які дбають про здоров’я.",
+          "3": "«removing» означало б вилучення легших страв із меню, що є протилежним до змісту речення."
+        },
+        "wrong_options": {
+          "0": "Ресторани зменшують вміст жиру й солі, а не кількість самих страв («reducing lighter dishes» суперечить здоровому попиту клієнтів).",
+          "2": "«hiding» (ховати) суперечить ідеї задоволення потреб клієнтів, які дбають про здоров’я.",
+          "3": "«removing» означало б вилучення легших страв із меню, що є протилежним до змісту речення."
+        },
+        "explanation_source": "gemini-vektor-OE2, цитати звірено з нашим текстом, Claude 2026-11-16"
+      },
+      "error": "Вибрати дієслово за загальною темою харчування, не перевіривши напрям дії.",
+      "error_type": "eng.vocabulary_context",
+      "purposes": [
+        "practice"
+      ],
+      "source": "ucocyao-nmt-2023-english-demo",
+      "status": "draft",
+      "reviewed_at": null,
+      "stimulus_id": "official-nmt23-english-stimulus-travel-adapted",
+      "transcription": {
+        "pdf_page": 7,
+        "answer_key_pdf_page": 8,
+        "checked_by": "codex",
+        "method": "adapted_from_page_image",
+        "complete_choices": true,
+        "adaptation_note": "Авторська адаптація завдання; відповідь зіставлена з офіційною літерою ключа."
+      },
+      "pilot_scope": false
+    },
+    {
+      "id": "official-nmt23-english-28",
+      "original_number": 28,
+      "format_year": 2023,
+      "points": 1,
+      "max_score": 1,
+      "verified": "key_only",
+      "topic": "eng.passive_voice",
+      "skills": [],
+      "skills_source": "codex_estimate",
+      "difficulty": {
+        "level": "середній",
+        "source": "codex_estimate"
+      },
+      "type": "cloze_choice",
+      "prompt": "Choose the correct form for gap 28.",
+      "choices": [
+        "was awarded",
+        "have awarded",
+        "are awarded",
+        "awarded"
+      ],
+      "answer": 2,
+      "hint": "Підмет The awards — це нагороди: визнач, чи вони самі вручають, чи їх вручають, і зверни увагу на annually.",
+      "explanation": "Підмет The awards позначає нагороди, які щороку вручає Академія (by the Academy); потрібен Present Simple Passive у множині: are awarded. Відповідь — C.",
+      "detailed_explanation": {
+        "given": "Choose the correct form for gap 28.",
+        "idea": "Узгодження підмета у множині з пасивним станом теперішнього простого часу.",
+        "steps": [
+          "Заключне речення тексту: «The awards (28) ____ annually by the Academy.»",
+          "Підмет «The awards» стоїть у множині, обставина «annually» вказує на регулярну дію, а виконавця введено через «by the Academy».",
+          "Отже, потрібен пасивний стан теперішнього простого часу для множини — «are awarded»."
+        ],
+        "answer": "C. are awarded.",
+        "check": "Відповідь звірено з офіційною таблицею УЦОЯО на сторінці 8; речення й варіанти авторськи переформульовані.",
+        "common_mistake": "Учні часто ставлять минулий час «was awarded», не звертаючи уваги на множину «awards» та слово «annually».",
+        "distractor_notes": {
+          "0": "«was awarded» поєднує однину й минулий час, що не підходить до множини «The awards» та регулярності «annually».",
+          "1": "«have awarded» є активним станом: виходить, що самі нагороди когось нагороджували.",
+          "3": "«awarded» — активна форма минулого часу, яка не сумісна з конструкцією «by the Academy»."
+        },
+        "wrong_options": {
+          "0": "«was awarded» поєднує однину й минулий час, що не підходить до множини «The awards» та регулярності «annually».",
+          "1": "«have awarded» є активним станом: виходить, що самі нагороди когось нагороджували.",
+          "3": "«awarded» — активна форма минулого часу, яка не сумісна з конструкцією «by the Academy»."
+        },
+        "explanation_source": "gemini-vektor-OE2, цитати звірено з нашим текстом, Claude 2026-11-16"
+      },
+      "error": "Не перевірити, чи підмет виконує дію, чи зазнає її.",
+      "error_type": "eng.grammar_form",
+      "purposes": [
+        "practice"
+      ],
+      "source": "ucocyao-nmt-2023-english-demo",
+      "status": "draft",
+      "reviewed_at": null,
+      "stimulus_id": "official-nmt23-english-stimulus-oscars-adapted",
+      "transcription": {
+        "pdf_page": 7,
+        "answer_key_pdf_page": 8,
+        "checked_by": "codex",
+        "method": "adapted_from_page_image",
+        "complete_choices": true,
+        "adaptation_note": "Авторське переформулювання змісту; відповідь зіставлена з офіційною літерою ключа."
+      },
+      "pilot_scope": false
+    },
+    {
+      "id": "official-nmt23-english-29",
+      "original_number": 29,
+      "format_year": 2023,
+      "points": 1,
+      "max_score": 1,
+      "verified": "key_only",
+      "topic": "eng.word_formation",
+      "skills": [],
+      "skills_source": "codex_estimate",
+      "difficulty": {
+        "level": "середній",
+        "source": "codex_estimate"
+      },
+      "type": "cloze_choice",
+      "prompt": "Choose the correct form for gap 29.",
+      "choices": [
+        "1929",
+        "the 1929",
+        "the 1929th",
+        "year of 1929"
+      ],
+      "answer": 0,
+      "hint": "Перед пропуском стоїть in і згадується рік: потрібен формат календарної дати.",
+      "explanation": "Після прийменника in для назви календарного року вживають звичайне числівникове позначення 1929. Відповідь — A.",
+      "detailed_explanation": {
+        "given": "Choose the correct form for gap 29.",
+        "idea": "Правила вживання числівників-років після прийменника «in».",
+        "steps": [
+          "У першому абзаці сказано: «The first ceremony was held in (29) ____.»",
+          "У сучасній англійській мові роки після прийменника «in» позначаються просто чотиризначним числом без артикля чи порядкового закінчення — «1929»."
+        ],
+        "answer": "A. 1929.",
+        "check": "Відповідь звірено з офіційною таблицею УЦОЯО на сторінці 8; речення й варіанти авторськи переформульовані.",
+        "common_mistake": "Під впливом українського «у 1929-му році» інколи помилково обирають порядковий числівник «the 1929th».",
+        "distractor_notes": {
+          "1": "«the 1929» із означеним артиклем перед голим числом року граматично неправильне.",
+          "2": "«the 1929th» означає порядковий номер (тисяча дев’ятсот двадцять дев’ятий по черзі), а не календарний рік після «in».",
+          "3": "«year of 1929» без артикля «the» перед «year» є порушенням норми («in the year 1929» — можливе, але не «in year of 1929»)."
+        },
+        "wrong_options": {
+          "1": "«the 1929» із означеним артиклем перед голим числом року граматично неправильне.",
+          "2": "«the 1929th» означає порядковий номер (тисяча дев’ятсот двадцять дев’ятий по черзі), а не календарний рік після «in».",
+          "3": "«year of 1929» без артикля «the» перед «year» є порушенням норми («in the year 1929» — можливе, але не «in year of 1929»)."
+        },
+        "explanation_source": "gemini-vektor-OE2, цитати звірено з нашим текстом, Claude 2026-11-16"
+      },
+      "error": "Додавати the або порядкове закінчення до року за аналогією з датами.",
+      "error_type": "eng.word_form",
+      "purposes": [
+        "practice"
+      ],
+      "source": "ucocyao-nmt-2023-english-demo",
+      "status": "draft",
+      "reviewed_at": null,
+      "stimulus_id": "official-nmt23-english-stimulus-oscars-adapted",
+      "transcription": {
+        "pdf_page": 7,
+        "answer_key_pdf_page": 8,
+        "checked_by": "codex",
+        "method": "adapted_from_page_image",
+        "complete_choices": true,
+        "adaptation_note": "Авторське переформулювання змісту; відповідь зіставлена з офіційною літерою ключа."
+      },
+      "pilot_scope": false
+    },
+    {
+      "id": "official-nmt23-english-30",
+      "original_number": 30,
+      "format_year": 2023,
+      "points": 1,
+      "max_score": 1,
+      "verified": "key_only",
+      "topic": "eng.word_formation",
+      "skills": [],
+      "skills_source": "codex_estimate",
+      "difficulty": {
+        "level": "середній",
+        "source": "codex_estimate"
+      },
+      "type": "cloze_choice",
+      "prompt": "Choose the correct form for gap 30.",
+      "choices": [
+        "taking",
+        "to take",
+        "take",
+        "taken"
+      ],
+      "answer": 1,
+      "hint": "Після hope перевір, чи вимагає конструкція інфінітива з часткою to.",
+      "explanation": "Після hope вживають інфінітив із to: hope to take something home. Відповідь — B.",
+      "detailed_explanation": {
+        "given": "Choose the correct form for gap 30.",
+        "idea": "Керування дієслова «hope» (інфінітив із часткою «to»).",
+        "steps": [
+          "Речення з другого абзацу: «It is a prize that performers hope (30) ____ home.»",
+          "Дієслово «hope» вимагає після себе повного інфінітива з часткою «to» («hope to do something»).",
+          "Тому правильною формою є «to take» («hope to take home»)."
+        ],
+        "answer": "B. to take.",
+        "check": "Відповідь звірено з офіційною таблицею УЦОЯО на сторінці 8; речення й варіанти авторськи переформульовані.",
+        "common_mistake": "Помилкове вживання герундія «taking» замість інфінітива після дієслова сподівання.",
+        "distractor_notes": {
+          "0": "«taking» (герундій) не вживається як пряме доповнення після дієслова «hope».",
+          "2": "«take» (голий інфінітив без «to») не ставиться після «hope».",
+          "3": "«taken» (дієприкметник минулого часу) не може передавати намір виконавців забрати нагороду додому."
+        },
+        "wrong_options": {
+          "0": "«taking» (герундій) не вживається як пряме доповнення після дієслова «hope».",
+          "2": "«take» (голий інфінітив без «to») не ставиться після «hope».",
+          "3": "«taken» (дієприкметник минулого часу) не може передавати намір виконавців забрати нагороду додому."
+        },
+        "explanation_source": "gemini-vektor-OE2, цитати звірено з нашим текстом, Claude 2026-11-16"
+      },
+      "error": "Переплутати інфінітив після hope з формою на -ing.",
+      "error_type": "eng.grammar_form",
+      "purposes": [
+        "practice"
+      ],
+      "source": "ucocyao-nmt-2023-english-demo",
+      "status": "draft",
+      "reviewed_at": null,
+      "stimulus_id": "official-nmt23-english-stimulus-oscars-adapted",
+      "transcription": {
+        "pdf_page": 7,
+        "answer_key_pdf_page": 8,
+        "checked_by": "codex",
+        "method": "adapted_from_page_image",
+        "complete_choices": true,
+        "adaptation_note": "Авторське переформулювання змісту; відповідь зіставлена з офіційною літерою ключа."
+      },
+      "pilot_scope": false
+    },
+    {
+      "id": "official-nmt23-english-31",
+      "original_number": 31,
+      "format_year": 2023,
+      "points": 1,
+      "max_score": 1,
+      "verified": "key_only",
+      "topic": "eng.word_formation",
+      "skills": [],
+      "skills_source": "codex_estimate",
+      "difficulty": {
+        "level": "середній",
+        "source": "codex_estimate"
+      },
+      "type": "cloze_choice",
+      "prompt": "Choose the correct form for gap 31.",
+      "choices": [
+        "direct",
+        "being directed",
+        "directing",
+        "to direct"
+      ],
+      "answer": 2,
+      "hint": "У виразі remembered especially for після прийменника for потрібна форма дієслова на -ing.",
+      "explanation": "Після прийменника for (remembered especially for) дієслово стоїть у формі герундія; митець сам зняв фільм, тому потрібна активна форма directing. Відповідь — C.",
+      "detailed_explanation": {
+        "given": "Choose the correct form for gap 31.",
+        "idea": "Вживання герундія в активному стані після прийменників.",
+        "steps": [
+          "Контекст у другому абзаці: «The artist is remembered especially for (31) ____ a well-known film.»",
+          "Після будь-якого прийменника («for») дієслово набуває форми герундія на «-ing».",
+          "Оскільки митець сам зняв фільм (далі є прямий додаток «a well-known film»), потрібен активний герундій «directing»."
+        ],
+        "answer": "C. directing.",
+        "check": "Відповідь звірено з офіційною таблицею УЦОЯО на сторінці 8; речення й варіанти авторськи переформульовані.",
+        "common_mistake": "Учні плутають активний герундій «directing» із пасивним «being directed».",
+        "distractor_notes": {
+          "0": "«direct» у початковій формі не вживається безпосередньо після прийменника «for».",
+          "1": "«being directed» означає, що кимось керували, і не може мати після себе прямого додатка «a well-known film».",
+          "3": "«to direct» (інфінітив із «to») не ставиться одразу після прийменника «for» у цій конструкції."
+        },
+        "wrong_options": {
+          "0": "«direct» у початковій формі не вживається безпосередньо після прийменника «for».",
+          "1": "«being directed» означає, що кимось керували, і не може мати після себе прямого додатка «a well-known film».",
+          "3": "«to direct» (інфінітив із «to») не ставиться одразу після прийменника «for» у цій конструкції."
+        },
+        "explanation_source": "gemini-vektor-OE2, цитати звірено з нашим текстом, Claude 2026-11-16"
+      },
+      "error": "Не врахувати прийменник перед пропуском і вибрати інфінітив.",
+      "error_type": "eng.grammar_form",
+      "purposes": [
+        "practice"
+      ],
+      "source": "ucocyao-nmt-2023-english-demo",
+      "status": "draft",
+      "reviewed_at": null,
+      "stimulus_id": "official-nmt23-english-stimulus-oscars-adapted",
+      "transcription": {
+        "pdf_page": 7,
+        "answer_key_pdf_page": 8,
+        "checked_by": "codex",
+        "method": "adapted_from_page_image",
+        "complete_choices": true,
+        "adaptation_note": "Авторське переформулювання змісту; відповідь зіставлена з офіційною літерою ключа."
+      },
+      "pilot_scope": false
+    },
+    {
+      "id": "official-nmt23-english-32",
+      "original_number": 32,
+      "format_year": 2023,
+      "points": 1,
+      "max_score": 1,
+      "verified": "key_only",
+      "topic": "eng.word_formation",
+      "skills": [],
+      "skills_source": "codex_estimate",
+      "difficulty": {
+        "level": "середній",
+        "source": "codex_estimate"
+      },
+      "type": "cloze_choice",
+      "prompt": "Choose the correct form for gap 32.",
+      "choices": [
+        "originator",
+        "originally",
+        "originate",
+        "origin"
+      ],
+      "answer": 3,
+      "hint": "Після присвійного nickname’s потрібен іменник: про що саме розповідають ці історії?",
+      "explanation": "Після присвійного іменника nickname’s потрібен іменник origin: походження назви. Відповідь — D.",
+      "detailed_explanation": {
+        "given": "Choose the correct form for gap 32.",
+        "idea": "Словотвір: вибір іменника для позначення походження назви.",
+        "steps": [
+          "У тексті читаємо: «Stories about the nickname’s (32) ____ vary».",
+          "Після присвійної форми «nickname’s» обов’язково має стояти іменник, що позначає предмет розповіді — походження прізвиська.",
+          "Підходить іменник «origin» (походження): «the nickname’s origin» — походження прізвиська. Дієслово «vary» узгоджується з підметом «Stories», а не з пропущеним словом."
+        ],
+        "answer": "D. origin.",
+        "check": "Відповідь звірено з офіційною таблицею УЦОЯО на сторінці 8; речення й варіанти авторськи переформульовані.",
+        "common_mistake": "Сплутати іменники «origin» (походження) та «originator» (творець/ініціатор).",
+        "distractor_notes": {
+          "0": "«originator» означає людину-творця, а в контексті йдеться про історії виникнення самої назви.",
+          "1": "«originally» є прислівником («спочатку»), тому не може поєднуватися з присвійним відмінком «nickname’s».",
+          "2": "«originate» — це дієслово («походити»), яке синтаксично не ставиться після «nickname’s»."
+        },
+        "wrong_options": {
+          "0": "«originator» означає людину-творця, а в контексті йдеться про історії виникнення самої назви.",
+          "1": "«originally» є прислівником («спочатку»), тому не може поєднуватися з присвійним відмінком «nickname’s».",
+          "2": "«originate» — це дієслово («походити»), яке синтаксично не ставиться після «nickname’s»."
+        },
+        "explanation_source": "gemini-vektor-OE2, цитати звірено з нашим текстом, Claude 2026-11-16"
+      },
+      "error": "Орієнтуватися на спільний корінь слова, не перевіривши частину мови.",
+      "error_type": "eng.word_form",
+      "purposes": [
+        "practice"
+      ],
+      "source": "ucocyao-nmt-2023-english-demo",
+      "status": "draft",
+      "reviewed_at": null,
+      "stimulus_id": "official-nmt23-english-stimulus-oscars-adapted",
+      "transcription": {
+        "pdf_page": 7,
+        "answer_key_pdf_page": 8,
+        "checked_by": "codex",
+        "method": "adapted_from_page_image",
+        "complete_choices": true,
+        "adaptation_note": "Авторське переформулювання змісту; відповідь зіставлена з офіційною літерою ключа."
+      },
+      "pilot_scope": false
+    }
+  ],
+  "omitted": []
+}

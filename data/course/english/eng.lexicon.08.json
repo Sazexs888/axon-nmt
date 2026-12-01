@@ -1,0 +1,269 @@
+{
+  "id": "eng.lexicon.08",
+  "subject_id": "english",
+  "module_id": "lexicon",
+  "title": "Музика й події",
+  "status": "draft",
+  "source_refs": [
+    "eng.program.lexicon"
+  ],
+  "estimated_minutes": 30,
+  "goal": "Ти зможеш зрозуміти повідомлення про музичні стилі, виконавців і концерти.",
+  "why_this_matters": "Повідомлення про концерти й музичні вподобання трапляються в завданнях НМТ на читання й заповнення пропусків.",
+  "theory": [
+    {
+      "heading": "Музичні стилі",
+      "text": "Pop, rock, jazz, classical music, folk (народна), hip-hop, electronic music, opera. У тексті стиль часто описують через враження: «Jazz sounds relaxed and free», «Folk songs tell old stories»."
+    },
+    {
+      "heading": "Інструменти",
+      "text": "Guitar, piano, violin (скрипка), drums (барабани), flute (флейта), bandura, accordion, saxophone."
+    },
+    {
+      "heading": "Люди",
+      "text": "Singer, musician, band (гурт), orchestra, conductor (диригент), composer (композитор), fan, audience."
+    },
+    {
+      "heading": "Концерт",
+      "text": "Live concert (наживо), gig (невеликий концерт), stage, tour (гастролі), sold out (квитки розпродано), encore (виконання на біс). Оголошення про концерт зазвичай містить дату, місце (venue), ціну квитка й попередження «Tickets are limited»."
+    },
+    {
+      "heading": "Записи",
+      "text": "Album, single (окремий трек), lyrics (текст пісні), chart (хіт-парад), release (випускати), stream (слухати онлайн). «The band released its first album in 2023, and the single reached the top of the chart»."
+    },
+    {
+      "heading": "Дії",
+      "text": "Play an instrument, perform (виступати), record (записувати), go on tour, sing along (підспівувати)."
+    },
+    {
+      "heading": "Play the + інструмент",
+      "text": "З інструментами вживаємо артикль the: play the piano, play the guitar."
+    },
+    {
+      "heading": "Опис музики",
+      "text": "Catchy (що чіпляє), loud, relaxing, upbeat (бадьорий), melancholic (сумний), original."
+    }
+  ],
+  "worked_examples": [
+    {
+      "prompt": "Що означає «The concert was sold out»?",
+      "solution": "Усі квитки розпродано.",
+      "explanation": "Sold out — продано повністю."
+    },
+    {
+      "prompt": "Як сказати «грати на скрипці»?",
+      "solution": "Play the violin.",
+      "explanation": "З інструментом — артикль the."
+    },
+    {
+      "prompt": "Хто керує оркестром?",
+      "solution": "The conductor.",
+      "explanation": "Conductor — диригент."
+    }
+  ],
+  "common_traps": [
+    {
+      "trap": "Казати «play piano» без артикля",
+      "fix": "Play the piano."
+    },
+    {
+      "trap": "Плутати lyrics і poem",
+      "fix": "Lyrics — слова пісні."
+    },
+    {
+      "trap": "Плутати conductor і composer",
+      "fix": "Conductor — диригує; composer — пише музику."
+    }
+  ],
+  "mini_test": [
+    {
+      "id": "eng.lexicon.08.check.01",
+      "prompt": "Tickets for the concert were ___ in two hours — there are none left.",
+      "choices": [
+        "sold out",
+        "sung along",
+        "released",
+        "recorded"
+      ],
+      "answer": 0,
+      "hint": "Квитків не залишилося.",
+      "explanation": {
+        "idea": "Sold out.",
+        "steps": [
+          "None left.",
+          "Sold out."
+        ],
+        "answer": "Правильна відповідь: sold out.",
+        "wrong_options": [
+          "«sung along» — квитки не підспівують",
+          "«released» — release — випустити альбом",
+          "«recorded» — record — записати"
+        ]
+      }
+    },
+    {
+      "id": "eng.lexicon.08.check.02",
+      "prompt": "The person who writes music is a ___.",
+      "choices": [
+        "conductor",
+        "fan",
+        "drummer",
+        "composer"
+      ],
+      "answer": 3,
+      "hint": "Створює музику.",
+      "explanation": {
+        "idea": "Composer.",
+        "steps": [
+          "Writes music.",
+          "Composer."
+        ],
+        "answer": "Правильна відповідь: composer.",
+        "wrong_options": [
+          "«conductor» — керує оркестром",
+          "«fan» — слухає й підтримує",
+          "«drummer» — грає на барабанах"
+        ]
+      }
+    },
+    {
+      "id": "eng.lexicon.08.check.03",
+      "prompt": "She has played ___ violin since she was six.",
+      "choices": [
+        "the",
+        "a",
+        "—",
+        "an"
+      ],
+      "answer": 0,
+      "hint": "Артикль з інструментом.",
+      "explanation": {
+        "idea": "Play the violin.",
+        "steps": [
+          "Play + the + інструмент.",
+          "The."
+        ],
+        "answer": "Правильна відповідь: the.",
+        "wrong_options": [
+          "«a» — з назвою інструмента після play не вживаємо",
+          "«—» — без артикля — не норма для британської англійської",
+          "«an» — ставимо перед голосним звуком, і тут він не потрібен"
+        ]
+      }
+    },
+    {
+      "id": "eng.lexicon.08.check.04",
+      "prompt": "This song is so ___ — I can’t stop humming it.",
+      "choices": [
+        "melancholic",
+        "catchy",
+        "sold out",
+        "classical"
+      ],
+      "answer": 1,
+      "hint": "Не можу перестати наспівувати.",
+      "explanation": {
+        "idea": "Catchy — що чіпляє.",
+        "steps": [
+          "Пісня застрягла в голові.",
+          "Catchy."
+        ],
+        "answer": "Правильна відповідь: catchy.",
+        "wrong_options": [
+          "«melancholic» — сумна пісня не обов’язково чіпляє",
+          "«sold out» — стосується квитків",
+          "«classical» — стиль, а не ефект пісні"
+        ]
+      }
+    },
+    {
+      "id": "eng.lexicon.08.check.05",
+      "prompt": "The audience shouted «More!», so the band played an ___.",
+      "choices": [
+        "album",
+        "chart",
+        "encore",
+        "tour"
+      ],
+      "answer": 2,
+      "hint": "Виконання на біс.",
+      "explanation": {
+        "idea": "Encore.",
+        "steps": [
+          "Глядачі просять ще.",
+          "Encore."
+        ],
+        "answer": "Правильна відповідь: encore.",
+        "wrong_options": [
+          "«album» — альбом не грають одразу на прохання",
+          "«chart» — хіт-парад",
+          "«tour» — гастролі"
+        ]
+      }
+    },
+    {
+      "id": "eng.lexicon.08.check.06",
+      "prompt": "I don’t understand the ___ of this song — what is she singing about?",
+      "choices": [
+        "drums",
+        "lyrics",
+        "stage",
+        "audience"
+      ],
+      "answer": 1,
+      "hint": "Слова пісні.",
+      "explanation": {
+        "idea": "Lyrics — текст пісні.",
+        "steps": [
+          "What is she singing about.",
+          "Lyrics."
+        ],
+        "answer": "Правильна відповідь: lyrics.",
+        "wrong_options": [
+          "«drums» — барабани не мають змісту",
+          "«stage» — сцена — місце виступу",
+          "«audience» — глядачі не є текстом пісні"
+        ]
+      }
+    }
+  ],
+  "summary": [
+    "Стилі: pop, rock, jazz, classical, folk.",
+    "Інструменти: play the guitar / piano / violin.",
+    "Люди: band, orchestra, conductor, composer.",
+    "Концерт: live, sold out, tour, encore.",
+    "Записи: album, single, lyrics, chart, release.",
+    "Опис: catchy, upbeat, relaxing, melancholic."
+  ],
+  "cards": [
+    {
+      "front": "Sold out",
+      "back": "Квитки розпродано."
+    },
+    {
+      "front": "Composer",
+      "back": "Композитор."
+    },
+    {
+      "front": "Conductor",
+      "back": "Диригент."
+    },
+    {
+      "front": "Encore",
+      "back": "На біс."
+    },
+    {
+      "front": "Lyrics",
+      "back": "Текст пісні."
+    },
+    {
+      "front": "Play the piano",
+      "back": "Грати на піаніно."
+    }
+  ],
+  "review_note": "Claude Code 28.11.2026 (задача 66): урок написано за планом курсу; статус draft — потребує перевірки вчителем.",
+  "prerequisites": [
+    "eng.lexicon.07"
+  ],
+  "course_quality": "claude_written"
+}

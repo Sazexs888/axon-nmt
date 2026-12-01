@@ -1,0 +1,90 @@
+{
+  "format": "vektor-simulation-config-v1",
+  "synthetic_only": true,
+  "seed_start": 1,
+  "seed_count": 20,
+  "learners_per_seed": 200,
+  "diagnostic_max_questions": 15,
+  "diagnostic_min_questions": 8,
+  "diagnostic_max_seconds": 900,
+  "root_gaps_min": 1,
+  "root_gaps_max": 3,
+  "prior_mastery_seed": 900001,
+  "mastery_prior_sample": 5000,
+  "prior_mastery": 0.7,
+  "prior_mastery_child": 0.85,
+  "baseline_p_init": 0.53808085,
+  "true_parameters": {
+    "slip": 0.1,
+    "guess": 0.2,
+    "learn": 0.16
+  },
+  "misconception_match_probability": 0.8,
+  "follow_rates": [
+    0.3,
+    0.6,
+    0.9
+  ],
+  "graph_edge_error_rates": [
+    0.1,
+    0.2,
+    0.3
+  ],
+  "parameter_offsets": [
+    -0.1,
+    0.1
+  ],
+  "p_init_offsets": [
+    -0.2,
+    0.2
+  ],
+  "diagnostic_strategies": [
+    "information_gain",
+    "information_gain_graph",
+    "topological",
+    "random",
+    "oracle"
+  ],
+  "primary_metrics": [
+    "root_precision_at_3_mean_over_all_learning_steps",
+    "root_gap_mastery_fraction_after_15",
+    "root_gap_mastery_fraction_after_30",
+    "tasks_to_first_root_gap_mastered"
+  ],
+  "auxiliary_metrics": [
+    "questions_to_first_root_hit"
+  ],
+  "bootstrap_iterations": 1000,
+  "q_leak": 0.1,
+  "graph_ranking": {
+    "selection_state": "p_eff",
+    "top_k_ranking_state": "p_own",
+    "use_own_state_for_top_k": true
+  },
+  "scenarios": [
+    "baseline",
+    "parameter_offsets",
+    "graph_edge_error_rates",
+    "without_misconceptions"
+  ],
+  "learning_tasks": 30,
+  "learning_checkpoints": [
+    0,
+    5,
+    10,
+    15,
+    20,
+    25,
+    30
+  ],
+  "recommendation_variants": [
+    "fixed",
+    "frequency",
+    "bkt",
+    "bkt_graph",
+    "bkt_skill_graph",
+    "random",
+    "recent"
+  ],
+  "calibrated_p_init": 0.53808085
+}

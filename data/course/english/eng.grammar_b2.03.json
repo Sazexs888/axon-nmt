@@ -1,0 +1,269 @@
+{
+  "id": "eng.grammar_b2.03",
+  "subject_id": "english",
+  "module_id": "grammar_b2",
+  "title": "Непряма мова й узгодження часів",
+  "status": "draft",
+  "source_refs": [
+    "eng.program.grammar_b2"
+  ],
+  "estimated_minutes": 30,
+  "goal": "Ти зможеш зрозуміти, як змінюється форма повідомлення при переказі чужих слів.",
+  "why_this_matters": "Непряма мова з’являється в текстах НМТ; треба розуміти, як змінюються час, займенники й слова часу під час переказу.",
+  "theory": [
+    {
+      "heading": "Що таке непряма мова",
+      "text": "Непряма мова переказує чужі слова без лапок: «She said that she was tired». Пряма: «She said, “I am tired”»."
+    },
+    {
+      "heading": "Зсув часів",
+      "text": "Якщо дієслово переказу в минулому (said, told), час відступає на крок назад: Present Simple → Past Simple, Present Continuous → Past Continuous, will → would, can → could."
+    },
+    {
+      "heading": "Минулі часи",
+      "text": "Past Simple → Past Perfect, Present Perfect → Past Perfect: «“I lost my keys”» → She said she had lost her keys."
+    },
+    {
+      "heading": "Без зсуву",
+      "text": "Якщо дієслово переказу в теперішньому (says), часи не змінюються: «He says he is busy». Загальновідомі факти теж можна не зсувати."
+    },
+    {
+      "heading": "Займенники й слова часу",
+      "text": "Займенники змінюються з погляду переказувача: I → he/she, my → his/her. Now → then, today → that day, tomorrow → the next day, here → there."
+    },
+    {
+      "heading": "Say і tell",
+      "text": "Tell вимагає адресата: «She told me that…». Say вживаємо без адресата або з to: «She said (to me) that…»."
+    },
+    {
+      "heading": "Непрямі питання",
+      "text": "Порядок слів у непрямому питанні прямий, без do і знака питання: «He asked where I lived». Загальні питання вводимо if/whether: «She asked if I was ready»."
+    },
+    {
+      "heading": "Накази й прохання",
+      "text": "Накази й прохання передаємо інфінітивом: «“Close the door”» → He told me to close the door; «“Don’t shout”» → She asked us not to shout."
+    }
+  ],
+  "worked_examples": [
+    {
+      "prompt": "Перекажіть: Tom said, “I will call you tomorrow”.",
+      "solution": "Tom said (that) he would call me the next day.",
+      "explanation": "Will → would, I → he, tomorrow → the next day."
+    },
+    {
+      "prompt": "Перекажіть питання: “Where do you live?” she asked.",
+      "solution": "She asked where I lived.",
+      "explanation": "Прямий порядок слів, без do, час зсувається."
+    },
+    {
+      "prompt": "Перекажіть наказ: “Don’t touch the paint,” the teacher said to us.",
+      "solution": "The teacher told us not to touch the paint.",
+      "explanation": "Заборону передаємо not to + V."
+    }
+  ],
+  "common_traps": [
+    {
+      "trap": "Зберігати порядок питання",
+      "fix": "She asked where I lived, а не «where did I live»."
+    },
+    {
+      "trap": "Вживати say з адресатом без to",
+      "fix": "She told me / said to me, але не «said me»."
+    },
+    {
+      "trap": "Забувати зсув часу після said",
+      "fix": "He said he was tired."
+    }
+  ],
+  "mini_test": [
+    {
+      "id": "eng.grammar_b2.03.check.01",
+      "prompt": "“I am tired,” she said. → She said that she ___ tired.",
+      "choices": [
+        "is",
+        "was",
+        "has been",
+        "will be"
+      ],
+      "answer": 1,
+      "hint": "Дієслово переказу в минулому.",
+      "explanation": {
+        "idea": "Am → was.",
+        "steps": [
+          "Said — минулий час.",
+          "Present Simple зсувається в Past Simple: was."
+        ],
+        "answer": "Правильна відповідь: was.",
+        "wrong_options": [
+          "«is» — без зсуву лише після says у теперішньому",
+          "«has been» — Present Perfect не відповідає вихідному am",
+          "«will be» — змінює час події на майбутній"
+        ]
+      }
+    },
+    {
+      "id": "eng.grammar_b2.03.check.02",
+      "prompt": "He asked me where ___ .",
+      "choices": [
+        "I lived",
+        "did I live",
+        "do I live",
+        "I live?"
+      ],
+      "answer": 0,
+      "hint": "Непряме питання має прямий порядок слів.",
+      "explanation": {
+        "idea": "Where I lived — без допоміжного.",
+        "steps": [
+          "Непряме питання — без do.",
+          "Час зсувається: lived."
+        ],
+        "answer": "Правильна відповідь: I lived.",
+        "wrong_options": [
+          "«did I live» — порядок прямого питання в непрямому не вживаємо",
+          "«do I live» — і порядок питальний, і час не зсунуто",
+          "«I live?» — у непрямому питанні знак питання не ставимо, і час не зсунуто"
+        ]
+      }
+    },
+    {
+      "id": "eng.grammar_b2.03.check.03",
+      "prompt": "She ___ me that the meeting had been cancelled.",
+      "choices": [
+        "told",
+        "said",
+        "spoke",
+        "talked"
+      ],
+      "answer": 0,
+      "hint": "Після дієслова стоїть адресат me.",
+      "explanation": {
+        "idea": "Tell + адресат.",
+        "steps": [
+          "Є адресат me.",
+          "Told me that…"
+        ],
+        "answer": "Правильна відповідь: told.",
+        "wrong_options": [
+          "«said» — say без прийменника to не поєднуємо з адресатом",
+          "«spoke» — speak не вводить переказу з that",
+          "«talked» — talk не вводить переказу з that"
+        ]
+      }
+    },
+    {
+      "id": "eng.grammar_b2.03.check.04",
+      "prompt": "“Will you help me?” he asked. → He asked ___ I would help him.",
+      "choices": [
+        "that",
+        "what",
+        "do",
+        "if"
+      ],
+      "answer": 3,
+      "hint": "Загальне питання (так/ні).",
+      "explanation": {
+        "idea": "Загальне питання вводимо if/whether.",
+        "steps": [
+          "Відповідь на питання — так або ні.",
+          "Вводимо if."
+        ],
+        "answer": "Правильна відповідь: if.",
+        "wrong_options": [
+          "«that» — вводить ствердження, а не питання",
+          "«what» — потрібне для спеціального питання про предмет",
+          "«do» — в непрямому питанні не вживаємо"
+        ]
+      }
+    },
+    {
+      "id": "eng.grammar_b2.03.check.05",
+      "prompt": "“Don’t be late,” Mum said to me. → Mum told me ___ late.",
+      "choices": [
+        "don’t be",
+        "not to be",
+        "to not being",
+        "that not be"
+      ],
+      "answer": 1,
+      "hint": "Заборону передаємо інфінітивом.",
+      "explanation": {
+        "idea": "Not to + V.",
+        "steps": [
+          "Наказ із запереченням.",
+          "Told me not to be late."
+        ],
+        "answer": "Правильна відповідь: not to be.",
+        "wrong_options": [
+          "«don’t be» — форма наказу в непрямій мові не зберігається",
+          "«to not being» — після to потрібна початкова форма, а не -ing",
+          "«that not be» — that з початковою формою без підмета не утворює речення"
+        ]
+      }
+    },
+    {
+      "id": "eng.grammar_b2.03.check.06",
+      "prompt": "“I bought this phone yesterday,” Ann said. → Ann said she ___ the phone the day before.",
+      "choices": [
+        "bought",
+        "has bought",
+        "had bought",
+        "buys"
+      ],
+      "answer": 2,
+      "hint": "Past Simple в непрямій мові відступає ще на крок.",
+      "explanation": {
+        "idea": "Bought → had bought.",
+        "steps": [
+          "Said — минулий час.",
+          "Past Simple → Past Perfect."
+        ],
+        "answer": "Правильна відповідь: had bought.",
+        "wrong_options": [
+          "«bought» — у строгому переказі Past Simple зсувається в Past Perfect",
+          "«has bought» — Present Perfect не поєднуємо з the day before",
+          "«buys» — теперішній час суперечить минулій покупці"
+        ]
+      }
+    }
+  ],
+  "summary": [
+    "Після said/told — зсув часів на крок назад.",
+    "Will → would, can → could, Past Simple → Past Perfect.",
+    "I → he/she; tomorrow → the next day; here → there.",
+    "Tell + адресат; say без адресата або say to.",
+    "Непряме питання: прямий порядок, if/whether для так/ні.",
+    "Накази: told me to / not to + V."
+  ],
+  "cards": [
+    {
+      "front": "“I am tired,” she said",
+      "back": "She said she was tired."
+    },
+    {
+      "front": "Will → у непрямій мові",
+      "back": "would."
+    },
+    {
+      "front": "Tomorrow → у непрямій мові",
+      "back": "the next day."
+    },
+    {
+      "front": "Say чи tell: She ___ me",
+      "back": "told."
+    },
+    {
+      "front": "Непряме загальне питання",
+      "back": "He asked if/whether…"
+    },
+    {
+      "front": "“Don’t shout”",
+      "back": "She asked us not to shout."
+    }
+  ],
+  "review_note": "Claude Code 28.11.2026 (задача 66): урок написано за планом курсу; статус draft — потребує перевірки вчителем.",
+  "prerequisites": [
+    "eng.grammar_b2.02"
+  ],
+  "course_quality": "claude_written"
+}

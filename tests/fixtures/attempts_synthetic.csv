@@ -1,0 +1,11 @@
+participant_id,subject_id,topic_id,question_id,response,correct,score,max_score,seconds,timestamp_utc,mode,content_version,error_type_id
+synthetic-user-1,math,math.linear_equations,m1,A,1,1,1,42,2026-10-01T10:00:00.000Z,learn,synthetic,
+synthetic-user-1,math,math.functions,m2,B,0,0,1,37,2026-10-02T10:00:00.000Z,learn,synthetic,concept_error
+synthetic-user-1,math,math.linear_equations,m3,C,0,0,1,58,2026-10-03T10:00:00.000Z,mistakes,synthetic,sign_error
+synthetic-user-1,math,math.functions,m4,D,1,1,1,24,2026-10-04T10:00:00.000Z,topicQuiz,synthetic,
+synthetic-user-1,math,math.linear_equations,m5,A,1,1,1,42,2026-10-05T10:00:00.000Z,learn,synthetic,
+synthetic-user-1,math,math.functions,m6,B,0,0,1,39,2026-10-06T10:00:00.000Z,random20,synthetic,concept_error
+synthetic-user-1,math,math.linear_equations,m7,C,1,1,1,51,2026-10-07T10:00:00.000Z,learn,synthetic,
+synthetic-user-1,math,math.functions,m8,D,0,0,1,30,2026-10-08T10:00:00.000Z,learn,synthetic,sign_error
+synthetic-user-1,math,math.geometry,m9,A,1,1,1,43,2026-10-09T10:00:00.000Z,exam,synthetic,
+synthetic-user-1,math,math.geometry,m10,B,0,0,1,41,2026-10-10T10:00:00.000Z,lesson,synthetic,

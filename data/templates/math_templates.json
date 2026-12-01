@@ -1,0 +1,3404 @@
+{
+  "schema_version": 1,
+  "misconceptions": [
+    {
+      "id": "misconception.math.sign_on_transpose",
+      "title_uk": "Зміна знака під час перенесення",
+      "description_uk": "Під час перенесення доданка не змінено його знак.",
+      "example_uk": "У $3x - 5 = 10$ після додавання 5 маємо $3x = 15$; запис $3x = 5$ означав би, що знак не змінили.",
+      "remediation_uk": "Після додавання або віднімання того самого виразу з обох частин знак перенесеного доданка змінюється.",
+      "related_skills": [
+        "math.skill.linear_transposition"
+      ],
+      "status": "draft",
+      "reviewed_at": null
+    },
+    {
+      "id": "misconception.math.partial_division",
+      "title_uk": "Ділення лише одного доданка",
+      "description_uk": "Коефіцієнт поділено лише в одного з кількох доданків.",
+      "example_uk": "У 2($x + 3$) = 14 розкриття дужок дає $2x + 6$, а не $2x + 3$.",
+      "remediation_uk": "Після винесення коефіцієнта треба поділити на нього весь вираз у дужках.",
+      "related_skills": [
+        "math.skill.linear_division"
+      ],
+      "status": "draft",
+      "reviewed_at": null
+    },
+    {
+      "id": "misconception.math.inverse_operation",
+      "title_uk": "Неправильна обернена дія",
+      "description_uk": "Для ізолювання змінної використано дію, обернену до потрібної.",
+      "example_uk": "Із $5x = 20$ ділення на 5 дає $x = 4$; множення на 5 не ізолює x.",
+      "remediation_uk": "Перевір кожен крок підстановкою знайденого значення у початкову рівність.",
+      "related_skills": [
+        "math.skill.linear_inverse",
+        "math.skill.progression_term"
+      ],
+      "status": "draft",
+      "reviewed_at": null
+    },
+    {
+      "id": "misconception.math.forgot_offset",
+      "title_uk": "Пропуск доданка",
+      "description_uk": "Під час обчислення або розв’язання лінійного виразу пропущено вільний доданок чи обернену дію для нього.",
+      "example_uk": "Для $f(x) = 2x + 3$ значення f(4) дорівнює 11; результат 8 пропускає вільний член.",
+      "remediation_uk": "Перевір, чи враховано вільний доданок: у виразі його треба додати, а в рівнянні — скасувати оберненою дією.",
+      "related_skills": [
+        "math.skill.function_evaluation",
+        "math.skill.linear_transposition"
+      ],
+      "status": "draft",
+      "reviewed_at": null
+    },
+    {
+      "id": "misconception.math.wrong_distribution",
+      "title_uk": "Помилка розкриття дужок",
+      "description_uk": "Не кожен доданок у дужках помножено на коефіцієнт.",
+      "example_uk": "У 3($x + 2$) коефіцієнт множить обидва доданки: $3x + 6$, а не $3x + 2$.",
+      "remediation_uk": "Коефіцієнт перед дужками множить кожен її доданок.",
+      "related_skills": [
+        "math.skill.function_evaluation",
+        "math.skill.linear_distributive"
+      ],
+      "status": "draft",
+      "reviewed_at": null
+    },
+    {
+      "id": "misconception.math.slope_reciprocal",
+      "title_uk": "Обернене відношення для нахилу",
+      "description_uk": "Для нахилу переплутано зміну y зі зміною x.",
+      "example_uk": "Для точок (1; 2) і (3; 8) нахил дорівнює ($8 - 2$)/($3 - 1$) = 3, а не $\\dfrac{1}{3}$.",
+      "remediation_uk": "Коефіцієнт нахилу дорівнює зміні y, поділеній на зміну x.",
+      "related_skills": [
+        "math.skill.slope"
+      ],
+      "status": "draft",
+      "reviewed_at": null
+    },
+    {
+      "id": "misconception.math.slope_wrong_coordinates",
+      "title_uk": "Неправильне віднімання координат",
+      "description_uk": "У чисельнику або знаменнику змішані координати різних точок.",
+      "example_uk": "Для тих самих точок зміни координат обчислюються узгоджено: ($8 - 2$)/($3 - 1$), а не ($8 - 3$)/($2 - 1$).",
+      "remediation_uk": "Віднімай координати в одному порядку: y₂−y₁ та x₂−x₁.",
+      "related_skills": [
+        "math.skill.slope"
+      ],
+      "status": "draft",
+      "reviewed_at": null
+    },
+    {
+      "id": "misconception.math.angle_sum_without_180",
+      "title_uk": "Забуто суму кутів трикутника",
+      "description_uk": "Для третього кута не використано суму 180°.",
+      "example_uk": "Якщо два кути трикутника дорівнюють 60° і 70°, третій дорівнює 180° − 60° − 70° = 50°.",
+      "remediation_uk": "Сума внутрішніх кутів трикутника дорівнює 180°.",
+      "related_skills": [
+        "math.skill.triangle_angles"
+      ],
+      "status": "draft",
+      "reviewed_at": null
+    },
+    {
+      "id": "misconception.math.angle_add_instead_subtract",
+      "title_uk": "Додавання замість віднімання",
+      "description_uk": "Відомі кути додано, хоча треба знайти доповнення до 180°.",
+      "example_uk": "За кутів 50° і 70° третій кут — 60°; 50° + 70° не є шуканим доповненням до 180°.",
+      "remediation_uk": "Відніми від 180° суму двох відомих кутів.",
+      "related_skills": [
+        "math.skill.triangle_angles"
+      ],
+      "status": "draft",
+      "reviewed_at": null
+    },
+    {
+      "id": "misconception.math.perimeter_as_area",
+      "title_uk": "Периметр замість площі",
+      "description_uk": "Застосовано формулу периметра замість формули площі.",
+      "example_uk": "Для прямокутника $3 × 4$ периметр дорівнює 14, а добуток 12 — його площа.",
+      "remediation_uk": "Площа прямокутника вимірюється квадратними одиницями й дорівнює добутку сторін.",
+      "related_skills": [
+        "math.skill.rectangle_measure"
+      ],
+      "status": "draft",
+      "reviewed_at": null
+    },
+    {
+      "id": "misconception.math.area_as_perimeter",
+      "title_uk": "Площа замість периметра",
+      "description_uk": "Замість периметра прямокутника обчислено його площу — добуток довжин суміжних сторін.",
+      "example_uk": "Для сторін 3 і 4 периметр дорівнює 14, тоді як добуток $3·4 = 12$ є площею, а не периметром.",
+      "remediation_uk": "Периметр — сума довжин усіх сторін: $2(a+b)$; площа — добуток $a·b$.",
+      "related_skills": [
+        "math.skill.rectangle_measure"
+      ],
+      "status": "draft",
+      "reviewed_at": null
+    },
+    {
+      "id": "misconception.math.cube_surface_as_volume",
+      "title_uk": "Площа поверхні замість об’єму",
+      "description_uk": "Для об’єму використано формулу площі поверхні куба.",
+      "example_uk": "Куб із ребром 3 має об’єм 27 кубічних одиниць; 54 — це площа його поверхні.",
+      "remediation_uk": "Об’єм куба дорівнює добутку трьох однакових вимірів: $$a^3$$.",
+      "related_skills": [
+        "math.skill.cube_volume"
+      ],
+      "status": "draft",
+      "reviewed_at": null
+    },
+    {
+      "id": "misconception.math.cube_square_as_volume",
+      "title_uk": "Квадрат ребра замість куба",
+      "description_uk": "Ребро піднесено до квадрата замість третього степеня.",
+      "example_uk": "Для ребра куба 3 об’єм дорівнює $3^3$ = 27, а $3^2$ = 9 описує лише квадрат одного ребра.",
+      "remediation_uk": "Об’єм враховує три виміри, тому ребро множиться саме на себе тричі.",
+      "related_skills": [
+        "math.skill.cube_volume"
+      ],
+      "status": "draft",
+      "reviewed_at": null
+    },
+    {
+      "id": "misconception.math.volume_as_surface",
+      "title_uk": "Площа поверхні замість об’єму",
+      "description_uk": "Знайдено суму площ граней замість добутку трьох вимірів.",
+      "example_uk": "Паралелепіпед $2 × 3 × 4$ має об’єм 24; площа поверхні 52 — інша величина.",
+      "remediation_uk": "Для прямокутного паралелепіпеда $V=abc$; формула поверхні інша.",
+      "related_skills": [
+        "math.skill.box_volume"
+      ],
+      "status": "draft",
+      "reviewed_at": null
+    },
+    {
+      "id": "misconception.math.percent_complement",
+      "title_uk": "Використано доповнення відсотка",
+      "description_uk": "Замість заданої частки взято її доповнення до 100%.",
+      "example_uk": "20% від 50 — це 10; 40 є 80% від 50, тобто доповненням до 100%.",
+      "remediation_uk": "Перетвори заданий відсоток p на $\\dfrac{p}{100}$ і помнож на число.",
+      "related_skills": [
+        "math.skill.percent"
+      ],
+      "status": "draft",
+      "reviewed_at": null
+    },
+    {
+      "id": "misconception.math.percent_as_whole",
+      "title_uk": "Відсоток без множення на основу",
+      "description_uk": "Відсоткове число сприйнято як готову частину від цілого.",
+      "example_uk": "15% від 200 обчислюють як $0,15 × 200 = 30$, а не як число 15.",
+      "remediation_uk": "Щоб знайти p% від n, обчисли $n·\\dfrac{p}{100}$.",
+      "related_skills": [
+        "math.skill.percent"
+      ],
+      "status": "draft",
+      "reviewed_at": null
+    },
+    {
+      "id": "misconception.math.fraction_add_denominators",
+      "title_uk": "Додавання знаменників",
+      "description_uk": "Під час додавання дробів додано знаменники.",
+      "example_uk": "$\\dfrac{1}{3} + \\dfrac{1}{4} = \\dfrac{4}{12} + \\dfrac{3}{12} = \\dfrac{7}{12}$; знаменники не додають.",
+      "remediation_uk": "Зведи дроби до спільного знаменника, а потім додай чисельники.",
+      "related_skills": [
+        "math.skill.fraction_operations"
+      ],
+      "status": "draft",
+      "reviewed_at": null
+    },
+    {
+      "id": "misconception.math.fraction_subtract",
+      "title_uk": "Віднімання замість додавання дробів",
+      "description_uk": "Під час додавання змінено знак одного дробу.",
+      "example_uk": "$\\dfrac{1}{2} + \\dfrac{1}{3} = \\dfrac{5}{6}$; віднімання чисельників дало б іншу дію.",
+      "remediation_uk": "Перевір знак операції в умові перед зведенням до спільного знаменника.",
+      "related_skills": [
+        "math.skill.fraction_operations"
+      ],
+      "status": "draft",
+      "reviewed_at": null
+    },
+    {
+      "id": "misconception.math.vieta_sum_as_product",
+      "title_uk": "Суму коренів переплутано з добутком",
+      "description_uk": "Для суми коренів використано формулу добутку.",
+      "example_uk": "Якщо корені 2 і 5, їхня сума дорівнює 7, а добуток — 10.",
+      "remediation_uk": "За теоремою Вієта сума коренів пов’язана з коефіцієнтом при x, добуток — з вільним членом.",
+      "related_skills": [
+        "math.skill.vieta_sum"
+      ],
+      "status": "draft",
+      "reviewed_at": null
+    },
+    {
+      "id": "misconception.math.vieta_product_as_sum",
+      "title_uk": "Добуток коренів переплутано із сумою",
+      "description_uk": "Для добутку коренів використано їхню суму.",
+      "example_uk": "Якщо корені 2 і 5, їхній добуток дорівнює 10, а сума — 7.",
+      "remediation_uk": "Зістав, яку саме симетричну комбінацію коренів запитано.",
+      "related_skills": [
+        "math.skill.vieta_product"
+      ],
+      "status": "draft",
+      "reviewed_at": null
+    },
+    {
+      "id": "misconception.math.vieta_sign",
+      "title_uk": "Помилка знака у теоремі Вієта",
+      "description_uk": "Не враховано знак перед коефіцієнтом при x.",
+      "example_uk": "Для коренів 3 і 4 сума 7; у $$x^2$$ − $7x + 12$ коефіцієнт при x має протилежний знак до суми.",
+      "remediation_uk": "Для $$x^2$$+$px+q$ сума коренів дорівнює −p, добуток — q.",
+      "related_skills": [
+        "math.skill.vieta_sign",
+        "math.skill.vieta_product"
+      ],
+      "status": "draft",
+      "reviewed_at": null
+    },
+    {
+      "id": "misconception.math.progression_n_d",
+      "title_uk": "Плутання номера члена й різниці",
+      "description_uk": "У формулі n-го члена використано n замість $n-1$.",
+      "example_uk": "У послідовності 2, 5, 8, … різниця $d = 3$, а п’ятий член a₅ = 14.",
+      "remediation_uk": "Від першого члена до n-го є $n-1$ кроків прогресії.",
+      "related_skills": [
+        "math.skill.progression_term",
+        "math.skill.progression_identification",
+        "math.skill.progression_sum"
+      ],
+      "status": "draft",
+      "reviewed_at": null
+    },
+    {
+      "id": "misconception.math.progression_sum_half",
+      "title_uk": "Пропуск ділення на два",
+      "description_uk": "Суму прогресії обчислено без усереднення першого й останнього членів.",
+      "example_uk": "Для $1 + 2 + 3 + 4 + 5$ маємо S₅ = 5($1 + 5$)/$2 = 15$; без ділення на 2 вийде подвоєне значення.",
+      "remediation_uk": "Формула суми множить кількість членів на середнє арифметичне крайніх.",
+      "related_skills": [
+        "math.skill.progression_sum"
+      ],
+      "status": "draft",
+      "reviewed_at": null
+    },
+    {
+      "id": "misconception.math.probability_add_independent",
+      "title_uk": "Додавання ймовірностей незалежних подій",
+      "description_uk": "Ймовірності незалежних подій додано замість множення.",
+      "example_uk": "Якщо дві незалежні події мають імовірності $\\dfrac{1}{2}$ та $\\dfrac{1}{3}$, імовірність їх спільної появи дорівнює $\\dfrac{1}{6}$.",
+      "remediation_uk": "Для одночасного настання незалежних подій перемнож ймовірності.",
+      "related_skills": [
+        "math.skill.independent_events"
+      ],
+      "status": "draft",
+      "reviewed_at": null
+    },
+    {
+      "id": "misconception.math.probability_wrong_denominator",
+      "title_uk": "Неправильне правило для знаменника",
+      "description_uk": "Ймовірність добутку подій обчислено з помилковим знаменником.",
+      "example_uk": "Для двох незалежних кидків монети ймовірність двох гербів — $\\dfrac{1}{2} × \\dfrac{1}{2} = \\dfrac{1}{4}$, бо враховуються обидва етапи.",
+      "remediation_uk": "Множ дріб до дробу: чисельники між собою і знаменники між собою.",
+      "related_skills": [
+        "math.skill.independent_events"
+      ],
+      "status": "draft",
+      "reviewed_at": null
+    },
+    {
+      "id": "misconception.math.mean_wrong_divisor",
+      "title_uk": "Неправильна кількість даних у середньому",
+      "description_uk": "Суму поділено не на кількість усіх чисел.",
+      "example_uk": "Для чисел 2, 4 і 9 середнє арифметичне дорівнює $\\dfrac{15}{3} = 5$, оскільки є три значення.",
+      "remediation_uk": "Середнє арифметичне дорівнює сумі значень, поділеній на їх кількість.",
+      "related_skills": [
+        "math.skill.mean",
+        "math.skill.progression_sum"
+      ],
+      "status": "draft",
+      "reviewed_at": null
+    },
+    {
+      "id": "misconception.math.mean_omitted_value",
+      "title_uk": "Пропущено одне значення",
+      "description_uk": "До суми для середнього включено не всі спостереження.",
+      "example_uk": "Для чисел 2, 4 і 9 середнє дорівнює 5; якщо пропустити 9, обчислення вже стосується іншого набору.",
+      "remediation_uk": "Спочатку склади всі наведені значення, лише потім діли на їх кількість.",
+      "related_skills": [
+        "math.skill.mean"
+      ],
+      "status": "draft",
+      "reviewed_at": null
+    },
+    {
+      "id": "misconception.math.percent_add",
+      "title_uk": "Додавання відсотка до основи",
+      "description_uk": "Відсоткове число додано до початкового числа замість знаходження його частини.",
+      "example_uk": "20% від 50 дорівнює 10; $50 + 20 = 70$ не обчислює відсоток від числа.",
+      "remediation_uk": "Спершу знайди $\\dfrac{p}{100}$, а потім помнож цю частку на основу.",
+      "related_skills": [
+        "math.skill.percent"
+      ],
+      "status": "draft",
+      "reviewed_at": null
+    },
+    {
+      "id": "misconception.math.sign_of_constant",
+      "title_uk": "Неправильний знак вільного члена",
+      "description_uk": "Під час обчислення функції змінено знак заданого вільного члена.",
+      "example_uk": "Для $y = 2x - 3$ при $x = 4$ маємо $8 - 3 = 5$; заміна віднімання на додавання дає інше значення.",
+      "remediation_uk": "Підстав значення аргументу в заданий вираз, зберігаючи знак кожного його члена.",
+      "related_skills": [
+        "math.skill.function_evaluation"
+      ],
+      "status": "draft",
+      "reviewed_at": null
+    },
+    {
+      "id": "misconception.math.omitted_dimension",
+      "title_uk": "Пропущено один вимір",
+      "description_uk": "Для об’єму паралелепіпеда перемножено лише два виміри, без висоти.",
+      "example_uk": "Для вимірів 2, 3 і 4 об’єм дорівнює $2·3·4 = 24$; добуток $2·3 = 6$ є лише площею основи.",
+      "remediation_uk": "Перевір, що у формулі об’єму враховано довжину, ширину й висоту.",
+      "related_skills": [
+        "math.skill.box_volume",
+        "math.skill.solid_units"
+      ],
+      "status": "draft",
+      "reviewed_at": null
+    },
+    {
+      "id": "misconception.math.slope_add_x_coordinates",
+      "title_uk": "Додавання абсцис замість їх різниці",
+      "description_uk": "У нахилі прямої знаменник помилково обчислюється як сума x-координат.",
+      "example_uk": "Для точок (1,2) і (4,8) беруть $8-2$ у чисельнику, але $1+4$ у знаменнику.",
+      "remediation_uk": "Коефіцієнт нахилу — це відношення зміни y до зміни x: (y₂−y₁)/(x₂−x₁).",
+      "related_skills": [
+        "math.skill.slope"
+      ],
+      "status": "draft",
+      "reviewed_at": null
+    },
+    {
+      "id": "misconception.math.angle_omitted_second",
+      "title_uk": "Пропуск другого відомого кута",
+      "description_uk": "Під час знаходження третього кута віднімається лише один із двох заданих кутів.",
+      "example_uk": "Для кутів 50° і 60° обчислення 180°−50° дає 130° замість третього кута.",
+      "remediation_uk": "Від 180° потрібно відняти обидва відомі кути.",
+      "related_skills": [
+        "math.skill.triangle_angles"
+      ],
+      "status": "draft",
+      "reviewed_at": null
+    },
+    {
+      "id": "misconception.math.doubled_area_for_perimeter",
+      "title_uk": "Подвоєння площі замість периметра",
+      "description_uk": "Добуток сторін подвоюється й помилково приймається за периметр.",
+      "example_uk": "Для сторін 3 і 5 вираз $2·3·5$ є подвоєною площею, а периметр дорівнює 2($3+5$).",
+      "remediation_uk": "Периметр — сума чотирьох сторін; площа вимірюється добутком довжин.",
+      "related_skills": [
+        "math.skill.rectangle_measure"
+      ],
+      "status": "draft",
+      "reviewed_at": null
+    },
+    {
+      "id": "misconception.math.cube_volume_doubled",
+      "title_uk": "Зайве подвоєння об’єму куба",
+      "description_uk": "До куба довжини ребра додається зайвий множник 2.",
+      "example_uk": "За ребра 4 см об’єм — $4^3$, а не 2·$4^3$.",
+      "remediation_uk": "Об’єм куба дорівнює добутку трьох однакових вимірів: $$a^3$$.",
+      "related_skills": [
+        "math.skill.cube_volume"
+      ],
+      "status": "draft",
+      "reviewed_at": null
+    },
+    {
+      "id": "misconception.math.partial_surface_as_volume",
+      "title_uk": "Сума площ граней замість об’єму",
+      "description_uk": "Площі лише частини граней додаються й подаються як об’єм.",
+      "example_uk": "$a·b+a·c$ має одиниці площі й не є об’ємом прямокутного паралелепіпеда.",
+      "remediation_uk": "Об’єм — добуток трьох лінійних вимірів $a·b·c.$",
+      "related_skills": [
+        "math.skill.box_volume"
+      ],
+      "status": "draft",
+      "reviewed_at": null
+    },
+    {
+      "id": "misconception.math.percent_added_to_base",
+      "title_uk": "Додавання відсоткового числа до основи",
+      "description_uk": "Числове значення відсотка додається до основи замість знаходження відповідної частини.",
+      "example_uk": "80% від 100 обчислено як $100+80$, а не $0,8·100$.",
+      "remediation_uk": "Переведи відсоток у частку та помнож на основу.",
+      "related_skills": [
+        "math.skill.percent"
+      ],
+      "status": "draft",
+      "reviewed_at": null
+    },
+    {
+      "id": "misconception.math.fraction_denominators_multiplied",
+      "title_uk": "Перемноження знаменників без спільного знаменника",
+      "description_uk": "Після додавання чисельників знаменники перемножуються без перетворення дробів до спільного знаменника.",
+      "example_uk": "Для $\\dfrac{1}{2}+\\dfrac{1}{3}$ отримують ($1+1$)/($2·3$), що не є сумою дробів.",
+      "remediation_uk": "Зведи дроби до спільного знаменника, а тоді додай чисельники.",
+      "related_skills": [
+        "math.skill.fraction_operations"
+      ],
+      "status": "draft",
+      "reviewed_at": null
+    },
+    {
+      "id": "misconception.math.vieta_sum_as_difference",
+      "title_uk": "Різниця замість суми коренів",
+      "description_uk": "Для суми коренів обчислюється їх різниця.",
+      "example_uk": "Для коренів 2 і 5 замість $2+5$ записано $2-5$.",
+      "remediation_uk": "Теорему Вієта застосовуй до потрібної операції: для суми склади корені.",
+      "related_skills": [
+        "math.skill.vieta_sum"
+      ],
+      "status": "draft",
+      "reviewed_at": null
+    },
+    {
+      "id": "misconception.math.vieta_product_as_sum_of_squares",
+      "title_uk": "Сума квадратів замість добутку коренів",
+      "description_uk": "Квадрати коренів додаються замість множення самих коренів.",
+      "example_uk": "Для коренів 2 і 3 записують $2^2$+$3^2$ замість $2·3$.",
+      "remediation_uk": "Добуток коренів — це r₁r₂; сума квадратів є іншою величиною.",
+      "related_skills": [
+        "math.skill.vieta_product"
+      ],
+      "status": "draft",
+      "reviewed_at": null
+    },
+    {
+      "id": "misconception.math.progression_extra_step",
+      "title_uk": "Зайвий крок арифметичної прогресії",
+      "description_uk": "Для n-го члена береться $n+1$ крок від першого замість $n-1$.",
+      "example_uk": "Для третього члена беруть a₁+4d замість a₁+2d.",
+      "remediation_uk": "Від першого члена до n-го є рівно $n-1$ переходів.",
+      "related_skills": [
+        "math.skill.progression_term"
+      ],
+      "status": "draft",
+      "reviewed_at": null
+    },
+    {
+      "id": "misconception.math.probability_add_denominator",
+      "title_uk": "Додавання знаменників імовірностей",
+      "description_uk": "Під час множення незалежних імовірностей знаменники дробів додаються.",
+      "example_uk": "Добуток $\\dfrac{1}{2}$ і $\\dfrac{1}{3}$ помилково записують зі знаменником $2+3$.",
+      "remediation_uk": "Множ множники дробу окремо: чисельники між собою та знаменники між собою.",
+      "related_skills": [
+        "math.skill.independent_events"
+      ],
+      "status": "draft",
+      "reviewed_at": null
+    },
+    {
+      "id": "misconception.math.mean_omitted_middle",
+      "title_uk": "Пропуск середнього значення у середньому арифметичному",
+      "description_uk": "Одне конкретне значення набору не включається до суми перед діленням на кількість усіх значень.",
+      "example_uk": "Для 2, 7, 9 обчислено ($2+9$)/3, пропустивши 7.",
+      "remediation_uk": "Склади всі значення набору та поділи на їх кількість.",
+      "related_skills": [
+        "math.skill.mean"
+      ],
+      "status": "draft",
+      "reviewed_at": null
+    },
+    {
+      "id": "misconception.math.linear_omitted_division",
+      "title_uk": "Пропуск ділення на коефіцієнт",
+      "description_uk": "Після перенесення доданка не поділено отриманий вираз на коефіцієнт при змінній.",
+      "example_uk": "Замість ($c-\\dfrac{ab)}{a}$ записують $c-ab.$",
+      "remediation_uk": "Після ізолювання добутку $a·x$ поділи обидві частини рівняння на a.",
+      "related_skills": [
+        "math.skill.linear_division"
+      ],
+      "status": "draft",
+      "reviewed_at": null
+    },
+    {
+      "id": "misconception.math.progression_sum_difference",
+      "title_uk": "Різниця замість суми крайніх членів",
+      "description_uk": "У формулі суми арифметичної прогресії суму першого й останнього членів замінено їх різницею.",
+      "example_uk": "Замість n(a₁+aₙ)/2 записують n(aₙ−a₁)/2.",
+      "remediation_uk": "Згрупуй перший і останній члени: їхня сума повторюється в кожній парі.",
+      "related_skills": [
+        "math.skill.progression_sum"
+      ],
+      "status": "draft",
+      "reviewed_at": null
+    },
+    {
+      "id": "misconception.math.percent_increase_instead_of_part",
+      "title_uk": "Збільшення числа замість знаходження його частини",
+      "description_uk": "Від числа обчислюють 100% плюс заданий відсоток, хоча потрібно знайти лише задану частину.",
+      "example_uk": "Для 20% від n записують $n·\\dfrac{120}{100}$ замість $n·\\dfrac{20}{100}$.",
+      "remediation_uk": "Переведи заданий відсоток у дріб і помнож на основу; не додавай 100%.",
+      "related_skills": [
+        "math.skill.percent"
+      ],
+      "status": "draft",
+      "reviewed_at": null
+    },
+    {
+      "id": "misconception.math.exponent_multiply_indices",
+      "title_uk": "Показники перемножено замість додавання",
+      "description_uk": "Для добутку степенів однакової основи показники додають.",
+      "example_uk": "Наприклад, $2^2\\cdot2^3=2^5$, а не $2^6$.",
+      "remediation_uk": "Розкрий короткий добуток однакових множників, перш ніж застосовувати правило.",
+      "related_skills": [
+        "math.skill.exponent_product"
+      ],
+      "status": "draft",
+      "source": "author-template",
+      "reviewed_at": null
+    },
+    {
+      "id": "misconception.math.exponent_add_powers",
+      "title_uk": "Степені додано замість множення значень",
+      "description_uk": "Доданок степеня не можна замінити добутком основи на показник.",
+      "example_uk": "$2^3=8$, а не $2\\cdot3=6$.",
+      "remediation_uk": "Підстав малу основу та перевір обчислення безпосередньо.",
+      "related_skills": [
+        "math.skill.exponent_product"
+      ],
+      "status": "draft",
+      "source": "author-template",
+      "reviewed_at": null
+    },
+    {
+      "id": "misconception.math.radical_negative",
+      "title_uk": "Знак кореня сплутано з коренями рівняння",
+      "description_uk": "Символ квадратного кореня позначає лише невід’ємне значення.",
+      "example_uk": "$\\sqrt{36}=6$, тоді як $x^2=36$ має два корені.",
+      "remediation_uk": "Визнач, чи обчислюєш вираз із коренем, чи розв’язуєш рівняння.",
+      "related_skills": [
+        "math.skill.principal_square_root"
+      ],
+      "status": "draft",
+      "source": "author-template",
+      "reviewed_at": null
+    },
+    {
+      "id": "misconception.math.radical_square",
+      "title_uk": "Корінь замінено квадратом числа",
+      "description_uk": "Перевіряй результат кореня піднесенням до квадрата.",
+      "example_uk": "$\\sqrt{49}=7$, бо $7^2=49$.",
+      "remediation_uk": "Знайди невід’ємне число, квадрат якого дорівнює підкореневому числу.",
+      "related_skills": [
+        "math.skill.principal_square_root"
+      ],
+      "status": "draft",
+      "source": "author-template",
+      "reviewed_at": null
+    },
+    {
+      "id": "misconception.math.exponent_loss_one",
+      "title_uk": "Під час додавання показників втрачено одиницю",
+      "description_uk": "Один множник тієї самої основи не враховано.",
+      "example_uk": "У $a^2\\cdot a^3$ має бути $a^5$, а не $a^4$.",
+      "remediation_uk": "Порахуй усі множники основи у розгорнутому добутку.",
+      "related_skills": [
+        "math.skill.exponent_product"
+      ],
+      "status": "draft",
+      "source": "author-template",
+      "reviewed_at": null
+    },
+    {
+      "id": "misconception.math.exponent_extra_one",
+      "title_uk": "Під час додавання показників зайво враховано одиницю",
+      "description_uk": "Один множник тієї самої основи враховано двічі.",
+      "example_uk": "У $a^2\\cdot a^3$ п’ять множників, а не шість.",
+      "remediation_uk": "Перевір кількість множників до й після об’єднання.",
+      "related_skills": [
+        "math.skill.exponent_product"
+      ],
+      "status": "draft",
+      "source": "author-template",
+      "reviewed_at": null
+    },
+    {
+      "id": "misconception.math.radical_off_by_one",
+      "title_uk": "Значення кореня змінено на одиницю",
+      "description_uk": "Корінь перевіряють піднесенням отриманого числа до квадрата.",
+      "example_uk": "$8^2=64$, а $9^2=81$.",
+      "remediation_uk": "Піднеси кандидат до квадрата та порівняй із підкореневим числом.",
+      "related_skills": [
+        "math.skill.principal_square_root"
+      ],
+      "status": "draft",
+      "source": "author-template",
+      "reviewed_at": null
+    },
+    {
+      "id": "misconception.math.radical_confuse_square",
+      "title_uk": "Підкореневе число прийнято за корінь",
+      "description_uk": "Операція добування кореня обернена до піднесення до квадрата.",
+      "example_uk": "Для $\\sqrt{49}$ відповідь 7, бо $7^2=49$.",
+      "remediation_uk": "Знайди число, квадрат якого дорівнює підкореневому.",
+      "related_skills": [
+        "math.skill.principal_square_root"
+      ],
+      "status": "draft",
+      "source": "author-template",
+      "reviewed_at": null
+    },
+    {
+      "id": "misconception.math.inequality.keep_boundary",
+      "title_uk": "Строгу межу включено до розв’язку",
+      "description_uk": "Для строгого знака граничне число не є розв’язком.",
+      "example_uk": "Якщо $x>4$, число 4 не підходить.",
+      "remediation_uk": "Підстав саму межу в початкову нерівність.",
+      "related_skills": [
+        "math.skill.linear_inequality"
+      ],
+      "status": "draft",
+      "source": "author-template",
+      "reviewed_at": null
+    },
+    {
+      "id": "misconception.math.inequality.wrong_direction",
+      "title_uk": "Напрям числової множини переплутано",
+      "description_uk": "Знак > описує числа праворуч від межі, а не ліворуч.",
+      "example_uk": "Для $x>4$ підійдуть 5 і 6, але не 3.",
+      "remediation_uk": "Познач межу на числовій прямій і визнач потрібний бік.",
+      "related_skills": [
+        "math.skill.linear_inequality"
+      ],
+      "status": "draft",
+      "source": "author-template",
+      "reviewed_at": null
+    },
+    {
+      "id": "misconception.math.inequality.bound_plus",
+      "title_uk": "Межу збільшено без перевірки",
+      "description_uk": "Кандидат треба підставити в умову, а не механічно змінювати межу.",
+      "example_uk": "Для $x>4$ число 5 підходить, 6 теж, але межа лишається 4.",
+      "remediation_uk": "Перевір знак підстановкою.",
+      "related_skills": [
+        "math.skill.linear_inequality"
+      ],
+      "status": "draft",
+      "source": "author-template",
+      "reviewed_at": null
+    },
+    {
+      "id": "misconception.math.inequality.bound_minus",
+      "title_uk": "Межу зменшено замість перевірки",
+      "description_uk": "Число нижче межі не задовольняє нерівність виду $x>k.$",
+      "example_uk": "Для $x>4$ число 3 не є розв’язком.",
+      "remediation_uk": "Порівняй кандидата з межею з урахуванням напряму знака.",
+      "related_skills": [
+        "math.skill.linear_inequality"
+      ],
+      "status": "draft",
+      "source": "author-template",
+      "reviewed_at": null
+    },
+    {
+      "id": "misconception.math.inequality.include_boundary",
+      "title_uk": "Нестрогу межу виключено",
+      "description_uk": "Знак ≤ включає значення на межі.",
+      "example_uk": "Для $x≤4$ число 4 є розв’язком.",
+      "remediation_uk": "Перевір, чи є знак рівності під рискою нерівності.",
+      "related_skills": [
+        "math.skill.linear_inequality"
+      ],
+      "status": "draft",
+      "source": "author-template",
+      "reviewed_at": null
+    },
+    {
+      "id": "misconception.math.inequality.over_boundary",
+      "title_uk": "Кандидат більший за допустиму межу",
+      "description_uk": "Для $x≤k$ кожен кандидат, більший за k, не підходить.",
+      "example_uk": "Якщо $x≤4$, число 5 не є розв’язком.",
+      "remediation_uk": "Порівняй кандидата з верхньою межею.",
+      "related_skills": [
+        "math.skill.linear_inequality"
+      ],
+      "status": "draft",
+      "source": "author-template",
+      "reviewed_at": null
+    },
+    {
+      "id": "misconception.math.inequality.too_high",
+      "title_uk": "Віддалене значення не проходить нерівність",
+      "description_uk": "Значення вище межі порушує умову $x≤k.$",
+      "example_uk": "Для $x≤4$ число 7 не підходить.",
+      "remediation_uk": "Підстав число в нерівність.",
+      "related_skills": [
+        "math.skill.linear_inequality"
+      ],
+      "status": "draft",
+      "source": "author-template",
+      "reviewed_at": null
+    },
+    {
+      "id": "misconception.math.inequality.strict_confusion",
+      "title_uk": "Не враховано знак рівності",
+      "description_uk": "Умова ≤ включає межу, а < її виключає.",
+      "example_uk": "Для $x≤4$ число 4 підходить; для $x<4$ — ні.",
+      "remediation_uk": "Читай знак як точну умову про крайове значення.",
+      "related_skills": [
+        "math.skill.linear_inequality"
+      ],
+      "status": "draft",
+      "source": "author-template",
+      "reviewed_at": null
+    },
+    {
+      "id": "misconception.math.cube_root_square",
+      "title_uk": "Квадрат помилково використано замість куба",
+      "description_uk": "Кубічний корінь перевіряють піднесенням до третього степеня.",
+      "example_uk": "Для 5 маємо $5^2=25$, але $5^3=125$.",
+      "remediation_uk": "Перевір кандидат множенням трьох однакових множників.",
+      "related_skills": [
+        "math.skill.cube_root"
+      ],
+      "status": "draft",
+      "source": "author-template",
+      "reviewed_at": null
+    },
+    {
+      "id": "misconception.math.cube_root_off_one",
+      "title_uk": "Кандидат не відтворює підкореневе число",
+      "description_uk": "Куб кореня має точно дорівнювати підкореневому числу.",
+      "example_uk": "$4^3=64$, а $5^3=125$.",
+      "remediation_uk": "Обчисли куб кандидата.",
+      "related_skills": [
+        "math.skill.cube_root"
+      ],
+      "status": "draft",
+      "source": "author-template",
+      "reviewed_at": null
+    },
+    {
+      "id": "misconception.math.cube_root_sign",
+      "title_uk": "Знак кореня переплутано зі знаком підкореневого числа",
+      "description_uk": "Кубічний корінь з додатного числа додатний; знак результату має узгоджуватися з кубом.",
+      "example_uk": "$(-5)^3=-125$, тому це не кубічний корінь з 125.",
+      "remediation_uk": "Піднеси варіант до третього степеня.",
+      "related_skills": [
+        "math.skill.cube_root"
+      ],
+      "status": "draft",
+      "source": "author-template",
+      "reviewed_at": null
+    },
+    {
+      "id": "misconception.math.cube_root_nearby",
+      "title_uk": "Обрано сусіднє число без перевірки куба",
+      "description_uk": "Близькість числа не доводить рівність його куба підкореневому числу.",
+      "example_uk": "$6^3=216$, тому 6 не є кубічним коренем з 125.",
+      "remediation_uk": "Перевір точну рівність куба.",
+      "related_skills": [
+        "math.skill.cube_root"
+      ],
+      "status": "draft",
+      "source": "author-template",
+      "reviewed_at": null
+    },
+    {
+      "id": "misconception.math.half_perimeter",
+      "title_uk": "Половина периметра замість периметра",
+      "description_uk": "Для прямокутника обчислено лише суму двох суміжних сторін $a+b$, без урахування протилежної пари.",
+      "example_uk": "Для сторін 3 і 4 значення $3+4=7$ є півпериметром; повний периметр дорівнює $2(3+4)=14$.",
+      "remediation_uk": "У прямокутника є дві сторони довжини a і дві сторони довжини b, тому склади $2a+2b$.",
+      "related_skills": [
+        "math.skill.rectangle_measure"
+      ],
+      "status": "draft",
+      "reviewed_at": null
+    },
+    {
+      "id": "misconception.math.progression_multiply_first_term",
+      "title_uk": "Множення першого члена на приріст",
+      "description_uk": "У формулі n-го члена приріст за кроки множать на перший член замість того, щоб додати його.",
+      "example_uk": "Для $a_1=2$, $d=3$, $n=4$ маємо $a_4=2+3·3=11$, а не $2·3·3=18$.",
+      "remediation_uk": "Формула має вигляд $a_n=a_1+(n-1)d$: початкове значення плюс сумарний приріст.",
+      "related_skills": [
+        "math.skill.progression_term"
+      ],
+      "status": "draft",
+      "reviewed_at": null
+    },
+    {
+      "id": "misconception.math.probability_add_numerators",
+      "title_uk": "Додавання чисельників у добутку дробів",
+      "description_uk": "Під час множення ймовірностей чисельники дробів помилково додають.",
+      "example_uk": "Добуток $\\dfrac{1}{2}·\\dfrac{1}{3}$ дорівнює $\\dfrac{1}{6}$, а не дробу з чисельником $1+1$.",
+      "remediation_uk": "Для добутку дробів перемнож чисельники між собою, а знаменники — між собою.",
+      "related_skills": [
+        "math.skill.independent_events"
+      ],
+      "status": "draft",
+      "reviewed_at": null
+    },
+    {
+      "id": "misconception.math.percent_off_by_one_point",
+      "title_uk": "Зміщення відсотка на один пункт",
+      "description_uk": "Під час підстановки у формулу відсоток помилково збільшено на один процентний пункт.",
+      "example_uk": "Для 20% від 100 правильний результат 20; використання 21% дає 21.",
+      "remediation_uk": "Перевір, що у формулу $n·\\dfrac{p}{100}$ підставлено саме значення відсотка p з умови.",
+      "related_skills": [
+        "math.skill.percent"
+      ],
+      "status": "draft",
+      "reviewed_at": null
+    },
+    {
+      "id": "misconception.math.trig.reciprocal_ratio",
+      "title_uk": "Перевернуте тригонометричне відношення",
+      "description_uk": "У тангенсі переплутано протилежний і прилеглий катети.",
+      "example_uk": "Для tan α використовуй протилежний катет, поділений на прилеглий.",
+      "remediation_uk": "Для tan α використовуй протилежний катет, поділений на прилеглий.",
+      "related_skills": [
+        "math.skill.trig_ratio"
+      ],
+      "status": "draft",
+      "reviewed_at": null
+    },
+    {
+      "id": "misconception.math.trig.add_sides",
+      "title_uk": "Додавання сторін замість відношення",
+      "description_uk": "Катети додано замість обчислення їхнього відношення.",
+      "example_uk": "Тангенс є часткою довжин сторін, а не їхньою сумою.",
+      "remediation_uk": "Тангенс є часткою довжин сторін, а не їхньою сумою.",
+      "related_skills": [
+        "math.skill.trig_ratio"
+      ],
+      "status": "draft",
+      "reviewed_at": null
+    },
+    {
+      "id": "misconception.math.trig.subtract_sides",
+      "title_uk": "Віднімання сторін замість відношення",
+      "description_uk": "Катети віднято замість обчислення їхнього відношення.",
+      "example_uk": "Зістав формулу tan α = протилежний/прилеглий із потрібними діями.",
+      "remediation_uk": "Зістав формулу tan α = протилежний/прилеглий із потрібними діями.",
+      "related_skills": [
+        "math.skill.trig_ratio"
+      ],
+      "status": "draft",
+      "reviewed_at": null
+    },
+    {
+      "id": "misconception.math.trig.omit_zero_endpoint",
+      "title_uk": "Пропущений корінь на лівій межі",
+      "description_uk": "Під час підрахунку sin x=0 на замкненому відрізку не враховано x=0.",
+      "example_uk": "Квадратна дужка включає межу; підстав x=0 у рівняння.",
+      "remediation_uk": "Квадратна дужка включає межу; підстав x=0 у рівняння.",
+      "related_skills": [
+        "math.skill.trig_periodic_roots"
+      ],
+      "status": "draft",
+      "reviewed_at": null
+    },
+    {
+      "id": "misconception.math.trig.internal_only",
+      "title_uk": "Пораховано лише внутрішні точки",
+      "description_uk": "Враховано корені між межами, але не обидва включені кінці.",
+      "example_uk": "Окремо перевір x=0 і x=kπ: обидва є коренями sin x=0.",
+      "remediation_uk": "Окремо перевір x=0 і x=kπ: обидва є коренями sin x=0.",
+      "related_skills": [
+        "math.skill.trig_periodic_roots"
+      ],
+      "status": "draft",
+      "reviewed_at": null
+    },
+    {
+      "id": "misconception.math.trig.overrun_period",
+      "title_uk": "Додано корінь поза проміжком",
+      "description_uk": "Після останньої межі зараховано наступний періодичний корінь.",
+      "example_uk": "Перевір, що кожен корінь належить саме заданому відрізку.",
+      "remediation_uk": "Перевір, що кожен корінь належить саме заданому відрізку.",
+      "related_skills": [
+        "math.skill.trig_periodic_roots"
+      ],
+      "status": "draft",
+      "reviewed_at": null
+    },
+    {
+      "id": "misconception.math.trig.include_nonroot_endpoints",
+      "title_uk": "Кінці відрізка помилково зараховано за корені",
+      "description_uk": "Кінці 0 і kπ не задовольняють cos x=0, але їх включено в підрахунок.",
+      "example_uk": "Підстав кожну межу: косинус там дорівнює 1 або ±1, а не 0.",
+      "remediation_uk": "Підстав кожну межу: косинус там дорівнює 1 або ±1, а не 0.",
+      "related_skills": [
+        "math.skill.trig_periodic_roots"
+      ],
+      "status": "draft",
+      "reviewed_at": null
+    },
+    {
+      "id": "misconception.math.trig.miss_interior_zero",
+      "title_uk": "Пропущено внутрішній корінь",
+      "description_uk": "Один із нулів косинуса всередині проміжку не враховано.",
+      "example_uk": "Нулі cos x чергуються через π, починаючи з π/2.",
+      "remediation_uk": "Нулі cos x чергуються через π, починаючи з π/2.",
+      "related_skills": [
+        "math.skill.trig_periodic_roots"
+      ],
+      "status": "draft",
+      "reviewed_at": null
+    },
+    {
+      "id": "misconception.math.trig.half_period_as_zero",
+      "title_uk": "Нуль помилково поставлено на кожну півхвилю",
+      "description_uk": "Перетини косинуса з нулем пораховано з кроком π/2 замість π.",
+      "example_uk": "Нулі cos x віддалені один від одного на π.",
+      "remediation_uk": "Нулі cos x віддалені один від одного на π.",
+      "related_skills": [
+        "math.skill.trig_periodic_roots"
+      ],
+      "status": "draft",
+      "reviewed_at": null
+    },
+    {
+      "id": "misconception.math.log_base_as_answer",
+      "title_uk": "Основа як результат",
+      "description_uk": "Підставляє основу замість показника.",
+      "related_skills": [
+        "math.skill.logarithm_definition"
+      ],
+      "status": "draft",
+      "source": "author-template",
+      "reviewed_at": null,
+      "example_uk": "Наприклад, $\\log_2 8=3$, а не 2.",
+      "remediation_uk": "Переклади запис у $2^c=8$ і знайди показник."
+    },
+    {
+      "id": "misconception.math.log_argument_as_answer",
+      "title_uk": "Аргумент як результат",
+      "description_uk": "Повторює аргумент, не знаходячи потрібний показник.",
+      "related_skills": [
+        "math.skill.logarithm_definition"
+      ],
+      "status": "draft",
+      "source": "author-template",
+      "reviewed_at": null,
+      "example_uk": "Для $\\log_2 8$ аргумент 8, але значення логарифма — 3.",
+      "remediation_uk": "Знайди степінь основи, що дорівнює аргументу."
+    },
+    {
+      "id": "misconception.math.log_off_by_one",
+      "title_uk": "Показник на одиницю менший",
+      "description_uk": "На один крок помиляється під час зіставлення степеня з аргументом.",
+      "related_skills": [
+        "math.skill.logarithm_definition"
+      ],
+      "status": "draft",
+      "source": "author-template",
+      "reviewed_at": null,
+      "example_uk": "Оскільки $2^5=32$, то $\\log_2 32=5$, а не 4.",
+      "remediation_uk": "Перевір кандидат піднесенням основи до цього степеня."
+    },
+    {
+      "id": "misconception.math.log_add_as_multiply",
+      "title_uk": "Показники перемножено",
+      "description_uk": "Замість додавання показників для добутку степенів множить їх.",
+      "related_skills": [
+        "math.skill.logarithm_properties"
+      ],
+      "status": "draft",
+      "source": "author-template",
+      "reviewed_at": null,
+      "example_uk": "Для $2^3\\cdot2^5=2^8$ показники додали, а не перемножили.",
+      "remediation_uk": "Перепиши множники як повторні добутки однакової основи."
+    },
+    {
+      "id": "misconception.math.log_subtract_indices",
+      "title_uk": "Показники віднято",
+      "description_uk": "Застосовує правило частки замість правила добутку степенів.",
+      "related_skills": [
+        "math.skill.logarithm_properties"
+      ],
+      "status": "draft",
+      "source": "author-template",
+      "reviewed_at": null,
+      "example_uk": "Частка $\\dfrac{2^8}{2^3}=2^5$ дає різницю; у добутку $2^8\\cdot2^3=2^{11}$.",
+      "remediation_uk": "Спершу визнач, чи маємо добуток або частку степенів."
+    },
+    {
+      "id": "misconception.math.log_forget_factor",
+      "title_uk": "Втрачено один показник",
+      "description_uk": "Ігнорує один зі степенів у добутку.",
+      "related_skills": [
+        "math.skill.logarithm_properties"
+      ],
+      "status": "draft",
+      "source": "author-template",
+      "reviewed_at": null,
+      "example_uk": "У $2^3\\cdot2^5$ сумарний показник 8, бо враховано обидва множники.",
+      "remediation_uk": "Підпиши показник кожного множника та склади їх."
+    },
+    {
+      "id": "misconception.math.derivative_missing_factor",
+      "title_uk": "Втрачено множник n",
+      "description_uk": "Знижує показник, але не множить на його попереднє значення.",
+      "related_skills": [
+        "math.skill.derivative_power_rule"
+      ],
+      "status": "draft",
+      "source": "author-template",
+      "reviewed_at": null,
+      "example_uk": "Похідна $x^4$ — $4x^3$, а не лише $x^3$.",
+      "remediation_uk": "Застосовуй повну формулу $(x^n)'=nx^{n-1}$."
+    },
+    {
+      "id": "misconception.math.derivative_value_confusion",
+      "title_uk": "Значення функції замість похідної",
+      "description_uk": "Обчислює f(a), хоча запитано f′(a).",
+      "related_skills": [
+        "math.skill.derivative_at_point"
+      ],
+      "status": "draft",
+      "source": "author-template",
+      "reviewed_at": null,
+      "example_uk": "Для $f(x)=x^3$ маємо $f(2)=8$, але $f'(2)=12$.",
+      "remediation_uk": "Спершу знайди формулу похідної, потім підстав точку."
+    },
+    {
+      "id": "misconception.math.derivative_wrong_exponent",
+      "title_uk": "Показник не знижено",
+      "description_uk": "Множить на степінь, але лишає початковий показник.",
+      "related_skills": [
+        "math.skill.derivative_power_rule"
+      ],
+      "status": "draft",
+      "source": "author-template",
+      "reviewed_at": null,
+      "example_uk": "Похідна $x^4$ дорівнює $4x^3$, показник зменшується на одиницю.",
+      "remediation_uk": "Перевір обидві частини правила: множник $n$ і показник $n-1$."
+    },
+    {
+      "id": "misconception.math.derivative_add_n",
+      "title_uk": "Додано показник",
+      "description_uk": "Додає показник до аргументу замість застосувати правило степеня.",
+      "related_skills": [
+        "math.skill.derivative_power_rule"
+      ],
+      "status": "draft",
+      "source": "author-template",
+      "reviewed_at": null,
+      "example_uk": "Для $x^3$ похідна $3x^2$, а не $x+3$.",
+      "remediation_uk": "Використовуй таблицю похідних, не додавай показник до аргументу."
+    },
+    {
+      "id": "misconception.math.derivative_double_factor",
+      "title_uk": "Множник застосовано двічі",
+      "description_uk": "Повторно множить на коефіцієнт під час підстановки.",
+      "related_skills": [
+        "math.skill.derivative_at_point"
+      ],
+      "status": "draft",
+      "source": "author-template",
+      "reviewed_at": null,
+      "example_uk": "У $f(x)=x^2+4x$ похідна $2x+4$, коефіцієнт додається один раз.",
+      "remediation_uk": "Диференціюй кожен доданок окремо й склади результати."
+    },
+    {
+      "id": "misconception.math.derivative_minus_one",
+      "title_uk": "Знак переплутано",
+      "description_uk": "Помилково змінює знак похідної степеневої функції.",
+      "related_skills": [
+        "math.skill.derivative_power_rule"
+      ],
+      "status": "draft",
+      "source": "author-template",
+      "reviewed_at": null,
+      "example_uk": "Похідна $5x$ дорівнює $5$, знак коефіцієнта зберігається.",
+      "remediation_uk": "Для лінійного доданка $cx$ похідна дорівнює $c$."
+    },
+    {
+      "id": "misconception.math.log.too_small",
+      "title_uk": "Показник занижено",
+      "description_uk": "Вибрано показник на одиницю менший за потрібний.",
+      "related_skills": [
+        "math.skill.logarithm_definition"
+      ],
+      "status": "draft",
+      "source": "author-template",
+      "reviewed_at": null,
+      "example_uk": "Для $\\log_2 32$ правильний показник 5; 4 дає лише 16.",
+      "remediation_uk": "Підстав кандидат у степеневу рівність $a^c=b$."
+    },
+    {
+      "id": "misconception.math.log.too_large",
+      "title_uk": "Показник завищено",
+      "description_uk": "Вибрано показник на одиницю більший за потрібний.",
+      "related_skills": [
+        "math.skill.logarithm_definition"
+      ],
+      "status": "draft",
+      "source": "author-template",
+      "reviewed_at": null,
+      "example_uk": "Для $\\log_3 81$ показник 4, бо $3^4=81$, не 5.",
+      "remediation_uk": "Зістав степінь із точним аргументом без зсуву на одиницю."
+    },
+    {
+      "id": "misconception.math.log.extra_index",
+      "title_uk": "Зайвий показник",
+      "description_uk": "До добутку степенів додано зайву одиницю показника.",
+      "related_skills": [
+        "math.skill.logarithm_properties"
+      ],
+      "status": "draft",
+      "source": "author-template",
+      "reviewed_at": null,
+      "example_uk": "У $2^3\\cdot2^5$ показник добутку 8, а не 9.",
+      "remediation_uk": "Запиши показники окремо та додай рівно два значення."
+    },
+    {
+      "id": "misconception.math.log.omitted_index",
+      "title_uk": "Втрачений показник",
+      "description_uk": "Один показник степеня пропущено під час об’єднання множників.",
+      "related_skills": [
+        "math.skill.logarithm_properties"
+      ],
+      "status": "draft",
+      "source": "author-template",
+      "reviewed_at": null,
+      "example_uk": "У $2^3\\cdot2^5$ жоден показник не пропускають: результат має степінь 8.",
+      "remediation_uk": "Перед обчисленням випиши обидва показники й перевір кожен множник."
+    },
+    {
+      "id": "misconception.math.log.add_two",
+      "title_uk": "Зайві одиниці показника",
+      "description_uk": "Завищує сумарний показник під час об’єднання степенів.",
+      "related_skills": [
+        "math.skill.logarithm_properties"
+      ],
+      "status": "draft",
+      "source": "author-template",
+      "reviewed_at": null,
+      "example_uk": "Добуток $3^2\\cdot3^5=3^7$, а не $3^9$.",
+      "remediation_uk": "Об’єднуй лише наявні степені; не додавай зайвих множників."
+    },
+    {
+      "id": "misconception.math.exponential.one_too_large",
+      "title_uk": "Показник завищено",
+      "description_uk": "Збільшує шуканий показник на одиницю.",
+      "example_uk": "Для $2^x=16$ показник дорівнює 4, не 5.",
+      "remediation_uk": "Перевір кандидата піднесенням основи до степеня.",
+      "related_skills": [
+        "math.skill.exponential_equations"
+      ],
+      "status": "draft",
+      "source": "author-template",
+      "reviewed_at": null
+    },
+    {
+      "id": "misconception.math.exponential.one_too_small",
+      "title_uk": "Показник занижено",
+      "description_uk": "Зменшує шуканий показник на одиницю.",
+      "example_uk": "Для $3^x=81$ маємо $x=4$, а $3^3=27$.",
+      "remediation_uk": "Порівняй точне значення степеня з правою частиною.",
+      "related_skills": [
+        "math.skill.exponential_equations"
+      ],
+      "status": "draft",
+      "source": "author-template",
+      "reviewed_at": null
+    },
+    {
+      "id": "misconception.math.exponential.base_as_solution",
+      "title_uk": "Основу помножено на показник",
+      "description_uk": "Замість визначення показника множить основу на шукане значення.",
+      "example_uk": "Для $2^x=16$ шукаємо $x=4$, не $2\\cdot4=8$.",
+      "remediation_uk": "Перепиши праву частину як степінь з тією самою основою.",
+      "related_skills": [
+        "math.skill.exponential_equations"
+      ],
+      "status": "draft",
+      "source": "author-template",
+      "reviewed_at": null
+    },
+    {
+      "id": "misconception.math.exponential.negative_solution",
+      "title_uk": "Хибний знак показника",
+      "description_uk": "Вважає показник від’ємним попри аргумент більший за 1.",
+      "example_uk": "$2^{-4}=1/16$, тому це не може дорівнювати 16.",
+      "remediation_uk": "Пам’ятай: від’ємний показник дає обернене число.",
+      "related_skills": [
+        "math.skill.exponential_equations"
+      ],
+      "status": "draft",
+      "source": "author-template",
+      "reviewed_at": null
+    },
+    {
+      "id": "misconception.math.derivative.trig_constant_zero",
+      "title_uk": "Похідну сталої сплутано з похідною добутку",
+      "description_uk": "Бачить коефіцієнт перед sin і вважає весь вираз сталою функцією.",
+      "example_uk": "Для $f(x)=4\\sin x$ значення змінюється з $x$, тому похідна не є нулем.",
+      "remediation_uk": "Відокрем коефіцієнт від тригонометричної функції та диференціюй її.",
+      "related_skills": [
+        "math.skill.derivative_trigonometric"
+      ],
+      "status": "draft",
+      "source": "author-template",
+      "reviewed_at": null
+    },
+    {
+      "id": "misconception.math.derivative.trig_sign",
+      "title_uk": "Знак похідної синуса переплутано",
+      "description_uk": "Застосовує знак мінус від правила похідної косинуса до синуса.",
+      "example_uk": "$(\\sin x)'=\\cos x$, тоді як $(\\cos x)'=-\\sin x$.",
+      "remediation_uk": "Не перенось знак мінус між формулами похідних sin і cos.",
+      "related_skills": [
+        "math.skill.derivative_trigonometric"
+      ],
+      "status": "draft",
+      "source": "author-template",
+      "reviewed_at": null
+    },
+    {
+      "id": "misconception.math.derivative.trig_coefficient",
+      "title_uk": "Коефіцієнт перед функцією втрачено",
+      "description_uk": "Не переносить множник перед sin у похідну.",
+      "example_uk": "Для $5\\sin x$ похідна $5\\cos x$, множник 5 залишається.",
+      "remediation_uk": "Використовуй правило множника для похідної.",
+      "related_skills": [
+        "math.skill.derivative_trigonometric"
+      ],
+      "status": "draft",
+      "source": "author-template",
+      "reviewed_at": null
+    },
+    {
+      "id": "misconception.math.derivative.trig_value",
+      "title_uk": "Значення функції замість похідної",
+      "description_uk": "Підставляє точку у початкову функцію замість похідної.",
+      "example_uk": "Для $f(x)=3\\sin x$ маємо $f(0)=0$, але $f'(0)=3$.",
+      "remediation_uk": "Спершу продиференціюй, а лише потім підстав точку.",
+      "related_skills": [
+        "math.skill.derivative_trigonometric"
+      ],
+      "status": "draft",
+      "source": "author-template",
+      "reviewed_at": null
+    },
+    {
+      "id": "misconception.math.combinatorics.sum_instead_product",
+      "title_uk": "sum instead product",
+      "description_uk": "Додано кількість варіантів замість множення послідовних кроків.",
+      "example_uk": "Перевір формулу й умову задачі.",
+      "remediation_uk": "Спочатку визнач, чи важливий порядок і чи є кроки послідовними.",
+      "related_skills": [
+        "math.skill.combinatorics_sum_product"
+      ],
+      "status": "draft",
+      "reviewed_at": null
+    },
+    {
+      "id": "misconception.math.combinatorics.product_instead_sum",
+      "title_uk": "product instead sum",
+      "description_uk": "Перемножено взаємовиключні випадки замість додавання.",
+      "example_uk": "Перевір формулу й умову задачі.",
+      "remediation_uk": "Спочатку визнач, чи важливий порядок і чи є кроки послідовними.",
+      "related_skills": [
+        "math.skill.combinatorics_sum_product"
+      ],
+      "status": "draft",
+      "reviewed_at": null
+    },
+    {
+      "id": "misconception.math.combinatorics.ignore_first_group",
+      "title_uk": "ignore first group",
+      "description_uk": "Враховано лише один етап послідовного вибору.",
+      "example_uk": "Перевір формулу й умову задачі.",
+      "remediation_uk": "Спочатку визнач, чи важливий порядок і чи є кроки послідовними.",
+      "related_skills": [
+        "math.skill.combinatorics_sum_product"
+      ],
+      "status": "draft",
+      "reviewed_at": null
+    },
+    {
+      "id": "misconception.math.combinatorics.ignore_second_group",
+      "title_uk": "ignore second group",
+      "description_uk": "Враховано лише другий етап послідовного вибору.",
+      "example_uk": "Перевір формулу й умову задачі.",
+      "remediation_uk": "Спочатку визнач, чи важливий порядок і чи є кроки послідовними.",
+      "related_skills": [
+        "math.skill.combinatorics_sum_product"
+      ],
+      "status": "draft",
+      "reviewed_at": null
+    },
+    {
+      "id": "misconception.math.combinatorics.wrong_factorial",
+      "title_uk": "wrong factorial",
+      "description_uk": "Застосовано факторіал до кількості, яку не треба впорядковувати.",
+      "example_uk": "Перевір формулу й умову задачі.",
+      "remediation_uk": "Спочатку визнач, чи важливий порядок і чи є кроки послідовними.",
+      "related_skills": [
+        "math.skill.permutations_arrangements"
+      ],
+      "status": "draft",
+      "reviewed_at": null
+    },
+    {
+      "id": "misconception.math.combinatorics.order_ignored",
+      "title_uk": "order ignored",
+      "description_uk": "Проігноровано порядок у розміщенні.",
+      "example_uk": "Перевір формулу й умову задачі.",
+      "remediation_uk": "Спочатку визнач, чи важливий порядок і чи є кроки послідовними.",
+      "related_skills": [
+        "math.skill.permutations_arrangements"
+      ],
+      "status": "draft",
+      "reviewed_at": null
+    },
+    {
+      "id": "misconception.math.combinatorics.order_added",
+      "title_uk": "order added",
+      "description_uk": "Враховано порядок у сполученні, хоча він не створює нового вибору.",
+      "example_uk": "Перевір формулу й умову задачі.",
+      "remediation_uk": "Спочатку визнач, чи важливий порядок і чи є кроки послідовними.",
+      "related_skills": [
+        "math.skill.combinations"
+      ],
+      "status": "draft",
+      "reviewed_at": null
+    },
+    {
+      "id": "misconception.math.combinatorics.off_by_one_comb",
+      "title_uk": "off by one comb",
+      "description_uk": "У формулі сполучень змінено один із множників.",
+      "example_uk": "Перевір формулу й умову задачі.",
+      "remediation_uk": "Спочатку визнач, чи важливий порядок і чи є кроки послідовними.",
+      "related_skills": [
+        "math.skill.combinations"
+      ],
+      "status": "draft",
+      "reviewed_at": null
+    },
+    {
+      "id": "misconception.math.combinatorics.product_off_by_one",
+      "title_uk": "Зайва одиниця в добутку",
+      "description_uk": "До результату послідовного вибору додано одиницю без підстави.",
+      "example_uk": "У добутку a·b не додають 1.",
+      "remediation_uk": "Перевір кожен етап вибору окремо.",
+      "related_skills": [
+        "math.skill.combinatorics_sum_product"
+      ],
+      "status": "draft",
+      "reviewed_at": null
+    }
+  ],
+  "templates": [
+    {
+      "id": "tpl.math.linear.ax_b_c",
+      "topic": "math.linear_equations",
+      "skills": [
+        "math.skill.linear_transposition",
+        "math.skill.linear_division",
+        "math.skill.linear_inverse"
+      ],
+      "type": "single_choice",
+      "difficulty_hint": "base",
+      "stem_uk": "Розв’яжіть рівняння ${a}x + {b} = {c}$.",
+      "params": {
+        "a": {
+          "int": [
+            2,
+            7
+          ]
+        },
+        "x": {
+          "int": [
+            -6,
+            6
+          ]
+        },
+        "b": {
+          "int": [
+            1,
+            10
+          ]
+        }
+      },
+      "derived": {
+        "c": "a*x+b"
+      },
+      "answer_expr": "x",
+      "distractors": [
+        {
+          "expr": "(c+b)/a",
+          "misconception_id": "misconception.math.sign_on_transpose",
+          "note_uk": "Значення {wrong_answer} з’являється, якщо замість віднімання {b} помилково додати {b}: знак доданка при перенесенні змінюється."
+        },
+        {
+          "expr": "c/a-b",
+          "misconception_id": "misconception.math.partial_division",
+          "note_uk": "Значення {wrong_answer} виходить, якщо спершу поділити праву частину на {a}, а потім відняти {b}; спочатку треба відняти {b}, а тоді поділити весь результат на {a}."
+        },
+        {
+          "expr": "(c-b)*a",
+          "misconception_id": "misconception.math.inverse_operation",
+          "note_uk": "Значення {wrong_answer} виходить, якщо після віднімання {b} помножити на коефіцієнт {a}; для знаходження x потрібно поділити на {a}."
+        }
+      ],
+      "verify": "linear_ax_plus_b",
+      "integer_answer": true,
+      "diagnostic_ok": true,
+      "explanation_uk": "Спершу відніми ${b}$ з обох частин, потім поділи на ${a}$. Отримуємо $x = {answer}$.",
+      "hint_uk": "Ізолюй доданок із $x$ двома оберненими діями.",
+      "error_type": "math.equation_steps",
+      "status": "draft",
+      "source": "author-template"
+    },
+    {
+      "id": "tpl.math.linear.a_x_plus_b",
+      "topic": "math.linear_equations",
+      "skills": [
+        "math.skill.linear_transposition",
+        "math.skill.linear_division",
+        "math.skill.linear_distributive"
+      ],
+      "type": "single_choice",
+      "difficulty_hint": "base",
+      "stem_uk": "Розв’яжіть рівняння ${a}(x + {b}) = {c}$.",
+      "params": {
+        "a": {
+          "int": [
+            2,
+            6
+          ]
+        },
+        "x": {
+          "int": [
+            -6,
+            6
+          ]
+        },
+        "b": {
+          "int": [
+            1,
+            8
+          ]
+        }
+      },
+      "derived": {
+        "c": "a*(x+b)"
+      },
+      "answer_expr": "c/a-b",
+      "distractors": [
+        {
+          "expr": "c/a+b",
+          "misconception_id": "misconception.math.sign_on_transpose",
+      "note_uk": "Значення {wrong_answer} виходить, якщо після ділення на {a} додати {b}; після ділення потрібно відняти {b}."
+        },
+        {
+          "expr": "c/a",
+          "misconception_id": "misconception.math.forgot_offset",
+      "note_uk": "Значення {wrong_answer} — це результат ділення правої частини {c} на {a}; після цього ще потрібно відняти {b}."
+        },
+        {
+          "expr": "c-a*b",
+          "misconception_id": "misconception.math.linear_omitted_division",
+      "note_uk": "Значення {wrong_answer} дістаємо, якщо від {c} відняти добуток {a}·{b}, але пропустити ділення на {a}. Спочатку поділи обидві частини на {a}."
+        }
+      ],
+      "verify": "linear_a_times_x_plus_b",
+      "integer_answer": true,
+      "diagnostic_ok": true,
+      "explanation_uk": "Поділи обидві частини на ${a}$, потім відніми ${b}$. Отримуємо $x = {answer}$.",
+      "hint_uk": "Спочатку прибери множник перед дужками.",
+      "error_type": "math.equation_steps",
+      "status": "draft",
+      "source": "author-template"
+    },
+    {
+      "id": "tpl.math.functions.evaluate_linear",
+      "topic": "math.functions",
+      "skills": [
+        "math.skill.function_evaluation"
+      ],
+      "type": "single_choice",
+      "difficulty_hint": "base",
+      "stem_uk": "Для функції $f(x) = {m}x + {b}$ знайдіть $f({x})$.",
+      "params": {
+        "m": {
+          "int": [
+            2,
+            7
+          ]
+        },
+        "x": {
+          "int": [
+            2,
+            9
+          ]
+        },
+        "b": {
+          "int": [
+            1,
+            12
+          ]
+        }
+      },
+      "derived": {},
+      "answer_expr": "m*x+b",
+      "distractors": [
+        {
+          "expr": "m*x",
+          "misconception_id": "misconception.math.forgot_offset",
+          "note_uk": "Якщо пропустити вільний член, добуток ${m}·{x}={wrong_answer}$; у формулі потрібно ще додати {b}, тож $f({x})={answer}$."
+        },
+        {
+          "expr": "m*(x+b)",
+          "misconception_id": "misconception.math.wrong_distribution",
+          "note_uk": "Якщо помилково помножити коефіцієнт і на аргумент, і на вільний член, отримаємо ${m}·({x}+{b})={wrong_answer}$ замість заданої формули; правильне значення $f({x})={answer}$."
+        },
+        {
+          "expr": "m*x-b",
+          "misconception_id": "misconception.math.sign_of_constant",
+          "note_uk": "Якщо відняти вільний член, вийде ${m}·{x}−{b}={wrong_answer}$; у формулі його додають, тому $f({x})={answer}$."
+        }
+      ],
+      "verify": "linear_function",
+      "integer_answer": true,
+      "diagnostic_ok": true,
+      "explanation_uk": "Підстав $x$ у формулу: $f({x}) = {m}\\cdot{x} + {b} = {answer}$.",
+      "hint_uk": "Підстав аргумент замість x і виконай множення перед додаванням.",
+      "error_type": "math.function_representation",
+      "status": "draft",
+      "source": "author-template"
+    },
+    {
+      "id": "tpl.math.functions.slope",
+      "topic": "math.functions",
+      "skills": [
+        "math.skill.slope"
+      ],
+      "type": "single_choice",
+      "difficulty_hint": "base",
+      "stem_uk": "Пряма проходить через точки $({x1}; {y1})$ і $({x2}; {y2})$. Знайдіть її кутовий коефіцієнт.",
+      "params": {
+        "x1": {
+          "int": [
+            1,
+            5
+          ]
+        },
+        "dx": {
+          "int": [
+            2,
+            6
+          ]
+        },
+        "y1": {
+          "int": [
+            -8,
+            8
+          ]
+        },
+        "m": {
+          "int": [
+            2,
+            6
+          ]
+        }
+      },
+      "derived": {
+        "x2": "x1+dx",
+        "y2": "y1+m*dx",
+        "dy": "y2-y1"
+      },
+      "answer_expr": "(y2-y1)/(x2-x1)",
+      "distractors": [
+        {
+          "expr": "(x2-x1)/(y2-y1)",
+          "misconception_id": "misconception.math.slope_reciprocal",
+          "note_uk": "Якщо поділити приріст абсциси на приріст ординати, для цих точок вийде $\\dfrac{ {{{x2}}}−{{{x1}}} }{ {{{y2}}}−{{{y1}}} } = {wrong_answer}$. Для нахилу потрібне відношення приросту y до приросту x."
+        },
+        {
+          "expr": "(y2+y1)/(x2-x1)",
+          "misconception_id": "misconception.math.slope_wrong_coordinates",
+          "note_uk": "Якщо додати ординати, маємо $\\dfrac{ {{{y2}}}+{{{y1}}} }{ {{{x2}}}−{{{x1}}} } = {wrong_answer}$. У чисельнику треба знайти зміну ординати: {{{y2}}}−{{{y1}}}."
+        },
+        {
+          "expr": "(y2-y1)/(x2+x1)",
+          "misconception_id": "misconception.math.slope_add_x_coordinates",
+          "note_uk": "Якщо скласти абсциси замість обчислити їх різницю, отримаємо $\\dfrac{ {{{y2}}}−{{{y1}}} }{ {{{x2}}}+{{{x1}}} } = {wrong_answer}$. Знаменник має бути {{{x2}}}−{{{x1}}}."
+        }
+      ],
+      "verify": "slope",
+      "integer_answer": false,
+      "diagnostic_ok": true,
+      "explanation_uk": "Для точок $({{{x1}}};{{{y1}}})$ і $({{{x2}}};{{{y2}}})$ зміна ординати дорівнює {{{y2}}}−{{{y1}}}={{{dy}}}, а зміна абсциси — {{{x2}}}−{{{x1}}}={{{dx}}}. Тому $k = \\dfrac{ {{{y2}}}−{{{y1}}} }{ {{{x2}}}−{{{x1}}} } = \\dfrac{ {{{dy}}} }{ {{{dx}}} } = {answer}$.",
+      "hint_uk": "Поділи зміну ординати на зміну абсциси.",
+      "error_type": "math.function_representation",
+      "status": "draft",
+      "source": "author-template"
+    },
+    {
+      "id": "tpl.math.geometry.triangle_angle",
+      "topic": "math.geometry",
+      "skills": [
+        "math.skill.triangle_angles",
+        "math.skill.geometry_model"
+      ],
+      "type": "single_choice",
+      "difficulty_hint": "base",
+      "stem_uk": "Два кути трикутника дорівнюють ${a}°$ і ${b}°$. Знайдіть третій кут.",
+      "params": {
+        "a": {
+          "int": [
+            20,
+            75
+          ]
+        },
+        "b": {
+          "int": [
+            20,
+            75
+          ]
+        }
+      },
+      "derived": {},
+      "answer_expr": "180-a-b",
+      "distractors": [
+        {
+          "expr": "a+b",
+          "misconception_id": "misconception.math.angle_sum_without_180",
+          "note_uk": "Якщо лише скласти задані кути, отримаємо ${{{a}}}°+{{{b}}}°={wrong_answer}°$ — їхню суму, а не третій кут."
+        },
+        {
+          "expr": "180-a+b",
+          "misconception_id": "misconception.math.angle_add_instead_subtract",
+          "note_uk": "Якщо замість того, щоб відняти другий кут, його додати, вийде $180°−{{{a}}}°+{{{b}}}°={wrong_answer}°$. Щоб знайти третій кут, від 180° віднімаємо обидва задані."
+        },
+        {
+          "expr": "180-a",
+          "misconception_id": "misconception.math.angle_omitted_second",
+          "note_uk": "Якщо пропустити другий заданий кут, маємо $180°−{{{a}}}°={wrong_answer}°$ замість $180°−{{{a}}}°−{{{b}}}°$."
+        }
+      ],
+      "verify": "triangle_angle",
+      "integer_answer": true,
+      "diagnostic_ok": true,
+      "explanation_uk": "Сума кутів трикутника — $180°$. Третій кут: $180° - {a}° - {b}° = {answer}°$.",
+      "hint_uk": "Відніми від 180° обидва відомі кути.",
+      "error_type": "math.geometry_model",
+      "status": "draft",
+      "source": "author-template"
+    },
+    {
+      "id": "tpl.math.geometry.rectangle_perimeter",
+      "topic": "math.geometry",
+      "skills": [
+        "math.skill.rectangle_measure",
+        "math.skill.geometry_model"
+      ],
+      "type": "single_choice",
+      "difficulty_hint": "base",
+      "stem_uk": "Сторони прямокутника дорівнюють ${a}$ см і ${b}$ см. Знайдіть периметр.",
+      "params": {
+        "a": {
+          "int": [
+            2,
+            12
+          ]
+        },
+        "b": {
+          "int": [
+            2,
+            12
+          ]
+        }
+      },
+      "derived": {},
+      "answer_expr": "2*(a+b)",
+      "distractors": [
+        {
+          "expr": "a*b",
+          "misconception_id": "misconception.math.area_as_perimeter",
+          "note_uk": "Добуток сторін ${{a}}·{{b}}={wrong_answer}$ дає площу; периметр за формулою $2({a}+{b})$ дорівнює {answer} см."
+        },
+        {
+          "expr": "a+b",
+          "misconception_id": "misconception.math.half_perimeter",
+          "note_uk": "Сума ${{a}}+{{b}}={wrong_answer}$ враховує лише одну пару сторін; треба подвоїти її, тому $P=2({a}+{b})={answer}$ см."
+        },
+        {
+          "expr": "2*a*b",
+          "misconception_id": "misconception.math.doubled_area_for_perimeter",
+          "note_uk": "Подвоєна площа $2·{a}·{b}={wrong_answer}$ має квадратні, а не лінійні одиниці; потрібний периметр $2({a}+{b})={answer}$ см."
+        }
+      ],
+      "verify": "rectangle_perimeter",
+      "integer_answer": true,
+      "diagnostic_ok": true,
+      "explanation_uk": "Периметр — сума чотирьох сторін: $2({a}+{b}) = {answer}$ см.",
+      "hint_uk": "Склади довжини всіх чотирьох сторін.",
+      "error_type": "math.geometry_model",
+      "status": "draft",
+      "source": "author-template"
+    },
+    {
+      "id": "tpl.math.solids.cube_volume",
+      "topic": "math.solids",
+      "skills": [
+        "math.skill.cube_volume",
+        "math.skill.solid_units"
+      ],
+      "type": "single_choice",
+      "difficulty_hint": "base",
+      "stem_uk": "Ребро куба дорівнює ${a}$ см. Знайдіть його об’єм.",
+      "params": {
+        "a": {
+          "int": [
+            2,
+            12
+          ]
+        }
+      },
+      "derived": {},
+      "answer_expr": "a**3",
+      "distractors": [
+        {
+          "expr": "6*a**2",
+          "misconception_id": "misconception.math.cube_surface_as_volume",
+          "note_uk": "Формула $6·{a}^2={wrong_answer}$ дає площу поверхні у см²; об’єм куба $({a})^3={answer}$ см³."
+        },
+        {
+          "expr": "a**2",
+          "misconception_id": "misconception.math.cube_square_as_volume",
+          "note_uk": "Квадрат ребра ${a}^2={wrong_answer}$ описує площу грані; для об’єму потрібен куб ребра $({a})^3={answer}$."
+        },
+        {
+          "expr": "2*a**3",
+          "misconception_id": "misconception.math.cube_volume_doubled",
+          "note_uk": "Зайвий множник 2 дає $2·{a}^3={wrong_answer}$ замість об’єму $({a})^3={answer}$ см³."
+        }
+      ],
+      "verify": "cube_volume",
+      "integer_answer": true,
+      "diagnostic_ok": true,
+      "explanation_uk": "Об’єм куба: $V = {a}^3 = {a}\\cdot{a}\\cdot{a} = {answer}$ см³.",
+      "hint_uk": "Об’єм враховує три виміри куба.",
+      "error_type": "math.geometry_model",
+      "status": "draft",
+      "source": "author-template"
+    },
+    {
+      "id": "tpl.math.solids.box_volume",
+      "topic": "math.solids",
+      "skills": [
+        "math.skill.box_volume",
+        "math.skill.solid_units"
+      ],
+      "type": "single_choice",
+      "difficulty_hint": "base",
+      "stem_uk": "Виміри прямокутного паралелепіпеда — ${a}$ см, ${b}$ см і ${c}$ см. Знайдіть об’єм.",
+      "params": {
+        "a": {
+          "int": [
+            2,
+            8
+          ]
+        },
+        "b": {
+          "int": [
+            3,
+            9
+          ]
+        },
+        "c": {
+          "int": [
+            4,
+            10
+          ]
+        }
+      },
+      "derived": {},
+      "answer_expr": "a*b*c",
+      "distractors": [
+        {
+          "expr": "2*(a*b+a*c+b*c)",
+          "misconception_id": "misconception.math.volume_as_surface",
+          "note_uk": "Сума площ шести граней $2({a}·{b}+{a}·{c}+{b}·{c})={wrong_answer}$ см² не є об’ємом; правильний добуток вимірів — {answer} см³."
+        },
+        {
+          "expr": "a*b",
+          "misconception_id": "misconception.math.omitted_dimension",
+          "note_uk": "Площа основи ${{a}}·{{b}}={wrong_answer}$ см² пропускає висоту {c} см; об’єм дорівнює {answer} см³."
+        },
+        {
+          "expr": "a*b+a*c",
+          "misconception_id": "misconception.math.partial_surface_as_volume",
+          "note_uk": "Сума площ двох граней ${{a}}·{{b}}+{{a}}·{{c}}={wrong_answer}$ см² має не ті одиниці; для об’єму множимо всі три виміри й отримуємо {answer} см³."
+        }
+      ],
+      "verify": "box_volume",
+      "integer_answer": true,
+      "diagnostic_ok": true,
+      "explanation_uk": "Об’єм: $V = {a}\\cdot{b}\\cdot{c} = {answer}$ см³.",
+      "hint_uk": "Перемнож три виміри.",
+      "error_type": "math.geometry_model",
+      "status": "draft",
+      "source": "author-template"
+    },
+    {
+      "id": "tpl.math.numbers.percent",
+      "topic": "math.numbers",
+      "skills": [
+        "math.skill.percent",
+        "math.skill.number_representation"
+      ],
+      "type": "single_choice",
+      "difficulty_hint": "base",
+      "stem_uk": "Знайдіть ${percent}\\%$ від числа ${n}$.",
+      "params": {
+        "percent": {
+          "values": [
+            10,
+            15,
+            20,
+            25,
+            30,
+            40,
+            50,
+            60,
+            75,
+            80
+          ]
+        },
+        "n": {
+          "int": [
+            40,
+            400
+          ]
+        }
+      },
+      "derived": {
+        "percent_plus_one": "percent+1",
+        "complement_percent": "100-percent"
+      },
+      "answer_expr": "percent*n/100",
+      "distractors": [
+        {
+          "expr": "((100-percent)*n)/100",
+          "misconception_id": "misconception.math.percent_complement",
+          "note_uk": "Обчислено доповнення: $100-{percent}={complement_percent}$%, а не задані {percent}%; тому вийшло {wrong_answer} замість шуканої частини."
+        },
+        {
+          "expr": "n*(percent+1)/100",
+          "misconception_id": "misconception.math.percent_off_by_one_point",
+          "note_uk": "Використано {percent}+1={percent_plus_one}% замість {percent}%; через це результат {wrong_answer} завищений."
+        },
+        {
+          "expr": "n+percent",
+          "misconception_id": "misconception.math.percent_added_to_base",
+          "note_uk": "Дія {n}+{percent}={wrong_answer} додає число відсотків до основи, хоча потрібно знайти частину від {n}."
+        }
+      ],
+      "verify": "percent",
+      "integer_answer": false,
+      "diagnostic_ok": true,
+      "explanation_uk": "Переведи відсоток у дріб: ${percent}\\% = \\dfrac{{{percent}}}{100}$. Тоді ${n}\\cdot\\dfrac{{{percent}}}{100} = {answer}$.",
+      "hint_uk": "Перетвори відсоток на дріб зі знаменником 100.",
+      "error_type": "math.number_reasoning",
+      "status": "draft",
+      "source": "author-template"
+    },
+    {
+      "id": "tpl.math.numbers.fraction_add",
+      "topic": "math.numbers",
+      "skills": [
+        "math.skill.fraction_operations",
+        "math.skill.number_representation"
+      ],
+      "type": "single_choice",
+      "difficulty_hint": "base",
+      "stem_uk": "Обчисліть $\\dfrac{ {{{a}}} }{ {{{b}}} } + \\dfrac{ {{{c}}} }{ {{{d}}} }$.",
+      "params": {
+        "a": {
+          "int": [
+            1,
+            8
+          ]
+        },
+        "b": {
+          "int": [
+            2,
+            9
+          ]
+        },
+        "c": {
+          "int": [
+            1,
+            8
+          ]
+        },
+        "d": {
+          "int": [
+            2,
+            9
+          ]
+        }
+      },
+      "derived": {
+        "common_denominator": {
+          "lcm": ["b", "d"]
+        },
+        "left_multiplier": "common_denominator/b",
+        "right_multiplier": "common_denominator/d",
+        "ad": "a*left_multiplier",
+        "cb": "c*right_multiplier",
+        "numerator": "ad+cb"
+      },
+      "answer_expr": "a/b+c/d",
+      "distractors": [
+        {
+          "expr": "(a+c)/(b+d)",
+          "misconception_id": "misconception.math.fraction_add_denominators",
+          "note_uk": "Якщо додати чисельники й знаменники, вийде $\\dfrac{ {{{a}}}+{{{c}}} }{ {{{b}}}+{{{d}}} }={wrong_answer}$; знаменники спершу треба звести до спільного, а не додавати."
+        },
+        {
+          "expr": "a/b-c/d",
+          "misconception_id": "misconception.math.fraction_subtract",
+          "note_uk": "Заміна додавання на віднімання дає $\\dfrac{{{a}}}{{{b}}}−\\dfrac{{{c}}}{{{d}}}={wrong_answer}$; у виразі задана сума."
+        },
+        {
+          "expr": "(a+c)/(b*d)",
+          "misconception_id": "misconception.math.fraction_denominators_multiplied",
+          "note_uk": "Якщо додати чисельники, а знаменники просто перемножити, маємо $\\dfrac{ {{{a}}}+{{{c}}} }{ {{{b}}}·{{{d}}} }={wrong_answer}$; для спільного знаменника чисельники теж потрібно домножити."
+        }
+      ],
+      "verify": "fraction_add",
+      "integer_answer": false,
+      "diagnostic_ok": true,
+      "explanation_uk": "Спільний знаменник — найменше спільне кратне {b} і {d}: {common_denominator}. Домножуємо перший чисельник на {left_multiplier}, другий — на {right_multiplier}: ${a}\\cdot{left_multiplier}={ad}$ і ${c}\\cdot{right_multiplier}={cb}$. Тоді $\\dfrac{ {{{a}}} }{ {{{b}}} }+\\dfrac{ {{{c}}} }{ {{{d}}} }=\\dfrac{ {{{ad}}} }{ {{{common_denominator}}} }+\\dfrac{ {{{cb}}} }{ {{{common_denominator}}} }=\\dfrac{ {{{numerator}}} }{ {{{common_denominator}}} }={answer}$.",
+      "hint_uk": "Знаменники не додають: спершу знайди спільний знаменник.",
+      "error_type": "math.number_reasoning",
+      "status": "draft",
+      "source": "author-template"
+    },
+    {
+      "id": "tpl.math.quadratic.vieta_sum",
+      "topic": "math.quadratic_equations",
+      "skills": [
+        "math.skill.vieta_sum",
+        "math.skill.vieta_sign",
+        "math.skill.quadratic_factorization"
+      ],
+      "type": "single_choice",
+      "difficulty_hint": "base",
+      "stem_uk": "Квадратне рівняння має вигляд $x^2 - {s}x + {p}=0$. Знайдіть суму коренів.",
+      "params": {
+        "r1": {
+          "int": [
+            1,
+            9
+          ]
+        },
+        "r2": {
+          "int": [
+            1,
+            9
+          ]
+        }
+      },
+      "derived": {
+        "s": "r1+r2",
+        "p": "r1*r2"
+      },
+      "answer_expr": "s",
+      "distractors": [
+        {
+          "expr": "r1*r2",
+          "misconception_id": "misconception.math.vieta_sum_as_product",
+          "note_uk": "Добуток коренів ${r1}\\cdot{r2}={wrong_answer}$; за теоремою Вієта сума дорівнює ${r1}+{r2}={answer}$."
+        },
+        {
+          "expr": "-(r1+r2)",
+          "misconception_id": "misconception.math.vieta_sign",
+          "note_uk": "Якщо взяти протилежне значення, $-({r1}+{r2})={wrong_answer}$; шукають суму ${r1}+{r2}={answer}$ без зміни знака."
+        },
+        {
+          "expr": "r1-r2",
+          "misconception_id": "misconception.math.vieta_sum_as_difference",
+          "note_uk": "Різниця коренів ${r1}-{r2}={wrong_answer}$ не є їхньою сумою ${r1}+{r2}={answer}$."
+        }
+      ],
+      "verify": "vieta_sum",
+      "integer_answer": true,
+      "diagnostic_ok": true,
+      "explanation_uk": "За теоремою Вієта сума коренів дорівнює коефіцієнту при $x$ із протилежним знаком: $-(-{s})={s}$. Тут корені {r1} і {r2}, тому їхня сума ${r1}+{r2}={answer}$, а добуток ${r1}\\cdot{r2}={p}$ підтверджує вільний член рівняння.",
+      "hint_uk": "У цьому формулюванні можна безпосередньо додати два корені.",
+      "error_type": "math.equation_steps",
+      "status": "draft",
+      "source": "author-template"
+    },
+    {
+      "id": "tpl.math.quadratic.vieta_product",
+      "topic": "math.quadratic_equations",
+      "skills": [
+        "math.skill.vieta_product",
+        "math.skill.quadratic_factorization",
+        "math.skill.vieta_sign"
+      ],
+      "type": "single_choice",
+      "difficulty_hint": "base",
+      "stem_uk": "Квадратне рівняння має вигляд $x^2 - {s}x + {p}=0$. Знайдіть добуток коренів.",
+      "params": {
+        "r1": {
+          "int": [
+            1,
+            9
+          ]
+        },
+        "r2": {
+          "int": [
+            1,
+            9
+          ]
+        }
+      },
+      "derived": {
+        "s": "r1+r2",
+        "p": "r1*r2"
+      },
+      "answer_expr": "p",
+      "distractors": [
+        {
+          "expr": "r1+r2",
+          "misconception_id": "misconception.math.vieta_product_as_sum",
+          "note_uk": "Сума коренів ${r1}+{r2}={wrong_answer}$ не є добутком; потрібне множення ${r1}\\cdot{r2}={answer}$."
+        },
+        {
+          "expr": "-(r1*r2)",
+          "misconception_id": "misconception.math.vieta_sign",
+          "note_uk": "Зайва зміна знака дає $-({r1}\\cdot{r2})={wrong_answer}$; у цьому рівнянні добуток коренів додатний: ${r1}\\cdot{r2}={answer}$."
+        },
+        {
+          "expr": "r1**2+r2**2",
+          "misconception_id": "misconception.math.vieta_product_as_sum_of_squares",
+          "note_uk": "Сума квадратів ${r1}^2+{r2}^2={wrong_answer}$ відрізняється від добутку ${r1}\\cdot{r2}={answer}$."
+        }
+      ],
+      "verify": "vieta_product",
+      "integer_answer": true,
+      "diagnostic_ok": true,
+      "explanation_uk": "За теоремою Вієта добуток коренів дорівнює вільному члену. Тут корені {r1} і {r2}, тому ${r1}\\cdot{r2}={answer}$, що збігається з вільним членом ${p}$. Перевірка суми: ${r1}+{r2}={s}$, як вимагає коефіцієнт при $x$ із протилежним знаком.",
+      "hint_uk": "Помнож корені, не додавай їх.",
+      "error_type": "math.equation_steps",
+      "status": "draft",
+      "source": "author-template"
+    },
+    {
+      "id": "tpl.math.progressions.nth_term",
+      "topic": "math.progressions",
+      "skills": [
+        "math.skill.progression_term",
+        "math.skill.progression_identification"
+      ],
+      "type": "single_choice",
+      "difficulty_hint": "base",
+      "stem_uk": "Арифметична прогресія має перший член ${a1}$ і різницю ${d}$. Знайдіть ${n}$-й член.",
+      "params": {
+        "a1": {
+          "int": [
+            -10,
+            15
+          ]
+        },
+        "d": {
+          "int": [
+            2,
+            9
+          ]
+        },
+        "n": {
+          "int": [
+            3,
+            15
+          ]
+        }
+      },
+      "derived": {},
+      "answer_expr": "a1+(n-1)*d",
+      "distractors": [
+        {
+          "expr": "a1+n*d",
+          "misconception_id": "misconception.math.progression_n_d",
+          "note_uk": "Якщо взяти {n} кроків замість {n}-1, вийде ${a1}+{n}\\cdot{d}={wrong_answer}$; від першого до {n}-го члена лише {n}-1 кроків."
+        },
+        {
+          "expr": "a1+(n+1)*d",
+          "misconception_id": "misconception.math.progression_extra_step",
+          "note_uk": "Зайвий крок дає ${a1}+({n}+1)\\cdot{d}={wrong_answer}$; правильна формула використовує ${n}-1$ кроків."
+        },
+        {
+          "expr": "a1*(n-1)*d",
+          "misconception_id": "misconception.math.progression_multiply_first_term",
+          "note_uk": "Якщо приріст помилково помножити на перший член, отримаємо ${a1}\\cdot({n}-1)\\cdot{d}={wrong_answer}$; приріст потрібно додавати до {a1}."
+        }
+      ],
+      "verify": "progression_term",
+      "integer_answer": true,
+      "diagnostic_ok": true,
+      "explanation_uk": "Формула n-го члена: $a_n = a_1 + (n-1)d = {a1} + ({n}-1)\\cdot{d} = {answer}$.",
+      "hint_uk": "Від першого до n-го члена — $n-1$ кроків.",
+      "error_type": "math.number_reasoning",
+      "status": "draft",
+      "source": "author-template"
+    },
+    {
+      "id": "tpl.math.progressions.sum",
+      "topic": "math.progressions",
+      "skills": [
+        "math.skill.progression_sum",
+        "math.skill.progression_identification"
+      ],
+      "type": "single_choice",
+      "difficulty_hint": "base",
+      "stem_uk": "Перший і останній члени арифметичної прогресії дорівнюють ${a1}$ та ${an}$. У прогресії ${n}$ членів. Знайдіть суму.",
+      "params": {
+        "a1": {
+          "values": [
+            3,
+            6,
+            9,
+            12,
+            15,
+            18
+          ]
+        },
+        "d": {
+          "int": [
+            2,
+            7
+          ]
+        },
+        "n": {
+          "int": [
+            3,
+            12
+          ]
+        }
+      },
+      "derived": {
+        "an": "a1+(n-1)*d"
+      },
+      "answer_expr": "n*(a1+an)/2",
+      "distractors": [
+        {
+          "expr": "n*(a1+an)",
+          "misconception_id": "misconception.math.progression_sum_half",
+          "note_uk": "Без ділення на два маємо ${n}({a1}+{an})={wrong_answer}$, тобто подвійну суму; формула містить середнє крайніх членів."
+        },
+        {
+          "expr": "(a1+an)/2",
+          "misconception_id": "misconception.math.mean_wrong_divisor",
+          "note_uk": "Середнє крайніх членів $\\dfrac{ {a1}+{an} }{2}={wrong_answer}$ — це лише середній член; суму потрібно помножити ще на {n}."
+        },
+        {
+          "expr": "n*(an-a1)/2",
+          "misconception_id": "misconception.math.progression_sum_difference",
+          "note_uk": "Підміна суми різницею дає $\\dfrac{{n}({an}-{a1})}{2}={wrong_answer}$; потрібна сума крайніх членів ${a1}+{an}$."
+        }
+      ],
+      "verify": "progression_sum",
+      "integer_answer": false,
+      "diagnostic_ok": true,
+      "explanation_uk": "Застосовуємо формулу суми: $S_n = \\dfrac{{{n}}(a_1+a_n)}{2} = \\dfrac{{{n}}({a1}+{an})}{2} = {answer}$.",
+      "hint_uk": "Кількість членів помнож на середнє арифметичне крайніх.",
+      "error_type": "math.number_reasoning",
+      "status": "draft",
+      "source": "author-template"
+    },
+    {
+      "id": "tpl.math.probability.independent",
+      "topic": "math.probability",
+      "skills": [
+        "math.skill.independent_events",
+        "math.skill.probability_basics"
+      ],
+      "type": "single_choice",
+      "difficulty_hint": "base",
+      "stem_uk": "Ймовірності двох незалежних подій дорівнюють $\\dfrac{{{a}}}{{{b}}}$ і $\\dfrac{{{c}}}{{{d}}}$. Знайдіть ймовірність їх одночасної появи.",
+      "params": {
+        "a": {
+          "int": [
+            1,
+            4
+          ]
+        },
+        "b": {
+          "int": [
+            2,
+            5
+          ]
+        },
+        "c": {
+          "int": [
+            1,
+            4
+          ]
+        },
+        "d": {
+          "int": [
+            2,
+            5
+          ]
+        }
+      },
+      "derived": {
+        "numerator": "a*c",
+        "denominator": "b*d"
+      },
+      "answer_expr": "a*c/(b*d)",
+      "distractors": [
+        {
+          "expr": "a/b+c/d",
+          "misconception_id": "misconception.math.probability_add_independent",
+          "note_uk": "Якщо додати ймовірності, отримаємо $\\dfrac{ {{{a}}} }{ {{{b}}} }+\\dfrac{ {{{c}}} }{ {{{d}}} }={wrong_answer}$; для двох незалежних подій потрібен добуток."
+        },
+        {
+          "expr": "(a+c)/(b*d)",
+          "misconception_id": "misconception.math.probability_add_numerators",
+          "note_uk": "Додавання чисельників дає $\\dfrac{ {{{a}}}+{{{c}}} }{ {{{b}}}·{{{d}}} }={wrong_answer}$; потрібно перемножити і чисельники, і знаменники."
+        },
+        {
+          "expr": "a*c/(b+d)",
+          "misconception_id": "misconception.math.probability_add_denominator",
+          "note_uk": "Якщо скласти знаменники, вийде $\\dfrac{ {{{a}}}·{{{c}}} }{ {{{b}}}+{{{d}}} }={wrong_answer}$; знаменники незалежних імовірностей перемножують."
+        }
+      ],
+      "verify": "independent_probability",
+      "integer_answer": false,
+      "diagnostic_ok": true,
+      "explanation_uk": "Для незалежних подій перемножуємо ймовірності: $\\dfrac{ {{{a}}} }{ {{{b}}} }\\cdot\\dfrac{ {{{c}}} }{ {{{d}}} }=\\dfrac{ {{{numerator}}} }{ {{{denominator}}} }={answer}$.",
+      "hint_uk": "Одночасна поява незалежних подій відповідає добутку ймовірностей.",
+      "error_type": "math.number_reasoning",
+      "status": "draft",
+      "source": "author-template",
+      "conditions": [
+        "a < b",
+        "c < d"
+      ]
+    },
+    {
+      "id": "tpl.math.probability.mean",
+      "topic": "math.probability",
+      "skills": [
+        "math.skill.mean",
+        "math.skill.probability_basics"
+      ],
+      "type": "single_choice",
+      "difficulty_hint": "base",
+      "stem_uk": "Знайдіть середнє арифметичне чисел ${a}$, ${b}$ і ${c}$.",
+      "params": {
+        "a": {
+          "values": [
+            3,
+            6,
+            9,
+            12,
+            15,
+            18
+          ]
+        },
+        "b": {
+          "values": [
+            3,
+            6,
+            9,
+            12,
+            15,
+            18
+          ]
+        },
+        "c": {
+          "values": [
+            3,
+            6,
+            9,
+            12,
+            15,
+            18
+          ]
+        }
+      },
+      "derived": {
+        "total": "a+b+c"
+      },
+      "conditions": [
+        {
+          "sum_divisible": {
+            "variables": [
+              "a",
+              "b",
+              "c"
+            ],
+            "divisor": 6
+          }
+        }
+      ],
+      "answer_expr": "(a+b+c)/3",
+      "distractors": [
+        {
+          "expr": "(a+b+c)/2",
+          "misconception_id": "misconception.math.mean_wrong_divisor",
+          "note_uk": "Ділення суми ${{{a}}}+{{{b}}}+{{{c}}}={total}$ на 2 дає $\\dfrac{ {{{total}}} }{2}={wrong_answer}$; у наборі три числа, тому ділимо на 3."
+        },
+        {
+          "expr": "(a+b)/3",
+          "misconception_id": "misconception.math.mean_omitted_value",
+          "note_uk": "Якщо пропустити останнє, третє число {c}, отримаємо $\\dfrac{ {{{a}}}+{{{b}}} }{3}={wrong_answer}$; у чисельнику мають бути всі три доданки."
+        },
+        {
+          "expr": "(a+c)/3",
+          "misconception_id": "misconception.math.mean_omitted_middle",
+          "note_uk": "Якщо пропустити середнє, друге число {b}, отримаємо $\\dfrac{ {{{a}}}+{{{c}}} }{3}={wrong_answer}$; у чисельнику мають бути всі три доданки."
+        }
+      ],
+      "verify": "mean",
+      "integer_answer": false,
+      "diagnostic_ok": true,
+      "explanation_uk": "Складаємо всі три числа: ${a}+{b}+{c}={total}$. Ділимо суму на кількість чисел: $\\dfrac{ {{{total}}} }{3}={answer}$.",
+      "hint_uk": "Урахуй усі три числа й поділи на їхню кількість.",
+      "error_type": "math.number_reasoning",
+      "status": "draft",
+      "source": "author-template"
+    },
+    {
+      "id": "tpl.math.linear.solve_short",
+      "topic": "math.linear_equations",
+      "skills": [
+        "math.skill.linear_transposition",
+        "math.skill.linear_division",
+        "math.skill.linear_inverse"
+      ],
+      "type": "short_answer",
+      "difficulty_hint": "base",
+      "stem_uk": "Розв’яжіть рівняння ${a}x + {b} = {c}$. Запишіть лише значення x.",
+      "params": {
+        "a": {
+          "values": [
+            2,
+            4,
+            6,
+            8
+          ]
+        },
+        "x": {
+          "int": [
+            -9,
+            9
+          ]
+        },
+        "b": {
+          "values": [
+            24,
+            48,
+            72,
+            96
+          ]
+        }
+      },
+      "derived": {
+        "c": "a*x+b",
+        "shifted_rhs": "c-b"
+      },
+      "answer_expr": "x",
+      "distractors": [
+        {
+          "expr": "(c+b)/a",
+          "misconception_id": "misconception.math.sign_on_transpose",
+          "note_uk": "Якщо не змінити знак b, отримаємо $\\dfrac{ {{{c}}}+{{{b}}} }{ {{{a}}} }={wrong_answer}$; під час перенесення b потрібно відняти."
+        },
+        {
+          "expr": "c/a-b",
+          "misconception_id": "misconception.math.partial_division",
+          "note_uk": "Якщо спершу поділити лише c, а потім відняти b, вийде $\\dfrac{ {{{c}}} }{ {{{a}}} }−{{{b}}}={wrong_answer}$; спочатку обчислюємо c−b, потім ділимо весь результат на a."
+        },
+        {
+          "expr": "(c-b)*a",
+          "misconception_id": "misconception.math.inverse_operation",
+          "note_uk": "Якщо замість поділити на a помножити різницю на нього, дістанемо $({{{c}}}−{{{b}}})·{{{a}}}={wrong_answer}$; для ізоляції x потрібна обернена дія — ділення."
+        }
+      ],
+      "verify": "linear_ax_plus_b",
+      "integer_answer": true,
+      "diagnostic_ok": true,
+      "explanation_uk": "Віднімаємо {b} з обох частин: ${a}x={c}−{b}={shifted_rhs}$. Ділимо обидві частини на {a}: $x=\\dfrac{ {{{shifted_rhs}}} }{ {{{a}}} }={answer}$. Перевірка: ${a}·{answer}+{b}={c}$.",
+      "hint_uk": "Ізолюй доданок із x оберненими діями та підстав результат у рівняння.",
+      "error_type": "math.equation_steps",
+      "status": "draft",
+      "source": "author-template"
+    },
+    {
+      "id": "tpl.math.numbers.percent_short",
+      "topic": "math.numbers",
+      "skills": [
+        "math.skill.percent",
+        "math.skill.number_representation"
+      ],
+      "type": "short_answer",
+      "difficulty_hint": "base",
+      "stem_uk": "Знайдіть ${percent}\\%$ від числа ${n}$. Запишіть лише число.",
+      "params": {
+        "percent": {
+          "values": [
+            10,
+            20,
+            25,
+            30,
+            40,
+            60,
+            75,
+            80
+          ]
+        },
+        "n": {
+          "values": [
+            200,
+            300,
+            400,
+            500
+          ]
+        }
+      },
+      "derived": {},
+      "answer_expr": "percent*n/100",
+      "distractors": [
+        {
+          "expr": "n*(100-percent)/100",
+          "misconception_id": "misconception.math.percent_complement",
+          "note_uk": "Доповнення до 100% дає $\\dfrac{ {{{n}}}(100−{{{percent}}}) }{100}={wrong_answer}$; потрібно знайти саме {percent}% від {n}."
+        },
+        {
+          "expr": "n+percent",
+          "misconception_id": "misconception.math.percent_add",
+          "note_uk": "Додавання числа відсотків дає ${n}+{percent}={wrong_answer}$; частку потрібно обчислити множенням {n} на {percent}/100."
+        },
+        {
+          "expr": "n*(100+percent)/100",
+          "misconception_id": "misconception.math.percent_increase_instead_of_part",
+          "note_uk": "Збільшення цілого на задану частку дає $\\dfrac{ {{{n}}}(100+{{{percent}}}) }{100}={wrong_answer}$; у запитанні треба знайти частину від числа, без збільшення основи."
+        }
+      ],
+      "verify": "percent",
+      "integer_answer": false,
+      "diagnostic_ok": true,
+      "explanation_uk": "Знаходимо частину від цілого: ${n}\\cdot\\dfrac{{{percent}}}{100} = {answer}$. Перевір, що результат менший за ${n}$, бо ${percent}\\% < 100\\%$.",
+      "hint_uk": "Перетвори відсоток на соту частину й помнож на початкове число.",
+      "error_type": "math.number_reasoning",
+      "status": "draft",
+      "source": "author-template"
+    },
+    {
+      "id": "tpl.math.powers.product_same_base",
+      "topic": "math.powers_roots",
+      "skills": [
+        "math.skill.exponent_product",
+        "math.skill.exponent_rules"
+      ],
+      "type": "single_choice",
+      "difficulty_hint": "base",
+      "stem_uk": "Спростіть ${{a}}^{{m}}\\cdot{{a}}^{{n}}$.",
+      "params": {
+        "a": {
+          "int": [
+            2,
+            5
+          ]
+        },
+        "m": {
+          "int": [
+            1,
+            4
+          ]
+        },
+        "n": {
+          "int": [
+            1,
+            4
+          ]
+        }
+      },
+      "conditions": [
+        "m!=n"
+      ],
+      "derived": {
+        "total": "m+n"
+      },
+      "answer_expr": "a**total",
+      "distractors": [
+        {
+          "expr": "a**(m*n)",
+          "misconception_id": "misconception.math.exponent_multiply_indices",
+          "note_uk": "Перемнож показники лише для степеня степеня; у добутку однакових основ вони додаються."
+        },
+        {
+          "expr": "a**m+a**n",
+          "misconception_id": "misconception.math.exponent_add_powers",
+          "note_uk": "Тут складено значення степенів замість множення степенів з однаковою основою."
+        },
+        {
+          "expr": "a**(total-1)",
+          "misconception_id": "misconception.math.exponent_loss_one",
+          "note_uk": "Показник на одиницю менший: один множник основи загублено під час об’єднання."
+        },
+        {
+          "expr": "a**(total-2)",
+          "misconception_id": "misconception.math.exponent_extra_one",
+          "note_uk": "Показник на дві одиниці менший: під час об’єднання степенів втрачено два множники основи."
+        }
+      ],
+      "verify": "same_base_product",
+      "integer_answer": true,
+      "diagnostic_ok": true,
+      "explanation_uk": "За правилом добутку степенів з однаковою основою показники додаються: ${a}^{m}\\cdot{a}^{n}={a}^{{{m}+{n}}}$. У цьому прикладі ${m}+{n}={total}$, тому результат — ${answer}$.",
+      "hint_uk": "Основа вже однакова. Як поєднуються показники під час множення?",
+      "error_type": "math.number_reasoning",
+      "status": "draft",
+      "source": "author-template"
+    },
+    {
+      "id": "tpl.math.roots.principal_square",
+      "topic": "math.powers_roots",
+      "skills": [
+        "math.skill.principal_square_root"
+      ],
+      "type": "single_choice",
+      "difficulty_hint": "base",
+      "stem_uk": "Обчисліть $\\sqrt{{{square}}}$.",
+      "params": {
+        "a": {
+          "int": [
+            3,
+            15
+          ]
+        }
+      },
+      "derived": {
+        "square": "a*a"
+      },
+      "answer_expr": "a",
+      "distractors": [
+        {
+          "expr": "-a",
+          "misconception_id": "misconception.math.radical_negative",
+          "note_uk": "Від’ємне число є іншим розв’язком рівняння $x^2={square}$, але не значенням головного кореня."
+        },
+        {
+          "expr": "square",
+          "misconception_id": "misconception.math.radical_confuse_square",
+          "note_uk": "Підкореневе число наведено замість його квадратного кореня."
+        },
+        {
+          "expr": "a*a+1",
+          "misconception_id": "misconception.math.radical_off_by_one",
+          "note_uk": "Результат завищено на 1; перевір число зворотним піднесенням до квадрата."
+        },
+        {
+          "expr": "a-1",
+          "misconception_id": "misconception.math.radical_square",
+          "note_uk": "Це число не дає підкореневого значення після піднесення до квадрата."
+        }
+      ],
+      "verify": "principal_square_root",
+      "integer_answer": true,
+      "diagnostic_ok": true,
+      "explanation_uk": "Квадратний корінь є невід’ємним числом, квадрат якого дорівнює ${square}$. Тому $\\sqrt{{{square}}}={answer}$.",
+      "hint_uk": "Знайди невід’ємне число, квадрат якого дорівнює підкореневому.",
+      "error_type": "math.number_reasoning",
+      "status": "draft",
+      "source": "author-template"
+    },
+    {
+      "id": "tpl.math.inequalities.strict_candidate",
+      "topic": "math.inequalities",
+      "skills": [
+        "math.skill.linear_inequality"
+      ],
+      "type": "single_choice",
+      "difficulty_hint": "base",
+      "stem_uk": "Яке найменше з наведених цілих чисел задовольняє нерівність $x>{bound}$?",
+      "params": {
+        "bound": {
+          "int": [
+            -10,
+            10
+          ]
+        }
+      },
+      "derived": {
+        "correct": "bound+1"
+      },
+      "answer_expr": "correct",
+      "distractors": [
+        {
+          "expr": "bound",
+          "misconception_id": "misconception.math.inequality.keep_boundary",
+          "note_uk": "Межа не входить до розв’язку, бо знак строгий."
+        },
+        {
+          "expr": "bound-1",
+          "misconception_id": "misconception.math.inequality.wrong_direction",
+          "note_uk": "Підстановка дає ${wrong_answer}<{bound}$, тому число не є більшим за межу."
+        },
+        {
+          "expr": "bound-2",
+          "misconception_id": "misconception.math.inequality.bound_minus",
+          "note_uk": "Отримуємо ${wrong_answer}<{bound}$; це значення також нижче за межу нерівності."
+        },
+        {
+          "expr": "bound+2",
+          "misconception_id": "misconception.math.inequality.bound_plus",
+          "note_uk": "${wrong_answer}$ задовольняє нерівність, але не є найменшим серед поданих цілих чисел."
+        }
+      ],
+      "verify": "strict_inequality_candidate",
+      "integer_answer": true,
+      "diagnostic_ok": true,
+      "explanation_uk": "Для $x>{bound}$ межа не входить до розв’язку. Найменше ціле число, більше за {bound}, — {answer}; саме його обираємо серед поданих.",
+      "hint_uk": "Порівняй кожен варіант із межею; сама межа не підходить.",
+      "error_type": "math.equation_steps",
+      "status": "draft",
+      "source": "author-template"
+    },
+    {
+      "id": "tpl.math.inequalities.nonstrict_candidate",
+      "topic": "math.inequalities",
+      "skills": [
+        "math.skill.linear_inequality",
+        "math.skill.inequality_interval_notation"
+      ],
+      "type": "single_choice",
+      "difficulty_hint": "base",
+      "stem_uk": "Яке найбільше з наведених чисел задовольняє нерівність $x\\le{bound}$?",
+      "params": {
+        "bound": {
+          "int": [
+            -10,
+            10
+          ]
+        }
+      },
+      "derived": {
+        "correct": "bound"
+      },
+      "answer_expr": "correct",
+      "distractors": [
+        {
+          "expr": "bound+1",
+          "misconception_id": "misconception.math.inequality.over_boundary",
+          "note_uk": "Підстановка дає ${wrong_answer}>{bound}$, тому число перевищує дозволену верхню межу."
+        },
+        {
+          "expr": "bound+2",
+          "misconception_id": "misconception.math.inequality.too_high",
+          "note_uk": "${wrong_answer}>{bound}$, отже це значення також не належить множині $x\\le{bound}$."
+        },
+        {
+          "expr": "bound+3",
+          "misconception_id": "misconception.math.inequality.strict_confusion",
+          "note_uk": "Не плутай включення межі з дозволом брати значення вище неї."
+        },
+        {
+          "expr": "bound-1",
+          "misconception_id": "misconception.math.inequality.include_boundary",
+          "note_uk": "Число допустиме, але не є найбільшим: сама межа теж входить у розв’язок."
+        }
+      ],
+      "verify": "nonstrict_inequality_candidate",
+      "integer_answer": true,
+      "diagnostic_ok": true,
+      "explanation_uk": "За умовою $x\\le{bound}$ межа входить до розв’язку. Будь-яке більше число не підходить, тому найбільший допустимий варіант — {answer}.",
+      "hint_uk": "Перевір, чи включає знак ≤ граничне число, і відкинь більші варіанти.",
+      "error_type": "math.equation_steps",
+      "status": "draft",
+      "source": "author-template"
+    },
+    {
+      "id": "tpl.math.roots.cube_root_perfect_cube",
+      "topic": "math.powers_roots",
+      "skills": [
+        "math.skill.cube_root"
+      ],
+      "type": "single_choice",
+      "difficulty_hint": "base",
+      "stem_uk": "Обчисліть $\\sqrt[3]{{{cube}}}$.",
+      "params": {
+        "a": {
+          "int": [
+            3,
+            12
+          ]
+        }
+      },
+      "derived": {
+        "cube": "a**3"
+      },
+      "answer_expr": "a",
+      "distractors": [
+        {
+          "expr": "a*a",
+          "misconception_id": "misconception.math.cube_root_square",
+          "note_uk": "Це квадрат основи; для кубічного кореня перевіряємо третій степінь."
+        },
+        {
+          "expr": "a-1",
+          "misconception_id": "misconception.math.cube_root_off_one",
+          "note_uk": "Сусіднє менше число після піднесення до куба не дає підкореневого значення."
+        },
+        {
+          "expr": "-a",
+          "misconception_id": "misconception.math.cube_root_sign",
+          "note_uk": "Його куб від’ємний, тоді як підкореневе число додатне."
+        },
+        {
+          "expr": "a+1",
+          "misconception_id": "misconception.math.cube_root_nearby",
+          "note_uk": "Сусіднє більше число має куб, більший за задане підкореневе число."
+        }
+      ],
+      "verify": "cube_root_perfect_cube",
+      "integer_answer": true,
+      "diagnostic_ok": true,
+      "explanation_uk": "Оскільки ${a}^3={cube}$, маємо $\\sqrt[3]{{{cube}}}={answer}$.",
+      "hint_uk": "Знайди число, третій степінь якого дорівнює підкореневому числу.",
+      "error_type": "math.number_reasoning",
+      "status": "draft",
+      "source": "author-template"
+    },
+    {
+      "id": "tpl.math.trigonometry.tangent_ratio",
+      "topic": "math.trigonometry",
+      "skills": [
+        "math.skill.trig_ratio"
+      ],
+      "type": "single_choice",
+      "difficulty_hint": "base",
+      "stem_uk": "У прямокутному трикутнику протилежний до кута $\\alpha$ катет дорівнює {opposite} см, а прилеглий — {adjacent} см. Знайдіть $\\tan \\alpha$.",
+      "params": {
+        "opposite": {
+          "values": [
+            1,
+            2,
+            4,
+            5,
+            8,
+            10,
+            16,
+            25
+          ]
+        },
+        "adjacent": {
+          "int": [
+            20,
+            20
+          ]
+        }
+      },
+      "derived": {},
+      "answer_expr": "opposite/adjacent",
+      "distractors": [
+        {
+          "expr": "adjacent/opposite",
+          "misconception_id": "misconception.math.trig.reciprocal_ratio",
+          "note_uk": "Відношення перевернуто: тангенс — протилежний катет, поділений на прилеглий."
+        },
+        {
+          "expr": "adjacent-opposite",
+          "misconception_id": "misconception.math.trig.subtract_sides",
+          "note_uk": "Катети віднято, хоча tan α визначається їхнім відношенням."
+        },
+        {
+          "expr": "adjacent+opposite",
+          "misconception_id": "misconception.math.trig.add_sides",
+          "note_uk": "Катети додано замість обчислення частки протилежного на прилеглий."
+        }
+      ],
+      "verify": "tangent_ratio",
+      "integer_answer": false,
+      "diagnostic_ok": true,
+      "explanation_uk": "За означенням тангенса $\\tan \\alpha=\\dfrac{{opposite}}{{adjacent}}={answer}$.",
+      "hint_uk": "Для тангенса поділи протилежний до α катет на прилеглий.",
+      "error_type": "math.function_representation",
+      "status": "draft",
+      "source": "author-template"
+    },
+    {
+      "id": "tpl.math.trigonometry.sine_zero_count",
+      "topic": "math.trigonometry",
+      "skills": [
+        "math.skill.trig_periodic_roots"
+      ],
+      "type": "single_choice",
+      "difficulty_hint": "base",
+      "stem_uk": "Скільки коренів рівняння $\\sin x=0$ містить замкнений відрізок $[0;{k}\\pi]$?",
+      "params": {
+        "k": {
+          "int": [
+            3,
+            12
+          ]
+        }
+      },
+      "derived": {},
+      "answer_expr": "k+1",
+      "distractors": [
+        {
+          "expr": "k",
+          "misconception_id": "misconception.math.trig.omit_zero_endpoint",
+          "note_uk": "Не враховано ліву межу x=0, хоча квадратна дужка її включає."
+        },
+        {
+          "expr": "k-1",
+          "misconception_id": "misconception.math.trig.internal_only",
+          "note_uk": "Пораховано лише внутрішні кратні π, без обох включених кінців."
+        },
+        {
+          "expr": "k+2",
+          "misconception_id": "misconception.math.trig.overrun_period",
+          "note_uk": "Додано наступний корінь (k+1)π, який лежить поза відрізком."
+        }
+      ],
+      "verify": "sine_zero_count",
+      "integer_answer": true,
+      "diagnostic_ok": true,
+      "explanation_uk": "Корені — $0,\\pi,2\\pi,\\ldots,{k}\\pi$, отже їх {answer}.",
+      "hint_uk": "Корені sin x=0 — цілі кратні π; порахуй їх разом із включеними кінцями.",
+      "error_type": "math.function_representation",
+      "status": "draft",
+      "source": "author-template"
+    },
+    {
+      "id": "tpl.math.trigonometry.cosine_zero_count",
+      "topic": "math.trigonometry",
+      "skills": [
+        "math.skill.trig_periodic_roots"
+      ],
+      "type": "single_choice",
+      "difficulty_hint": "medium",
+      "stem_uk": "Скільки коренів рівняння $\\cos x=0$ містить замкнений відрізок $[0;{k}\\pi]$?",
+      "params": {
+        "k": {
+          "int": [
+            3,
+            12
+          ]
+        }
+      },
+      "derived": {},
+      "answer_expr": "k",
+      "distractors": [
+        {
+          "expr": "k+1",
+          "misconception_id": "misconception.math.trig.include_nonroot_endpoints",
+          "note_uk": "Кінцеві точки не є коренями: cos 0=1, а cos(kπ)=±1."
+        },
+        {
+          "expr": "k-1",
+          "misconception_id": "misconception.math.trig.miss_interior_zero",
+          "note_uk": "Пропущено один внутрішній нуль косинуса, які повторюються з кроком π."
+        },
+        {
+          "expr": "2*k",
+          "misconception_id": "misconception.math.trig.half_period_as_zero",
+          "note_uk": "Нулі косинуса мають крок π, а не π/2."
+        }
+      ],
+      "verify": "cosine_zero_count",
+      "integer_answer": true,
+      "diagnostic_ok": false,
+      "explanation_uk": "Нулі косинуса: $\\dfrac{\\pi}{2},\\dfrac{3\\pi}{2},\\ldots,{k}\\pi-\\dfrac{\\pi}{2}$; їх {answer}.",
+      "hint_uk": "Нулі cos x розташовані через π, починаючи з π/2; кінці відрізка коренями не є.",
+      "error_type": "math.function_representation",
+      "status": "draft",
+      "source": "author-template"
+    },
+    {
+      "id": "tpl.math.logarithm.definition",
+      "topic": "math.exponential_logarithmic",
+      "skills": [
+        "math.skill.logarithm_definition"
+      ],
+      "type": "single_choice",
+      "difficulty_hint": "base",
+      "stem_uk": "Обчисліть $\\log_{{{a}}}{{{value}}}$.",
+      "params": {
+        "a": {
+          "values": [
+            2,
+            3,
+            4,
+            5
+          ]
+        },
+        "n": {
+          "int": [
+            2,
+            5
+          ]
+        }
+      },
+      "conditions": [],
+      "derived": {
+        "value": "a**n"
+      },
+      "answer_expr": "n",
+      "distractors": [
+        {
+          "expr": "n+2",
+          "misconception_id": "misconception.math.log_base_as_answer",
+          "note_uk": "Це на два більше за шуканий показник; перевір рівність основи в степені аргументу."
+        },
+        {
+          "expr": "n+3",
+          "misconception_id": "misconception.math.log_argument_as_answer",
+          "note_uk": "Це на три більше за шуканий показник; логарифм повертає саме показник степеня."
+        },
+        {
+          "expr": "-n",
+          "misconception_id": "misconception.math.log.too_small",
+          "note_uk": "Від’ємний показник дав би число між 0 і 1, а аргумент тут більший за основу."
+        },
+        {
+          "expr": "0",
+          "misconception_id": "misconception.math.log.too_large",
+          "note_uk": "Нульовий показник дав би значення 1, а аргумент більший за 1."
+        }
+      ],
+      "verify": "logarithm_definition",
+      "integer_answer": true,
+      "diagnostic_ok": true,
+      "explanation_uk": "За означенням $\\log_a b=c$ тоді й лише тоді, коли $a^c=b$. Тут ${{{a}}}^{answer}={{{value}}}$, тому логарифм дорівнює ${answer}$.",
+      "hint_uk": "Знайди, у який степінь треба піднести основу, щоб отримати аргумент.",
+      "error_type": "math.function_representation",
+      "status": "draft",
+      "source": "author-template",
+      "pilot_scope": false
+    },
+    {
+      "id": "tpl.math.logarithm_product",
+      "topic": "math.exponential_logarithmic",
+      "skills": [
+        "math.skill.logarithm_properties"
+      ],
+      "type": "single_choice",
+      "difficulty_hint": "base",
+      "stem_uk": "Обчисліть $\\log_{{{a}}}({{{left}}}\\cdot{{{right}}})$, якщо ${{{left}}}={{{a}}}^{{{m}}}$ і ${{{right}}}={{{a}}}^{{{n}}}$.",
+      "params": {
+        "a": {
+          "values": [
+            2,
+            3
+          ]
+        },
+        "m": {
+          "int": [
+            2,
+            3
+          ]
+        },
+        "n": {
+          "int": [
+            5,
+            6
+          ]
+        }
+      },
+      "conditions": [
+        "m!=n"
+      ],
+      "derived": {
+        "left": "a**m",
+        "right": "a**n"
+      },
+      "answer_expr": "m+n",
+      "distractors": [
+        {
+          "expr": "m*n",
+          "misconception_id": "misconception.math.log_add_as_multiply",
+          "note_uk": "Для добутку степенів показники додаються, а не множаться."
+        },
+        {
+          "expr": "m+n-1",
+          "misconception_id": "misconception.math.log.omitted_index",
+          "note_uk": "Показник занижено на одиницю: у добутку внесок кожного множника додається повністю."
+        },
+        {
+          "expr": "m+n+1",
+          "misconception_id": "misconception.math.log.extra_index",
+          "note_uk": "До суми показників додано зайву одиницю."
+        },
+        {
+          "expr": "m+n+2",
+          "misconception_id": "misconception.math.log.add_two",
+          "note_uk": "Завищення на дві одиниці означає, що до добутку приєднано зайвий степінь."
+        }
+      ],
+      "verify": "logarithm_product",
+      "integer_answer": true,
+      "diagnostic_ok": true,
+      "explanation_uk": "Добуток дорівнює ${{{a}}}^{ {m}+{n} }$, тому логарифм за основою ${{{a}}}$ дорівнює сумарному показнику ${answer}$.",
+      "hint_uk": "Спершу об’єднай степені однакової основи, потім застосуй означення логарифма.",
+      "error_type": "math.function_representation",
+      "status": "draft",
+      "source": "author-template",
+      "pilot_scope": false
+    },
+    {
+      "id": "tpl.math.derivative.power_rule",
+      "topic": "math.derivative",
+      "skills": [
+        "math.skill.derivative_power_rule",
+        "math.skill.derivative_at_point"
+      ],
+      "type": "single_choice",
+      "difficulty_hint": "base",
+      "stem_uk": "Знайдіть $f'({{{x}}})$, якщо $f(x)=x^{{{n}}}$.",
+      "params": {
+        "x": {
+          "int": [
+            2,
+            5
+          ]
+        },
+        "n": {
+          "int": [
+            2,
+            5
+          ]
+        }
+      },
+      "conditions": [],
+      "derived": {},
+      "answer_expr": "n*x**(n-1)",
+      "distractors": [
+        {
+          "expr": "x**n",
+          "misconception_id": "misconception.math.derivative_value_confusion",
+          "note_uk": "Це $f(x)$, а не похідна: після диференціювання показник зменшується на 1."
+        },
+        {
+          "expr": "x**(n-1)",
+          "misconception_id": "misconception.math.derivative_missing_factor",
+          "note_uk": "Показник зменшено, але множник $n$ пропущено."
+        },
+        {
+          "expr": "n*x**n",
+          "misconception_id": "misconception.math.derivative_wrong_exponent",
+          "note_uk": "Множник $n$ є, але показник має стати $n-1$."
+        },
+        {
+          "expr": "n+x",
+          "misconception_id": "misconception.math.derivative_add_n",
+          "note_uk": "Додавання показника не є правилом диференціювання степеня."
+        }
+      ],
+      "verify": "power_rule",
+      "integer_answer": true,
+      "diagnostic_ok": true,
+      "explanation_uk": "За правилом степеня $f'(x)={n}x^{{n}-1}$. У точці $x={x}$ маємо ${n}\\cdot{x}^{{n}-1}={answer}$.",
+      "hint_uk": "Застосуй $(x^n)'=nx^{n-1}$, а тоді підстав задану точку.",
+      "error_type": "math.function_representation",
+      "status": "draft",
+      "source": "author-template",
+      "pilot_scope": false
+    },
+    {
+      "id": "tpl.math.derivative.polynomial_at_point",
+      "topic": "math.derivative",
+      "skills": [
+        "math.skill.derivative_power_rule",
+        "math.skill.derivative_at_point"
+      ],
+      "type": "single_choice",
+      "difficulty_hint": "base",
+      "stem_uk": "Знайдіть $f'({{{x}}})$, якщо $f(x)=x^2+{{{b}}}x$.",
+      "params": {
+        "x": {
+          "int": [
+            2,
+            6
+          ]
+        },
+        "b": {
+          "int": [
+            2,
+            5
+          ]
+        }
+      },
+      "conditions": [],
+      "derived": {},
+      "answer_expr": "2*x+b",
+      "distractors": [
+        {
+          "expr": "x*x+b*x",
+          "misconception_id": "misconception.math.derivative_value_confusion",
+          "note_uk": "Це значення вихідного виразу $f(x)$, а не його похідної."
+        },
+        {
+          "expr": "2*x",
+          "misconception_id": "misconception.math.derivative_missing_factor",
+          "note_uk": "Похідну ${{b}}x$ теж треба врахувати: вона дорівнює ${{b}}$."
+        },
+        {
+          "expr": "2*x+b+1",
+          "misconception_id": "misconception.math.derivative_double_factor",
+          "note_uk": "Коефіцієнт ${{b}}$ враховується один раз як похідна лінійного доданка."
+        },
+        {
+          "expr": "2*x-b",
+          "misconception_id": "misconception.math.derivative_minus_one",
+          "note_uk": "Похідна доданка ${{b}}x$ дорівнює ${{b}}$, знак не змінюється."
+        }
+      ],
+      "verify": "derivative_polynomial",
+      "integer_answer": true,
+      "diagnostic_ok": true,
+      "explanation_uk": "Похідна $x^2+{b}x$ дорівнює $2x+{b}$. Підставивши $x={x}$, отримуємо $2\\cdot{x}+{b}={answer}$.",
+      "hint_uk": "Диференціюй кожен доданок окремо: $(x^2)'=2x$, а $({b}x)'={b}$.",
+      "error_type": "math.function_representation",
+      "status": "draft",
+      "source": "author-template",
+      "pilot_scope": false
+    },
+    {
+      "id": "tpl.math.exponential.same_base_equation",
+      "topic": "math.exponential_logarithmic",
+      "skills": [
+        "math.skill.exponential_equations"
+      ],
+      "type": "single_choice",
+      "difficulty_hint": "base",
+      "stem_uk": "Розв’яжіть рівняння ${{{a}}}^x={{{value}}}$.",
+      "params": {
+        "a": {
+          "values": [
+            2,
+            3
+          ]
+        },
+        "n": {
+          "int": [
+            4,
+            8
+          ]
+        }
+      },
+      "conditions": [],
+      "derived": {
+        "value": "a**n"
+      },
+      "answer_expr": "n",
+      "distractors": [
+        {
+          "expr": "n+1",
+          "misconception_id": "misconception.math.exponential.one_too_large",
+          "note_uk": "Показник завищений на одиницю: перевір, що степінь точно дорівнює {value}."
+        },
+        {
+          "expr": "n-1",
+          "misconception_id": "misconception.math.exponential.one_too_small",
+          "note_uk": "Показник занижений на одиницю; піднеси основу до кандидата."
+        },
+        {
+          "expr": "a*n",
+          "misconception_id": "misconception.math.exponential.base_as_solution",
+          "note_uk": "Це добуток основи й показника, а не розв’язок рівняння."
+        },
+        {
+          "expr": "-n",
+          "misconception_id": "misconception.math.exponential.negative_solution",
+          "note_uk": "Від’ємний показник дає число між 0 і 1, а права частина більша за 1."
+        }
+      ],
+      "verify": "exponential_equation",
+      "integer_answer": true,
+      "diagnostic_ok": true,
+      "explanation_uk": "Подамо праву частину як ${{a}}^{{n}}={value}$. Тоді ${{{a}}}^x={{{a}}}^{{n}}$, тому $x={answer}$.",
+      "hint_uk": "Подай праву частину як степінь основи зліва й порівняй показники.",
+      "error_type": "math.function_representation",
+      "status": "draft",
+      "source": "author-template",
+      "pilot_scope": false
+    },
+    {
+      "id": "tpl.math.derivative.sine_at_zero",
+      "topic": "math.derivative",
+      "skills": [
+        "math.skill.derivative_trigonometric",
+        "math.skill.derivative_at_point"
+      ],
+      "type": "single_choice",
+      "difficulty_hint": "base",
+      "stem_uk": "Знайдіть $f'(0)$, якщо $f(x)={{{c}}}\\sin x$.",
+      "params": {
+        "c": {
+          "int": [
+            2,
+            9
+          ]
+        }
+      },
+      "conditions": [],
+      "derived": {},
+      "answer_expr": "c",
+      "distractors": [
+        {
+          "expr": "0",
+          "misconception_id": "misconception.math.derivative.trig_constant_zero",
+          "note_uk": "Функція $c\\sin x$ змінюється з x; її похідна не є нулем."
+        },
+        {
+          "expr": "-c",
+          "misconception_id": "misconception.math.derivative.trig_sign",
+          "note_uk": "Для синуса знак мінус не з’являється: $(\\sin x)'=\\cos x$."
+        },
+        {
+          "expr": "c+1",
+          "misconception_id": "misconception.math.derivative.trig_coefficient",
+          "note_uk": "Отримане значення ${wrong_answer}$ завищене: похідна в нулі дорівнює коефіцієнту $c={c}$."
+        },
+        {
+          "expr": "2*c",
+          "misconception_id": "misconception.math.derivative.trig_value",
+          "note_uk": "Функція при 0 дорівнює 0, але похідна дорівнює $c={c}$, а не $2c={wrong_answer}$."
+        }
+      ],
+      "verify": "derivative_sine_at_zero",
+      "integer_answer": true,
+      "diagnostic_ok": true,
+      "explanation_uk": "$f'(x)={c}\\cos x$, тому $f'(0)={c}\\cdot1={answer}$.",
+      "hint_uk": "Використай $(\\sin x)'=\\cos x$ і $\\cos 0=1$.",
+      "error_type": "math.function_representation",
+      "status": "draft",
+      "source": "author-template",
+      "pilot_scope": false
+    },
+    {
+      "status": "draft",
+      "source": "author-template",
+      "diagnostic_ok": true,
+      "pilot_scope": false,
+      "id": "tpl.math.combinatorics.product_rule",
+      "topic": "math.combinatorics",
+      "skills": [
+        "math.skill.combinatorics_sum_product"
+      ],
+      "type": "single_choice",
+      "difficulty_hint": "base",
+      "stem_uk": "Скількома способами можна послідовно обрати представника з {{{a}}} учнів і представника з {{{b}}} учениць?",
+      "params": {
+        "a": {
+          "int": [
+            2,
+            8
+          ]
+        },
+        "b": {
+          "int": [
+            2,
+            7
+          ]
+        }
+      },
+      "derived": {},
+      "answer_expr": "a*b",
+      "distractors": [
+        {
+          "expr": "a+b",
+          "misconception_id": "misconception.math.combinatorics.sum_instead_product",
+          "note_uk": "Сума {a}+{b}={wrong_answer} рахує етапи окремо; для послідовного вибору треба перемножити кількості."
+        },
+        {
+          "expr": "a",
+          "misconception_id": "misconception.math.combinatorics.ignore_second_group",
+          "note_uk": "${wrong_answer}$ враховує лише вибір представника з першої групи; треба врахувати й другу."
+        },
+        {
+          "expr": "b",
+          "misconception_id": "misconception.math.combinatorics.ignore_first_group",
+          "note_uk": "${wrong_answer}$ враховує лише вибір представниці з другої групи; треба врахувати й першу."
+        },
+        {
+          "expr": "a*b+1",
+          "misconception_id": "misconception.math.combinatorics.product_off_by_one",
+          "note_uk": "Обчислення {a}·{b}+1={wrong_answer} завищує добуток на одиницю; правило добутку вже враховує всі пари."
+        }
+      ],
+      "verify": "combinatorics_product_rule",
+      "integer_answer": true,
+      "explanation_uk": "За правилом добутку кількість способів дорівнює {{{a}}}·{{{b}}}={answer}.",
+      "hint_uk": "Визнач, чи є вибір послідовним.",
+      "error_type": "math.number_reasoning"
+    },
+    {
+      "status": "draft",
+      "source": "author-template",
+      "diagnostic_ok": true,
+      "pilot_scope": false,
+      "id": "tpl.math.combinatorics.choose_two",
+      "topic": "math.combinatorics",
+      "skills": [
+        "math.skill.combinations",
+        "math.skill.permutations_arrangements"
+      ],
+      "type": "single_choice",
+      "difficulty_hint": "base",
+      "stem_uk": "Скількома способами можна обрати 2 елементи з {{{n}}}, якщо порядок не має значення?",
+      "params": {
+        "n": {
+          "int": [
+            4,
+            12
+          ]
+        }
+      },
+      "derived": {},
+      "answer_expr": "n*(n-1)/2",
+      "distractors": [
+        {
+          "expr": "n*(n-1)",
+          "misconception_id": "misconception.math.combinatorics.order_ignored",
+          "note_uk": "Не поділено на 2 перестановки тієї самої пари."
+        },
+        {
+          "expr": "n",
+          "misconception_id": "misconception.math.combinatorics.wrong_factorial",
+          "note_uk": "Взято лише кількість елементів."
+        },
+        {
+          "expr": "n*(n+1)/2",
+          "misconception_id": "misconception.math.combinatorics.off_by_one_comb",
+          "note_uk": "В одному множнику замінено n−1 на n+1."
+        },
+        {
+          "expr": "n+1",
+          "misconception_id": "misconception.math.combinatorics.order_added",
+          "note_uk": "Додано одиницю без підстави з формули."
+        }
+      ],
+      "verify": "combination_choose_two",
+      "integer_answer": true,
+      "explanation_uk": "Порядок не має значення, тому C_{{{n}}}^2={answer}.",
+      "hint_uk": "Для пари без порядку поділи добуток n(n−1) на 2.",
+      "error_type": "math.number_reasoning"
+    }
+  ]
+}

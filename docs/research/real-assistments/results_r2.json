@@ -1,0 +1,81 @@
+{
+  "dataset": "ASSISTments 2009-2010 skill builder (corrected)",
+  "data_sha256": "162ef8d2d28bcbfea6591a282994062bd8d5eaa00636544292a0d268dca6e5da",
+  "students": 4151,
+  "answers": 274590,
+  "protocol": "docs/research/real-assistments/PROTOCOL.md v1.0",
+  "seed": 1,
+  "r2": {
+    "controls": {
+      "pairs": 173,
+      "median_delta": 0.11794871794871797,
+      "q25": 0.06328502415458936,
+      "q75": 0.19124700239808146
+    },
+    "edges": [
+      {
+        "axon_edge": "Перехід між числом, дробом і часткою → Обчислення відсотка",
+        "prerequisite": "Conversion of Fraction Decimals Percents",
+        "dependent": "Finding Percents",
+        "delta": 0.2275278738946559,
+        "n_strong": 289,
+        "n_weak": 75,
+        "acc_strong": 0.538638985005767,
+        "acc_weak": 0.3111111111111111,
+        "percentile": 0.8323699421965318,
+        "above_median": true
+      },
+      {
+        "axon_edge": "Перехід між числом, дробом і часткою → Обчислення відсотка",
+        "prerequisite": "Conversion of Fraction Decimals Percents",
+        "dependent": "Percent Of",
+        "delta": 0.17167125803489441,
+        "n_strong": 242,
+        "n_weak": 60,
+        "acc_strong": 0.5661157024793388,
+        "acc_weak": 0.39444444444444443,
+        "percentile": 0.6936416184971098,
+        "above_median": true
+      },
+      {
+        "axon_edge": "Перехід між числом, дробом і часткою → Дії зі звичайними дробами",
+        "prerequisite": "Conversion of Fraction Decimals Percents",
+        "dependent": "Addition and Subtraction Fractions",
+        "note": "недостатньо учнів у групах"
+      },
+      {
+        "axon_edge": "Перехід між числом, дробом і часткою → Дії зі звичайними дробами",
+        "prerequisite": "Conversion of Fraction Decimals Percents",
+        "dependent": "Multiplication Fractions",
+        "delta": 0.06994047619047616,
+        "n_strong": 56,
+        "n_weak": 32,
+        "acc_strong": 0.4345238095238095,
+        "acc_weak": 0.3645833333333333,
+        "percentile": 0.27167630057803466,
+        "above_median": false
+      },
+      {
+        "axon_edge": "Елементарна ймовірність → Імовірність незалежних подій",
+        "prerequisite": "Probability of a Single Event",
+        "dependent": "Probability of Two Distinct Events",
+        "note": "недостатньо учнів у групах"
+      },
+      {
+        "axon_edge": "Дії зі звичайними дробами → Імовірність незалежних подій",
+        "prerequisite": "Multiplication Fractions",
+        "dependent": "Probability of Two Distinct Events",
+        "note": "недостатньо учнів у групах"
+      },
+      {
+        "axon_edge": "Застосування правил степенів → Головний квадратний корінь",
+        "prerequisite": "Exponents",
+        "dependent": "Square Root",
+        "note": "недостатньо учнів у групах"
+      }
+    ],
+    "edges_tested": 3,
+    "edges_above_median": 2,
+    "mean_percentile": 0.5992292870905588
+  }
+}

@@ -1,0 +1,269 @@
+{
+  "id": "eng.reading.05",
+  "subject_id": "english",
+  "module_id": "reading",
+  "title": "Займенники й зв’язки між реченнями",
+  "status": "draft",
+  "source_refs": [
+    "eng.program.communication"
+  ],
+  "estimated_minutes": 30,
+  "goal": "Ти зможеш визначити, до якого слова або думки відсилає займенник чи сполучник.",
+  "why_this_matters": "Питання НМТ «what does “it” refer to?» перевіряє, чи розумієш зв’язки між реченнями; без цього легко сплутати, хто що зробив.",
+  "theory": [
+    {
+      "heading": "Слова-відсилки",
+      "text": "Займенники (it, they, he, this, that, these, those, which) і слова one, such, the former, the latter відсилають до слова чи думки, названих раніше."
+    },
+    {
+      "heading": "Найближчий відповідник",
+      "text": "Займенник зазвичай відсилає до найближчого слова, що підходить за числом і родом: they — множина, it — однина, he/she — особа."
+    },
+    {
+      "heading": "This і that для думок",
+      "text": "This, that часто відсилають не до одного слова, а до цілої думки попереднього речення: «Prices went up. This made people angry» (this = підвищення цін)."
+    },
+    {
+      "heading": "The former і the latter",
+      "text": "The former — перший із двох названих, the latter — другий: «Olena and Taras play sports; the latter prefers football» (= Taras)."
+    },
+    {
+      "heading": "One і ones",
+      "text": "One заміщує злічуваний іменник, щоб не повторювати його: «I lost my pen, so I bought a new one»."
+    },
+    {
+      "heading": "Сполучники-зв’язки",
+      "text": "However, therefore, in addition показують, як нове речення пов’язане з попереднім: протиставлення, наслідок, доповнення."
+    },
+    {
+      "heading": "Перевірка підстановкою",
+      "text": "Підстав замість займенника знайдене слово. Якщо речення зберегло зміст і граматику, відповідь правильна."
+    },
+    {
+      "heading": "Пастка близькості",
+      "text": "Іноді найближче слово не підходить за змістом: «The dog chased the cat until it was tired» — частіше втомлюється собака, що бігла. Перевіряй логікою."
+    }
+  ],
+  "worked_examples": [
+    {
+      "prompt": "«The town built a new library. It opens next month». На що відсилає it?",
+      "solution": "The new library.",
+      "explanation": "Відкриватися може бібліотека; підстановка зберігає зміст."
+    },
+    {
+      "prompt": "«Some students walk to school; others take the bus. The latter usually arrive earlier». Хто такі the latter?",
+      "solution": "Students who take the bus.",
+      "explanation": "The latter — другий із двох названих."
+    },
+    {
+      "prompt": "«Tickets became cheaper. This attracted more visitors». На що відсилає this?",
+      "solution": "Те, що квитки подешевшали.",
+      "explanation": "This відсилає до думки всього попереднього речення."
+    }
+  ],
+  "common_traps": [
+    {
+      "trap": "Завжди обирати найближче слово",
+      "fix": "Перевіряй зміст і число: they — множина."
+    },
+    {
+      "trap": "Шукати одне слово для this",
+      "fix": "This часто означає цілу попередню думку."
+    },
+    {
+      "trap": "Плутати the former і the latter",
+      "fix": "Former — перший, latter — другий."
+    }
+  ],
+  "mini_test": [
+    {
+      "id": "eng.reading.05.check.01",
+      "prompt": "«Maria bought a new laptop last week. It is much faster than her old one». What does «It» refer to?",
+      "choices": [
+        "Maria",
+        "the new laptop",
+        "last week",
+        "her old one"
+      ],
+      "answer": 1,
+      "hint": "Що може бути швидшим?",
+      "explanation": {
+        "idea": "Швидшим є новий ноутбук.",
+        "steps": [
+          "It — однина, неістота.",
+          "Порівнюють новий і старий ноутбуки."
+        ],
+        "answer": "Правильна відповідь: the new laptop.",
+        "wrong_options": [
+          "«Maria» — про людину сказали б she",
+          "«last week» — тиждень не може бути швидшим за ноутбук",
+          "«her old one» — старий ноутбук — той, з яким порівнюють"
+        ]
+      }
+    },
+    {
+      "id": "eng.reading.05.check.02",
+      "prompt": "«My parents grew up in villages, but my grandparents moved to the city. They still live there». Who are «They»?",
+      "choices": [
+        "the grandparents",
+        "the parents",
+        "the villages",
+        "the readers"
+      ],
+      "answer": 0,
+      "hint": "Хто переїхав до міста й живе там?",
+      "explanation": {
+        "idea": "There = місто, де живуть дідусь і бабуся.",
+        "steps": [
+          "До міста переїхали grandparents.",
+          "They live there — вони."
+        ],
+        "answer": "Правильна відповідь: the grandparents.",
+        "wrong_options": [
+          "«the parents» — батьки виросли в селах, а не переїхали до міста",
+          "«the villages» — села не можуть жити в місті",
+          "«the readers» — читачі в тексті не згадані"
+        ]
+      }
+    },
+    {
+      "id": "eng.reading.05.check.03",
+      "prompt": "«The bridge was closed for repairs. This caused long traffic jams». What does «This» refer to?",
+      "choices": [
+        "the traffic jams",
+        "the repairs only",
+        "the closing of the bridge",
+        "the bridge itself"
+      ],
+      "answer": 2,
+      "hint": "This відсилає до думки.",
+      "explanation": {
+        "idea": "Затори спричинило закриття мосту.",
+        "steps": [
+          "Причина заторів — закриття.",
+          "This = те, що міст закрили."
+        ],
+        "answer": "Правильна відповідь: the closing of the bridge.",
+        "wrong_options": [
+          "«the traffic jams» — затори — наслідок, а не те, що їх спричинило",
+          "«the repairs only» — самі ремонтні роботи без закриття заторів не викликали б",
+          "«the bridge itself» — сам міст не спричиняє заторів, а його закриття — так"
+        ]
+      }
+    },
+    {
+      "id": "eng.reading.05.check.04",
+      "prompt": "«Tea and coffee are popular here; the former is cheaper». What is «the former»?",
+      "choices": [
+        "tea",
+        "coffee",
+        "both drinks",
+        "the price"
+      ],
+      "answer": 0,
+      "hint": "The former — перший із двох.",
+      "explanation": {
+        "idea": "Перший названий — tea.",
+        "steps": [
+          "Названо tea і coffee.",
+          "The former — tea."
+        ],
+        "answer": "Правильна відповідь: tea.",
+        "wrong_options": [
+          "«coffee» — кава — другий напій, the latter",
+          "«both drinks» — the former вказує на один предмет",
+          "«the price» — ціна — не один із двох названих предметів"
+        ]
+      }
+    },
+    {
+      "id": "eng.reading.05.check.05",
+      "prompt": "«These shoes are too small. Do you have bigger ones?» What does «ones» replace?",
+      "choices": [
+        "sizes",
+        "shops",
+        "feet",
+        "shoes"
+      ],
+      "answer": 3,
+      "hint": "Ones заміщує злічуваний іменник у множині.",
+      "explanation": {
+        "idea": "Bigger ones = bigger shoes.",
+        "steps": [
+          "Йдеться про розмір взуття.",
+          "Ones = shoes."
+        ],
+        "answer": "Правильна відповідь: shoes.",
+        "wrong_options": [
+          "«sizes» — слово sizes у тексті не названо",
+          "«shops» — про магазини не йдеться",
+          "«feet» — ноги не згадано, і розмір просять для взуття"
+        ]
+      }
+    },
+    {
+      "id": "eng.reading.05.check.06",
+      "prompt": "«The volunteers cleaned the park. Therefore, it looks much better now». What does «Therefore» show?",
+      "choices": [
+        "a contrast",
+        "a result",
+        "an example",
+        "a condition"
+      ],
+      "answer": 1,
+      "hint": "Парк кращий завдяки прибиранню.",
+      "explanation": {
+        "idea": "Therefore — наслідок.",
+        "steps": [
+          "Прибирання — причина.",
+          "Кращий вигляд — наслідок."
+        ],
+        "answer": "Правильна відповідь: a result.",
+        "wrong_options": [
+          "«a contrast» — протиставлення передали б however",
+          "«an example» — приклад вводять for example",
+          "«a condition» — умову вводять if"
+        ]
+      }
+    }
+  ],
+  "summary": [
+    "Займенники й this, one, the former відсилають до сказаного раніше.",
+    "Узгоджуй число й рід: they — множина.",
+    "This/that можуть означати цілу думку.",
+    "The former — перший, the latter — другий.",
+    "One/ones заміщують злічуваний іменник.",
+    "Перевіряй підстановкою й логікою, а не лише близькістю."
+  ],
+  "cards": [
+    {
+      "front": "The former",
+      "back": "Перший із двох названих."
+    },
+    {
+      "front": "The latter",
+      "back": "Другий із двох названих."
+    },
+    {
+      "front": "This (після речення)",
+      "back": "Часто вся попередня думка."
+    },
+    {
+      "front": "Ones",
+      "back": "Заміщує злічуваний іменник у множині."
+    },
+    {
+      "front": "Therefore",
+      "back": "Наслідок."
+    },
+    {
+      "front": "Перевірка відсилки",
+      "back": "Підставити слово замість займенника."
+    }
+  ],
+  "review_note": "Claude Code 28.11.2026 (задача 66): урок написано за планом курсу; статус draft — потребує перевірки вчителем.",
+  "prerequisites": [
+    "eng.reading.04"
+  ],
+  "course_quality": "claude_written"
+}

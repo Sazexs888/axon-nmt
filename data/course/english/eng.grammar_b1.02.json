@@ -1,0 +1,265 @@
+{
+  "id": "eng.grammar_b1.02",
+  "subject_id": "english",
+  "module_id": "grammar_b1",
+  "title": "Present Simple і Present Continuous",
+  "status": "draft",
+  "source_refs": [
+    "eng.program.grammar_b1"
+  ],
+  "estimated_minutes": 30,
+  "goal": "Ти зможеш розрізняти звичну дію та дію, що відбувається зараз або тимчасово.",
+  "why_this_matters": "Вибір між Present Simple і Present Continuous — базова навичка для cloze-завдань НМТ: у тексті потрібно поставити дієслово в правильну форму.",
+  "theory": [
+    {
+      "heading": "Present Simple",
+      "text": "Present Simple описує звички, факти й розклади: She walks to school every day. Water boils at 100 degrees. The train leaves at six. У третій особі однини додаємо -s або -es: he plays, she watches."
+    },
+    {
+      "heading": "Present Continuous",
+      "text": "Present Continuous описує дію, що триває зараз або в теперішній період: I am reading now. They are building a new bridge this year. Утворюємо як am/is/are + дієслово з -ing."
+    },
+    {
+      "heading": "Слова-підказки",
+      "text": "Для Simple: always, usually, often, every day, on Mondays. Для Continuous: now, right now, at the moment, look!, this week. Підказки допомагають, але головне — зміст речення."
+    },
+    {
+      "heading": "Дієслова стану",
+      "text": "Дієслова know, like, love, want, need, believe, understand, belong зазвичай не вживаємо в Continuous: I know the answer, а не I am knowing."
+    },
+    {
+      "heading": "Заперечення й питання",
+      "text": "Simple: She does not (doesn’t) like tea. Does he play chess? Continuous: He is not (isn’t) sleeping. Are you listening?"
+    },
+    {
+      "heading": "Тимчасове й постійне",
+      "text": "Порівняй: I live in Lviv (постійно) і I am living with my aunt this month (тимчасово). Тимчасовість — сигнал для Continuous."
+    }
+  ],
+  "visualization": {
+    "asset": "/data/course/english/visuals/eng.grammar_b1.02.svg",
+    "alt": "Present Simple і Present Continuous",
+    "caption": "Схема для швидкого повторення."
+  },
+  "worked_examples": [
+    {
+      "prompt": "Оберіть форму: «Listen! Somebody (sing) in the next room».",
+      "solution": "is singing",
+      "explanation": "Слово Listen! показує, що дія відбувається зараз."
+    },
+    {
+      "prompt": "Оберіть форму: «My brother (go) to the gym twice a week».",
+      "solution": "goes",
+      "explanation": "Twice a week — регулярна дія, третя особа однини."
+    },
+    {
+      "prompt": "Оберіть форму: «I (not understand) this word».",
+      "solution": "don’t understand",
+      "explanation": "Understand — дієслово стану, у Continuous не вживається."
+    }
+  ],
+  "common_traps": [
+    {
+      "trap": "Писати I am knowing",
+      "fix": "Know — дієслово стану: I know."
+    },
+    {
+      "trap": "Пропускати -s у третій особі",
+      "fix": "He works, she goes."
+    },
+    {
+      "trap": "Ставити Continuous лише через слово today",
+      "fix": "Today може бути й зі звичкою; дивись, чи дія триває зараз."
+    }
+  ],
+  "mini_test": [
+    {
+      "id": "eng.grammar_b1.02.check.01",
+      "prompt": "Choose the correct form: «Look! The children ___ in the snow».",
+      "choices": [
+        "play",
+        "plays",
+        "played",
+        "are playing"
+      ],
+      "answer": 3,
+      "hint": "Look! — сигнал дії зараз.",
+      "explanation": {
+        "idea": "Дія відбувається в момент мовлення, тому Present Continuous.",
+        "steps": [
+          "Підмет children — множина.",
+          "Are + playing."
+        ],
+        "answer": "Правильна відповідь: are playing.",
+        "wrong_options": [
+          "«play» — форма описує звичку, а Look! показує дію просто зараз",
+          "«plays» — це форма третьої особи однини, а підмет у множині",
+          "«played» — це минулий час, а дія відбувається зараз"
+        ]
+      }
+    },
+    {
+      "id": "eng.grammar_b1.02.check.02",
+      "prompt": "Choose the correct form: «Olena usually ___ breakfast at 7 a.m.».",
+      "choices": [
+        "is having",
+        "have",
+        "having",
+        "has"
+      ],
+      "answer": 3,
+      "hint": "Usually — звичка.",
+      "explanation": {
+        "idea": "Звичну дію з підметом третьої особи однини передаємо формою has.",
+        "steps": [
+          "Олена — she.",
+          "Have → has."
+        ],
+        "answer": "Правильна відповідь: has.",
+        "wrong_options": [
+          "«is having» — usually показує звичку, а не дію в процесі",
+          "«have» — для третьої особи однини потрібна форма з -s",
+          "«having» — -ing-форма без допоміжного дієслова не може бути присудком"
+        ]
+      }
+    },
+    {
+      "id": "eng.grammar_b1.02.check.03",
+      "prompt": "Which sentence is correct?",
+      "choices": [
+        "I am believing you.",
+        "I believes you.",
+        "I believe you.",
+        "I am believe you."
+      ],
+      "answer": 2,
+      "hint": "Believe виражає стан, а не дію.",
+      "explanation": {
+        "idea": "Дієслова стану вживаємо в Present Simple.",
+        "steps": [
+          "Believe — переконання, не процес."
+        ],
+        "answer": "Правильна відповідь: I believe you.",
+        "wrong_options": [
+          "«I am believing you.» — believe — дієслово стану, Continuous тут не вживаємо",
+          "«I believes you.» — для займенника I закінчення -s не додаємо",
+          "«I am believe you.» — між am і дієсловом бракує форми -ing"
+        ]
+      }
+    },
+    {
+      "id": "eng.grammar_b1.02.check.04",
+      "prompt": "Choose the correct form: «This month my dad ___ from home».",
+      "choices": [
+        "is working",
+        "works",
+        "work",
+        "worked"
+      ],
+      "answer": 0,
+      "hint": "This month — тимчасовий період.",
+      "explanation": {
+        "idea": "Тимчасову ситуацію описуємо Present Continuous.",
+        "steps": [
+          "My dad — he.",
+          "Is working."
+        ],
+        "answer": "Правильна відповідь: is working.",
+        "wrong_options": [
+          "«works» — ця форма означала б постійну звичку, а this month підкреслює тимчасовість",
+          "«work» — для he потрібне закінчення -s, і це все одно звичка",
+          "«worked» — минулий час не пасує до this month у теперішньому"
+        ]
+      }
+    },
+    {
+      "id": "eng.grammar_b1.02.check.05",
+      "prompt": "Choose the correct negative: «He ___ coffee».",
+      "choices": [
+        "don’t drink",
+        "doesn’t drink",
+        "isn’t drink",
+        "not drinks"
+      ],
+      "answer": 1,
+      "hint": "У Simple заперечення з does/do.",
+      "explanation": {
+        "idea": "Для третьої особи однини — doesn’t + основна форма.",
+        "steps": [
+          "He → does.",
+          "Does not drink."
+        ],
+        "answer": "Правильна відповідь: doesn’t drink.",
+        "wrong_options": [
+          "«don’t drink» — з he вживаємо does, а не do",
+          "«isn’t drink» — is not потребує форми -ing",
+          "«not drinks» — заперечення утворюємо через допоміжне дієслово"
+        ]
+      }
+    },
+    {
+      "id": "eng.grammar_b1.02.check.06",
+      "prompt": "Choose the correct question: «___ your sister speak French?».",
+      "choices": [
+        "Is",
+        "Does",
+        "Do",
+        "Are"
+      ],
+      "answer": 1,
+      "hint": "Після пропуску стоїть speak без закінчення.",
+      "explanation": {
+        "idea": "Питання в Present Simple з третьою особою — Does.",
+        "steps": [
+          "Your sister — she.",
+          "Does … speak?"
+        ],
+        "answer": "Правильна відповідь: Does.",
+        "wrong_options": [
+          "«Is» — is потрібне для Continuous, а тут основна форма дієслова",
+          "«Do» — do вживаємо з I, you, we, they",
+          "«Are» — are поєднується з -ing-формою"
+        ]
+      }
+    }
+  ],
+  "summary": [
+    "Present Simple — звички, факти, розклади.",
+    "Present Continuous — дія зараз або тимчасова.",
+    "Підказки: usually, every day / now, at the moment.",
+    "Дієслова стану — у Simple.",
+    "У третій особі однини — -s і does.",
+    "Continuous = am/is/are + -ing."
+  ],
+  "cards": [
+    {
+      "front": "Present Simple",
+      "back": "He plays football on Sundays."
+    },
+    {
+      "front": "Present Continuous",
+      "back": "He is playing football now."
+    },
+    {
+      "front": "Дієслова стану",
+      "back": "know, like, want, need, believe."
+    },
+    {
+      "front": "Тимчасово",
+      "back": "I am living with my aunt this month."
+    },
+    {
+      "front": "Заперечення Simple",
+      "back": "She doesn’t like tea."
+    },
+    {
+      "front": "Питання Continuous",
+      "back": "Are you listening?"
+    }
+  ],
+  "review_note": "Claude 25.11.2026: урок написано з нуля за планом курсу; статус draft — потребує перевірки вчителем.",
+  "prerequisites": [
+    "eng.grammar_b1.01"
+  ],
+  "course_quality": "claude_written"
+}

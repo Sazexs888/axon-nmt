@@ -1,0 +1,222 @@
+{
+  "id": "eng.foundation.04",
+  "subject_id": "english",
+  "module_id": "foundation_a1_a2",
+  "title": "Майбутній час (will vs going to) та всі типи питань",
+  "status": "draft",
+  "source_refs": [
+    "eng.program.grammar_b1"
+  ],
+  "estimated_minutes": 25,
+  "goal": "Ти навчишся висловлювати плани, спонтанні рішення та впевнено ставити загальні й спеціальні питання.",
+  "why_this_matters": "Це база для планування поїздок, бронювань і граматичних пропусків на НМТ.",
+  "theory": [
+    {
+      "heading": "Will для спонтанних рішень",
+      "text": "1) will + V1 — спонтанне рішення в момент мовлення («I’ll help you!»), обіцянка або загальний прогноз. 2) am/is/are going to + V1 — заздалегідь обдуманий намір («I’m going to visit Prague next month») або очевидний прогноз за ознаками («Look at those dark clouds — it’s going to rain»). 3) Present Continuous — точна домовленість із часом/місцем («We are flying to London at 7 a.m. tomorrow»)."
+    },
+    {
+      "heading": "Be going to для планів",
+      "text": "Запам’ятай абревіатуру QUASM: Question word (What/Where/When/Why/How) + Auxiliary (do/does/did/will/is/are/can) + Subject (підмет) + Main verb (основне дієслово). Наприклад: «When will the train arrive?», «Where are you going to stay?»."
+    },
+    {
+      "heading": "Порівняння will, going to, Continuous",
+      "text": "Will — спонтанне рішення зараз, обіцянка або прогноз без доказів («I’ll help you»). Be going to — завчасний намір або очевидний прогноз («Look at those clouds — it’s going to rain»). Present Continuous — точна домовленість з часом/місцем («We’re flying to Rome tomorrow»)."
+    },
+    {
+      "heading": "Загальні питання за схемою QUASM",
+      "text": "Запам’ятай формулу QUASM: Question word + Auxiliary + Subject + Main verb. Приклад: «Where (Q) did (A) you (S) buy (M) this ticket?». Якщо питальне слово стосується самого підмета (Who/What), допоміжне do/does/did не потрібне: «Who booked the hotel?»."
+    },
+    {
+      "heading": "Спеціальні питання й питання до підмета",
+      "text": "В англійській мові прийменник у питанні зазвичай стоїть у самому кінці речення, а не перед питальним словом: «Where are you from?», «Who are you waiting for?», «What are you talking about?»."
+    },
+    {
+      "heading": "Прийменник у кінці питання",
+      "text": "На загальне питання з will відповідаємо: «Will you come? — Yes, I will / No, I won’t». На питання з be going to: «Are you going to travel? — Yes, I am / No, I’m not»."
+    }
+  ],
+  "worked_examples": [
+    {
+      "prompt": "Телефон дзвонить: «I ___ (answer) it!»",
+      "solution": "will answer (I’ll answer)",
+      "explanation": "Спонтанне рішення просто в момент мовлення → will."
+    },
+    {
+      "prompt": "Постав питання до виділеного слова: «They are staying at a hostel» (Де?).",
+      "solution": "Where are they staying?",
+      "explanation": "За схемою QUASM: Where (Q) + are (A) + they (S) + staying (M)."
+    },
+    {
+      "prompt": "Обери форму майбутнього: «— The phone is ringing! — I ___ get it.»",
+      "solution": "will / ’ll",
+      "explanation": "Рішення прийняте спонтанно в момент мовлення → will."
+    }
+  ],
+  "common_traps": [
+    {
+      "trap": "«Where you are going?» або «When will arrives the bus?».",
+      "fix": "Завжди став допоміжне перед підметом: «Where are you going?», «When will the bus arrive?»."
+    },
+    {
+      "trap": "«Who did call you?»",
+      "fix": "У питанні до підмета допоміжне не ставиться: «Who called you?»."
+    }
+  ],
+  "summary": [
+    "will + V1: спонтанні рішення, обіцянки.",
+    "be going to + V1: завчасні плани, очевидний прогноз.",
+    "Схема питання QUASM: Pit.слово + Допоміжне + Підмет + Дієслово.",
+    "Для прогнозу з очевидними доказами зараз вживаємо be going to.",
+    "У питанні до підмета (Who/What) допоміжне do/does/did не потрібне."
+  ],
+  "cards": [
+    {
+      "front": "Спонтанне рішення vs завчасний план",
+      "back": "Спонтанне — will; завчасний план — be going to."
+    },
+    {
+      "front": "Що означає QUASM?",
+      "back": "Question word + Auxiliary + Subject + Main verb."
+    },
+    {
+      "front": "Хмари — піде дощ",
+      "back": "It is going to rain (є доказ)."
+    },
+    {
+      "front": "Хто тобі допоміг?",
+      "back": "Who helped you? (питання до підмета, без did)."
+    }
+  ],
+  "prerequisites": [
+    "eng.foundation.03"
+  ],
+  "course_quality": "claude_written",
+  "mini_test": [
+    {
+      "id": "eng.foundation.04.check.01",
+      "prompt": "Look at the black clouds! It ___ rain soon.",
+      "choices": [
+        "will",
+        "is going to",
+        "rains",
+        "rained"
+      ],
+      "answer": 1,
+      "hint": "Є явні ознаки (чорні хмари) прямо зараз.",
+      "explanation": {
+        "idea": "Очевидний прогноз за видимими доказами → be going to.",
+        "steps": [
+          "Ми бачимо хмари зараз.",
+          "Обираємо is going to."
+        ],
+        "answer": "Правильна відповідь: is going to.",
+        "wrong_options": [
+          "«will» — припущення без очевидних ознак на небі прямо зараз",
+          "«rains» — теперішній простий час для регулярної погоди, а не прогнозу",
+          "«rained» — форма минулого часу, що суперечить слову soon"
+        ]
+      }
+    },
+    {
+      "id": "eng.foundation.04.check.02",
+      "prompt": "«I forgot my wallet!» — «Don’t worry, I ___ pay for lunch.»",
+      "choices": [
+        "am going to",
+        "pay",
+        "will",
+        "paid"
+      ],
+      "answer": 2,
+      "hint": "Рішення ухвалено спонтанно щойно.",
+      "explanation": {
+        "idea": "Спонтанна пропозиція допомоги в момент розмови → will.",
+        "steps": [
+          "Співрозмовник щойно дізнався про проблему.",
+          "Спонтанне рішення — will."
+        ],
+        "answer": "Правильна відповідь: will.",
+        "wrong_options": [
+          "«am going to» — виражає завчасно обдуманий план, а не миттєве рішення",
+          "«pay» — без допоміжного дієслова описує регулярну дію",
+          "«paid» — минулий час, хоча рішення стосується майбутньої оплати"
+        ]
+      }
+    },
+    {
+      "id": "eng.foundation.04.check.03",
+      "prompt": "Choose the correct question:",
+      "choices": [
+        "When does the flight leave?",
+        "When the flight leaves?",
+        "When does the flight leaves?",
+        "When is leave the flight?"
+      ],
+      "answer": 0,
+      "hint": "Формула QUASM: питальне слово + допоміжне + підмет + V1.",
+      "explanation": {
+        "idea": "Present Simple для розкладу: When does + підмет + V1.",
+        "steps": [
+          "Потрібне допоміжне does.",
+          "Leave у початковій формі."
+        ],
+        "answer": "Правильна відповідь: When does the flight leave?.",
+        "wrong_options": [
+          "«When the flight leaves?» — Перший варіант без допоміжного",
+          "«When does the flight leaves?» — зайве -s після does",
+          "«When is leave the flight?» — неправильне допоміжне is"
+        ]
+      }
+    },
+    {
+      "id": "eng.foundation.04.check.04",
+      "prompt": "Look at the dark clouds! It ___ soon.",
+      "choices": [
+        "will raining",
+        "rained",
+        "rains",
+        "is going to rain"
+      ],
+      "answer": 3,
+      "hint": "Є очевидні докази (темні хмари) того, що зараз піде дощ.",
+      "explanation": {
+        "idea": "Прогноз на основі очевидних ознак передається через be going to.",
+        "steps": [
+          "Бачимо доказ (dark clouds).",
+          "Отже, використовуємо is going to rain."
+        ],
+        "answer": "Правильна відповідь: is going to rain.",
+        "wrong_options": [
+          "«will raining» — після will не ставиться -ing",
+          "«rained» — минулий час",
+          "«rains» — регулярна дія"
+        ]
+      }
+    },
+    {
+      "id": "eng.foundation.04.check.05",
+      "prompt": "___ you at the airport yesterday?",
+      "choices": [
+        "Who did meet",
+        "Who met",
+        "Who was meet",
+        "Who meets"
+      ],
+      "answer": 1,
+      "hint": "Питання до підмета (Хто зустрів тебе?).",
+      "explanation": {
+        "idea": "У питанні до підмета в Past Simple допоміжне did не вживається.",
+        "steps": [
+          "Who тут є підметом.",
+          "Після Who одразу ставимо V2 — met."
+        ],
+        "answer": "Правильна відповідь: Who met.",
+        "wrong_options": [
+          "«Who did meet» — зайве допоміжне слово у питанні до підмета",
+          "«Who was meet» — пасивна чи змішана конструкція без потреби",
+          "«Who meets» — теперішній час при вказівці на вчорашній день"
+        ]
+      }
+    }
+  ]
+}

@@ -1,0 +1,1672 @@
+{
+  "format": "vektor-gemini-graph-research-v3",
+  "synthetic_only": true,
+  "status": "draft",
+  "method": {
+    "truth_q": "manual reviewed Q after B",
+    "model_q": "copy with primary skill replaced randomly at fixed corruption seed",
+    "paired_seeds": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20
+    ],
+    "learners_per_seed": 100,
+    "bootstrap_iterations": 4000,
+    "follow": 0.6,
+    "parameters": {
+      "slip": 0.1,
+      "guess": 0.2,
+      "learn": 0.16,
+      "p_init": 0.55
+    },
+    "gap_candidates": [
+      "math.skill.coordinate_geometry",
+      "math.skill.derivative_power_rule",
+      "math.skill.exponent_product",
+      "math.skill.function_properties",
+      "math.skill.geometry_model",
+      "math.skill.linear_transposition",
+      "math.skill.number_representation",
+      "math.skill.progression_term",
+      "math.skill.quadratic_equation",
+      "math.skill.solid_units",
+      "math.skill.statistics"
+    ],
+    "fixed_order": [
+      "math.skill.absolute_value",
+      "math.skill.exponent_product",
+      "math.skill.exponential_equations",
+      "math.skill.factorization",
+      "math.skill.fraction_operations",
+      "math.skill.number_representation",
+      "math.skill.percent",
+      "math.skill.proportion",
+      "math.skill.rational_exponent",
+      "math.skill.root_properties",
+      "math.skill.biquadratic_equation",
+      "math.skill.interval_method",
+      "math.skill.irrational_equation",
+      "math.skill.linear_inequality",
+      "math.skill.linear_transposition",
+      "math.skill.logarithmic_equations",
+      "math.skill.parameter_equation",
+      "math.skill.quadratic_equation",
+      "math.skill.quadratic_inequality",
+      "math.skill.rational_equation",
+      "math.skill.rational_simplification",
+      "math.skill.systems",
+      "math.skill.trig_equation",
+      "math.skill.vieta_equation",
+      "math.skill.antiderivative",
+      "math.skill.arithmetic_progression",
+      "math.skill.definite_integral",
+      "math.skill.derivative_application",
+      "math.skill.derivative_power_rule",
+      "math.skill.function_graph",
+      "math.skill.function_properties",
+      "math.skill.geometric_progression",
+      "math.skill.logarithm_definition",
+      "math.skill.logarithm_properties",
+      "math.skill.progression_term",
+      "math.skill.combinatorics",
+      "math.skill.domain_range",
+      "math.skill.geometry_model",
+      "math.skill.independent_probability",
+      "math.skill.median",
+      "math.skill.mode",
+      "math.skill.probability_basics",
+      "math.skill.range",
+      "math.skill.statistics",
+      "math.skill.circle_geometry",
+      "math.skill.coordinate_geometry",
+      "math.skill.quadrilateral_geometry",
+      "math.skill.spatial_coordinates",
+      "math.skill.triangle_geometry",
+      "math.skill.vector_coordinates",
+      "math.skill.cone_unfolding_angle",
+      "math.skill.solid_angles",
+      "math.skill.solid_units",
+      "math.skill.solid_volume",
+      "math.skill.spatial_vectors",
+      "math.skill.surface_area",
+      "math.skill.vector_collinearity",
+      "math.skill.vector_dot_product",
+      "math.skill.volume_of_revolution",
+      "math.skill.trig_identity",
+      "math.skill.trig_radian",
+      "math.skill.trig_values",
+      "math.skill.area",
+      "math.skill.domain_restriction",
+      "math.skill.word_problem"
+    ],
+    "identity_check_at_0_percent": true,
+    "bkt_graph_probe": {
+      "bkt": [
+        "a",
+        "b",
+        "c"
+      ],
+      "bkt_graph": [
+        "b",
+        "c",
+        "a"
+      ]
+    }
+  },
+  "graph": {
+    "nodes": 65,
+    "edges": 55,
+    "roots": [
+      "math.skill.combinatorics",
+      "math.skill.function_properties",
+      "math.skill.geometry_model",
+      "math.skill.linear_transposition",
+      "math.skill.number_representation",
+      "math.skill.percent",
+      "math.skill.probability_basics",
+      "math.skill.proportion",
+      "math.skill.statistics",
+      "math.skill.trig_radian"
+    ],
+    "gap_candidates": [
+      "math.skill.coordinate_geometry",
+      "math.skill.derivative_power_rule",
+      "math.skill.exponent_product",
+      "math.skill.function_properties",
+      "math.skill.geometry_model",
+      "math.skill.linear_transposition",
+      "math.skill.number_representation",
+      "math.skill.progression_term",
+      "math.skill.quadratic_equation",
+      "math.skill.solid_units",
+      "math.skill.statistics"
+    ],
+    "questions": 1440,
+    "random_precision_observed": 0.030505555555555553
+  },
+  "results": [
+    {
+      "rate": 0.0,
+      "strategy": "random",
+      "metrics": {
+        "root_precision_at_3_mean": {
+          "value": 0.030505555555555553,
+          "ci95": {
+            "low": 0.029616666666666663,
+            "high": 0.031461111111111106
+          }
+        },
+        "mastery_by_tasks": {
+          "value": 0.07641666666666666,
+          "ci95": {
+            "low": 0.06941666666666667,
+            "high": 0.08366666666666667
+          }
+        },
+        "questions_to_first_root_hit": {
+          "value": 11.543000000000001,
+          "ci95": {
+            "low": 11.1645,
+            "high": 11.928500000000001
+          }
+        },
+        "brier": {
+          "value": null,
+          "ci95": {
+            "low": null,
+            "high": null
+          }
+        },
+        "auc_roc": {
+          "value": null,
+          "ci95": {
+            "low": null,
+            "high": null
+          }
+        }
+      }
+    },
+    {
+      "rate": 0.0,
+      "strategy": "fixed",
+      "metrics": {
+        "root_precision_at_3_mean": {
+          "value": 0.06183333333333333,
+          "ci95": {
+            "low": 0.055999999999999994,
+            "high": 0.06816666666666667
+          }
+        },
+        "mastery_by_tasks": {
+          "value": 0.029416666666666667,
+          "ci95": {
+            "low": 0.02358333333333333,
+            "high": 0.035416666666666666
+          }
+        },
+        "questions_to_first_root_hit": {
+          "value": 25.435,
+          "ci95": {
+            "low": 24.865000000000002,
+            "high": 25.96
+          }
+        },
+        "brier": {
+          "value": null,
+          "ci95": {
+            "low": null,
+            "high": null
+          }
+        },
+        "auc_roc": {
+          "value": null,
+          "ci95": {
+            "low": null,
+            "high": null
+          }
+        }
+      }
+    },
+    {
+      "rate": 0.0,
+      "strategy": "frequency",
+      "metrics": {
+        "root_precision_at_3_mean": {
+          "value": 0.050955555555555546,
+          "ci95": {
+            "low": 0.04654444444444443,
+            "high": 0.05524444444444443
+          }
+        },
+        "mastery_by_tasks": {
+          "value": 0.06858333333333333,
+          "ci95": {
+            "low": 0.06183333333333333,
+            "high": 0.07475
+          }
+        },
+        "questions_to_first_root_hit": {
+          "value": 24.463,
+          "ci95": {
+            "low": 23.972,
+            "high": 24.953
+          }
+        },
+        "brier": {
+          "value": null,
+          "ci95": {
+            "low": null,
+            "high": null
+          }
+        },
+        "auc_roc": {
+          "value": null,
+          "ci95": {
+            "low": null,
+            "high": null
+          }
+        }
+      }
+    },
+    {
+      "rate": 0.0,
+      "strategy": "bkt",
+      "metrics": {
+        "root_precision_at_3_mean": {
+          "value": 0.0478111111111111,
+          "ci95": {
+            "low": 0.04380555555555555,
+            "high": 0.051727777777777775
+          }
+        },
+        "mastery_by_tasks": {
+          "value": 0.07341666666666667,
+          "ci95": {
+            "low": 0.06558333333333333,
+            "high": 0.08158333333333333
+          }
+        },
+        "questions_to_first_root_hit": {
+          "value": 23.534,
+          "ci95": {
+            "low": 23.051499999999997,
+            "high": 24.058500000000002
+          }
+        },
+        "brier": {
+          "value": 0.1975626553655685,
+          "ci95": {
+            "low": 0.19382278252922652,
+            "high": 0.20140632375366568
+          }
+        },
+        "auc_roc": {
+          "value": 0.6429448276764351,
+          "ci95": {
+            "low": 0.6350406208353627,
+            "high": 0.6502681236268822
+          }
+        }
+      }
+    },
+    {
+      "rate": 0.0,
+      "strategy": "bkt_graph",
+      "metrics": {
+        "root_precision_at_3_mean": {
+          "value": 0.05277777777777777,
+          "ci95": {
+            "low": 0.05009999999999999,
+            "high": 0.055522222222222216
+          }
+        },
+        "mastery_by_tasks": {
+          "value": 0.07566666666666666,
+          "ci95": {
+            "low": 0.06758333333333333,
+            "high": 0.08358333333333333
+          }
+        },
+        "questions_to_first_root_hit": {
+          "value": 22.2075,
+          "ci95": {
+            "low": 21.783,
+            "high": 22.6405
+          }
+        },
+        "brier": {
+          "value": 0.19080127029269137,
+          "ci95": {
+            "low": 0.18744033940365892,
+            "high": 0.19397045350778366
+          }
+        },
+        "auc_roc": {
+          "value": 0.6517713431766222,
+          "ci95": {
+            "low": 0.6423838138677661,
+            "high": 0.6617394189464554
+          }
+        }
+      }
+    },
+    {
+      "rate": 0.0,
+      "strategy": "bkt_skill_graph",
+      "metrics": {
+        "root_precision_at_3_mean": {
+          "value": 0.08758888888888888,
+          "ci95": {
+            "low": 0.0826611111111111,
+            "high": 0.09264999999999998
+          }
+        },
+        "mastery_by_tasks": {
+          "value": 0.17141666666666666,
+          "ci95": {
+            "low": 0.16041666666666665,
+            "high": 0.18325
+          }
+        },
+        "questions_to_first_root_hit": {
+          "value": 16.1055,
+          "ci95": {
+            "low": 15.691999999999998,
+            "high": 16.578
+          }
+        },
+        "brier": {
+          "value": 0.20072176855507712,
+          "ci95": {
+            "low": 0.19819421871704293,
+            "high": 0.20356489505743453
+          }
+        },
+        "auc_roc": {
+          "value": 0.6546261859853304,
+          "ci95": {
+            "low": 0.6443121538119491,
+            "high": 0.6650244896902541
+          }
+        }
+      }
+    },
+    {
+      "rate": 0.05,
+      "strategy": "random",
+      "metrics": {
+        "root_precision_at_3_mean": {
+          "value": 0.030327777777777776,
+          "ci95": {
+            "low": 0.029383333333333334,
+            "high": 0.03134444444444444
+          }
+        },
+        "mastery_by_tasks": {
+          "value": 0.07491666666666666,
+          "ci95": {
+            "low": 0.06825,
+            "high": 0.08175
+          }
+        },
+        "questions_to_first_root_hit": {
+          "value": 11.6795,
+          "ci95": {
+            "low": 11.3245,
+            "high": 12.0625
+          }
+        },
+        "brier": {
+          "value": null,
+          "ci95": {
+            "low": null,
+            "high": null
+          }
+        },
+        "auc_roc": {
+          "value": null,
+          "ci95": {
+            "low": null,
+            "high": null
+          }
+        }
+      },
+      "paired_delta": {
+        "root_precision_at_3_mean": -0.00017777777777777773,
+        "mastery_by_tasks": -0.001500000000000001,
+        "questions_to_first_root_hit": 0.13649999999999984,
+        "brier": null,
+        "auc_roc": null
+      },
+      "paired_delta_ci95": {
+        "root_precision_at_3_mean": {
+          "low": -0.000549999999999999,
+          "high": 0.00023333333333333295
+        },
+        "mastery_by_tasks": {
+          "low": -0.006416666666666668,
+          "high": 0.0029166666666666638
+        },
+        "questions_to_first_root_hit": {
+          "low": -0.033499999999999905,
+          "high": 0.30499999999999955
+        },
+        "brier": {
+          "low": null,
+          "high": null
+        },
+        "auc_roc": {
+          "low": null,
+          "high": null
+        }
+      }
+    },
+    {
+      "rate": 0.05,
+      "strategy": "fixed",
+      "metrics": {
+        "root_precision_at_3_mean": {
+          "value": 0.06183333333333333,
+          "ci95": {
+            "low": 0.055999999999999994,
+            "high": 0.06816666666666667
+          }
+        },
+        "mastery_by_tasks": {
+          "value": 0.02708333333333333,
+          "ci95": {
+            "low": 0.022833333333333334,
+            "high": 0.03133333333333333
+          }
+        },
+        "questions_to_first_root_hit": {
+          "value": 25.435,
+          "ci95": {
+            "low": 24.865000000000002,
+            "high": 25.96
+          }
+        },
+        "brier": {
+          "value": null,
+          "ci95": {
+            "low": null,
+            "high": null
+          }
+        },
+        "auc_roc": {
+          "value": null,
+          "ci95": {
+            "low": null,
+            "high": null
+          }
+        }
+      },
+      "paired_delta": {
+        "root_precision_at_3_mean": 0.0,
+        "mastery_by_tasks": -0.002333333333333334,
+        "questions_to_first_root_hit": 0.0,
+        "brier": null,
+        "auc_roc": null
+      },
+      "paired_delta_ci95": {
+        "root_precision_at_3_mean": {
+          "low": 0.0,
+          "high": 0.0
+        },
+        "mastery_by_tasks": {
+          "low": -0.00625,
+          "high": 0.0012499999999999992
+        },
+        "questions_to_first_root_hit": {
+          "low": 0.0,
+          "high": 0.0
+        },
+        "brier": {
+          "low": null,
+          "high": null
+        },
+        "auc_roc": {
+          "low": null,
+          "high": null
+        }
+      }
+    },
+    {
+      "rate": 0.05,
+      "strategy": "frequency",
+      "metrics": {
+        "root_precision_at_3_mean": {
+          "value": 0.04938888888888888,
+          "ci95": {
+            "low": 0.04483888888888888,
+            "high": 0.054194444444444434
+          }
+        },
+        "mastery_by_tasks": {
+          "value": 0.07725,
+          "ci95": {
+            "low": 0.06883333333333333,
+            "high": 0.08591666666666667
+          }
+        },
+        "questions_to_first_root_hit": {
+          "value": 24.713,
+          "ci95": {
+            "low": 24.1085,
+            "high": 25.3025
+          }
+        },
+        "brier": {
+          "value": null,
+          "ci95": {
+            "low": null,
+            "high": null
+          }
+        },
+        "auc_roc": {
+          "value": null,
+          "ci95": {
+            "low": null,
+            "high": null
+          }
+        }
+      },
+      "paired_delta": {
+        "root_precision_at_3_mean": -0.0015666666666666656,
+        "mastery_by_tasks": 0.008666666666666666,
+        "questions_to_first_root_hit": 0.24999999999999947,
+        "brier": null,
+        "auc_roc": null
+      },
+      "paired_delta_ci95": {
+        "root_precision_at_3_mean": {
+          "low": -0.0052722222222222215,
+          "high": 0.0022777777777777805
+        },
+        "mastery_by_tasks": {
+          "low": -0.0022500000000000016,
+          "high": 0.0195
+        },
+        "questions_to_first_root_hit": {
+          "low": -0.27900000000000064,
+          "high": 0.7599999999999996
+        },
+        "brier": {
+          "low": null,
+          "high": null
+        },
+        "auc_roc": {
+          "low": null,
+          "high": null
+        }
+      }
+    },
+    {
+      "rate": 0.05,
+      "strategy": "bkt",
+      "metrics": {
+        "root_precision_at_3_mean": {
+          "value": 0.047383333333333326,
+          "ci95": {
+            "low": 0.043955555555555546,
+            "high": 0.05083333333333333
+          }
+        },
+        "mastery_by_tasks": {
+          "value": 0.08183333333333333,
+          "ci95": {
+            "low": 0.0745,
+            "high": 0.08941666666666667
+          }
+        },
+        "questions_to_first_root_hit": {
+          "value": 23.7125,
+          "ci95": {
+            "low": 23.1785,
+            "high": 24.232
+          }
+        },
+        "brier": {
+          "value": 0.2025623052509186,
+          "ci95": {
+            "low": 0.19956742490961793,
+            "high": 0.2056231874384881
+          }
+        },
+        "auc_roc": {
+          "value": 0.6445434549789321,
+          "ci95": {
+            "low": 0.6338398216990014,
+            "high": 0.6548156359485249
+          }
+        }
+      },
+      "paired_delta": {
+        "root_precision_at_3_mean": -0.0004277777777777781,
+        "mastery_by_tasks": 0.008416666666666664,
+        "questions_to_first_root_hit": 0.1785000000000002,
+        "brier": 0.004999649885350077,
+        "auc_roc": 0.0015986273024968967
+      },
+      "paired_delta_ci95": {
+        "root_precision_at_3_mean": {
+          "low": -0.003816666666666667,
+          "high": 0.0031444444444444428
+        },
+        "mastery_by_tasks": {
+          "low": 0.0011666666666666624,
+          "high": 0.015999999999999997
+        },
+        "questions_to_first_root_hit": {
+          "low": -0.258,
+          "high": 0.5905000000000002
+        },
+        "brier": {
+          "low": 0.0007668291615698736,
+          "high": 0.009179563162150043
+        },
+        "auc_roc": {
+          "low": -0.012253010794926456,
+          "high": 0.016625122966211492
+        }
+      }
+    },
+    {
+      "rate": 0.05,
+      "strategy": "bkt_graph",
+      "metrics": {
+        "root_precision_at_3_mean": {
+          "value": 0.04932777777777777,
+          "ci95": {
+            "low": 0.04662777777777777,
+            "high": 0.052122222222222216
+          }
+        },
+        "mastery_by_tasks": {
+          "value": 0.07958333333333333,
+          "ci95": {
+            "low": 0.07008333333333333,
+            "high": 0.09025
+          }
+        },
+        "questions_to_first_root_hit": {
+          "value": 22.5675,
+          "ci95": {
+            "low": 22.1935,
+            "high": 22.9205
+          }
+        },
+        "brier": {
+          "value": 0.19863226935789433,
+          "ci95": {
+            "low": 0.19543585806131242,
+            "high": 0.20187368193094352
+          }
+        },
+        "auc_roc": {
+          "value": 0.6518123480263418,
+          "ci95": {
+            "low": 0.6415053816230408,
+            "high": 0.6627689102260651
+          }
+        }
+      },
+      "paired_delta": {
+        "root_precision_at_3_mean": -0.00345,
+        "mastery_by_tasks": 0.003916666666666667,
+        "questions_to_first_root_hit": 0.36000000000000015,
+        "brier": 0.007830999065202956,
+        "auc_roc": 4.1004849719628036e-05
+      },
+      "paired_delta_ci95": {
+        "root_precision_at_3_mean": {
+          "low": -0.006605555555555555,
+          "high": -0.00047777777777777836
+        },
+        "mastery_by_tasks": {
+          "low": -0.006666666666666668,
+          "high": 0.014833333333333334
+        },
+        "questions_to_first_root_hit": {
+          "low": 0.039000000000000055,
+          "high": 0.6984999999999996
+        },
+        "brier": {
+          "low": 0.0043491958684822776,
+          "high": 0.011335704686305188
+        },
+        "auc_roc": {
+          "low": -0.009650998848875658,
+          "high": 0.010687356778455514
+        }
+      }
+    },
+    {
+      "rate": 0.05,
+      "strategy": "bkt_skill_graph",
+      "metrics": {
+        "root_precision_at_3_mean": {
+          "value": 0.08193333333333332,
+          "ci95": {
+            "low": 0.07753333333333332,
+            "high": 0.08631111111111109
+          }
+        },
+        "mastery_by_tasks": {
+          "value": 0.15875,
+          "ci95": {
+            "low": 0.148,
+            "high": 0.16991666666666666
+          }
+        },
+        "questions_to_first_root_hit": {
+          "value": 16.5255,
+          "ci95": {
+            "low": 16.0465,
+            "high": 16.999000000000002
+          }
+        },
+        "brier": {
+          "value": 0.2037141854528152,
+          "ci95": {
+            "low": 0.20022324775108707,
+            "high": 0.20737144949916636
+          }
+        },
+        "auc_roc": {
+          "value": 0.6586947755849019,
+          "ci95": {
+            "low": 0.6477352062897934,
+            "high": 0.6694062622303704
+          }
+        }
+      },
+      "paired_delta": {
+        "root_precision_at_3_mean": -0.005655555555555554,
+        "mastery_by_tasks": -0.012666666666666666,
+        "questions_to_first_root_hit": 0.41999999999999993,
+        "brier": 0.0029924168977380704,
+        "auc_roc": 0.004068589599571498
+      },
+      "paired_delta_ci95": {
+        "root_precision_at_3_mean": {
+          "low": -0.009872222222222221,
+          "high": -0.001283333333333333
+        },
+        "mastery_by_tasks": {
+          "low": -0.024,
+          "high": -0.0002499999999999995
+        },
+        "questions_to_first_root_hit": {
+          "low": 0.11800000000000041,
+          "high": 0.7470000000000001
+        },
+        "brier": {
+          "low": -0.0006835536111951465,
+          "high": 0.006855240458637564
+        },
+        "auc_roc": {
+          "low": -0.009495701272478434,
+          "high": 0.017382395068313555
+        }
+      }
+    },
+    {
+      "rate": 0.1,
+      "strategy": "random",
+      "metrics": {
+        "root_precision_at_3_mean": {
+          "value": 0.030705555555555552,
+          "ci95": {
+            "low": 0.02978333333333333,
+            "high": 0.031749999999999994
+          }
+        },
+        "mastery_by_tasks": {
+          "value": 0.07766666666666666,
+          "ci95": {
+            "low": 0.073,
+            "high": 0.08249999999999999
+          }
+        },
+        "questions_to_first_root_hit": {
+          "value": 11.606,
+          "ci95": {
+            "low": 11.291,
+            "high": 11.9455
+          }
+        },
+        "brier": {
+          "value": null,
+          "ci95": {
+            "low": null,
+            "high": null
+          }
+        },
+        "auc_roc": {
+          "value": null,
+          "ci95": {
+            "low": null,
+            "high": null
+          }
+        }
+      },
+      "paired_delta": {
+        "root_precision_at_3_mean": 0.00019999999999999982,
+        "mastery_by_tasks": 0.0012499999999999987,
+        "questions_to_first_root_hit": 0.0629999999999998,
+        "brier": null,
+        "auc_roc": null
+      },
+      "paired_delta_ci95": {
+        "root_precision_at_3_mean": {
+          "low": -0.00016111111111111084,
+          "high": 0.0005333333333333329
+        },
+        "mastery_by_tasks": {
+          "low": -0.005916666666666667,
+          "high": 0.008333333333333331
+        },
+        "questions_to_first_root_hit": {
+          "low": -0.11350000000000052,
+          "high": 0.22849999999999948
+        },
+        "brier": {
+          "low": null,
+          "high": null
+        },
+        "auc_roc": {
+          "low": null,
+          "high": null
+        }
+      }
+    },
+    {
+      "rate": 0.1,
+      "strategy": "fixed",
+      "metrics": {
+        "root_precision_at_3_mean": {
+          "value": 0.06183333333333333,
+          "ci95": {
+            "low": 0.055999999999999994,
+            "high": 0.06816666666666667
+          }
+        },
+        "mastery_by_tasks": {
+          "value": 0.027416666666666666,
+          "ci95": {
+            "low": 0.022833333333333334,
+            "high": 0.03191666666666666
+          }
+        },
+        "questions_to_first_root_hit": {
+          "value": 25.435,
+          "ci95": {
+            "low": 24.865000000000002,
+            "high": 25.96
+          }
+        },
+        "brier": {
+          "value": null,
+          "ci95": {
+            "low": null,
+            "high": null
+          }
+        },
+        "auc_roc": {
+          "value": null,
+          "ci95": {
+            "low": null,
+            "high": null
+          }
+        }
+      },
+      "paired_delta": {
+        "root_precision_at_3_mean": 0.0,
+        "mastery_by_tasks": -0.0020000000000000005,
+        "questions_to_first_root_hit": 0.0,
+        "brier": null,
+        "auc_roc": null
+      },
+      "paired_delta_ci95": {
+        "root_precision_at_3_mean": {
+          "low": 0.0,
+          "high": 0.0
+        },
+        "mastery_by_tasks": {
+          "low": -0.009250000000000001,
+          "high": 0.003999999999999999
+        },
+        "questions_to_first_root_hit": {
+          "low": 0.0,
+          "high": 0.0
+        },
+        "brier": {
+          "low": null,
+          "high": null
+        },
+        "auc_roc": {
+          "low": null,
+          "high": null
+        }
+      }
+    },
+    {
+      "rate": 0.1,
+      "strategy": "frequency",
+      "metrics": {
+        "root_precision_at_3_mean": {
+          "value": 0.045272222222222214,
+          "ci95": {
+            "low": 0.04129999999999999,
+            "high": 0.04923333333333332
+          }
+        },
+        "mastery_by_tasks": {
+          "value": 0.07558333333333334,
+          "ci95": {
+            "low": 0.06766666666666667,
+            "high": 0.08416666666666667
+          }
+        },
+        "questions_to_first_root_hit": {
+          "value": 24.855,
+          "ci95": {
+            "low": 24.481,
+            "high": 25.2365
+          }
+        },
+        "brier": {
+          "value": null,
+          "ci95": {
+            "low": null,
+            "high": null
+          }
+        },
+        "auc_roc": {
+          "value": null,
+          "ci95": {
+            "low": null,
+            "high": null
+          }
+        }
+      },
+      "paired_delta": {
+        "root_precision_at_3_mean": -0.005683333333333329,
+        "mastery_by_tasks": 0.007000000000000001,
+        "questions_to_first_root_hit": 0.39199999999999946,
+        "brier": null,
+        "auc_roc": null
+      },
+      "paired_delta_ci95": {
+        "root_precision_at_3_mean": {
+          "low": -0.008872222222222219,
+          "high": -0.0020222222222222182
+        },
+        "mastery_by_tasks": {
+          "low": -0.0008333333333333294,
+          "high": 0.015166666666666667
+        },
+        "questions_to_first_root_hit": {
+          "low": 0.06699999999999946,
+          "high": 0.6929999999999994
+        },
+        "brier": {
+          "low": null,
+          "high": null
+        },
+        "auc_roc": {
+          "low": null,
+          "high": null
+        }
+      }
+    },
+    {
+      "rate": 0.1,
+      "strategy": "bkt",
+      "metrics": {
+        "root_precision_at_3_mean": {
+          "value": 0.04608333333333332,
+          "ci95": {
+            "low": 0.04335555555555555,
+            "high": 0.048866666666666655
+          }
+        },
+        "mastery_by_tasks": {
+          "value": 0.08425,
+          "ci95": {
+            "low": 0.07533333333333334,
+            "high": 0.09316666666666666
+          }
+        },
+        "questions_to_first_root_hit": {
+          "value": 23.695,
+          "ci95": {
+            "low": 23.3385,
+            "high": 24.075
+          }
+        },
+        "brier": {
+          "value": 0.2098347891319644,
+          "ci95": {
+            "low": 0.20701173909242607,
+            "high": 0.2128857218780527
+          }
+        },
+        "auc_roc": {
+          "value": 0.6330786607609795,
+          "ci95": {
+            "low": 0.6230056577351464,
+            "high": 0.6431924780285314
+          }
+        }
+      },
+      "paired_delta": {
+        "root_precision_at_3_mean": -0.0017277777777777773,
+        "mastery_by_tasks": 0.010833333333333334,
+        "questions_to_first_root_hit": 0.1610000000000003,
+        "brier": 0.012272133766395885,
+        "auc_roc": -0.009866166915455582
+      },
+      "paired_delta_ci95": {
+        "root_precision_at_3_mean": {
+          "low": -0.005566666666666666,
+          "high": 0.0025444444444444442
+        },
+        "mastery_by_tasks": {
+          "low": 0.0025833333333333333,
+          "high": 0.019083333333333334
+        },
+        "questions_to_first_root_hit": {
+          "low": -0.20699999999999968,
+          "high": 0.5245000000000006
+        },
+        "brier": {
+          "low": 0.009562409310218385,
+          "high": 0.015152613718435574
+        },
+        "auc_roc": {
+          "low": -0.021100792071818586,
+          "high": 0.0015058759650570352
+        }
+      }
+    },
+    {
+      "rate": 0.1,
+      "strategy": "bkt_graph",
+      "metrics": {
+        "root_precision_at_3_mean": {
+          "value": 0.048416666666666656,
+          "ci95": {
+            "low": 0.04654444444444444,
+            "high": 0.05032777777777777
+          }
+        },
+        "mastery_by_tasks": {
+          "value": 0.07633333333333334,
+          "ci95": {
+            "low": 0.06758333333333333,
+            "high": 0.08541666666666667
+          }
+        },
+        "questions_to_first_root_hit": {
+          "value": 22.563,
+          "ci95": {
+            "low": 22.2275,
+            "high": 22.8965
+          }
+        },
+        "brier": {
+          "value": 0.20454803528056256,
+          "ci95": {
+            "low": 0.20088950587204396,
+            "high": 0.20825662103938555
+          }
+        },
+        "auc_roc": {
+          "value": 0.6400201338966187,
+          "ci95": {
+            "low": 0.6286720195381061,
+            "high": 0.6517271902645172
+          }
+        }
+      },
+      "paired_delta": {
+        "root_precision_at_3_mean": -0.00436111111111111,
+        "mastery_by_tasks": 0.0006666666666666672,
+        "questions_to_first_root_hit": 0.3554999999999994,
+        "brier": 0.01374676498787119,
+        "auc_roc": -0.011751209280003495
+      },
+      "paired_delta_ci95": {
+        "root_precision_at_3_mean": {
+          "low": -0.006788888888888889,
+          "high": -0.0021166666666666656
+        },
+        "mastery_by_tasks": {
+          "low": -0.008833333333333334,
+          "high": 0.0095
+        },
+        "questions_to_first_root_hit": {
+          "low": 0.032999999999999294,
+          "high": 0.6799999999999992
+        },
+        "brier": {
+          "low": 0.009693995272166748,
+          "high": 0.0177574386412928
+        },
+        "auc_roc": {
+          "low": -0.027103081531025613,
+          "high": 0.003334723174480592
+        }
+      }
+    },
+    {
+      "rate": 0.1,
+      "strategy": "bkt_skill_graph",
+      "metrics": {
+        "root_precision_at_3_mean": {
+          "value": 0.07949999999999999,
+          "ci95": {
+            "low": 0.07568888888888889,
+            "high": 0.08348888888888888
+          }
+        },
+        "mastery_by_tasks": {
+          "value": 0.15383333333333332,
+          "ci95": {
+            "low": 0.14250000000000002,
+            "high": 0.16516666666666666
+          }
+        },
+        "questions_to_first_root_hit": {
+          "value": 16.6835,
+          "ci95": {
+            "low": 16.192500000000003,
+            "high": 17.217
+          }
+        },
+        "brier": {
+          "value": 0.20815560667303548,
+          "ci95": {
+            "low": 0.20508040250867549,
+            "high": 0.21116394100098637
+          }
+        },
+        "auc_roc": {
+          "value": 0.6471476614119144,
+          "ci95": {
+            "low": 0.6380305382510337,
+            "high": 0.6558693354364727
+          }
+        }
+      },
+      "paired_delta": {
+        "root_precision_at_3_mean": -0.008088888888888887,
+        "mastery_by_tasks": -0.017583333333333333,
+        "questions_to_first_root_hit": 0.5779999999999997,
+        "brier": 0.007433838117958354,
+        "auc_roc": -0.0074785245734160285
+      },
+      "paired_delta_ci95": {
+        "root_precision_at_3_mean": {
+          "low": -0.013055555555555551,
+          "high": -0.003227777777777775
+        },
+        "mastery_by_tasks": {
+          "low": -0.03216666666666666,
+          "high": -0.003
+        },
+        "questions_to_first_root_hit": {
+          "low": 0.1539999999999994,
+          "high": 1.0224999999999997
+        },
+        "brier": {
+          "low": 0.004174710544960734,
+          "high": 0.011080949277238685
+        },
+        "auc_roc": {
+          "low": -0.021245009706196666,
+          "high": 0.006212755915062812
+        }
+      }
+    },
+    {
+      "rate": 0.25,
+      "strategy": "random",
+      "metrics": {
+        "root_precision_at_3_mean": {
+          "value": 0.03032222222222222,
+          "ci95": {
+            "low": 0.029333333333333333,
+            "high": 0.03137222222222222
+          }
+        },
+        "mastery_by_tasks": {
+          "value": 0.08091666666666666,
+          "ci95": {
+            "low": 0.07508333333333334,
+            "high": 0.087
+          }
+        },
+        "questions_to_first_root_hit": {
+          "value": 11.638,
+          "ci95": {
+            "low": 11.275,
+            "high": 12.027
+          }
+        },
+        "brier": {
+          "value": null,
+          "ci95": {
+            "low": null,
+            "high": null
+          }
+        },
+        "auc_roc": {
+          "value": null,
+          "ci95": {
+            "low": null,
+            "high": null
+          }
+        }
+      },
+      "paired_delta": {
+        "root_precision_at_3_mean": -0.0001833333333333338,
+        "mastery_by_tasks": 0.004499999999999998,
+        "questions_to_first_root_hit": 0.09499999999999993,
+        "brier": null,
+        "auc_roc": null
+      },
+      "paired_delta_ci95": {
+        "root_precision_at_3_mean": {
+          "low": -0.0006444444444444443,
+          "high": 0.00027777777777777783
+        },
+        "mastery_by_tasks": {
+          "low": -0.004166666666666669,
+          "high": 0.01333333333333333
+        },
+        "questions_to_first_root_hit": {
+          "low": -0.07450000000000027,
+          "high": 0.23349999999999999
+        },
+        "brier": {
+          "low": null,
+          "high": null
+        },
+        "auc_roc": {
+          "low": null,
+          "high": null
+        }
+      }
+    },
+    {
+      "rate": 0.25,
+      "strategy": "fixed",
+      "metrics": {
+        "root_precision_at_3_mean": {
+          "value": 0.06183333333333333,
+          "ci95": {
+            "low": 0.055999999999999994,
+            "high": 0.06816666666666667
+          }
+        },
+        "mastery_by_tasks": {
+          "value": 0.030333333333333334,
+          "ci95": {
+            "low": 0.02508333333333333,
+            "high": 0.036083333333333335
+          }
+        },
+        "questions_to_first_root_hit": {
+          "value": 25.435,
+          "ci95": {
+            "low": 24.865000000000002,
+            "high": 25.96
+          }
+        },
+        "brier": {
+          "value": null,
+          "ci95": {
+            "low": null,
+            "high": null
+          }
+        },
+        "auc_roc": {
+          "value": null,
+          "ci95": {
+            "low": null,
+            "high": null
+          }
+        }
+      },
+      "paired_delta": {
+        "root_precision_at_3_mean": 0.0,
+        "mastery_by_tasks": 0.0009166666666666657,
+        "questions_to_first_root_hit": 0.0,
+        "brier": null,
+        "auc_roc": null
+      },
+      "paired_delta_ci95": {
+        "root_precision_at_3_mean": {
+          "low": 0.0,
+          "high": 0.0
+        },
+        "mastery_by_tasks": {
+          "low": -0.005833333333333335,
+          "high": 0.007416666666666666
+        },
+        "questions_to_first_root_hit": {
+          "low": 0.0,
+          "high": 0.0
+        },
+        "brier": {
+          "low": null,
+          "high": null
+        },
+        "auc_roc": {
+          "low": null,
+          "high": null
+        }
+      }
+    },
+    {
+      "rate": 0.25,
+      "strategy": "frequency",
+      "metrics": {
+        "root_precision_at_3_mean": {
+          "value": 0.04597222222222221,
+          "ci95": {
+            "low": 0.04246666666666666,
+            "high": 0.04940555555555555
+          }
+        },
+        "mastery_by_tasks": {
+          "value": 0.07041666666666667,
+          "ci95": {
+            "low": 0.06266666666666668,
+            "high": 0.07833333333333334
+          }
+        },
+        "questions_to_first_root_hit": {
+          "value": 24.84,
+          "ci95": {
+            "low": 24.4625,
+            "high": 25.2345
+          }
+        },
+        "brier": {
+          "value": null,
+          "ci95": {
+            "low": null,
+            "high": null
+          }
+        },
+        "auc_roc": {
+          "value": null,
+          "ci95": {
+            "low": null,
+            "high": null
+          }
+        }
+      },
+      "paired_delta": {
+        "root_precision_at_3_mean": -0.00498333333333333,
+        "mastery_by_tasks": 0.0018333333333333348,
+        "questions_to_first_root_hit": 0.37699999999999995,
+        "brier": null,
+        "auc_roc": null
+      },
+      "paired_delta_ci95": {
+        "root_precision_at_3_mean": {
+          "low": -0.00910555555555555,
+          "high": -0.0009055555555555542
+        },
+        "mastery_by_tasks": {
+          "low": -0.006833333333333333,
+          "high": 0.011
+        },
+        "questions_to_first_root_hit": {
+          "low": -0.015499999999999759,
+          "high": 0.7909999999999997
+        },
+        "brier": {
+          "low": null,
+          "high": null
+        },
+        "auc_roc": {
+          "low": null,
+          "high": null
+        }
+      }
+    },
+    {
+      "rate": 0.25,
+      "strategy": "bkt",
+      "metrics": {
+        "root_precision_at_3_mean": {
+          "value": 0.04545,
+          "ci95": {
+            "low": 0.042061111111111105,
+            "high": 0.04842777777777777
+          }
+        },
+        "mastery_by_tasks": {
+          "value": 0.07983333333333333,
+          "ci95": {
+            "low": 0.07041666666666666,
+            "high": 0.08933333333333333
+          }
+        },
+        "questions_to_first_root_hit": {
+          "value": 23.857,
+          "ci95": {
+            "low": 23.406,
+            "high": 24.337
+          }
+        },
+        "brier": {
+          "value": 0.21508655027333384,
+          "ci95": {
+            "low": 0.2112036847219251,
+            "high": 0.21885589264530866
+          }
+        },
+        "auc_roc": {
+          "value": 0.6370566639217523,
+          "ci95": {
+            "low": 0.6257975025064237,
+            "high": 0.6478124599075576
+          }
+        }
+      },
+      "paired_delta": {
+        "root_precision_at_3_mean": -0.0023611111111111094,
+        "mastery_by_tasks": 0.006416666666666666,
+        "questions_to_first_root_hit": 0.3230000000000004,
+        "brier": 0.017523894907765344,
+        "auc_roc": -0.005888163754682851
+      },
+      "paired_delta_ci95": {
+        "root_precision_at_3_mean": {
+          "low": -0.006116666666666664,
+          "high": 0.0012444444444444452
+        },
+        "mastery_by_tasks": {
+          "low": -0.0040000000000000036,
+          "high": 0.017
+        },
+        "questions_to_first_root_hit": {
+          "low": -0.10099999999999909,
+          "high": 0.797
+        },
+        "brier": {
+          "low": 0.012646335137130949,
+          "high": 0.0222387416669217
+        },
+        "auc_roc": {
+          "low": -0.0199200682469929,
+          "high": 0.009306928316146745
+        }
+      }
+    },
+    {
+      "rate": 0.25,
+      "strategy": "bkt_graph",
+      "metrics": {
+        "root_precision_at_3_mean": {
+          "value": 0.046688888888888884,
+          "ci95": {
+            "low": 0.04357222222222222,
+            "high": 0.04953888888888888
+          }
+        },
+        "mastery_by_tasks": {
+          "value": 0.07166666666666667,
+          "ci95": {
+            "low": 0.06224999999999999,
+            "high": 0.08108333333333333
+          }
+        },
+        "questions_to_first_root_hit": {
+          "value": 22.4675,
+          "ci95": {
+            "low": 21.997,
+            "high": 22.9585
+          }
+        },
+        "brier": {
+          "value": 0.2163749442621694,
+          "ci95": {
+            "low": 0.21267524090308726,
+            "high": 0.22000344030054125
+          }
+        },
+        "auc_roc": {
+          "value": 0.6434682287540089,
+          "ci95": {
+            "low": 0.634229614775279,
+            "high": 0.6526667331652424
+          }
+        }
+      },
+      "paired_delta": {
+        "root_precision_at_3_mean": -0.006088888888888888,
+        "mastery_by_tasks": -0.003999999999999999,
+        "questions_to_first_root_hit": 0.25999999999999995,
+        "brier": 0.025573673969478055,
+        "auc_roc": -0.008303114422613328
+      },
+      "paired_delta_ci95": {
+        "root_precision_at_3_mean": {
+          "low": -0.009094444444444441,
+          "high": -0.0032388888888888875
+        },
+        "mastery_by_tasks": {
+          "low": -0.01575,
+          "high": 0.008833333333333335
+        },
+        "questions_to_first_root_hit": {
+          "low": -0.09450000000000056,
+          "high": 0.6235000000000002
+        },
+        "brier": {
+          "low": 0.021999615853834094,
+          "high": 0.02938859962690767
+        },
+        "auc_roc": {
+          "low": -0.020444103267254442,
+          "high": 0.0036238636714053195
+        }
+      }
+    },
+    {
+      "rate": 0.25,
+      "strategy": "bkt_skill_graph",
+      "metrics": {
+        "root_precision_at_3_mean": {
+          "value": 0.07377777777777776,
+          "ci95": {
+            "low": 0.07027777777777777,
+            "high": 0.07722777777777777
+          }
+        },
+        "mastery_by_tasks": {
+          "value": 0.14133333333333334,
+          "ci95": {
+            "low": 0.12833333333333333,
+            "high": 0.1545
+          }
+        },
+        "questions_to_first_root_hit": {
+          "value": 16.3095,
+          "ci95": {
+            "low": 15.742499999999998,
+            "high": 16.825
+          }
+        },
+        "brier": {
+          "value": 0.21750401967858565,
+          "ci95": {
+            "low": 0.21399703113392388,
+            "high": 0.2209415339524683
+          }
+        },
+        "auc_roc": {
+          "value": 0.6407456996145403,
+          "ci95": {
+            "low": 0.6320231972660403,
+            "high": 0.6491850092984592
+          }
+        }
+      },
+      "paired_delta": {
+        "root_precision_at_3_mean": -0.013811111111111109,
+        "mastery_by_tasks": -0.030083333333333333,
+        "questions_to_first_root_hit": 0.20399999999999965,
+        "brier": 0.016782251123508535,
+        "auc_roc": -0.01388048637079014
+      },
+      "paired_delta_ci95": {
+        "root_precision_at_3_mean": {
+          "low": -0.018266666666666664,
+          "high": -0.009488888888888885
+        },
+        "mastery_by_tasks": {
+          "low": -0.042333333333333334,
+          "high": -0.017666666666666664
+        },
+        "questions_to_first_root_hit": {
+          "low": -0.31350000000000044,
+          "high": 0.748
+        },
+        "brier": {
+          "low": 0.012827094609103595,
+          "high": 0.02071103513876405
+        },
+        "auc_roc": {
+          "low": -0.027479307745922676,
+          "high": 0.0006725275417734933
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,269 @@
+{
+  "id": "eng.lexicon.09",
+  "subject_id": "english",
+  "module_id": "lexicon",
+  "title": "Спорт і змагання",
+  "status": "draft",
+  "source_refs": [
+    "eng.program.lexicon"
+  ],
+  "estimated_minutes": 30,
+  "goal": "Ти зможеш читати короткі повідомлення про види спорту, матчі й спортивні уподобання.",
+  "why_this_matters": "Спортивні новини й розповіді про тренування — часті тексти НМТ; треба знати дієслова play, go, do й результати матчів.",
+  "theory": [
+    {
+      "heading": "Play, go, do",
+      "text": "Play — ігри з м’ячем: play football, play tennis. Go — види на -ing: go swimming, go skiing. Do — індивідуальні вправи й єдиноборства: do yoga, do karate, do gymnastics."
+    },
+    {
+      "heading": "Місця",
+      "text": "Pitch (футбольне поле), court (корт), track (бігова доріжка), pool, gym, stadium, ring, rink (ковзанка)."
+    },
+    {
+      "heading": "Люди",
+      "text": "Player, athlete, coach (тренер), referee (суддя у футболі), team, opponent (суперник), fan, spectator (глядач)."
+    },
+    {
+      "heading": "Результати",
+      "text": "Win (перемогти), lose (програти), draw (нічия), score a goal (забити гол), beat a team (перемогти команду), win a match / a medal."
+    },
+    {
+      "heading": "Win і beat",
+      "text": "Win — перемогти в змаганні: win a match, win the cup. Beat — перемогти суперника: beat Spain 2:1."
+    },
+    {
+      "heading": "Змагання",
+      "text": "Competition, championship, tournament, final, semi-final, record (рекорд), break a record."
+    },
+    {
+      "heading": "Тренування",
+      "text": "Train (тренуватися), warm up (розминатися), practise, improve, get injured, stamina (витривалість)."
+    },
+    {
+      "heading": "Спортивна поведінка",
+      "text": "Fair play (чесна гра), team spirit, sportsmanship."
+    }
+  ],
+  "worked_examples": [
+    {
+      "prompt": "Оберіть: We ___ the match 3:0. (won / beat)",
+      "solution": "won.",
+      "explanation": "Перемогти в матчі — win."
+    },
+    {
+      "prompt": "Як сказати «займатися карате»?",
+      "solution": "Do karate.",
+      "explanation": "Єдиноборства — do."
+    },
+    {
+      "prompt": "Хто такий referee?",
+      "solution": "Суддя у футболі.",
+      "explanation": "Стежить за правилами на полі."
+    }
+  ],
+  "common_traps": [
+    {
+      "trap": "Казати «win Spain»",
+      "fix": "Beat Spain; win the match."
+    },
+    {
+      "trap": "Казати «play swimming»",
+      "fix": "Go swimming."
+    },
+    {
+      "trap": "Плутати coach і couch",
+      "fix": "Coach — тренер; couch — диван."
+    }
+  ],
+  "mini_test": [
+    {
+      "id": "eng.lexicon.09.check.01",
+      "prompt": "Our team ___ Poland 2:1 in the final.",
+      "choices": [
+        "won",
+        "scored",
+        "beat",
+        "drew"
+      ],
+      "answer": 2,
+      "hint": "Перемогти суперника.",
+      "explanation": {
+        "idea": "Beat + суперник.",
+        "steps": [
+          "Після пропуску — назва суперника.",
+          "Beat Poland."
+        ],
+        "answer": "Правильна відповідь: beat.",
+        "wrong_options": [
+          "«won» — win поєднуємо з матчем чи кубком, а не з суперником",
+          "«scored» — score — забити гол",
+          "«drew» — нічия, а рахунок 2:1"
+        ]
+      }
+    },
+    {
+      "id": "eng.lexicon.09.check.02",
+      "prompt": "Every winter we ___ skiing in the Carpathians.",
+      "choices": [
+        "play",
+        "do",
+        "make",
+        "go"
+      ],
+      "answer": 3,
+      "hint": "Спорт на -ing.",
+      "explanation": {
+        "idea": "Go skiing.",
+        "steps": [
+          "Skiing закінчується на -ing.",
+          "Go."
+        ],
+        "answer": "Правильна відповідь: go.",
+        "wrong_options": [
+          "«play» — ігри з м’ячем",
+          "«do» — єдиноборства й вправи",
+          "«make» — не вживаємо з видами спорту"
+        ]
+      }
+    },
+    {
+      "id": "eng.lexicon.09.check.03",
+      "prompt": "The ___ showed the player a red card.",
+      "choices": [
+        "coach",
+        "referee",
+        "spectator",
+        "opponent"
+      ],
+      "answer": 1,
+      "hint": "Хто показує картки?",
+      "explanation": {
+        "idea": "Referee — суддя.",
+        "steps": [
+          "Картки показує суддя.",
+          "Referee."
+        ],
+        "answer": "Правильна відповідь: referee.",
+        "wrong_options": [
+          "«coach» — тренер не показує картки",
+          "«spectator» — глядач сидить на трибуні",
+          "«opponent» — суперник — гравець іншої команди"
+        ]
+      }
+    },
+    {
+      "id": "eng.lexicon.09.check.04",
+      "prompt": "The match ended in a ___: 1:1.",
+      "choices": [
+        "draw",
+        "win",
+        "record",
+        "final"
+      ],
+      "answer": 0,
+      "hint": "Однаковий рахунок.",
+      "explanation": {
+        "idea": "Нічия — draw.",
+        "steps": [
+          "1:1.",
+          "Draw."
+        ],
+        "answer": "Правильна відповідь: draw.",
+        "wrong_options": [
+          "«win» — за рівного рахунку перемоги немає",
+          "«record» — рекорд",
+          "«final» — фінал, назва етапу"
+        ]
+      }
+    },
+    {
+      "id": "eng.lexicon.09.check.05",
+      "prompt": "Before running, always ___ to avoid injuries.",
+      "choices": [
+        "give up",
+        "warm up",
+        "break up",
+        "look up"
+      ],
+      "answer": 1,
+      "hint": "Розминка.",
+      "explanation": {
+        "idea": "Warm up — розминатися.",
+        "steps": [
+          "Перед бігом — розминка.",
+          "Warm up."
+        ],
+        "answer": "Правильна відповідь: warm up.",
+        "wrong_options": [
+          "«give up» — кинути",
+          "«break up» — розійтися",
+          "«look up» — шукати"
+        ]
+      }
+    },
+    {
+      "id": "eng.lexicon.09.check.06",
+      "prompt": "She ___ the world record in the 100 metres last year.",
+      "choices": [
+        "broke",
+        "beat up",
+        "lost",
+        "scored"
+      ],
+      "answer": 0,
+      "hint": "Побити рекорд.",
+      "explanation": {
+        "idea": "Break a record.",
+        "steps": [
+          "Колокація break a record.",
+          "Broke."
+        ],
+        "answer": "Правильна відповідь: broke.",
+        "wrong_options": [
+          "«beat up» — побити людину",
+          "«lost» — програти рекорд неможливо",
+          "«scored» — score — забити гол"
+        ]
+      }
+    }
+  ],
+  "summary": [
+    "Play — ігри з м’ячем; go — види на -ing; do — вправи й єдиноборства.",
+    "Місця: pitch, court, track, rink, gym.",
+    "Люди: coach, referee, opponent, spectator.",
+    "Win the match, beat a team; draw — нічия.",
+    "Break a record; championship, tournament.",
+    "Warm up, train, stamina, fair play."
+  ],
+  "cards": [
+    {
+      "front": "Win / beat",
+      "back": "Перемогти в змаганні / перемогти суперника."
+    },
+    {
+      "front": "Go skiing",
+      "back": "Види спорту на -ing."
+    },
+    {
+      "front": "Do karate",
+      "back": "Єдиноборства."
+    },
+    {
+      "front": "Referee",
+      "back": "Суддя."
+    },
+    {
+      "front": "Draw",
+      "back": "Нічия."
+    },
+    {
+      "front": "Break a record",
+      "back": "Побити рекорд."
+    }
+  ],
+  "review_note": "Claude Code 28.11.2026 (задача 66): урок написано за планом курсу; статус draft — потребує перевірки вчителем.",
+  "prerequisites": [
+    "eng.lexicon.08"
+  ],
+  "course_quality": "claude_written"
+}
