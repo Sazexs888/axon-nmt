@@ -29,11 +29,36 @@ export function levenshteinDistance(a, b) {
   return dp[t.length];
 }
 
+function shareCommonStem(a, b) {
+  if (a === b) return true;
+  if (a.length < 4 || b.length < 4) return false;
+  let prefix = 0;
+  const minLen = Math.min(a.length, b.length);
+  while (prefix < minLen && a[prefix] === b[prefix]) prefix += 1;
+  const maxTail = Math.max(a.length - prefix, b.length - prefix);
+  return prefix >= 4 && maxTail <= 3 && prefix >= Math.ceil(minLen * 0.6);
+}
+
+function matchesInflectedPhrase(expected, response) {
+  const eWords = expected.split(/\s+/).filter(Boolean);
+  const rWords = response.split(/\s+/).filter(Boolean);
+  if (!eWords.length || eWords.length !== rWords.length) return false;
+  return eWords.every((word, idx) => shareCommonStem(word, rWords[idx]));
+}
+
 export function checkTypedAnswer(expected, actual) {
-  const accepted = String(expected ?? '').split(/[;,]/).map(normalizeTypedAnswer).filter(Boolean);
+  const rawParts = String(expected ?? '').split(/[;,/]/).map(s => s.trim()).filter(Boolean);
+  const accepted = [];
+  for (const part of rawParts) {
+    const full = normalizeTypedAnswer(part);
+    if (full) accepted.push(full);
+    const noParens = normalizeTypedAnswer(part.replace(/\([^)]*\)/g, ' '));
+    if (noParens && noParens !== full) accepted.push(noParens);
+  }
   const response = normalizeTypedAnswer(actual);
   if (!response) return {ok: false, close: false};
   if (accepted.includes(response)) return {ok: true, close: false};
+  if (accepted.some(ans => matchesInflectedPhrase(ans, response))) return {ok: true, close: false};
   const close = accepted.some(ans => ans.length >= 4 && levenshteinDistance(ans, response) <= (ans.length >= 8 ? 2 : 1));
   return {ok: false, close};
 }

@@ -1,6 +1,6 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
-import {buildVocabCloze, dailyChallengeCards, deterministicSample, normalizeTypedAnswer, pairMatchScore, typedAnswerMatches} from '../app/card_games.js';
+import {buildVocabCloze, checkTypedAnswer, dailyChallengeCards, deterministicSample, normalizeTypedAnswer, pairMatchScore, typedAnswerMatches} from '../app/card_games.js';
 
 test('vocabulary cloze hides one target word and draws three unique same-topic distractors', () => {
   const words = ['policy', 'process', 'market', 'nation'].map((word, index) => ({id: `v${index}`, word, front: word, vocabWord: true, vocabTopic: 'education', example_sentence: `The ${word} is useful.`}));
@@ -33,4 +33,11 @@ test('pair scoring accepts only two distinct cards in the same family', () => {
   assert.equal(pairMatchScore(cards,['a','b']),true);
   assert.equal(pairMatchScore(cards,['a','c']),false);
   assert.equal(pairMatchScore(cards,['a','a']),false);
+});
+
+test('checkTypedAnswer accepts differing inflections/endings and parenthetical variants in vocab quiz', () => {
+  assert.deepEqual(checkTypedAnswer('промислові', 'промисловий'), {ok: true, close: false});
+  assert.deepEqual(checkTypedAnswer('забороняти', 'заборонити'), {ok: true, close: false});
+  assert.deepEqual(checkTypedAnswer('почати (щось)', 'почати'), {ok: true, close: false});
+  assert.equal(checkTypedAnswer('будинок', 'машина').ok, false);
 });

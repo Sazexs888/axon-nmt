@@ -88,7 +88,7 @@ export function applyAppearance(state, doc=globalThis.document) {
     Promise.all(loads).catch(() => {});
   }
   doc.body.classList.toggle('reduce-motion', Boolean(state.reduceMotion));
-  doc.body.dataset.uiStyle = ['classic', 'editorial', 'cushion'].includes(state?.profile?.uiStyle) ? state.profile.uiStyle : 'classic';
+  doc.body.dataset.uiStyle = ['classic', 'editorial', 'cushion', 'swiss', 'glass'].includes(state?.profile?.uiStyle) ? state.profile.uiStyle : 'classic';
   return palette;
 }
 
@@ -102,7 +102,7 @@ export function renderProfile(state, doc=globalThis.document) {
   const classInput = doc.querySelector('#profile-class-code');
   if (classInput && doc.activeElement !== classInput) classInput.value = profile.classCode || '';
   const uiStyleSelect = doc.querySelector('#ui-style-mode');
-  if (uiStyleSelect) uiStyleSelect.value = ['classic', 'editorial', 'cushion'].includes(profile.uiStyle) ? profile.uiStyle : 'classic';
+  if (uiStyleSelect) uiStyleSelect.value = ['classic', 'editorial', 'cushion', 'swiss', 'glass'].includes(profile.uiStyle) ? profile.uiStyle : 'classic';
   const color = ['violet','mint','blue','amber','rose','cyan','coral','green'].includes(profile.avatarColor) ? profile.avatarColor : 'violet';
   const initial = (profile.name || 'Учень').trim().split(/\s+/).slice(0,2).map(part => [...part][0] || '').join('').toLocaleUpperCase('uk') || 'У';
   doc.querySelectorAll('.avatar,.top-avatar').forEach(node => { node.textContent = initial; node.dataset.avatarColor = color; });

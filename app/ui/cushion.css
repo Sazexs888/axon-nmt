@@ -3,27 +3,30 @@
    Scoped to body[data-ui-style="cushion"]. */
 
 body[data-ui-style="cushion"] {
-  --cu-surface: color-mix(in srgb, var(--surface) 60%, var(--bg));
-  --cu-edge: rgba(255, 255, 255, 0.55);
-  --cu-raised: 9px 9px 18px color-mix(in srgb, var(--text) 11%, transparent),
-               -9px -9px 18px rgba(255, 255, 255, 0.85);
-  --cu-raised-sm: 5px 5px 11px color-mix(in srgb, var(--text) 10%, transparent),
-                  -5px -5px 11px rgba(255, 255, 255, 0.82);
-  --cu-inset: inset 4px 4px 9px color-mix(in srgb, var(--text) 12%, transparent),
-              inset -4px -4px 9px rgba(255, 255, 255, 0.85);
-  --cu-accent-soft: color-mix(in srgb, var(--accent) 15%, var(--cu-surface));
+  --cu-surface: color-mix(in srgb, var(--bg) 76%, var(--surface));
+  --cu-edge: rgba(255, 255, 255, 0.58);
+  --cu-shadow-dark: color-mix(in srgb, var(--text) 13%, var(--bg));
+  --cu-raised: 9px 9px 18px var(--cu-shadow-dark),
+               -9px -9px 18px rgba(255, 255, 255, 0.88);
+  --cu-raised-sm: 5px 5px 11px var(--cu-shadow-dark),
+                  -5px -5px 11px rgba(255, 255, 255, 0.85);
+  --cu-inset: inset 4px 4px 9px var(--cu-shadow-dark),
+              inset -4px -4px 9px rgba(255, 255, 255, 0.88);
+  --cu-accent-soft: color-mix(in srgb, var(--accent) 16%, var(--cu-surface));
+  --cu-on-accent: #ffffff;
 }
 
 body[data-ui-style="cushion"][data-theme="dark"] {
-  --cu-surface: color-mix(in srgb, var(--surface) 75%, var(--bg));
-  --cu-edge: rgba(255, 255, 255, 0.06);
-  --cu-raised: 8px 8px 18px rgba(0, 0, 0, 0.55),
-               -6px -6px 14px color-mix(in srgb, var(--text) 6%, transparent);
-  --cu-raised-sm: 4px 4px 10px rgba(0, 0, 0, 0.48),
-                  -4px -4px 9px color-mix(in srgb, var(--text) 5%, transparent);
-  --cu-inset: inset 4px 4px 10px rgba(0, 0, 0, 0.58),
-              inset -4px -4px 10px color-mix(in srgb, var(--text) 5%, transparent);
-  --cu-accent-soft: color-mix(in srgb, var(--accent) 22%, var(--cu-surface));
+  --cu-surface: color-mix(in srgb, var(--surface) 78%, var(--bg));
+  --cu-edge: color-mix(in srgb, var(--accent) 12%, rgba(255, 255, 255, 0.06));
+  --cu-raised: 8px 8px 18px rgba(0, 0, 0, 0.62),
+               -6px -6px 14px color-mix(in srgb, var(--accent) 7%, rgba(255, 255, 255, 0.05));
+  --cu-raised-sm: 4px 4px 10px rgba(0, 0, 0, 0.54),
+                  -4px -4px 9px color-mix(in srgb, var(--accent) 6%, rgba(255, 255, 255, 0.04));
+  --cu-inset: inset 4px 4px 10px rgba(0, 0, 0, 0.64),
+              inset -4px -4px 10px color-mix(in srgb, var(--accent) 6%, rgba(255, 255, 255, 0.04));
+  --cu-accent-soft: color-mix(in srgb, var(--accent) 24%, var(--cu-surface));
+  --cu-on-accent: #0D1017;
 }
 
 /* Soft frameless chrome */
@@ -128,13 +131,13 @@ body[data-ui-style="cushion"] .progress-track i {
 /* Subject hub highlight tile */
 body[data-ui-style="cushion"] .subject-hub-tile[data-hub-action="course"] {
   background: linear-gradient(145deg, color-mix(in srgb, var(--accent) 88%, #fff), var(--accent));
-  color: #fff;
+  color: var(--cu-on-accent);
   border-color: transparent;
 }
 
 body[data-ui-style="cushion"] .subject-hub-tile[data-hub-action="course"] small,
 body[data-ui-style="cushion"] .subject-hub-tile[data-hub-action="course"] .muted {
-  color: rgba(255, 255, 255, 0.9);
+  color: color-mix(in srgb, var(--cu-on-accent) 88%, transparent);
 }
 
 /* Pill buttons & tactile press */
@@ -155,7 +158,7 @@ body[data-ui-style="cushion"] .choice-zoom-button {
 
 body[data-ui-style="cushion"] .primary-button {
   background: linear-gradient(145deg, color-mix(in srgb, var(--accent) 88%, #fff), var(--accent));
-  color: #fff;
+  color: var(--cu-on-accent);
   border-color: transparent;
   font-weight: 700;
 }
@@ -237,7 +240,7 @@ body[data-ui-style="cushion"] .exam-question-number {
 body[data-ui-style="cushion"] .exam-question-number.active,
 body[data-ui-style="cushion"] .exam-question-number[aria-current="step"] {
   background: var(--accent);
-  color: #fff;
+  color: var(--cu-on-accent);
   border-color: transparent;
 }
 
@@ -271,7 +274,7 @@ body[data-ui-style="cushion"] .answer-option.selected {
 
 body[data-ui-style="cushion"] .answer-option.selected .answer-letter {
   background: var(--accent);
-  color: #fff;
+  color: var(--cu-on-accent);
   box-shadow: none;
 }
 

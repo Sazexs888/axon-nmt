@@ -3,23 +3,27 @@
    Scoped to body[data-ui-style="editorial"]. */
 
 body[data-ui-style="editorial"] {
-  --ed-ink: #181A1F;
-  --ed-border: #181A1F;
-  --ed-shadow: 3px 3px 0 #181A1F;
-  --ed-shadow-lg: 4px 4px 0 #181A1F;
-  --ed-shadow-sm: 2px 2px 0 #181A1F;
-  --ed-accent-surface: color-mix(in srgb, var(--accent) 16%, var(--surface));
-  --ed-accent-pill: color-mix(in srgb, var(--accent) 24%, var(--surface));
+  --ed-ink: color-mix(in srgb, var(--text) 92%, #000);
+  --ed-border: color-mix(in srgb, var(--text) 88%, #000);
+  --ed-surface: color-mix(in srgb, var(--surface) 78%, #fff);
+  --ed-shadow: 3px 3px 0 var(--ed-border);
+  --ed-shadow-lg: 4px 4px 0 var(--ed-border);
+  --ed-shadow-sm: 2px 2px 0 var(--ed-border);
+  --ed-accent-surface: color-mix(in srgb, var(--accent) 16%, var(--ed-surface));
+  --ed-accent-pill: color-mix(in srgb, var(--accent-2, var(--accent)) 22%, var(--ed-surface));
+  --ed-on-accent: #ffffff;
 }
 
 body[data-ui-style="editorial"][data-theme="dark"] {
-  --ed-ink: color-mix(in srgb, var(--text) 78%, var(--bg));
-  --ed-border: color-mix(in srgb, var(--text) 42%, var(--bg));
+  --ed-ink: color-mix(in srgb, var(--text) 86%, var(--bg));
+  --ed-border: color-mix(in srgb, var(--accent) 38%, var(--text));
+  --ed-surface: color-mix(in srgb, var(--surface) 92%, var(--bg));
   --ed-shadow: 3px 3px 0 #05070B;
   --ed-shadow-lg: 4px 4px 0 #05070B;
   --ed-shadow-sm: 2px 2px 0 #05070B;
-  --ed-accent-surface: color-mix(in srgb, var(--accent) 22%, var(--surface));
-  --ed-accent-pill: color-mix(in srgb, var(--accent) 30%, var(--surface));
+  --ed-accent-surface: color-mix(in srgb, var(--accent) 22%, var(--ed-surface));
+  --ed-accent-pill: color-mix(in srgb, var(--accent-2, var(--accent)) 26%, var(--ed-surface));
+  --ed-on-accent: #0D1017;
 }
 
 /* Structural chrome */
@@ -79,13 +83,14 @@ body[data-ui-style="editorial"] .vocab-row,
 body[data-ui-style="editorial"] .auth-user-card,
 body[data-ui-style="editorial"] .support-card,
 body[data-ui-style="editorial"] .note-banner {
+  background: var(--ed-surface);
   border: 2px solid var(--ed-border);
   box-shadow: var(--ed-shadow);
   border-radius: 14px;
 }
 
 body[data-ui-style="editorial"] .hero-card {
-  background: var(--surface);
+  background: var(--ed-surface);
   box-shadow: var(--ed-shadow-lg);
 }
 
@@ -122,13 +127,13 @@ body[data-ui-style="editorial"] .streak-pill {
 /* Subject hub tiles */
 body[data-ui-style="editorial"] .subject-hub-tile[data-hub-action="course"] {
   background: var(--accent);
-  color: #fff;
+  color: var(--ed-on-accent);
   border-color: var(--ed-border);
 }
 
 body[data-ui-style="editorial"] .subject-hub-tile[data-hub-action="course"] small,
 body[data-ui-style="editorial"] .subject-hub-tile[data-hub-action="course"] .muted {
-  color: rgba(255, 255, 255, 0.9);
+  color: color-mix(in srgb, var(--ed-on-accent) 88%, transparent);
 }
 
 body[data-ui-style="editorial"] .subject-hub-tile[data-hub-action="vocab"] {
@@ -155,7 +160,7 @@ body[data-ui-style="editorial"] .choice-zoom-button {
 
 body[data-ui-style="editorial"] .primary-button {
   background: var(--accent);
-  color: #fff;
+  color: var(--ed-on-accent);
   font-weight: 700;
 }
 
@@ -242,7 +247,7 @@ body[data-ui-style="editorial"] .exam-question-number {
 body[data-ui-style="editorial"] .exam-question-number.active,
 body[data-ui-style="editorial"] .exam-question-number[aria-current="step"] {
   background: var(--accent);
-  color: #fff;
+  color: var(--ed-on-accent);
 }
 
 body[data-ui-style="editorial"] .exam-question-number.answered {
@@ -272,7 +277,7 @@ body[data-ui-style="editorial"] .answer-option.selected {
 
 body[data-ui-style="editorial"] .answer-option.selected .answer-letter {
   background: var(--accent);
-  color: #fff;
+  color: var(--ed-on-accent);
   border-color: var(--ed-border);
 }
 

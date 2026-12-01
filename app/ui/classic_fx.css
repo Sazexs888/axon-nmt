@@ -22,7 +22,7 @@
   50% { box-shadow: 0 0 0 5px color-mix(in srgb, var(--accent) 0%, transparent); }
 }
 
-body:not([data-ui-style="editorial"]):not([data-ui-style="cushion"]) :is(.panel, .hero-card, .subject-card, .subject-hub-tile, .exam-library-card, .summary-card, .study-card, .vocab-summary-card, .primary-button, .secondary-button, .answer-option, .nav-item, .theme-options button, .settings-tab) {
+body:not([data-ui-style="editorial"]):not([data-ui-style="cushion"]):not([data-ui-style="swiss"]):not([data-ui-style="glass"]) :is(.panel, .hero-card, .subject-card, .subject-hub-tile, .exam-library-card, .summary-card, .study-card, .vocab-summary-card, .primary-button, .secondary-button, .answer-option, .nav-item, .theme-options button, .settings-tab) {
   transition: transform 0.24s cubic-bezier(0.22, 1, 0.36, 1),
               box-shadow 0.26s ease,
               border-color 0.22s ease,
@@ -30,40 +30,40 @@ body:not([data-ui-style="editorial"]):not([data-ui-style="cushion"]) :is(.panel,
 }
 
 /* Staggered card entrance on active page */
-body:not([data-ui-style="editorial"]):not([data-ui-style="cushion"]) .page.active :is(.hero-card, .subject-card, .subject-hub-tile, .exam-library-card, .summary-card) {
+body:not([data-ui-style="editorial"]):not([data-ui-style="cushion"]):not([data-ui-style="swiss"]):not([data-ui-style="glass"]) .page.active :is(.hero-card, .subject-card, .subject-hub-tile, .exam-library-card, .summary-card) {
   animation: axonClassicRise 0.36s cubic-bezier(0.22, 1, 0.36, 1) both;
 }
 
-body:not([data-ui-style="editorial"]):not([data-ui-style="cushion"]) .page.active :is(.subject-card, .subject-hub-tile):nth-child(2) { animation-delay: 0.04s; }
-body:not([data-ui-style="editorial"]):not([data-ui-style="cushion"]) .page.active :is(.subject-card, .subject-hub-tile):nth-child(3) { animation-delay: 0.08s; }
-body:not([data-ui-style="editorial"]):not([data-ui-style="cushion"]) .page.active :is(.subject-card, .subject-hub-tile):nth-child(4) { animation-delay: 0.12s; }
+body:not([data-ui-style="editorial"]):not([data-ui-style="cushion"]):not([data-ui-style="swiss"]):not([data-ui-style="glass"]) .page.active :is(.subject-card, .subject-hub-tile):nth-child(2) { animation-delay: 0.04s; }
+body:not([data-ui-style="editorial"]):not([data-ui-style="cushion"]):not([data-ui-style="swiss"]):not([data-ui-style="glass"]) .page.active :is(.subject-card, .subject-hub-tile):nth-child(3) { animation-delay: 0.08s; }
+body:not([data-ui-style="editorial"]):not([data-ui-style="cushion"]):not([data-ui-style="swiss"]):not([data-ui-style="glass"]) .page.active :is(.subject-card, .subject-hub-tile):nth-child(4) { animation-delay: 0.12s; }
 
 /* Hover elevation + subtle accent halo */
 @media (hover: hover) {
-  body:not([data-ui-style="editorial"]):not([data-ui-style="cushion"]) :is(.subject-card, .subject-hub-tile, .exam-library-card, .summary-card, .vocab-summary-card):hover {
+  body:not([data-ui-style="editorial"]):not([data-ui-style="cushion"]):not([data-ui-style="swiss"]):not([data-ui-style="glass"]) :is(.subject-card, .subject-hub-tile, .exam-library-card, .summary-card, .vocab-summary-card):hover {
     transform: translateY(-3px);
     border-color: color-mix(in srgb, var(--accent) 46%, var(--line));
     box-shadow: 0 14px 30px color-mix(in srgb, var(--accent) 14%, transparent), var(--shadow);
   }
 
-  body:not([data-ui-style="editorial"]):not([data-ui-style="cushion"]) .primary-button:hover:not(:disabled) {
+  body:not([data-ui-style="editorial"]):not([data-ui-style="cushion"]):not([data-ui-style="swiss"]):not([data-ui-style="glass"]) .primary-button:hover:not(:disabled) {
     transform: translateY(-2px);
     box-shadow: 0 10px 24px color-mix(in srgb, var(--accent) 36%, transparent);
   }
 
-  body:not([data-ui-style="editorial"]):not([data-ui-style="cushion"]) .answer-option:hover:not(:disabled) {
+  body:not([data-ui-style="editorial"]):not([data-ui-style="cushion"]):not([data-ui-style="swiss"]):not([data-ui-style="glass"]) .answer-option:hover:not(:disabled) {
     transform: translateX(3px);
     border-color: color-mix(in srgb, var(--accent) 52%, var(--line));
   }
 }
 
 /* Primary button light sweep */
-body:not([data-ui-style="editorial"]):not([data-ui-style="cushion"]) .primary-button {
+body:not([data-ui-style="editorial"]):not([data-ui-style="cushion"]):not([data-ui-style="swiss"]):not([data-ui-style="glass"]) .primary-button {
   position: relative;
   overflow: hidden;
 }
 
-body:not([data-ui-style="editorial"]):not([data-ui-style="cushion"]) .primary-button::after {
+body:not([data-ui-style="editorial"]):not([data-ui-style="cushion"]):not([data-ui-style="swiss"]):not([data-ui-style="glass"]) .primary-button::after {
   content: "";
   position: absolute;
   inset: 0;
@@ -76,24 +76,24 @@ body:not([data-ui-style="editorial"]):not([data-ui-style="cushion"]) .primary-bu
 }
 
 @media (hover: hover) {
-  body:not([data-ui-style="editorial"]):not([data-ui-style="cushion"]) .primary-button:hover:not(:disabled)::after {
+  body:not([data-ui-style="editorial"]):not([data-ui-style="cushion"]):not([data-ui-style="swiss"]):not([data-ui-style="glass"]) .primary-button:hover:not(:disabled)::after {
     opacity: 1;
     animation: axonClassicShine 0.85s ease forwards;
   }
 }
 
 /* Active nav & NMT question pulse */
-body:not([data-ui-style="editorial"]):not([data-ui-style="cushion"]) .nav-item.active {
+body:not([data-ui-style="editorial"]):not([data-ui-style="cushion"]):not([data-ui-style="swiss"]):not([data-ui-style="glass"]) .nav-item.active {
   box-shadow: inset 3px 0 0 var(--accent), 0 6px 18px color-mix(in srgb, var(--accent) 12%, transparent);
 }
 
-body:not([data-ui-style="editorial"]):not([data-ui-style="cushion"]) .exam-question-number.active,
-body:not([data-ui-style="editorial"]):not([data-ui-style="cushion"]) .exam-question-number[aria-current="step"] {
+body:not([data-ui-style="editorial"]):not([data-ui-style="cushion"]):not([data-ui-style="swiss"]):not([data-ui-style="glass"]) .exam-question-number.active,
+body:not([data-ui-style="editorial"]):not([data-ui-style="cushion"]):not([data-ui-style="swiss"]):not([data-ui-style="glass"]) .exam-question-number[aria-current="step"] {
   animation: axonClassicPulseRing 2.2s ease-in-out infinite;
 }
 
 /* Shimmering progress bar */
-body:not([data-ui-style="editorial"]):not([data-ui-style="cushion"]) .progress-track i {
+body:not([data-ui-style="editorial"]):not([data-ui-style="cushion"]):not([data-ui-style="swiss"]):not([data-ui-style="glass"]) .progress-track i {
   background-image: linear-gradient(90deg, var(--accent), color-mix(in srgb, var(--accent) 68%, #fff), var(--accent));
   background-size: 200% 100%;
   animation: axonClassicShine 3.6s linear infinite;
@@ -107,7 +107,7 @@ body.reduce-motion :is(.hero-card, .subject-card, .subject-hub-tile, .exam-libra
 }
 
 @media (prefers-reduced-motion: reduce) {
-  body:not([data-ui-style="editorial"]):not([data-ui-style="cushion"]) * {
+  body:not([data-ui-style="editorial"]):not([data-ui-style="cushion"]):not([data-ui-style="swiss"]):not([data-ui-style="glass"]) * {
     animation: none !important;
   }
 }

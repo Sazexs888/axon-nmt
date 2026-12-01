@@ -1,0 +1,297 @@
+/* Cyber Neon Glass (UI Style 5 — Translucent HUD, Luminous Neon Rim & Ambient Orbs)
+   Distinct from Soft Cushion: translucent blur panels with glowing accent rims and top neon bar.
+   Supports all AXON themes (light & dark), custom accents, textures, and fonts.
+   Scoped to body[data-ui-style="glass"]. */
+
+body[data-ui-style="glass"] {
+  --gl-surface: color-mix(in srgb, var(--surface) 58%, transparent);
+  --gl-surface-strong: color-mix(in srgb, var(--surface) 82%, transparent);
+  --gl-surface-solid: color-mix(in srgb, var(--surface) 94%, var(--bg));
+  --gl-neon: color-mix(in srgb, var(--accent) 52%, transparent);
+  --gl-neon-2: color-mix(in srgb, var(--accent-2, var(--accent)) 45%, transparent);
+  --gl-glow: 0 10px 28px color-mix(in srgb, var(--accent) 14%, transparent),
+             0 0 0 1px color-mix(in srgb, var(--accent) 14%, transparent),
+             inset 0 2px 0 color-mix(in srgb, var(--accent) 65%, transparent);
+  --gl-glow-sm: 0 4px 14px color-mix(in srgb, var(--accent) 12%, transparent);
+  --gl-accent-soft: color-mix(in srgb, var(--accent) 18%, var(--gl-surface-strong));
+  --gl-on-accent: #ffffff;
+}
+
+body[data-ui-style="glass"][data-theme="dark"] {
+  --gl-surface: color-mix(in srgb, var(--surface) 52%, transparent);
+  --gl-surface-strong: color-mix(in srgb, var(--surface) 78%, transparent);
+  --gl-surface-solid: color-mix(in srgb, var(--surface) 94%, var(--bg));
+  --gl-neon: color-mix(in srgb, var(--accent) 64%, transparent);
+  --gl-neon-2: color-mix(in srgb, var(--accent-2, var(--accent)) 52%, transparent);
+  --gl-glow: 0 14px 36px rgba(0, 0, 0, 0.48),
+             0 0 22px color-mix(in srgb, var(--accent) 18%, transparent),
+             inset 0 2px 0 color-mix(in srgb, var(--accent) 75%, transparent);
+  --gl-glow-sm: 0 6px 18px rgba(0, 0, 0, 0.38),
+                  0 0 12px color-mix(in srgb, var(--accent) 16%, transparent);
+  --gl-accent-soft: color-mix(in srgb, var(--accent) 24%, var(--gl-surface-strong));
+  --gl-on-accent: #0D1017;
+}
+
+/* Vivid dual-accent ambient glow behind glass HUD */
+body[data-ui-style="glass"]::before {
+  content: "";
+  position: fixed;
+  inset: 0;
+  z-index: -1;
+  pointer-events: none;
+  background:
+    radial-gradient(50% 45% at 16% 12%, color-mix(in srgb, var(--accent) 24%, transparent), transparent 70%),
+    radial-gradient(45% 45% at 88% 82%, color-mix(in srgb, var(--accent-2, var(--accent)) 22%, transparent), transparent 70%);
+}
+
+/* Translucent HUD chrome */
+body[data-ui-style="glass"] .sidebar {
+  background: var(--gl-surface);
+  backdrop-filter: blur(22px) saturate(1.4);
+  -webkit-backdrop-filter: blur(22px) saturate(1.4);
+  border-right: 1px solid var(--gl-neon);
+}
+
+body[data-ui-style="glass"] .topbar {
+  background: var(--gl-surface);
+  backdrop-filter: blur(20px) saturate(1.4);
+  -webkit-backdrop-filter: blur(20px) saturate(1.4);
+  border-bottom: 1px solid var(--gl-neon);
+}
+
+/* Sticky settings bar uses near-solid frosted surface so scrolled text does not bleed through */
+body[data-ui-style="glass"] .ui-settings-nav {
+  background: var(--gl-surface-solid);
+  backdrop-filter: blur(20px);
+  -webkit-backdrop-filter: blur(20px);
+  border: 1px solid var(--gl-neon);
+  border-radius: 16px;
+}
+
+body[data-ui-style="glass"] h1,
+body[data-ui-style="glass"] h2,
+body[data-ui-style="glass"] .hero-content h2 {
+  letter-spacing: -0.015em;
+}
+
+/* Luminous neon-rimmed glass cards */
+body[data-ui-style="glass"] .panel,
+body[data-ui-style="glass"] .hero-card,
+body[data-ui-style="glass"] .subject-card,
+body[data-ui-style="glass"] .subject-hub-tile,
+body[data-ui-style="glass"] .exam-library-card,
+body[data-ui-style="glass"] .summary-card,
+body[data-ui-style="glass"] .study-card,
+body[data-ui-style="glass"] .vocab-summary-card,
+body[data-ui-style="glass"] .vocab-row,
+body[data-ui-style="glass"] .auth-user-card,
+body[data-ui-style="glass"] .support-card,
+body[data-ui-style="glass"] .note-banner,
+body[data-ui-style="glass"] .exam-strict-bar,
+body[data-ui-style="glass"] .more-menu-sheet,
+body[data-ui-style="glass"] .exam-mode-sheet,
+body[data-ui-style="glass"] .first-run-content,
+body[data-ui-style="glass"] .pilot-dialog {
+  background: var(--gl-surface);
+  backdrop-filter: blur(18px) saturate(1.4);
+  -webkit-backdrop-filter: blur(18px) saturate(1.4);
+  border: 1.5px solid var(--gl-neon);
+  box-shadow: var(--gl-glow);
+  border-radius: 18px;
+}
+
+body[data-ui-style="glass"] .hero-card {
+  background: linear-gradient(
+    135deg,
+    color-mix(in srgb, var(--accent) 16%, var(--gl-surface-strong)),
+    color-mix(in srgb, var(--accent-2, var(--accent)) 10%, var(--gl-surface))
+  );
+}
+
+/* Navigation & profile pill */
+body[data-ui-style="glass"] .nav-item.active,
+body[data-ui-style="glass"] .practice-subject-item.active {
+  background: var(--gl-accent-soft);
+  color: var(--text);
+  font-weight: 700;
+  border: 1.5px solid var(--accent);
+  box-shadow: 0 0 16px color-mix(in srgb, var(--accent) 26%, transparent);
+  border-radius: 12px;
+}
+
+body[data-ui-style="glass"] .nav-item.profile-link {
+  background: var(--gl-surface-strong);
+  border: 1.5px solid var(--gl-neon);
+  box-shadow: var(--gl-glow-sm);
+  border-radius: 14px;
+}
+
+/* Neon HUD badges */
+body[data-ui-style="glass"] .beta-tag,
+body[data-ui-style="glass"] .hero-kicker,
+body[data-ui-style="glass"] .eyebrow,
+body[data-ui-style="glass"] .badge,
+body[data-ui-style="glass"] .free-tag,
+body[data-ui-style="glass"] .question-topic,
+body[data-ui-style="glass"] .streak-pill {
+  display: inline-flex;
+  align-items: center;
+  width: fit-content;
+  border: 1.5px solid var(--gl-neon-2);
+  border-radius: 8px;
+  padding: 3px 10px;
+  background: var(--gl-accent-soft);
+  color: var(--text);
+  font-weight: 700;
+  font-style: normal;
+  box-shadow: 0 0 12px color-mix(in srgb, var(--accent-2, var(--accent)) 22%, transparent);
+}
+
+body[data-ui-style="glass"] .subject-hub-tile[data-hub-action="course"] {
+  background: linear-gradient(135deg, var(--accent), color-mix(in srgb, var(--accent-2, var(--accent)) 55%, var(--accent)));
+  color: var(--gl-on-accent);
+  border-color: var(--accent);
+}
+
+body[data-ui-style="glass"] .subject-hub-tile[data-hub-action="course"] small,
+body[data-ui-style="glass"] .subject-hub-tile[data-hub-action="course"] .muted {
+  color: color-mix(in srgb, var(--gl-on-accent) 88%, transparent);
+}
+
+/* Glass HUD buttons & inputs */
+body[data-ui-style="glass"] .primary-button,
+body[data-ui-style="glass"] .secondary-button,
+body[data-ui-style="glass"] .subtle-button,
+body[data-ui-style="glass"] .danger-button,
+body[data-ui-style="glass"] .mode-option,
+body[data-ui-style="glass"] .date-chip,
+body[data-ui-style="glass"] .icon-button,
+body[data-ui-style="glass"] .save-question,
+body[data-ui-style="glass"] .flag-button,
+body[data-ui-style="glass"] .choice-zoom-button,
+body[data-ui-style="glass"] .theme-options button,
+body[data-ui-style="glass"] .settings-tab {
+  border-radius: 12px;
+  border: 1.5px solid var(--gl-neon);
+  box-shadow: var(--gl-glow-sm);
+}
+
+body[data-ui-style="glass"] .theme-options button {
+  background: var(--gl-surface);
+}
+
+body[data-ui-style="glass"] .primary-button {
+  background: linear-gradient(135deg, var(--accent), color-mix(in srgb, var(--accent) 70%, var(--accent-2, #fff)));
+  color: var(--gl-on-accent);
+  border-color: var(--accent);
+  box-shadow: 0 0 20px color-mix(in srgb, var(--accent) 34%, transparent);
+  font-weight: 700;
+}
+
+body[data-ui-style="glass"] .settings-tab[aria-selected="true"],
+body[data-ui-style="glass"] .theme-options button[aria-pressed="true"],
+body[data-ui-style="glass"] .mode-option.selected,
+body[data-ui-style="glass"] .vocab-summary-card.active,
+body[data-ui-style="glass"] .auth-tab.active {
+  background: var(--gl-accent-soft);
+  border-color: var(--accent);
+  box-shadow: 0 0 14px color-mix(in srgb, var(--accent) 26%, transparent);
+  color: var(--text);
+  font-weight: 700;
+}
+
+body[data-ui-style="glass"] input:not([type="checkbox"]):not([type="radio"]):not([type="range"]):not([type="color"]),
+body[data-ui-style="glass"] select,
+body[data-ui-style="glass"] textarea {
+  background: var(--gl-surface-strong);
+  border: 1.5px solid var(--gl-neon);
+  border-radius: 12px;
+}
+
+/* NMT simulator */
+body[data-ui-style="glass"] .exam-strict-timer {
+  background: var(--gl-surface-strong);
+  border: 1.5px solid var(--accent);
+  border-radius: 10px;
+  padding: 4px 12px;
+}
+
+body[data-ui-style="glass"] .exam-question-number {
+  background: var(--gl-surface-strong);
+  border: 1.5px solid var(--gl-neon);
+  border-radius: 10px;
+  font-weight: 700;
+}
+
+body[data-ui-style="glass"] .exam-question-number.active,
+body[data-ui-style="glass"] .exam-question-number[aria-current="step"] {
+  background: var(--accent);
+  color: var(--gl-on-accent);
+  box-shadow: 0 0 16px color-mix(in srgb, var(--accent) 45%, transparent);
+}
+
+body[data-ui-style="glass"] .answer-option {
+  background: var(--gl-surface);
+  border: 1.5px solid var(--gl-neon);
+  border-radius: 14px;
+}
+
+body[data-ui-style="glass"] .answer-option .answer-letter {
+  border: 1.5px solid var(--accent);
+  border-radius: 8px;
+  background: var(--gl-surface-strong);
+  font-weight: 700;
+}
+
+body[data-ui-style="glass"] .answer-option.selected {
+  background: var(--gl-accent-soft);
+  border-color: var(--accent);
+  box-shadow: 0 0 16px color-mix(in srgb, var(--accent) 24%, transparent);
+}
+
+body[data-ui-style="glass"] .answer-option.selected .answer-letter {
+  background: var(--accent);
+  color: var(--gl-on-accent);
+}
+
+/* ===== Signature Cyber Neon Glass Animations ===== */
+@keyframes glBloomIn {
+  from { opacity: 0; transform: translateY(12px) scale(0.98); filter: blur(4px); }
+  to { opacity: 1; transform: translateY(0) scale(1); filter: blur(0); }
+}
+
+body[data-ui-style="glass"] :is(.panel, .hero-card, .subject-card, .subject-hub-tile, .exam-library-card, .summary-card, .primary-button, .secondary-button, .theme-options button, .settings-tab, .answer-option, .exam-question-number, .nav-item) {
+  transition: transform 0.28s cubic-bezier(0.22, 1, 0.36, 1), box-shadow 0.28s ease, border-color 0.24s ease, background 0.24s ease;
+}
+
+body[data-ui-style="glass"] .page.active :is(.hero-card, .subject-card, .subject-hub-tile, .exam-library-card, .summary-card) {
+  animation: glBloomIn 0.4s cubic-bezier(0.22, 1, 0.36, 1) both;
+}
+
+@media (hover: hover) {
+  body[data-ui-style="glass"] :is(.subject-card, .subject-hub-tile, .exam-library-card, .summary-card, .vocab-summary-card):hover {
+    transform: translateY(-4px);
+    border-color: var(--accent);
+    box-shadow: 0 16px 38px color-mix(in srgb, var(--accent) 26%, transparent), var(--gl-glow);
+  }
+  body[data-ui-style="glass"] .primary-button:hover:not(:disabled) {
+    transform: translateY(-2px) scale(1.02);
+    box-shadow: 0 0 28px color-mix(in srgb, var(--accent) 52%, transparent);
+  }
+}
+
+body[data-ui-style="glass"] .progress-track i {
+  box-shadow: 0 0 14px color-mix(in srgb, var(--accent) 58%, transparent);
+  transition: width 0.6s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+body[data-ui-style="glass"].reduce-motion *,
+body[data-ui-style="glass"].reduce-motion *::before,
+body[data-ui-style="glass"].reduce-motion *::after {
+  animation: none !important;
+  transition: none !important;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  body[data-ui-style="glass"] * { animation: none !important; }
+}

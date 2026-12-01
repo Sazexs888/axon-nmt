@@ -1,0 +1,268 @@
+/* Swiss Blueprint (UI Style 4 — Architectural 0px Grid & Technical Precision)
+   Strict 0px corners everywhere, visible blueprint grid background, crisp 1.5px rules, zero shadows.
+   Supports all AXON themes (light & dark), custom accents, textures, and fonts.
+   Scoped to body[data-ui-style="swiss"]. */
+
+body[data-ui-style="swiss"] {
+  --sw-line: color-mix(in srgb, var(--text) 24%, var(--bg));
+  --sw-line-strong: color-mix(in srgb, var(--text) 78%, var(--bg));
+  --sw-grid: color-mix(in srgb, var(--text) 6%, transparent);
+  --sw-surface: color-mix(in srgb, var(--surface) 92%, #fff);
+  --sw-accent-soft: color-mix(in srgb, var(--accent) 14%, var(--sw-surface));
+  --sw-accent-2-soft: color-mix(in srgb, var(--accent-2, var(--accent)) 18%, var(--sw-surface));
+  --sw-on-accent: #ffffff;
+  background-image:
+    linear-gradient(to right, var(--sw-grid) 1px, transparent 1px),
+    linear-gradient(to bottom, var(--sw-grid) 1px, transparent 1px);
+  background-size: 28px 28px;
+}
+
+body[data-ui-style="swiss"][data-theme="dark"] {
+  --sw-line: color-mix(in srgb, var(--text) 22%, var(--bg));
+  --sw-line-strong: color-mix(in srgb, var(--accent) 55%, var(--text));
+  --sw-grid: color-mix(in srgb, var(--accent) 7%, transparent);
+  --sw-surface: color-mix(in srgb, var(--surface) 94%, var(--bg));
+  --sw-accent-soft: color-mix(in srgb, var(--accent) 20%, var(--sw-surface));
+  --sw-accent-2-soft: color-mix(in srgb, var(--accent-2, var(--accent)) 22%, var(--sw-surface));
+  --sw-on-accent: #0D1017;
+}
+
+/* Force strict 0px architectural corners across ALL nested elements */
+body[data-ui-style="swiss"] :is(.panel, .hero-card, .subject-card, .subject-hub-tile, .exam-library-card, .summary-card, .study-card, .vocab-summary-card, .vocab-row, .auth-user-card, .support-card, .note-banner, .exam-strict-bar, .more-menu-sheet, .exam-mode-sheet, .first-run-content, .pilot-dialog, .topic-row, .recommendation-row, .attempt-row, .setting-row, .primary-button, .secondary-button, .subtle-button, .danger-button, .mode-option, .date-chip, .icon-button, .save-question, .flag-button, .choice-zoom-button, .theme-options button, .settings-tab, .nav-item, .practice-subject-item, .beta-tag, .hero-kicker, .eyebrow, .badge, .free-tag, .question-topic, .streak-pill, .avatar, .top-avatar, .subject-badge, .exam-strict-timer, .exam-question-number, .answer-option, .answer-letter, .progress-track, .progress-track i, input, select, textarea) {
+  border-radius: 0 !important;
+  box-shadow: none;
+}
+
+/* Architectural hairline grid chrome */
+body[data-ui-style="swiss"] .sidebar {
+  border-right: 1.5px solid var(--sw-line-strong);
+  background: var(--sw-surface);
+}
+
+body[data-ui-style="swiss"] .topbar {
+  border-bottom: 1.5px solid var(--sw-line-strong);
+  background: var(--sw-surface);
+}
+
+body[data-ui-style="swiss"] h1,
+body[data-ui-style="swiss"] h2,
+body[data-ui-style="swiss"] .hero-content h2 {
+  letter-spacing: -0.025em;
+}
+
+/* Structural cards & top/left accent rules */
+body[data-ui-style="swiss"] .panel,
+body[data-ui-style="swiss"] .hero-card,
+body[data-ui-style="swiss"] .subject-card,
+body[data-ui-style="swiss"] .subject-hub-tile,
+body[data-ui-style="swiss"] .exam-library-card,
+body[data-ui-style="swiss"] .summary-card,
+body[data-ui-style="swiss"] .study-card,
+body[data-ui-style="swiss"] .vocab-summary-card,
+body[data-ui-style="swiss"] .vocab-row,
+body[data-ui-style="swiss"] .auth-user-card,
+body[data-ui-style="swiss"] .support-card,
+body[data-ui-style="swiss"] .note-banner,
+body[data-ui-style="swiss"] .exam-strict-bar {
+  background: var(--sw-surface);
+  border: 1.5px solid var(--sw-line);
+}
+
+body[data-ui-style="swiss"] .hero-card {
+  background: var(--sw-surface);
+  border-top: 4px solid var(--accent);
+  border-left: 4px solid var(--accent);
+}
+
+body[data-ui-style="swiss"] .topic-row,
+body[data-ui-style="swiss"] .recommendation-row,
+body[data-ui-style="swiss"] .attempt-row {
+  border: 1px solid var(--sw-line);
+  background: var(--sw-surface);
+}
+
+body[data-ui-style="swiss"] .hero-orbit,
+body[data-ui-style="swiss"] .support-glow {
+  display: none;
+}
+
+/* Inverted / high-contrast active navigation */
+body[data-ui-style="swiss"] .nav-item.active,
+body[data-ui-style="swiss"] .practice-subject-item.active {
+  background: var(--sw-line-strong);
+  color: var(--bg) !important;
+  font-weight: 700;
+  border-left: 4px solid var(--accent);
+}
+
+body[data-ui-style="swiss"] .nav-item.active .nav-svg {
+  color: var(--bg) !important;
+}
+
+body[data-ui-style="swiss"] .nav-item.profile-link {
+  border: 1.5px solid var(--sw-line-strong);
+  background: var(--sw-surface);
+}
+
+/* Square technical tags & badges */
+body[data-ui-style="swiss"] .beta-tag,
+body[data-ui-style="swiss"] .hero-kicker,
+body[data-ui-style="swiss"] .eyebrow,
+body[data-ui-style="swiss"] .badge,
+body[data-ui-style="swiss"] .free-tag,
+body[data-ui-style="swiss"] .question-topic,
+body[data-ui-style="swiss"] .streak-pill {
+  display: inline-flex;
+  align-items: center;
+  width: fit-content;
+  border: 1.5px solid var(--sw-line-strong);
+  padding: 2px 8px;
+  background: var(--sw-accent-2-soft);
+  color: var(--text);
+  font-weight: 700;
+  font-style: normal;
+  letter-spacing: 0.04em;
+}
+
+body[data-ui-style="swiss"] .subject-hub-tile[data-hub-action="course"] {
+  background: var(--accent);
+  color: var(--sw-on-accent);
+  border-color: var(--accent);
+}
+
+body[data-ui-style="swiss"] .subject-hub-tile[data-hub-action="course"] small,
+body[data-ui-style="swiss"] .subject-hub-tile[data-hub-action="course"] .muted {
+  color: color-mix(in srgb, var(--sw-on-accent) 88%, transparent);
+}
+
+/* Buttons & settings */
+body[data-ui-style="swiss"] .primary-button,
+body[data-ui-style="swiss"] .secondary-button,
+body[data-ui-style="swiss"] .subtle-button,
+body[data-ui-style="swiss"] .danger-button,
+body[data-ui-style="swiss"] .mode-option,
+body[data-ui-style="swiss"] .date-chip,
+body[data-ui-style="swiss"] .icon-button,
+body[data-ui-style="swiss"] .save-question,
+body[data-ui-style="swiss"] .flag-button,
+body[data-ui-style="swiss"] .choice-zoom-button,
+body[data-ui-style="swiss"] .theme-options button,
+body[data-ui-style="swiss"] .settings-tab {
+  border: 1.5px solid var(--sw-line);
+}
+
+body[data-ui-style="swiss"] .primary-button {
+  background: var(--accent);
+  color: var(--sw-on-accent);
+  border-color: var(--accent);
+  font-weight: 700;
+}
+
+body[data-ui-style="swiss"] .settings-tab[aria-selected="true"],
+body[data-ui-style="swiss"] .theme-options button[aria-pressed="true"],
+body[data-ui-style="swiss"] .mode-option.selected,
+body[data-ui-style="swiss"] .vocab-summary-card.active,
+body[data-ui-style="swiss"] .auth-tab.active {
+  background: var(--sw-accent-soft);
+  border-color: var(--accent);
+  box-shadow: inset 0 -3px 0 var(--accent);
+  color: var(--text);
+  font-weight: 700;
+}
+
+body[data-ui-style="swiss"] input:not([type="checkbox"]):not([type="radio"]):not([type="range"]):not([type="color"]),
+body[data-ui-style="swiss"] select,
+body[data-ui-style="swiss"] textarea {
+  border: 1.5px solid var(--sw-line-strong);
+  background: var(--sw-surface);
+}
+
+body[data-ui-style="swiss"] .progress-track {
+  height: 7px;
+  background: var(--sw-line);
+}
+
+body[data-ui-style="swiss"] .progress-track i {
+  transition: width 0.35s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+/* NMT simulator */
+body[data-ui-style="swiss"] .exam-strict-timer {
+  border: 1.5px solid var(--sw-line-strong);
+  padding: 4px 10px;
+}
+
+body[data-ui-style="swiss"] .exam-question-number {
+  border: 1.5px solid var(--sw-line);
+  font-weight: 700;
+}
+
+body[data-ui-style="swiss"] .exam-question-number.active,
+body[data-ui-style="swiss"] .exam-question-number[aria-current="step"] {
+  background: var(--accent);
+  color: var(--sw-on-accent);
+  border-color: var(--accent);
+}
+
+body[data-ui-style="swiss"] .exam-question-number.answered {
+  background: var(--sw-accent-soft);
+  border-color: var(--accent);
+}
+
+body[data-ui-style="swiss"] .answer-option {
+  border: 1.5px solid var(--sw-line);
+  background: var(--sw-surface);
+}
+
+body[data-ui-style="swiss"] .answer-option .answer-letter {
+  border: 1.5px solid var(--sw-line-strong);
+  font-weight: 700;
+}
+
+body[data-ui-style="swiss"] .answer-option.selected {
+  background: var(--sw-accent-soft);
+  border-color: var(--accent);
+  box-shadow: inset 4px 0 0 var(--accent);
+}
+
+body[data-ui-style="swiss"] .answer-option.selected .answer-letter {
+  background: var(--accent);
+  color: var(--sw-on-accent);
+  border-color: var(--accent);
+}
+
+/* ===== Signature Swiss Blueprint Animations ===== */
+@keyframes swSlideIn {
+  from { opacity: 0; transform: translateX(-8px); }
+  to { opacity: 1; transform: translateX(0); }
+}
+
+body[data-ui-style="swiss"] :is(.panel, .hero-card, .subject-card, .subject-hub-tile, .exam-library-card, .summary-card, .primary-button, .secondary-button, .subtle-button, .theme-options button, .settings-tab, .answer-option, .exam-question-number, .nav-item) {
+  transition: border-color 0.14s linear, background-color 0.14s linear, transform 0.14s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+body[data-ui-style="swiss"] .page.active :is(.hero-card, .subject-card, .subject-hub-tile, .exam-library-card, .summary-card) {
+  animation: swSlideIn 0.22s cubic-bezier(0.16, 1, 0.3, 1) both;
+}
+
+@media (hover: hover) {
+  body[data-ui-style="swiss"] :is(.subject-card, .subject-hub-tile, .exam-library-card, .summary-card, .theme-options button, .answer-option):hover:not(:disabled) {
+    border-color: var(--accent);
+    box-shadow: inset 4px 0 0 var(--accent);
+  }
+  body[data-ui-style="swiss"] .primary-button:hover:not(:disabled) {
+    filter: brightness(1.08);
+    transform: translateX(2px);
+  }
+}
+
+body[data-ui-style="swiss"].reduce-motion *,
+body[data-ui-style="swiss"].reduce-motion *::before,
+body[data-ui-style="swiss"].reduce-motion *::after {
+  animation: none !important;
+  transition: none !important;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  body[data-ui-style="swiss"] * { animation: none !important; }
+}

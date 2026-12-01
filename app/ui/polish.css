@@ -341,3 +341,8 @@ body[data-theme] .answer-feedback.wrong .feedback-key b{color:var(--correct-text
 select,#page-settings input:not([type=checkbox]):not([type=radio]):not([type=range]):not([type=color]){min-height:44px}
 .assistant-toggle,.practice-subject-item{min-height:40px}
 #save-question,#flag-question{min-height:44px;min-width:44px}
+.theme-options{grid-template-columns:repeat(auto-fill,minmax(162px,1fr))}
+.theme-options button{min-width:0;overflow-wrap:anywhere}
+.topic-row{grid-template-columns:32px minmax(0,1fr) minmax(72px,110px) minmax(44px,max-content)}
+.topic-percent{max-width:190px;text-align:right;line-height:1.25}
+@media(max-width:600px){.topic-row{grid-template-columns:28px minmax(0,1fr) minmax(56px,80px) minmax(44px,auto)}.topic-percent{max-width:125px;font-size:12px}}
