@@ -4,7 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="theme-color" content="#121522">
-  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data:; font-src 'self'; connect-src 'self'">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data:; font-src 'self'; connect-src 'self' https://*.supabase.co">
   <title>Панель учителя · AXON</title>
   <link rel="icon" href="icon.svg" type="image/svg+xml">
   <link rel="stylesheet" href="styles.css">
@@ -18,6 +18,28 @@
       <h1>Огляд класу</h1>
       <p class="muted">Перетягни сюди файли <b>vektor-pilot-*.json</b>, які учні завантажили в налаштуваннях («Дослідницький пілот»). Файли обробляються лише в цьому браузері й нікуди не надсилаються. Учні позначені тільки кодами P01–P99.</p>
     </header>
+
+    <section class="panel" id="teacher-cloud-panel" aria-labelledby="teacher-cloud-title">
+      <h2 id="teacher-cloud-title" class="teacher-h">Онлайн-клас із сервера (Supabase)</h2>
+      <p class="muted">Збирає зведену статистику всіх учнів по 4 предметах, балах НМТ та «Словнику 5000» напряму з сервера без ручного збору файлів.</p>
+      <div class="card-study-top" style="margin-bottom:10px;">
+        <label>Секретний ключ учителя<input id="teacher-cloud-secret" type="password" autocomplete="off" placeholder="Ключ із teacher_secrets"></label>
+        <label>Код класу (необов’язково)<input id="teacher-cloud-class" type="text" autocomplete="off" placeholder="Наприклад, 11-А"></label>
+      </div>
+      <div class="backup-actions">
+        <button class="primary-button" id="teacher-cloud-load" type="button">Завантажити учнів із сервера</button>
+        <button class="subtle-button" id="teacher-cloud-csv" type="button" disabled>Завантажити CSV</button>
+      </div>
+      <p id="teacher-cloud-status" class="privacy-note" role="status">Введи ключ учителя та натисни «Завантажити учнів із сервера».</p>
+      <div class="teacher-heat-scroll" id="teacher-cloud-table-wrap" hidden tabindex="0" aria-label="Таблиця учнів із сервера">
+        <table class="teacher-heat">
+          <thead>
+            <tr><th>Учень</th><th>Клас</th><th>Спроби</th><th>Точність</th><th>М / У / І / А</th><th>Словник (Знаю/Не знаю)</th><th>Останній НМТ</th><th>Час</th><th>Оновлено</th></tr>
+          </thead>
+          <tbody id="teacher-cloud-tbody"></tbody>
+        </table>
+      </div>
+    </section>
 
     <section class="panel teacher-drop" id="teacher-drop" aria-labelledby="teacher-drop-title">
       <h2 id="teacher-drop-title" class="teacher-h">Файли учнів</h2>
@@ -61,5 +83,6 @@
     <p class="page-footer">AXON · локальна панель. Дані не залишають цей пристрій.</p>
   </main>
   <script type="module" src="teacher/teacher_view.js"></script>
+  <script type="module" src="teacher/teacher_cloud.js"></script>
 </body>
 </html>

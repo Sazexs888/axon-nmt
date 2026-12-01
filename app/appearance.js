@@ -82,6 +82,8 @@ export function renderProfile(state, doc=globalThis.document) {
   const petEnabled=doc.querySelector('#pet-enabled'); if(petEnabled) petEnabled.checked=profile.petEnabled!==false; const petScale=doc.querySelector('#pet-scale'); if(petScale) petScale.value=String(profile.petScale||3); const petOpacity=doc.querySelector('#pet-opacity'); if(petOpacity) petOpacity.value=String(Math.round((Number(profile.petOpacity??1))*100)); const petStyle=doc.querySelector('#pet-style'); if(petStyle) petStyle.value=profile.petStyle==='pixel'?'pixel':'hd'; const petRemember=doc.querySelector('#pet-remember-position'); if(petRemember) petRemember.checked=profile.petRememberPosition!==false;
   const input = doc.querySelector('#profile-name');
   if (input && doc.activeElement !== input) input.value = profile.name || '';
+  const classInput = doc.querySelector('#profile-class-code');
+  if (classInput && doc.activeElement !== classInput) classInput.value = profile.classCode || '';
   const color = ['violet','mint','blue','amber','rose','cyan','coral','green'].includes(profile.avatarColor) ? profile.avatarColor : 'violet';
   const initial = (profile.name || 'Учень').trim().split(/\s+/).slice(0,2).map(part => [...part][0] || '').join('').toLocaleUpperCase('uk') || 'У';
   doc.querySelectorAll('.avatar,.top-avatar').forEach(node => { node.textContent = initial; node.dataset.avatarColor = color; });

@@ -76,6 +76,7 @@ export function createSettingsEvents(ctx) {
     $$('[data-typography]').forEach(field => { field.addEventListener('input', () => saveTypography(field)); field.addEventListener('change', () => saveTypography(field)); });
     $('#reset-typography').addEventListener('click', () => { ctx.state.profile.typography = {...defaultState().profile.typography}; ctx.saveState(); ctx.applyPreferences(); showToast('Рекомендовані налаштування читання відновлено.'); });
     $('#profile-name').addEventListener('input', e => { ctx.state.profile.name = e.target.value.trim().slice(0,40); ctx.saveState(); renderProfile(ctx.state); });
+    $('#profile-class-code')?.addEventListener('input', e => { ctx.state.profile.classCode = e.target.value.trim().slice(0,32); ctx.saveState(); });
     $('#profile-avatar').addEventListener('change', e => { ctx.state.profile.avatarColor = e.target.value; ctx.saveState(); renderProfile(ctx.state); });
     for (const id of ['math','ukrainian','history','english']) $(`#profile-goal-${id}`).addEventListener('change', e => {
       const value = e.target.value ? Number(e.target.value) : null;

@@ -29,6 +29,7 @@ export function createStateStore({topicById = () => null, notify = () => {}, sto
     if (!loaded.profile || typeof loaded.profile !== 'object' || Array.isArray(loaded.profile)) loaded.profile = defaults.profile;
     loaded.profile = {...defaults.profile, ...loaded.profile};
     loaded.profile.name = typeof loaded.profile.name === 'string' ? loaded.profile.name.trim().slice(0,40) : '';
+    loaded.profile.classCode = typeof loaded.profile.classCode === 'string' ? loaded.profile.classCode.trim().slice(0,32) : '';
     loaded.profile.avatarColor = accents.includes(loaded.profile.avatarColor) ? loaded.profile.avatarColor : 'violet';
     loaded.profile.visualMotion = loaded.profile.visualMotion === 'aurora' ? 'aurora' : 'calm';
     const type = loaded.profile.typography && typeof loaded.profile.typography === 'object' ? loaded.profile.typography : {};

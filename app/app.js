@@ -23,6 +23,7 @@ import {PILOT_CLOUD} from './pilot_config.js';
 import {choosePlacementQuestion, placementShouldStop, placementPoolIsSufficient} from './placement.js';
 import {createCardsController} from './cards.js';
 import {createVocabView} from './vocab_view.js';
+import {scheduleTelemetrySync} from './telemetry.js';
 import {formatNumericOption} from './math_render.js';
 import {$, $$, percent, escapeHTML, escapeAttr, resultRing, emptyStateMarkup, showToast} from './dom.js';
 import {subjectColors, glyphs, MODE_LABELS, defaultState} from './app_state.js';
@@ -210,7 +211,7 @@ const stateStore = createStateStore({topicById, notify: message => stateChannel?
 function storageGet(key) { return stateStore.storageGet(key); }
 function loadState() { return stateStore.loadState(); }
 function repairState(loaded) { return stateStore.repairState(loaded); }
-function saveState() { return stateStore.saveState(state); }
+function saveState() { const ok = stateStore.saveState(state); scheduleTelemetrySync(state); return ok; }
 
 let timedThemeRefresh = null;
 
