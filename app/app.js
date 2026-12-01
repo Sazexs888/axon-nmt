@@ -113,6 +113,7 @@ const ctx = {
   get startTopicMini() { return startTopicMini; }, get startTopicTest() { return startTopicTest; }, get startTypedGame() { return startTypedGame; },
   get startWeakPractice() { return startWeakPractice; }, get startZeroRoute() { return startZeroRoute; }, get startZeroRouteQuestions() { return startZeroRouteQuestions; },
   get state() { return state; }, set state(value) { state = value; }, get stateChannel() { return stateChannel; }, set stateChannel(value) { stateChannel = value; },
+  get emailAuth() { return emailAuth; }, set emailAuth(v) { emailAuth = v; },
   get stateStore() { return stateStore; }, get stopCardGame() { return stopCardGame; }, get storageGet() { return storageGet; }, get subjectHubView() { return subjectHubView; }, get vocabView() { return vocabView; },
   get syncSidebar() { return syncSidebar; }, get timedThemeRefresh() { return timedThemeRefresh; }, set timedThemeRefresh(value) { timedThemeRefresh = value; },
   get titleObserver() { return titleObserver; }, set titleObserver(value) { titleObserver = value; }, get toggleQuestionReport() { return toggleQuestionReport; },
@@ -211,7 +212,8 @@ const stateStore = createStateStore({topicById, notify: message => stateChannel?
 function storageGet(key) { return stateStore.storageGet(key); }
 function loadState() { return stateStore.loadState(); }
 function repairState(loaded) { return stateStore.repairState(loaded); }
-function saveState() { const ok = stateStore.saveState(state); scheduleTelemetrySync(state); return ok; }
+let emailAuth = null;
+function saveState() { const ok = stateStore.saveState(state); scheduleTelemetrySync(state); emailAuth?.scheduleCloudSync(); return ok; }
 
 let timedThemeRefresh = null;
 

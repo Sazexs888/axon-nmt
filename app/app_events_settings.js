@@ -7,6 +7,7 @@ import {TEXTURES} from './visual_textures.js';
 import {withFutureParticipantCode, attemptsToCsv, makeParticipantId, DEFAULT_RECOMMENDER} from './model.js';
 import {validPilotCode, pilotVariant} from './pilot.js';
 import {createAccountUi} from './app_account.js';
+import {createEmailAuthUi} from './email_auth.js';
 
 export function createSettingsEvents(ctx) {
   function bindEventsC() {
@@ -117,6 +118,8 @@ export function createSettingsEvents(ctx) {
     $('#daily-goal').addEventListener('change', e => { ctx.state.dailyGoal = Number(e.target.value); ctx.saveState(); ctx.updateDashboard(); showToast('Ціль на день оновлено'); });
 
     createAccountUi(ctx).bind();
+    ctx.emailAuth = createEmailAuthUi(ctx);
+    ctx.emailAuth.bind();
   }
 
   function bindEventsD() {
