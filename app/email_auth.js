@@ -50,6 +50,7 @@ export function createEmailAuthUi(ctx) {
   let authMode = 'signin';
   let autoSyncTimer = null;
   let cooldownTimer = null;
+  let refreshInFlight = null;
 
   function applyCooldownUi() {
     const {until} = readBackoff();
@@ -142,30 +143,36 @@ export function createEmailAuthUi(ctx) {
   }
 
   async function ensureFreshToken() {
+    if (refreshInFlight) return refreshInFlight;
     const s = readEmailSession();
     if (!s) return null;
     if (Date.now() < (s.expiresAt || 0) - 60_000) return s;
     const {url, key} = cfg();
     if (!url || !key) return s;
-    try {
-      const res = await fetch(`${url}/auth/v1/token?grant_type=refresh_token`, {
-        method: 'POST',
-        headers: {'Content-Type': 'application/json', apikey: key},
-        body: JSON.stringify({refresh_token: s.refreshToken}),
-      });
-      if (!res.ok) {
-        if (res.status === 400 || res.status === 401) {
-          writeEmailSession(null);
-          renderStatus();
-          return null;
+    refreshInFlight = (async () => {
+      try {
+        const res = await fetch(`${url}/auth/v1/token?grant_type=refresh_token`, {
+          method: 'POST',
+          headers: {'Content-Type': 'application/json', apikey: key},
+          body: JSON.stringify({refresh_token: s.refreshToken}),
+        });
+        if (!res.ok) {
+          if (res.status === 400 || res.status === 401) {
+            writeEmailSession(null);
+            renderStatus();
+            return null;
+          }
+          return s;
         }
+        const data = await res.json();
+        return saveAuthPayload(data) || s;
+      } catch {
         return s;
+      } finally {
+        refreshInFlight = null;
       }
-      const data = await res.json();
-      return saveAuthPayload(data) || s;
-    } catch {
-      return s;
-    }
+    })();
+    return refreshInFlight;
   }
 
   async function pushProgress({silent = false} = {}) {
@@ -278,6 +285,7 @@ export function createEmailAuthUi(ctx) {
         return;
       }
       if ($('#auth-password')) $('#auth-password').value = '';
+      ctx.state.profile ||= {};
       if (authMode === 'signup') {
         const classCode = ($('#auth-class-code')?.value || '').trim().slice(0, 32);
         if (classCode) {
@@ -286,7 +294,7 @@ export function createEmailAuthUi(ctx) {
           if (profileClassInput) profileClassInput.value = classCode;
         }
       }
-      if (!ctx.state.profile?.name) ctx.state.profile.name = email.split('@')[0].slice(0, 40);
+      if (!ctx.state.profile.name) ctx.state.profile.name = email.split('@')[0].slice(0, 40);
       ctx.saveState();
       renderStatus();
       if (authMode === 'signup') {
@@ -300,6 +308,7 @@ export function createEmailAuthUi(ctx) {
       if (errEl) errEl.textContent = 'Помилка мережі. Перевір інтернет.';
     } finally {
       setBusy(false);
+      applyCooldownUi();
     }
   }
 
@@ -332,8 +341,16 @@ export function createEmailAuthUi(ctx) {
       eye.setAttribute('aria-pressed', String(show));
       eye.setAttribute('aria-label', show ? 'Приховати пароль' : 'Показати пароль');
     });
-    $('#auth-sync-up')?.addEventListener('click', () => void pushProgress());
-    $('#auth-sync-down')?.addEventListener('click', () => void pullProgress());
+    $('#auth-sync-up')?.addEventListener('click', async () => {
+      if (busy) return;
+      setBusy(true);
+      try { await pushProgress(); } finally { setBusy(false); applyCooldownUi(); }
+    });
+    $('#auth-sync-down')?.addEventListener('click', async () => {
+      if (busy) return;
+      setBusy(true);
+      try { await pullProgress(); } finally { setBusy(false); applyCooldownUi(); }
+    });
     $('#auth-signout')?.addEventListener('click', () => {
       writeEmailSession(null);
       renderStatus();

@@ -49,7 +49,7 @@ const TABLES = {
 
 export function estimateNmt200(subjectId, rawScore, maxScore) {
   const cfg = TABLES[subjectId];
-  if (!cfg || !maxScore || maxScore <= 0) return null;
+  if (!cfg || !Number.isFinite(rawScore) || !Number.isFinite(maxScore) || maxScore <= 0) return null;
   const scaledFromShort = maxScore !== cfg.maxRaw;
   const scaledRaw = scaledFromShort ? (rawScore / maxScore) * cfg.maxRaw : rawScore;
   const rounded = Math.round(scaledRaw);

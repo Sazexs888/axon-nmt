@@ -89,7 +89,10 @@ async function fetchCloudStudents() {
     });
     if (!res.ok) {
       const msg = await res.text();
-      if (msg.includes('invalid_teacher_secret')) {
+      if (msg.includes('rate_limited')) {
+        teacherLockedUntil = Date.now() + 300000;
+        if (statusEl) statusEl.textContent = 'Сервер тимчасово заблокував спроби через часті помилки (пауза 5 хв).';
+      } else if (msg.includes('invalid_teacher_secret')) {
         teacherFails++;
         const steps = [0, 2000, 5000, 15000, 30000, 60000];
         const delay = steps[Math.min(steps.length - 1, teacherFails)];

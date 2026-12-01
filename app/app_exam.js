@@ -267,6 +267,7 @@ export function createExamFlow(ctx) {
     ctx.state.sessions++;
     ctx.saveState();
     ctx.showResultChrome();
+    window.scrollTo?.({top: 0, behavior: 'auto'});
     $('#question-topic').textContent = 'РЕЗУЛЬТАТ';
     $('#question-prompt').textContent = ctx.session.examInfo
       ? `${ctx.session.examInfo.title}: ${score} із ${maxScore} тестових балів`

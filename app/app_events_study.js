@@ -30,7 +30,10 @@ export function createStudyEvents(ctx) {
     });
     $('#home-quick-nmt')?.addEventListener('click', () => {
       ctx.navigate('practice');
-      setTimeout(() => $('#exam-library')?.scrollIntoView({behavior: 'smooth', block: 'start'}), 80);
+      setTimeout(() => {
+        const lib = $('#exam-library');
+        lib?.scrollIntoView({behavior: 'smooth', block: 'start'});
+      }, 100);
     });
     const pilotActive = ctx.pilotRequested || ctx.state.pilot.enabled;
     let edgeGesture = null;

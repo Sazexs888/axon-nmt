@@ -179,8 +179,10 @@ const GEOMETRY_SVGS = {
     <polygon points="88,14 80,15 83,20" fill="#0f172a"/>
     <path d="M 38 46 A 22 22 0 0 0 35 37" fill="none" stroke="#0f172a" stroke-width="1.1"/>
     <text x="41" y="43" font-size="9" font-style="italic">φ</text>
-    <text x="24" y="14" font-size="9" font-style="italic">a⃗(a₁,a₂,a₃)</text>
-    <text x="62" y="56" font-size="9" font-style="italic">b⃗(b₁,b₂,b₃)</text>
+    <line x1="24" y1="6.5" x2="30.5" y2="6.5" stroke="#1b2230" stroke-width="0.85"/><polyline points="28.5,5 30.8,6.5 28.5,8" fill="none" stroke="#1b2230" stroke-width="0.85"/>
+    <text x="24" y="15" font-size="9" font-style="italic">a</text><text x="31" y="15" font-size="9">(a₁,a₂,a₃)</text>
+    <line x1="62" y1="47.5" x2="68.5" y2="47.5" stroke="#1b2230" stroke-width="0.85"/><polyline points="66.5,46 68.8,47.5 66.5,49" fill="none" stroke="#1b2230" stroke-width="0.85"/>
+    <text x="62" y="56" font-size="9" font-style="italic">b</text><text x="69" y="56" font-size="9">(b₁,b₂,b₃)</text>
   </svg>`
 };
 

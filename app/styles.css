@@ -144,6 +144,9 @@ dialog.first-run-dialog::backdrop { background: #080a12cc; backdrop-filter: blur
 .math-rendered { display: inline-block; max-width: 100%; vertical-align: baseline; }
 .math-rendered .katex { font-size: 1.06em; }
 .question-panel .math-rendered, .answer-option-copy .math-rendered { overflow-x: auto; overflow-y: hidden; vertical-align: middle; }
+#question-prompt .math-rendered, .answer-option-copy .math-rendered { overflow: visible; display: inline; }
+#exam-library { scroll-margin-top: 76px; }
+body.focus-mode #focus-toggle { display: none; }
 .math-rendered .katex-display { margin: .8em 0; overflow-x: auto; overflow-y: hidden; }
 .math-rendered.math-render-error { color: var(--danger, #b42318); white-space: pre-wrap; }
 @media print {
@@ -766,6 +769,10 @@ body[data-theme="light"]{--mint:var(--correct-text,#176b4a);--rose:var(--wrong-t
   .update-banner{top:auto!important;bottom:calc(78px + env(safe-area-inset-bottom))!important}
   .figure-zoom-header{top:-10px}
   .pet-explanation:not([hidden]){position:fixed;left:10px;right:10px;bottom:calc(78px + env(safe-area-inset-bottom));width:auto;max-width:none;max-height:48vh;overflow:auto;z-index:45}
+  .reference-drawer{inset:0!important;width:100%!important;max-height:100dvh!important;padding-top:max(14px,env(safe-area-inset-top))!important;border-radius:0!important}
+  .theme-options button{white-space:normal;word-break:break-word}
+  .more-menu{overflow:visible!important}
+  .lesson-nav{padding-bottom:84px}
 }
 /* Light plate: file SVGs draw black on transparent and cannot follow the theme colour inside <img>. */
 .vocab-summary-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(145px,1fr));gap:10px;margin:0 0 14px}
@@ -787,6 +794,7 @@ body[data-theme="light"]{--mint:var(--correct-text,#176b4a);--rose:var(--wrong-t
 .vocab-badge-known{background:color-mix(in srgb,var(--mint,#4ad295) 18%,transparent);color:var(--mint,#4ad295);border-color:color-mix(in srgb,var(--mint,#4ad295) 45%,transparent)}
 .vocab-badge-unknown{background:color-mix(in srgb,var(--amber,#eeb86e) 18%,transparent);color:var(--amber,#eeb86e);border-color:color-mix(in srgb,var(--amber,#eeb86e) 45%,transparent)}
 @media(max-width:640px){.vocab-row{flex-direction:column}.vocab-row-actions{width:100%}.vocab-summary-grid{grid-template-columns:repeat(2,1fr)}}
+.vocab-trainer-panel .response-field + .card-actions{margin-top:10px}
 .auth-tabs{display:grid;grid-template-columns:1fr 1fr;gap:6px;padding:4px;border-radius:12px;background:var(--surface-2);border:1px solid var(--line);margin-bottom:14px}
 .auth-tab{min-height:38px;border:0;border-radius:9px;background:transparent;color:var(--muted);font-weight:600;cursor:pointer}
 .auth-tab.active{background:var(--accent);color:var(--on-accent,#0b0d14)}

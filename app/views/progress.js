@@ -45,7 +45,7 @@ export function createProgressView({$, getState, getContent, emptyStateMarkup,
     }
     $('#activity-heatmap').innerHTML = days.join('');
     const activeDays = [...byDay.values()].filter(count => count > 0).length;
-    $('#activity-heatmap').setAttribute('aria-label', `Календар активності за 12 тижнів. Активні ${pluralUk(activeDays, ['день', 'дні', 'днів'])}: ${activeDays}.`);
+    $('#activity-heatmap').setAttribute('aria-label', `Календар активності за 12 тижнів. Активних ${pluralUk(activeDays, ['день', 'дні', 'днів'])}: ${activeDays}.`);
     const activity = activitySummary(state.attempts, new Date(), state.studyEvents);
     const lessonSubjects = new Set(state.attempts.filter(attempt => attempt.mode === 'lesson').map(attempt => attempt.subject));
     const reviews = Object.values(state.cardSchedule).reduce((total, row) => total + Number(row.reviews || 0), 0);

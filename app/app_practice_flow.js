@@ -161,6 +161,7 @@ export function createPracticeFlow(ctx) {
     $('#flag-question').hidden = true;
     $('#hint-button').hidden = true;
     $('#question-hint')?.remove();
+    $('.offline-assistant')?.setAttribute('hidden', '');
   }
 
   function finishPracticeCollection() {
@@ -235,7 +236,7 @@ export function createPracticeFlow(ctx) {
   }
 
   function showHint() {
-    if (!ctx.currentQuestion || ctx.session.mode === 'exam') return;
+    if (!ctx.currentQuestion || (ctx.session.mode === 'exam' && !ctx.session.assisted)) return;
     ctx.session.helpUsed = true;
     // A persistent block: a toast disappears before a learner can use it.
     let box = $('#question-hint');

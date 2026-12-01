@@ -15,7 +15,7 @@ export function createQuizRenderer(deps) {
       options.forEach(x => { const on = x === o; x.classList.toggle('selected', on); x.setAttribute('aria-pressed', String(on)); });
       submit.disabled = false;
     }));
-    container.addEventListener('keydown', event => {
+    container.onkeydown = event => {
       if (event.target !== container || event.altKey || event.ctrlKey || event.metaKey) return;
       if (/^[1-5]$/.test(event.key) && !submitted) {
         const option = options[Number(event.key) - 1];
@@ -29,7 +29,7 @@ export function createQuizRenderer(deps) {
         const action = container.querySelector('[data-quiz-feedback] button:not([disabled])');
         if (action) { event.preventDefault(); action.click(); }
       }
-    });
+    };
     container.querySelector('[data-quiz-hint]').addEventListener('click', () => showToast(question.hint));
     submit.addEventListener('click', () => {
       if (submitted || chosen === null) return;

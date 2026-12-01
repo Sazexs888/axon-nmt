@@ -161,13 +161,14 @@ export function createVocabView({$, $$, escapeHTML, escapeAttr, getState, saveSt
     const startQuiz = listFilter => {
       const areaEl = $('#vocab-trainer-area');
       if (!areaEl) return;
-      cards.startTypedGame({
+      void cards.startTypedGame({
         areaEl,
         dir: $('#vocab-page-dir')?.value || 'en-ua',
         lvl: $('#vocab-page-level')?.value || 'all',
+        topic: $('#vocab-page-topic')?.value || 'all',
         listFilter,
         onMasteryChange: render,
-      });
+      }).catch(() => {});
     };
 
     $('#vocab-train-all')?.addEventListener('click', () => startQuiz(activeList));

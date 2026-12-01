@@ -75,8 +75,18 @@ export function createDelegatedEvents(ctx) {
           if (!await ctx.ensureEnglishVocabularyContent()) return;
           ctx.navigate('vocab');
         }
-        else if (action === 'summaries') ctx.navigate('summaries');
-        else if (action === 'progress') { ctx.progressSubjectFilter = subjectId; $('#progress-subject').value = subjectId; ctx.navigate('insights'); }
+        else if (action === 'summaries') {
+          const subjectTitle = ctx.getSubject(subjectId)?.title || '';
+          ctx.navigate('summaries');
+          const filter = $('#summary-filter');
+          if (filter && subjectTitle) { filter.value = subjectTitle; ctx.renderSummaries(subjectTitle); }
+        }
+        else if (action === 'progress') {
+          ctx.progressSubjectFilter = subjectId;
+          if ($('#progress-subject')) $('#progress-subject').value = subjectId;
+          if ($('#km-subject')) $('#km-subject').value = subjectId;
+          ctx.navigate('insights');
+        }
       }
       else if (el.dataset.page) {
         if (['cards', 'vocab', 'search'].includes(el.dataset.page) && !await ctx.ensureEnglishVocabularyContent()) return;
@@ -143,26 +153,30 @@ export function createDelegatedEvents(ctx) {
       // Opening a variant can take seconds on a slow phone (bank + mock files): show that the tap registered.
       b.classList.add('is-loading'); b.setAttribute('aria-busy', 'true');
       const unbusy = () => { b.classList.remove('is-loading'); b.removeAttribute('aria-busy'); };
-      setTimeout(unbusy, 20000);
-      const examSubject = mode.startsWith('officialExam') ? mode.slice('officialExam'.length).toLowerCase() : (mode.startsWith('mockMath') ? 'math' : mode.startsWith('mockEnglish') ? 'english' : mode.startsWith('mockUkrainian') ? 'ukrainian' : mode.startsWith('mockHistory') ? 'history' : null);
-      if (ctx.pilotRequested && examSubject && !isPilotSubjectInScope(examSubject)) { showToast('У пілоті доступний лише предмет математика.'); return; }
-      if (!await ctx.ensureSubjectContent(examSubject || ctx.selectedSubject) || stale()) return;
-      if ((mode.startsWith('mockMath') || mode.startsWith('mockEnglish') || mode.startsWith('mockUkrainian') || mode.startsWith('mockHistory'))) {
-        const subject = examSubject || ctx.selectedSubject;
-        if (ctx.content.ensureVektor1Mocks) await ctx.content.ensureVektor1Mocks(subject);
-        if (ctx.content.ensureGeminiPack2Mocks) await ctx.content.ensureGeminiPack2Mocks(subject);
-        if (stale()) return;
+      const busyTimer = setTimeout(unbusy, 20000);
+      try {
+        const examSubject = mode.startsWith('officialExam') ? mode.slice('officialExam'.length).toLowerCase() : (mode.startsWith('mockMath') ? 'math' : mode.startsWith('mockEnglish') ? 'english' : mode.startsWith('mockUkrainian') ? 'ukrainian' : mode.startsWith('mockHistory') ? 'history' : null);
+        if (ctx.pilotRequested && examSubject && !isPilotSubjectInScope(examSubject)) { showToast('У пілоті доступний лише предмет математика.'); return; }
+        if (!await ctx.ensureSubjectContent(examSubject || ctx.selectedSubject) || stale()) return;
+        if ((mode.startsWith('mockMath') || mode.startsWith('mockEnglish') || mode.startsWith('mockUkrainian') || mode.startsWith('mockHistory'))) {
+          const subject = examSubject || ctx.selectedSubject;
+          if (ctx.content.ensureVektor1Mocks) await ctx.content.ensureVektor1Mocks(subject);
+          if (ctx.content.ensureGeminiPack2Mocks) await ctx.content.ensureGeminiPack2Mocks(subject);
+          if (stale()) return;
+        }
+        if (examSubject === 'math' && ctx.content.ensureOfficialMathLoaded) {
+          try { await ctx.content.ensureOfficialMathLoaded(2026); }
+          catch (error) { console.error('Не вдалося завантажити банк математики НМТ-2026', error); showToast('Не вдалося завантажити банк математики. Перевір з’єднання й спробуй ще раз.'); return; }
+        }
+        const officialYear = mode.startsWith('officialMath') ? Number(mode.slice('officialMath'.length)) : null;
+        if (officialYear && ctx.content.ensureOfficialMathLoaded) {
+          try { await ctx.content.ensureOfficialMathLoaded(officialYear); }
+          catch (error) { console.error('Не вдалося завантажити офіційний математичний банк', error); showToast('Не вдалося завантажити завдання. Перевір з’єднання й спробуй ще раз.'); return; }
+        }
+      } finally {
+        clearTimeout(busyTimer);
+        unbusy();
       }
-      if (examSubject === 'math' && ctx.content.ensureOfficialMathLoaded) {
-        try { await ctx.content.ensureOfficialMathLoaded(2026); }
-        catch (error) { console.error('Не вдалося завантажити банк математики НМТ-2026', error); showToast('Не вдалося завантажити банк математики. Перевір з’єднання й спробуй ще раз.'); return; }
-      }
-      const officialYear = mode.startsWith('officialMath') ? Number(mode.slice('officialMath'.length)) : null;
-      if (officialYear && ctx.content.ensureOfficialMathLoaded) {
-        try { await ctx.content.ensureOfficialMathLoaded(officialYear); }
-        catch (error) { console.error('Не вдалося завантажити офіційний математичний банк', error); showToast('Не вдалося завантажити завдання. Перевір з’єднання й спробуй ще раз.'); return; }
-      }
-      unbusy();
       if (stale()) return;
       ctx.setMode(mode);
       if (mode === 'exam') ctx.startExam();

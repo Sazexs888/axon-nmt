@@ -22,6 +22,12 @@ create table if not exists public.teacher_secrets (
   updated_at timestamptz not null default now()
 );
 
+create table if not exists public.teacher_auth_attempts (
+  id bigint generated always as identity primary key,
+  attempted_at timestamptz not null default now(),
+  success boolean not null default false
+);
+
 -- Default demo teacher key (CHANGE THIS immediately after running in Supabase!):
 insert into public.teacher_secrets (id, secret)
 values (1, 'axon-teacher-2026')
@@ -29,9 +35,11 @@ on conflict (id) do nothing;
 
 alter table public.student_telemetry enable row level security;
 alter table public.teacher_secrets enable row level security;
+alter table public.teacher_auth_attempts enable row level security;
 
 revoke all on public.student_telemetry from anon, authenticated, public;
 revoke all on public.teacher_secrets from anon, authenticated, public;
+revoke all on public.teacher_auth_attempts from anon, authenticated, public;
 
 create or replace function public.upsert_student_telemetry(
   p_student_id text,
@@ -84,12 +92,25 @@ set search_path = public
 as $$
 declare
   v_class text := nullif(trim(coalesce(p_class_code, '')), '');
+  v_recent_fails int := 0;
 begin
+  select count(*) into v_recent_fails
+  from public.teacher_auth_attempts
+  where not success and attempted_at > now() - interval '5 minutes';
+
+  if v_recent_fails >= 5 then
+    raise exception 'rate_limited';
+  end if;
+
   if not exists (
     select 1 from public.teacher_secrets s where s.secret = coalesce(p_secret, '')
   ) then
+    insert into public.teacher_auth_attempts (success) values (false);
     raise exception 'invalid_teacher_secret';
   end if;
+
+  insert into public.teacher_auth_attempts (success) values (true);
+  delete from public.teacher_auth_attempts where attempted_at < now() - interval '1 day';
 
   return query
     select t.student_id, t.class_code, t.display_name, t.summary, t.updated_at

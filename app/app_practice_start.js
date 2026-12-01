@@ -107,10 +107,11 @@ export function createPracticeStarts(ctx) {
 
   async function startTopicTest() {
     cancelPendingStarts();
+    const req = ctx.practiceRequest;
     const subject = ctx.getSubject($('#quiz-subject').value);
     const topicIds = [...$('#quiz-topic').selectedOptions].map(o => o.value);
     if (!subject || !topicIds.length) { showToast('Обери принаймні одну тему.'); return; }
-    if (!await ctx.ensureSubjectContent(subject.id)) return;
+    if (!await ctx.ensureSubjectContent(subject.id) || req !== ctx.practiceRequest) return;
     const loadedSubject = ctx.getSubject(subject.id);
     const questions = loadedSubject.questions.map(q => ({...q, subjectId: loadedSubject.id}));
     ctx.questionPool = selectTopicQuiz(questions, topicIds, Number($('#quiz-count').value));

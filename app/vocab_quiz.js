@@ -13,6 +13,7 @@ export async function runTypedVocabQuiz({
   const area = custom.areaEl || $('#card-game-area');
   const dir = custom.dir || $('#vocab-quiz-dir')?.value || 'en-ua';
   const lvl = custom.lvl || $('#vocab-quiz-level')?.value || 'all';
+  const topic = custom.topic || 'all';
   const listFilter = custom.listFilter || $('#vocab-quiz-list')?.value || 'all';
   getState().vocabMastery ||= {};
 
@@ -25,6 +26,7 @@ export async function runTypedVocabQuiz({
       if (dir === 'en-ua' && c.reverse) return false;
       if (dir === 'ua-en' && !c.reverse) return false;
     }
+    if (topic !== 'all' && c.vocabTopic !== topic) return false;
     if (lvl === 'travel') return c.vocabTopic === 'travel';
     if (lvl !== 'all') {
       if (lvl === 'A2') return c.vocabLevel === 'A1' || c.vocabLevel === 'A2';
@@ -213,6 +215,11 @@ export async function runTypedVocabQuiz({
         return;
       }
       if (checked) return;
+      if (!String(input.value || '').trim()) {
+        feedbackEl.textContent = 'Введи переклад або натисни «Не знаю».';
+        input.focus();
+        return;
+      }
       checked = true;
       askedCount++;
       getState().vocabSeenCount = (Number(getState().vocabSeenCount) || 0) + 1;

@@ -127,10 +127,20 @@ function gameCards(min = 4) {
 // The prompt side of a card must not contain its own answer (e.g. an example sentence).
 const promptFace = text => String(text ?? '').split('\n')[0].replace(/\s*Приклад:.*$/su, '').trim();
 const ROUND = 10;
-function stopCardGame() { if (gameTimer) clearInterval(gameTimer); gameTimer = null; }
+let pairResetTimer = null;
+let gameEpoch = 0;
+function stopCardGame() {
+  gameEpoch++;
+  if (gameTimer) clearInterval(gameTimer);
+  gameTimer = null;
+  if (pairResetTimer) clearTimeout(pairResetTimer);
+  pairResetTimer = null;
+}
 async function startPairGame() {
   stopCardGame();
+  const epoch = gameEpoch;
   const {pairMatchScore} = await loadCardGames();
+  if (epoch !== gameEpoch) return;
   const area = $('#card-game-area');
   const grouped = new Map(); gameCards(12).forEach(card => { const rows=grouped.get(card.familyId)||[]; rows.push(card); grouped.set(card.familyId,rows); });
   const families=[...grouped.values()].filter(rows=>rows.length>1).sort(()=>Math.random()-.5).slice(0,6);
@@ -140,7 +150,7 @@ async function startPairGame() {
   const open = new Set(); let matched = new Set(); let moves = 0; const started = Date.now();
   const paint = () => { area.innerHTML = `<p>Пари: ${matched.size / 2}/6 · Ходи: ${moves} <span id="pair-status" aria-live="polite"></span></p><div class="pair-board">${deck.map((c,i) => `<button class="pair-card" data-pair="${i}" aria-pressed="${open.has(c.flashId) || matched.has(c.flashId)}">${open.has(c.flashId) || matched.has(c.flashId) ? escapeHTML(promptFace(c.front)) : 'Показати картку'}</button>`).join('')}</div>`; area.querySelectorAll('[data-pair]').forEach(btn => btn.addEventListener('click', () => {
     const card = deck[Number(btn.dataset.pair)]; if (matched.has(card.flashId) || open.has(card.flashId) || open.size >= 2) return;
-    open.add(card.flashId); if (open.size === 2) { moves++; const ids = [...open]; if (pairMatchScore(deck, ids)) { ids.forEach(id => matched.add(id)); open.clear(); if (matched.size === 12) { const seconds = Math.ceil((Date.now()-started)/1000); getState().cardGameBest.pairs = Math.min(getState().cardGameBest.pairs || Infinity, seconds); if (!Number.isFinite(getState().cardGameBest.pairs)) getState().cardGameBest.pairs = seconds; saveState(); area.innerHTML = `<p role="status">Усі пари знайдено за ${seconds} с і ${moves} ходів. Найкращий час: ${getState().cardGameBest.pairs} с.</p>`; return; } } else setTimeout(() => { open.clear(); paint(); }, 700); }
+    open.add(card.flashId); if (open.size === 2) { moves++; const ids = [...open]; if (pairMatchScore(deck, ids)) { ids.forEach(id => matched.add(id)); open.clear(); if (matched.size === 12) { const seconds = Math.ceil((Date.now()-started)/1000); getState().cardGameBest.pairs = Math.min(getState().cardGameBest.pairs || Infinity, seconds); if (!Number.isFinite(getState().cardGameBest.pairs)) getState().cardGameBest.pairs = seconds; saveState(); area.innerHTML = `<p role="status">Усі пари знайдено за ${seconds} с і ${moves} ходів. Найкращий час: ${getState().cardGameBest.pairs} с.</p>`; return; } } else { pairResetTimer = setTimeout(() => { pairResetTimer = null; if (epoch !== gameEpoch) return; open.clear(); paint(); }, 700); } }
     paint();
   })); };
   paint();

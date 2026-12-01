@@ -97,16 +97,20 @@ export function setVocabStatus(vocabMastery, wordId, status, now = Date.now()) {
 }
 
 export function uniqueForwardVocabCards(cards) {
-  const seen = new Set();
-  const out = [];
+  const byWord = new Map();
   for (const card of cards || []) {
     if (!card || !card.vocabWord || card.reverse) continue;
     const key = canonicalVocabKey(card.familyId || card.id);
-    if (!key || seen.has(key)) continue;
-    seen.add(key);
-    out.push({...card, vocabKey: key});
+    if (!key) continue;
+    const wordNorm = String(card.front || '').trim().toLowerCase();
+    const dedupeKey = wordNorm || key;
+    const existing = byWord.get(dedupeKey);
+    // Prefer entries with CEFR vocabLevel over untagged duplicates.
+    if (!existing || (!existing.vocabLevel && card.vocabLevel)) {
+      byWord.set(dedupeKey, {...card, vocabKey: key});
+    }
   }
-  return out;
+  return [...byWord.values()];
 }
 
 export function summarizeVocabMastery(cards, vocabMastery) {
