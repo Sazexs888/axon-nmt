@@ -1,29 +1,72 @@
-/* Editorial x Tactile (Optional UI Style)
+/* Editorial x Tactile (UI Style 2)
    Supports all AXON themes (light & dark), custom accents, background textures, and typography settings.
    Scoped to body[data-ui-style="editorial"]. */
 
 body[data-ui-style="editorial"] {
-  --ed-ink: #1E2022;
-  --ed-shadow: 3px 3px 0 #1E2022;
-  --ed-shadow-sm: 2px 2px 0 #1E2022;
-  --ed-lime: #D9F95B;
+  --ed-ink: #181A1F;
+  --ed-border: #181A1F;
+  --ed-shadow: 3px 3px 0 #181A1F;
+  --ed-shadow-lg: 4px 4px 0 #181A1F;
+  --ed-shadow-sm: 2px 2px 0 #181A1F;
+  --ed-accent-surface: color-mix(in srgb, var(--accent) 16%, var(--surface));
+  --ed-accent-pill: color-mix(in srgb, var(--accent) 24%, var(--surface));
 }
 
 body[data-ui-style="editorial"][data-theme="dark"] {
-  --ed-ink: #D8DEE9;
-  --ed-shadow: 3px 3px 0 #090B10;
-  --ed-shadow-sm: 2px 2px 0 #090B10;
-  --ed-lime: #3B5222;
+  --ed-ink: color-mix(in srgb, var(--text) 78%, var(--bg));
+  --ed-border: color-mix(in srgb, var(--text) 42%, var(--bg));
+  --ed-shadow: 3px 3px 0 #05070B;
+  --ed-shadow-lg: 4px 4px 0 #05070B;
+  --ed-shadow-sm: 2px 2px 0 #05070B;
+  --ed-accent-surface: color-mix(in srgb, var(--accent) 22%, var(--surface));
+  --ed-accent-pill: color-mix(in srgb, var(--accent) 30%, var(--surface));
 }
 
+/* Structural chrome */
 body[data-ui-style="editorial"] .sidebar {
-  border-right: 2px solid var(--ed-ink);
+  border-right: 2px solid var(--ed-border);
 }
 
 body[data-ui-style="editorial"] .topbar {
-  border-bottom: 2px solid var(--ed-ink);
+  border-bottom: 2px solid var(--ed-border);
 }
 
+body[data-ui-style="editorial"] .beta-tag {
+  border: 1.5px solid var(--ed-border);
+  background: var(--ed-accent-pill);
+  color: var(--text);
+  border-radius: 999px;
+  padding: 1px 8px;
+  font-weight: 700;
+  font-style: normal;
+}
+
+/* Typography keeps user-selected --ui-font / --reading-font */
+body[data-ui-style="editorial"] h1,
+body[data-ui-style="editorial"] h2,
+body[data-ui-style="editorial"] .hero-content h2 {
+  letter-spacing: -0.015em;
+}
+
+/* Navigation & profile pill */
+body[data-ui-style="editorial"] .nav-item.active,
+body[data-ui-style="editorial"] .practice-subject-item.active {
+  background: var(--surface);
+  color: var(--text);
+  font-weight: 700;
+  border: 2px solid var(--ed-border);
+  box-shadow: var(--ed-shadow-sm);
+  border-radius: 12px;
+}
+
+body[data-ui-style="editorial"] .nav-item.profile-link {
+  background: var(--surface);
+  border: 2px solid var(--ed-border);
+  box-shadow: var(--ed-shadow-sm);
+  border-radius: 12px;
+}
+
+/* Cards & panels */
 body[data-ui-style="editorial"] .panel,
 body[data-ui-style="editorial"] .hero-card,
 body[data-ui-style="editorial"] .subject-card,
@@ -34,10 +77,16 @@ body[data-ui-style="editorial"] .study-card,
 body[data-ui-style="editorial"] .vocab-summary-card,
 body[data-ui-style="editorial"] .vocab-row,
 body[data-ui-style="editorial"] .auth-user-card,
-body[data-ui-style="editorial"] .support-card {
-  border: 2px solid var(--ed-ink);
+body[data-ui-style="editorial"] .support-card,
+body[data-ui-style="editorial"] .note-banner {
+  border: 2px solid var(--ed-border);
   box-shadow: var(--ed-shadow);
-  border-radius: 12px;
+  border-radius: 14px;
+}
+
+body[data-ui-style="editorial"] .hero-card {
+  background: var(--surface);
+  box-shadow: var(--ed-shadow-lg);
 }
 
 body[data-ui-style="editorial"] .hero-orbit,
@@ -45,53 +94,184 @@ body[data-ui-style="editorial"] .support-glow {
   display: none;
 }
 
-body[data-ui-style="editorial"] h1,
-body[data-ui-style="editorial"] h2,
-body[data-ui-style="editorial"] .hero-content h2 {
-  font-family: var(--reading-font, 'Literata', Georgia, serif);
-  letter-spacing: -0.015em;
+/* Badges, kickers & pills */
+body[data-ui-style="editorial"] .hero-kicker,
+body[data-ui-style="editorial"] .eyebrow,
+body[data-ui-style="editorial"] .badge,
+body[data-ui-style="editorial"] .free-tag,
+body[data-ui-style="editorial"] .question-topic {
+  display: inline-flex;
+  align-items: center;
+  width: fit-content;
+  border: 1.5px solid var(--ed-border);
+  border-radius: 999px;
+  padding: 2px 10px;
+  background: var(--ed-accent-pill);
+  color: var(--text);
+  font-weight: 700;
 }
 
-body[data-ui-style="editorial"] .nav-item.active {
-  border: 2px solid var(--ed-ink);
+body[data-ui-style="editorial"] .streak-pill {
+  border: 2px solid var(--ed-border);
   box-shadow: var(--ed-shadow-sm);
+  border-radius: 999px;
+  background: var(--ed-accent-pill);
+  color: var(--text);
 }
 
+/* Subject hub tiles */
+body[data-ui-style="editorial"] .subject-hub-tile[data-hub-action="course"] {
+  background: var(--accent);
+  color: #fff;
+  border-color: var(--ed-border);
+}
+
+body[data-ui-style="editorial"] .subject-hub-tile[data-hub-action="course"] small,
+body[data-ui-style="editorial"] .subject-hub-tile[data-hub-action="course"] .muted {
+  color: rgba(255, 255, 255, 0.9);
+}
+
+body[data-ui-style="editorial"] .subject-hub-tile[data-hub-action="vocab"] {
+  background: var(--ed-accent-surface);
+  color: var(--text);
+  border-color: var(--ed-border);
+}
+
+/* Buttons & tactile press */
 body[data-ui-style="editorial"] .primary-button,
 body[data-ui-style="editorial"] .secondary-button,
 body[data-ui-style="editorial"] .subtle-button,
 body[data-ui-style="editorial"] .danger-button,
 body[data-ui-style="editorial"] .mode-option,
 body[data-ui-style="editorial"] .date-chip,
-body[data-ui-style="editorial"] .streak-pill,
-body[data-ui-style="editorial"] .icon-button {
-  border: 2px solid var(--ed-ink);
+body[data-ui-style="editorial"] .icon-button,
+body[data-ui-style="editorial"] .save-question,
+body[data-ui-style="editorial"] .flag-button,
+body[data-ui-style="editorial"] .choice-zoom-button {
+  border: 2px solid var(--ed-border);
   box-shadow: var(--ed-shadow-sm);
   border-radius: 10px;
 }
 
+body[data-ui-style="editorial"] .primary-button {
+  background: var(--accent);
+  color: #fff;
+  font-weight: 700;
+}
+
+body[data-ui-style="editorial"] :is(.primary-button, .secondary-button, .subtle-button, .danger-button, .theme-options button, .subject-hub-tile, .answer-option):active:not(:disabled) {
+  transform: translate(2px, 2px);
+  box-shadow: 0 0 0 var(--ed-border);
+}
+
+/* Settings tabs & theme preset cards */
+body[data-ui-style="editorial"] .settings-tab {
+  border: 2px solid transparent;
+  border-radius: 10px;
+}
+
+body[data-ui-style="editorial"] .settings-tab[aria-selected="true"] {
+  background: var(--ed-accent-surface);
+  color: var(--text);
+  border: 2px solid var(--ed-border);
+  box-shadow: var(--ed-shadow-sm);
+  font-weight: 700;
+}
+
+body[data-ui-style="editorial"] .theme-options button {
+  background: var(--surface);
+  border: 2px solid var(--ed-border);
+  box-shadow: var(--ed-shadow-sm);
+  border-radius: 10px;
+}
+
+body[data-ui-style="editorial"] .theme-options button[aria-pressed="true"],
 body[data-ui-style="editorial"] .mode-option.selected,
 body[data-ui-style="editorial"] .vocab-summary-card.active,
-body[data-ui-style="editorial"] .auth-tab.active,
-body[data-ui-style="editorial"] .subject-hub-tile[data-hub-action="vocab"] {
-  background: var(--ed-lime);
+body[data-ui-style="editorial"] .auth-tab.active {
+  background: var(--ed-accent-pill);
   color: var(--text);
-  border: 2px solid var(--ed-ink);
+  border: 2px solid var(--ed-border);
+  box-shadow: var(--ed-shadow-sm);
+  font-weight: 700;
 }
 
-body[data-ui-style="editorial"] .answer-option,
-body[data-ui-style="editorial"] input,
+/* Inputs & selects */
+body[data-ui-style="editorial"] input:not([type="checkbox"]):not([type="radio"]):not([type="range"]):not([type="color"]),
 body[data-ui-style="editorial"] select,
 body[data-ui-style="editorial"] textarea {
-  border: 2px solid var(--ed-ink);
-  border-radius: 9px;
+  border: 2px solid var(--ed-border);
+  border-radius: 10px;
+  background: var(--surface);
 }
 
+/* Progress tracks */
+body[data-ui-style="editorial"] .progress-track {
+  border: 1.5px solid var(--ed-border);
+  border-radius: 999px;
+  background: var(--surface-2);
+  height: 10px;
+  overflow: hidden;
+}
+
+/* NMT simulator & quiz answers */
 body[data-ui-style="editorial"] .exam-strict-bar,
 body[data-ui-style="editorial"] .more-menu-sheet,
 body[data-ui-style="editorial"] .exam-mode-sheet,
 body[data-ui-style="editorial"] .first-run-content,
 body[data-ui-style="editorial"] .pilot-dialog {
-  border: 2px solid var(--ed-ink);
+  border: 2px solid var(--ed-border);
   box-shadow: var(--ed-shadow);
+  border-radius: 14px;
+}
+
+body[data-ui-style="editorial"] .exam-strict-timer {
+  border: 2px solid var(--ed-border);
+  border-radius: 10px;
+  padding: 4px 10px;
+  background: var(--surface-2);
+}
+
+body[data-ui-style="editorial"] .exam-question-number {
+  border: 2px solid var(--ed-border);
+  box-shadow: var(--ed-shadow-sm);
+  border-radius: 9px;
+  font-weight: 700;
+}
+
+body[data-ui-style="editorial"] .exam-question-number.active,
+body[data-ui-style="editorial"] .exam-question-number[aria-current="step"] {
+  background: var(--accent);
+  color: #fff;
+}
+
+body[data-ui-style="editorial"] .exam-question-number.answered {
+  background: var(--ed-accent-pill);
+  color: var(--text);
+}
+
+body[data-ui-style="editorial"] .answer-option {
+  background: var(--surface);
+  border: 2px solid var(--ed-border);
+  box-shadow: var(--ed-shadow-sm);
+  border-radius: 12px;
+}
+
+body[data-ui-style="editorial"] .answer-option .answer-letter {
+  border: 2px solid var(--ed-border);
+  border-radius: 8px;
+  background: var(--surface-2);
+  color: var(--text);
+  font-weight: 700;
+}
+
+body[data-ui-style="editorial"] .answer-option.selected {
+  background: var(--ed-accent-surface);
+  border-color: var(--ed-border);
+}
+
+body[data-ui-style="editorial"] .answer-option.selected .answer-letter {
+  background: var(--accent);
+  color: #fff;
+  border-color: var(--ed-border);
 }
