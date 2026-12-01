@@ -1,0 +1,276 @@
+/* Soft Cushion (UI Style 3 — Tactile Neumorphism)
+   Supports all AXON themes (light & dark), custom accents, background textures, and typography settings.
+   Scoped to body[data-ui-style="cushion"]. */
+
+body[data-ui-style="cushion"] {
+  --cu-surface: color-mix(in srgb, var(--surface) 60%, var(--bg));
+  --cu-edge: rgba(255, 255, 255, 0.55);
+  --cu-raised: 9px 9px 18px color-mix(in srgb, var(--text) 11%, transparent),
+               -9px -9px 18px rgba(255, 255, 255, 0.85);
+  --cu-raised-sm: 5px 5px 11px color-mix(in srgb, var(--text) 10%, transparent),
+                  -5px -5px 11px rgba(255, 255, 255, 0.82);
+  --cu-inset: inset 4px 4px 9px color-mix(in srgb, var(--text) 12%, transparent),
+              inset -4px -4px 9px rgba(255, 255, 255, 0.85);
+  --cu-accent-soft: color-mix(in srgb, var(--accent) 15%, var(--cu-surface));
+}
+
+body[data-ui-style="cushion"][data-theme="dark"] {
+  --cu-surface: color-mix(in srgb, var(--surface) 75%, var(--bg));
+  --cu-edge: rgba(255, 255, 255, 0.06);
+  --cu-raised: 8px 8px 18px rgba(0, 0, 0, 0.55),
+               -6px -6px 14px color-mix(in srgb, var(--text) 6%, transparent);
+  --cu-raised-sm: 4px 4px 10px rgba(0, 0, 0, 0.48),
+                  -4px -4px 9px color-mix(in srgb, var(--text) 5%, transparent);
+  --cu-inset: inset 4px 4px 10px rgba(0, 0, 0, 0.58),
+              inset -4px -4px 10px color-mix(in srgb, var(--text) 5%, transparent);
+  --cu-accent-soft: color-mix(in srgb, var(--accent) 22%, var(--cu-surface));
+}
+
+/* Soft frameless chrome */
+body[data-ui-style="cushion"] .sidebar {
+  border-right-color: transparent;
+  background: var(--bg);
+}
+
+body[data-ui-style="cushion"] .topbar {
+  border-bottom-color: transparent;
+}
+
+/* Typography keeps user-selected --ui-font / --reading-font */
+body[data-ui-style="cushion"] h1,
+body[data-ui-style="cushion"] h2,
+body[data-ui-style="cushion"] .hero-content h2 {
+  letter-spacing: -0.015em;
+}
+
+/* Navigation & profile pill */
+body[data-ui-style="cushion"] .nav-item.active,
+body[data-ui-style="cushion"] .practice-subject-item.active {
+  background: var(--cu-surface);
+  color: var(--accent);
+  font-weight: 700;
+  border: 1px solid var(--cu-edge);
+  box-shadow: var(--cu-raised-sm);
+  border-radius: 999px;
+}
+
+body[data-ui-style="cushion"] .nav-item.profile-link {
+  background: var(--cu-surface);
+  border: 1px solid var(--cu-edge);
+  box-shadow: var(--cu-raised-sm);
+  border-radius: 22px;
+}
+
+/* Extruded soft 26px cushion cards */
+body[data-ui-style="cushion"] .panel,
+body[data-ui-style="cushion"] .hero-card,
+body[data-ui-style="cushion"] .subject-card,
+body[data-ui-style="cushion"] .subject-hub-tile,
+body[data-ui-style="cushion"] .exam-library-card,
+body[data-ui-style="cushion"] .summary-card,
+body[data-ui-style="cushion"] .study-card,
+body[data-ui-style="cushion"] .vocab-summary-card,
+body[data-ui-style="cushion"] .vocab-row,
+body[data-ui-style="cushion"] .auth-user-card,
+body[data-ui-style="cushion"] .support-card,
+body[data-ui-style="cushion"] .note-banner {
+  background: var(--cu-surface);
+  border: 1px solid var(--cu-edge);
+  box-shadow: var(--cu-raised);
+  border-radius: 26px;
+}
+
+body[data-ui-style="cushion"] .hero-card {
+  background: var(--cu-surface);
+}
+
+body[data-ui-style="cushion"] .hero-orbit,
+body[data-ui-style="cushion"] .support-glow {
+  display: none;
+}
+
+/* Inset badges, pills & kickers */
+body[data-ui-style="cushion"] .beta-tag,
+body[data-ui-style="cushion"] .hero-kicker,
+body[data-ui-style="cushion"] .eyebrow,
+body[data-ui-style="cushion"] .badge,
+body[data-ui-style="cushion"] .free-tag,
+body[data-ui-style="cushion"] .question-topic,
+body[data-ui-style="cushion"] .streak-pill {
+  display: inline-flex;
+  align-items: center;
+  width: fit-content;
+  border: 0;
+  border-radius: 999px;
+  padding: 4px 12px;
+  background: var(--cu-surface);
+  box-shadow: var(--cu-inset);
+  color: var(--accent);
+  font-weight: 700;
+  font-style: normal;
+}
+
+/* Inset progress tracks */
+body[data-ui-style="cushion"] .progress-track {
+  border: 0;
+  border-radius: 999px;
+  background: var(--cu-surface);
+  box-shadow: var(--cu-inset);
+  height: 11px;
+  padding: 2px;
+  overflow: hidden;
+}
+
+body[data-ui-style="cushion"] .progress-track i {
+  border-radius: 999px;
+}
+
+/* Subject hub highlight tile */
+body[data-ui-style="cushion"] .subject-hub-tile[data-hub-action="course"] {
+  background: linear-gradient(145deg, color-mix(in srgb, var(--accent) 88%, #fff), var(--accent));
+  color: #fff;
+  border-color: transparent;
+}
+
+body[data-ui-style="cushion"] .subject-hub-tile[data-hub-action="course"] small,
+body[data-ui-style="cushion"] .subject-hub-tile[data-hub-action="course"] .muted {
+  color: rgba(255, 255, 255, 0.9);
+}
+
+/* Pill buttons & tactile press */
+body[data-ui-style="cushion"] .primary-button,
+body[data-ui-style="cushion"] .secondary-button,
+body[data-ui-style="cushion"] .subtle-button,
+body[data-ui-style="cushion"] .danger-button,
+body[data-ui-style="cushion"] .mode-option,
+body[data-ui-style="cushion"] .date-chip,
+body[data-ui-style="cushion"] .icon-button,
+body[data-ui-style="cushion"] .save-question,
+body[data-ui-style="cushion"] .flag-button,
+body[data-ui-style="cushion"] .choice-zoom-button {
+  border: 1px solid var(--cu-edge);
+  box-shadow: var(--cu-raised-sm);
+  border-radius: 999px;
+}
+
+body[data-ui-style="cushion"] .primary-button {
+  background: linear-gradient(145deg, color-mix(in srgb, var(--accent) 88%, #fff), var(--accent));
+  color: #fff;
+  border-color: transparent;
+  font-weight: 700;
+}
+
+body[data-ui-style="cushion"] :is(.primary-button, .secondary-button, .subtle-button, .danger-button, .theme-options button, .subject-hub-tile, .answer-option):active:not(:disabled) {
+  box-shadow: var(--cu-inset);
+  transform: scale(0.985);
+}
+
+/* Settings tabs & theme preset cards */
+body[data-ui-style="cushion"] .settings-tab {
+  border: 0;
+  border-radius: 999px;
+}
+
+body[data-ui-style="cushion"] .settings-tab[aria-selected="true"] {
+  background: var(--cu-accent-soft);
+  color: var(--accent);
+  box-shadow: var(--cu-inset);
+  font-weight: 700;
+}
+
+body[data-ui-style="cushion"] .theme-options button {
+  background: var(--cu-surface);
+  border: 1px solid var(--cu-edge);
+  box-shadow: var(--cu-raised-sm);
+  border-radius: 18px;
+}
+
+body[data-ui-style="cushion"] .theme-options button[aria-pressed="true"],
+body[data-ui-style="cushion"] .mode-option.selected,
+body[data-ui-style="cushion"] .vocab-summary-card.active,
+body[data-ui-style="cushion"] .auth-tab.active {
+  background: var(--cu-accent-soft);
+  color: var(--text);
+  border: 1px solid transparent;
+  box-shadow: var(--cu-inset);
+  font-weight: 700;
+}
+
+/* Inset inputs & selects */
+body[data-ui-style="cushion"] input:not([type="checkbox"]):not([type="radio"]):not([type="range"]):not([type="color"]),
+body[data-ui-style="cushion"] select,
+body[data-ui-style="cushion"] textarea {
+  border: 0;
+  border-radius: 16px;
+  background: var(--cu-surface);
+  box-shadow: var(--cu-inset);
+}
+
+/* NMT simulator & quiz answers */
+body[data-ui-style="cushion"] .exam-strict-bar,
+body[data-ui-style="cushion"] .more-menu-sheet,
+body[data-ui-style="cushion"] .exam-mode-sheet,
+body[data-ui-style="cushion"] .first-run-content,
+body[data-ui-style="cushion"] .pilot-dialog {
+  background: var(--cu-surface);
+  border: 1px solid var(--cu-edge);
+  box-shadow: var(--cu-raised);
+  border-radius: 26px;
+}
+
+body[data-ui-style="cushion"] .exam-strict-timer {
+  border: 0;
+  border-radius: 999px;
+  padding: 5px 14px;
+  background: var(--cu-surface);
+  box-shadow: var(--cu-inset);
+}
+
+body[data-ui-style="cushion"] .exam-question-number {
+  border: 1px solid var(--cu-edge);
+  box-shadow: var(--cu-raised-sm);
+  border-radius: 14px;
+  background: var(--cu-surface);
+  font-weight: 700;
+}
+
+body[data-ui-style="cushion"] .exam-question-number.active,
+body[data-ui-style="cushion"] .exam-question-number[aria-current="step"] {
+  background: var(--accent);
+  color: #fff;
+  border-color: transparent;
+}
+
+body[data-ui-style="cushion"] .exam-question-number.answered {
+  background: var(--cu-accent-soft);
+  box-shadow: var(--cu-inset);
+  border-color: transparent;
+}
+
+body[data-ui-style="cushion"] .answer-option {
+  background: var(--cu-surface);
+  border: 1px solid var(--cu-edge);
+  box-shadow: var(--cu-raised-sm);
+  border-radius: 20px;
+}
+
+body[data-ui-style="cushion"] .answer-option .answer-letter {
+  border: 0;
+  border-radius: 999px;
+  background: var(--cu-surface);
+  box-shadow: var(--cu-inset);
+  color: var(--accent);
+  font-weight: 700;
+}
+
+body[data-ui-style="cushion"] .answer-option.selected {
+  background: var(--cu-accent-soft);
+  border-color: transparent;
+  box-shadow: var(--cu-inset);
+}
+
+body[data-ui-style="cushion"] .answer-option.selected .answer-letter {
+  background: var(--accent);
+  color: #fff;
+  box-shadow: none;
+}

@@ -30,7 +30,7 @@ export function createStateStore({topicById = () => null, notify = () => {}, sto
     loaded.profile = {...defaults.profile, ...loaded.profile};
     loaded.profile.name = typeof loaded.profile.name === 'string' ? loaded.profile.name.trim().slice(0,40) : '';
     loaded.profile.classCode = typeof loaded.profile.classCode === 'string' ? loaded.profile.classCode.trim().slice(0,32) : '';
-    loaded.profile.uiStyle = loaded.profile.uiStyle === 'editorial' ? 'editorial' : 'classic';
+    loaded.profile.uiStyle = ['classic', 'editorial', 'cushion'].includes(loaded.profile.uiStyle) ? loaded.profile.uiStyle : 'classic';
     loaded.profile.avatarColor = accents.includes(loaded.profile.avatarColor) ? loaded.profile.avatarColor : 'violet';
     loaded.profile.visualMotion = loaded.profile.visualMotion === 'aurora' ? 'aurora' : 'calm';
     const type = loaded.profile.typography && typeof loaded.profile.typography === 'object' ? loaded.profile.typography : {};
