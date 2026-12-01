@@ -51,6 +51,7 @@ body[data-ui-style="glass"]::before {
     inset: 16px auto 16px 16px;
     width: 244px;
     max-height: calc(100dvh - 32px);
+    padding: 18px 14px 14px;
     border-radius: 26px;
     border: 1.5px solid var(--gl-neon);
     box-shadow: var(--gl-glow);
@@ -59,11 +60,16 @@ body[data-ui-style="glass"]::before {
     -webkit-backdrop-filter: blur(24px) saturate(1.45);
   }
 
+  body[data-ui-style="glass"]:not(.exam-strict) .brand {
+    padding-bottom: 18px;
+  }
+
   body[data-ui-style="glass"]:not(.exam-strict) .main-area {
     margin-left: 276px;
   }
 
   body[data-ui-style="glass"]:not(.exam-strict) .topbar {
+    position: static;
     margin: 16px 28px 0;
     border-radius: 999px;
     border: 1.5px solid var(--gl-neon);
