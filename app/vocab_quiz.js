@@ -5,9 +5,9 @@ const promptFace = text => String(text ?? '').split('\n')[0].replace(/\s*При�
 
 export async function runTypedVocabQuiz({
   $, escapeHTML, getState, saveState, allFlashcards, gameCards, loadCardGames,
-  vocabDeckTitles, refreshVocabStats, roundSize = 10, opts = {},
+  vocabDeckTitles, refreshVocabStats, opts = {},
 }) {
-  const {deterministicSample, checkTypedAnswer} = await loadCardGames();
+  const {checkTypedAnswer} = await loadCardGames();
   const isCustomOpts = opts && typeof opts === 'object' && !('target' in opts) && !('currentTarget' in opts);
   const custom = isCustomOpts ? opts : {};
   const area = custom.areaEl || $('#card-game-area');
@@ -15,71 +15,103 @@ export async function runTypedVocabQuiz({
   const lvl = custom.lvl || $('#vocab-quiz-level')?.value || 'all';
   const listFilter = custom.listFilter || $('#vocab-quiz-list')?.value || 'all';
   getState().vocabMastery ||= {};
-  const masteryMap = getState().vocabMastery;
 
   const fullDeck = allFlashcards();
   const vocabOnly = fullDeck.filter(c => c.vocabWord);
   const sourcePool = vocabOnly.length ? vocabOnly : gameCards();
 
-  let basePool = sourcePool.filter(c => {
+  const matchesLevelAndDir = c => {
     if (vocabOnly.length) {
       if (dir === 'en-ua' && c.reverse) return false;
       if (dir === 'ua-en' && !c.reverse) return false;
     }
-    const status = masteryMap[canonicalVocabKey(c.familyId || c.id)]?.status || 'unseen';
-    if (listFilter === 'unknown' && status !== 'unknown') return false;
-    if (listFilter === 'known' && status !== 'known') return false;
-    if (listFilter === 'unseen' && status !== 'unseen') return false;
     if (lvl === 'travel') return c.vocabTopic === 'travel';
     if (lvl !== 'all') {
       if (lvl === 'A2') return c.vocabLevel === 'A1' || c.vocabLevel === 'A2';
       return c.vocabLevel === lvl;
     }
     return true;
-  });
-  if (!basePool.length && listFilter === 'unknown') {
-    area.innerHTML = `<p role="status">У списку «Не знаю» поки порожньо для обраного фільтра. Натискай «Не знаю» під час квізу — слова з’являться тут для повторення.</p>`;
-    return;
-  }
-  if (!basePool.length) basePool = sourcePool.filter(c => (dir === 'ua-en' ? c.reverse : (dir === 'en-ua' ? !c.reverse : true)));
-  if (!basePool.length) basePool = sourcePool;
+  };
 
-  const seenCount = Number(getState().vocabSeenCount) || 0;
-  let pool;
-  if (listFilter === 'unknown') {
-    pool = deterministicSample(basePool, Date.now(), Math.min(roundSize, basePool.length));
-  } else {
-    const dueUnknown = basePool.filter(c => {
-      const e = masteryMap[canonicalVocabKey(c.familyId || c.id)];
-      return e?.status === 'unknown' && (e.dueAfter || 0) <= seenCount;
+  let askedCount = 0;
+  let correct = 0;
+  let streak = 0;
+  let lastWordKey = '';
+  const sessionSeen = new Set();
+
+  const getAvailablePool = () => {
+    const masteryMap = getState().vocabMastery || {};
+    let candidates = sourcePool.filter(matchesLevelAndDir);
+    if (!candidates.length) candidates = sourcePool.filter(c => (dir === 'ua-en' ? c.reverse : (dir === 'en-ua' ? !c.reverse : true)));
+    if (!candidates.length) candidates = sourcePool;
+
+    return candidates.filter(c => {
+      const status = masteryMap[canonicalVocabKey(c.familyId || c.id)]?.status || 'unseen';
+      if (listFilter === 'unknown') return status === 'unknown';
+      if (listFilter === 'known') return status === 'known';
+      if (listFilter === 'unseen') return status === 'unseen';
+      // Default 'all' mode: never repeat words already marked as 'known'.
+      return status !== 'known';
     });
-    const nonWaiting = basePool.filter(c => {
-      const e = masteryMap[canonicalVocabKey(c.familyId || c.id)];
-      return !(e?.status === 'unknown' && (e.dueAfter || 0) > seenCount);
+  };
+
+  const pickNextCard = () => {
+    const masteryMap = getState().vocabMastery || {};
+    const seenCount = Number(getState().vocabSeenCount) || 0;
+    const pool = getAvailablePool();
+    if (!pool.length) return {card: null, remainingCount: 0};
+
+    if (listFilter === 'all') {
+      const dueUnknown = pool.filter(c => {
+        const key = canonicalVocabKey(c.familyId || c.id);
+        const e = masteryMap[key];
+        return e?.status === 'unknown' && (e.dueAfter || 0) <= seenCount && key !== lastWordKey;
+      });
+      if (dueUnknown.length) {
+        const card = dueUnknown[Math.floor(Math.random() * dueUnknown.length)];
+        return {card, remainingCount: pool.length};
+      }
+    }
+
+    const nonWaiting = pool.filter(c => {
+      const key = canonicalVocabKey(c.familyId || c.id);
+      const e = masteryMap[key];
+      if (listFilter === 'all' && e?.status === 'unknown' && (e.dueAfter || 0) > seenCount) return false;
+      return true;
     });
-    const pickedDue = deterministicSample(dueUnknown, Date.now(), Math.min(4, dueUnknown.length));
-    const dueIds = new Set(pickedDue.map(c => c.id));
-    const restPool = (nonWaiting.length ? nonWaiting : basePool).filter(c => !dueIds.has(c.id));
-    const pickedRest = deterministicSample(restPool, Date.now() + 1, Math.max(0, Math.min(roundSize - pickedDue.length, restPool.length)));
-    pool = deterministicSample([...pickedDue, ...pickedRest], Date.now() + 2, pickedDue.length + pickedRest.length);
-  }
-  let index = 0, correct = 0, streak = 0, checked = false, hintUsed = false, copyMode = false;
+    const activeSet = nonWaiting.length ? nonWaiting : pool;
+    const fresh = activeSet.filter(c => {
+      const key = canonicalVocabKey(c.familyId || c.id);
+      return key !== lastWordKey && !sessionSeen.has(key);
+    });
+    const pickFrom = fresh.length ? fresh : activeSet.filter(c => canonicalVocabKey(c.familyId || c.id) !== lastWordKey);
+    const finalSet = pickFrom.length ? pickFrom : activeSet;
+    const card = finalSet[Math.floor(Math.random() * finalSet.length)];
+    return {card, remainingCount: pool.length};
+  };
 
   const paint = () => {
-    checked = false;
-    hintUsed = false;
-    copyMode = false;
+    let checked = false;
+    let hintUsed = false;
+    let copyMode = false;
     refreshVocabStats();
     custom.onMasteryChange?.();
-    if (index >= pool.length) {
+
+    const {card, remainingCount} = pickNextCard();
+    if (!card) {
       const s = summarizeVocabMastery(allFlashcards(), getState().vocabMastery);
-      area.innerHTML = `<p role="status">Раунд завершено: <b>${correct} із ${pool.length}</b>. У списку «Знаю»: <b>${s.knownCount}</b>, «Не знаю»: <b>${s.unknownCount}</b>.</p><div class="card-actions"><button class="primary-button" id="typed-again">Ще раунд (${Math.min(roundSize, basePool.length)} слів)</button>${s.unknownCount > 0 && listFilter !== 'unknown' ? '<button class="subtle-button" id="typed-practice-unknown">Повторити «Не знаю»</button>' : ''}</div>`;
-      area.querySelector('#typed-again')?.addEventListener('click', () => runTypedVocabQuiz({$, escapeHTML, getState, saveState, allFlashcards, gameCards, loadCardGames, vocabDeckTitles, refreshVocabStats, roundSize, opts: custom}));
-      area.querySelector('#typed-practice-unknown')?.addEventListener('click', () => runTypedVocabQuiz({$, escapeHTML, getState, saveState, allFlashcards, gameCards, loadCardGames, vocabDeckTitles, refreshVocabStats, roundSize, opts: {...custom, listFilter: 'unknown'}}));
+      if (listFilter === 'unknown') {
+        area.innerHTML = `<p role="status">У списку «Не знаю» поки порожньо для обраного фільтра. Усі слова або вивчені, або ще не переглянуті!</p>`;
+      } else {
+        area.innerHTML = `<p role="status">Усі слова цього фільтра вже у списку «Знаю»! Знаю: <b>${s.knownCount}</b> · Не знаю: <b>${s.unknownCount}</b>.</p>`;
+      }
       return;
     }
-    const card = pool[index];
+
+    const masteryMap = getState().vocabMastery || {};
     const wordKey = canonicalVocabKey(card.familyId || card.id);
+    lastWordKey = wordKey;
+    sessionSeen.add(wordKey);
     const wordEntry = masteryMap[wordKey];
     const expected = String(card.back).split('\n')[0];
     const enPhrase = card.reverse ? expected.split(/[;,]/)[0].trim() : String(card.front || '').split('\n')[0].trim();
@@ -89,8 +121,9 @@ export async function runTypedVocabQuiz({
     const statusBadge = wordEntry?.status === 'unknown'
       ? `<span class="badge vocab-badge-unknown">Не знаю · ${wordEntry.streak || 0}/2</span>`
       : wordEntry?.status === 'known' ? `<span class="badge vocab-badge-known">Знаю</span>` : '';
+
     area.innerHTML = `
-      <p>Слово ${index + 1}/${pool.length} · правильно <b>${correct}</b> · серія <b>${streak}</b> ${lvlBadge} ${statusBadge} ${topicBadge}</p>
+      <p>Слово № <b>${askedCount + 1}</b> · правильно <b>${correct}</b> · серія <b>${streak}</b> · у черзі <b>${remainingCount}</b> ${lvlBadge} ${statusBadge} ${topicBadge}</p>
       <article class="study-card"><h3>${escapeHTML(promptFace(card.front))}</h3></article>
       <label class="response-field">Напиши переклад
         <input id="typed-card-answer" autocomplete="off" placeholder="Введи переклад і натисни Enter…">
@@ -103,6 +136,7 @@ export async function runTypedVocabQuiz({
         <button class="subtle-button" id="typed-next" hidden>Далі →</button>
       </div>
       <p id="typed-feedback" aria-live="polite"></p>`;
+
     if (enVoice) {
       area.querySelector('#typed-speak')?.addEventListener('click', () => {
         const u = new SpeechSynthesisUtterance(enPhrase);
@@ -112,6 +146,7 @@ export async function runTypedVocabQuiz({
         speechSynthesis.speak(u);
       });
     }
+
     const input = area.querySelector('#typed-card-answer');
     const feedbackEl = area.querySelector('#typed-feedback');
     const nextBtn = area.querySelector('#typed-next');
@@ -124,6 +159,7 @@ export async function runTypedVocabQuiz({
       unknownBtn.disabled = true;
       hintBtn.disabled = true;
     };
+
     input.addEventListener('keydown', event => {
       if (event.key === 'Enter') {
         event.preventDefault();
@@ -132,6 +168,7 @@ export async function runTypedVocabQuiz({
       }
     });
     input.focus();
+
     hintBtn.addEventListener('click', () => {
       if (checked || copyMode || hintUsed) return;
       hintUsed = true;
@@ -139,9 +176,11 @@ export async function runTypedVocabQuiz({
       feedbackEl.textContent = `Підказка: починається на «${first.slice(0, 2)}…» (${first.length} симв.)`;
       input.focus();
     });
+
     unknownBtn.addEventListener('click', () => {
       if (checked || copyMode) return;
       copyMode = true;
+      askedCount++;
       streak = 0;
       getState().vocabSeenCount = (Number(getState().vocabSeenCount) || 0) + 1;
       recordVocabOutcome(getState().vocabMastery, wordKey, 'unknown', Date.now(), getState().vocabSeenCount);
@@ -161,10 +200,11 @@ export async function runTypedVocabQuiz({
       nextBtn.hidden = false;
       input.focus();
     });
+
     checkBtn.addEventListener('click', () => {
       if (copyMode) {
         const res = checkTypedAnswer(expected, input.value);
-        if (res.ok) { index++; paint(); }
+        if (res.ok) paint();
         else {
           const firstExpected = expected.split(/[;,]/)[0].trim();
           feedbackEl.textContent = `Введи переклад «${firstExpected}» без помилок (або натисни «Пропустити →»).`;
@@ -174,6 +214,7 @@ export async function runTypedVocabQuiz({
       }
       if (checked) return;
       checked = true;
+      askedCount++;
       getState().vocabSeenCount = (Number(getState().vocabSeenCount) || 0) + 1;
       const res = checkTypedAnswer(expected, input.value);
       const ex = card.example_sentence ? ` · Приклад: ${card.example_sentence}${card.example_ua ? ' (' + card.example_ua + ')' : ''}` : '';
@@ -182,9 +223,9 @@ export async function runTypedVocabQuiz({
         streak++;
         const outcome = recordVocabOutcome(getState().vocabMastery, wordKey, 'known', Date.now(), getState().vocabSeenCount);
         getState().cardSchedule = reviewLeitner(getState().cardSchedule, card.flashId, 'known');
-        if (outcome.graduated) feedbackEl.textContent = `✓ Точно! (2/2 — перенесено з «Не знаю» до «Знаю»!) ${expected}${ex}`;
+        if (outcome.graduated) feedbackEl.textContent = `✓ Точно! (2/2 — перенесено з «Не знаю» до «Знаю» і більше не повторюватиметься!) ${expected}${ex}`;
         else if (outcome.status === 'unknown') feedbackEl.textContent = `✓ Точно! (${outcome.streak}/2 — повернеться через 50–100 слів; ще 1 правильна відповідь і перейде в «Знаю») ${expected}${ex}`;
-        else feedbackEl.textContent = `✓ Точно! ${expected}${ex}`;
+        else feedbackEl.textContent = `✓ Точно! Додано до «Знаю» (більше не повторюватиметься). ${expected}${ex}`;
       } else {
         streak = 0;
         recordVocabOutcome(getState().vocabMastery, wordKey, 'unknown', Date.now(), getState().vocabSeenCount);
@@ -198,7 +239,9 @@ export async function runTypedVocabQuiz({
       custom.onMasteryChange?.();
       lockControls();
     });
-    nextBtn.addEventListener('click', () => { index++; paint(); });
+
+    nextBtn.addEventListener('click', paint);
   };
-  if (pool.length) paint(); else area.textContent = 'Карток поки немає.';
+
+  paint();
 }
