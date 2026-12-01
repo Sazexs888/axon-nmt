@@ -1,0 +1,113 @@
+/* Classic AXON FX (UI Style 1 — Atmospheric Precision & Neon Shimmer)
+   Scoped to body[data-ui-style="classic"] (and default before attribute init). */
+
+@keyframes axonClassicRise {
+  from {
+    opacity: 0;
+    transform: translateY(10px) scale(0.99);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0) scale(1);
+  }
+}
+
+@keyframes axonClassicShine {
+  0% { background-position: -140% 0; }
+  100% { background-position: 240% 0; }
+}
+
+@keyframes axonClassicPulseRing {
+  0%, 100% { box-shadow: 0 0 0 0 color-mix(in srgb, var(--accent) 34%, transparent); }
+  50% { box-shadow: 0 0 0 5px color-mix(in srgb, var(--accent) 0%, transparent); }
+}
+
+body:not([data-ui-style="editorial"]):not([data-ui-style="cushion"]) :is(.panel, .hero-card, .subject-card, .subject-hub-tile, .exam-library-card, .summary-card, .study-card, .vocab-summary-card, .primary-button, .secondary-button, .answer-option, .nav-item, .theme-options button, .settings-tab) {
+  transition: transform 0.24s cubic-bezier(0.22, 1, 0.36, 1),
+              box-shadow 0.26s ease,
+              border-color 0.22s ease,
+              background-color 0.22s ease;
+}
+
+/* Staggered card entrance on active page */
+body:not([data-ui-style="editorial"]):not([data-ui-style="cushion"]) .page.active :is(.hero-card, .subject-card, .subject-hub-tile, .exam-library-card, .summary-card) {
+  animation: axonClassicRise 0.36s cubic-bezier(0.22, 1, 0.36, 1) both;
+}
+
+body:not([data-ui-style="editorial"]):not([data-ui-style="cushion"]) .page.active :is(.subject-card, .subject-hub-tile):nth-child(2) { animation-delay: 0.04s; }
+body:not([data-ui-style="editorial"]):not([data-ui-style="cushion"]) .page.active :is(.subject-card, .subject-hub-tile):nth-child(3) { animation-delay: 0.08s; }
+body:not([data-ui-style="editorial"]):not([data-ui-style="cushion"]) .page.active :is(.subject-card, .subject-hub-tile):nth-child(4) { animation-delay: 0.12s; }
+
+/* Hover elevation + subtle accent halo */
+@media (hover: hover) {
+  body:not([data-ui-style="editorial"]):not([data-ui-style="cushion"]) :is(.subject-card, .subject-hub-tile, .exam-library-card, .summary-card, .vocab-summary-card):hover {
+    transform: translateY(-3px);
+    border-color: color-mix(in srgb, var(--accent) 46%, var(--line));
+    box-shadow: 0 14px 30px color-mix(in srgb, var(--accent) 14%, transparent), var(--shadow);
+  }
+
+  body:not([data-ui-style="editorial"]):not([data-ui-style="cushion"]) .primary-button:hover:not(:disabled) {
+    transform: translateY(-2px);
+    box-shadow: 0 10px 24px color-mix(in srgb, var(--accent) 36%, transparent);
+  }
+
+  body:not([data-ui-style="editorial"]):not([data-ui-style="cushion"]) .answer-option:hover:not(:disabled) {
+    transform: translateX(3px);
+    border-color: color-mix(in srgb, var(--accent) 52%, var(--line));
+  }
+}
+
+/* Primary button light sweep */
+body:not([data-ui-style="editorial"]):not([data-ui-style="cushion"]) .primary-button {
+  position: relative;
+  overflow: hidden;
+}
+
+body:not([data-ui-style="editorial"]):not([data-ui-style="cushion"]) .primary-button::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(110deg, transparent 25%, rgba(255, 255, 255, 0.26) 50%, transparent 75%);
+  background-size: 200% 100%;
+  background-position: -140% 0;
+  pointer-events: none;
+  opacity: 0;
+  transition: opacity 0.2s ease;
+}
+
+@media (hover: hover) {
+  body:not([data-ui-style="editorial"]):not([data-ui-style="cushion"]) .primary-button:hover:not(:disabled)::after {
+    opacity: 1;
+    animation: axonClassicShine 0.85s ease forwards;
+  }
+}
+
+/* Active nav & NMT question pulse */
+body:not([data-ui-style="editorial"]):not([data-ui-style="cushion"]) .nav-item.active {
+  box-shadow: inset 3px 0 0 var(--accent), 0 6px 18px color-mix(in srgb, var(--accent) 12%, transparent);
+}
+
+body:not([data-ui-style="editorial"]):not([data-ui-style="cushion"]) .exam-question-number.active,
+body:not([data-ui-style="editorial"]):not([data-ui-style="cushion"]) .exam-question-number[aria-current="step"] {
+  animation: axonClassicPulseRing 2.2s ease-in-out infinite;
+}
+
+/* Shimmering progress bar */
+body:not([data-ui-style="editorial"]):not([data-ui-style="cushion"]) .progress-track i {
+  background-image: linear-gradient(90deg, var(--accent), color-mix(in srgb, var(--accent) 68%, #fff), var(--accent));
+  background-size: 200% 100%;
+  animation: axonClassicShine 3.6s linear infinite;
+  transition: width 0.55s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+/* Respect reduced motion */
+body.reduce-motion :is(.hero-card, .subject-card, .subject-hub-tile, .exam-library-card, .summary-card, .primary-button::after, .exam-question-number.active, .progress-track i) {
+  animation: none !important;
+  transition: none !important;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  body:not([data-ui-style="editorial"]):not([data-ui-style="cushion"]) * {
+    animation: none !important;
+  }
+}
