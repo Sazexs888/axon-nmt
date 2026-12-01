@@ -5,6 +5,26 @@ import {PILOT_CLOUD} from './pilot_config.js';
 import {createBackupFlow} from './app_backup_flow.js';
 
 const AUTH_KEY = 'axon-email-auth-v1';
+const BACKOFF_KEY = 'axon-auth-backoff-v1';
+const BACKOFF_STEPS_MS = [0, 2000, 5000, 15000, 30000, 60000];
+
+export function nextAuthDelayMs(failures) {
+  const idx = Math.max(0, Math.min(BACKOFF_STEPS_MS.length - 1, Math.floor(Number(failures) || 0)));
+  return BACKOFF_STEPS_MS[idx];
+}
+
+function readBackoff(storage = globalThis.localStorage) {
+  try {
+    const row = JSON.parse(storage?.getItem(BACKOFF_KEY) || 'null');
+    return row && Number.isFinite(row.failures) && Number.isFinite(row.until) ? row : {failures: 0, until: 0};
+  } catch { return {failures: 0, until: 0}; }
+}
+function writeBackoff(failures, until, storage = globalThis.localStorage) {
+  try {
+    if (!failures && !until) storage.removeItem(BACKOFF_KEY);
+    else storage.setItem(BACKOFF_KEY, JSON.stringify({failures, until}));
+  } catch {}
+}
 
 export function readEmailSession(storage = globalThis.localStorage) {
   try {
@@ -29,6 +49,28 @@ export function createEmailAuthUi(ctx) {
   let busy = false;
   let authMode = 'signin';
   let autoSyncTimer = null;
+  let cooldownTimer = null;
+
+  function applyCooldownUi() {
+    const {until} = readBackoff();
+    const leftMs = until - Date.now();
+    const errEl = $('#auth-error');
+    const submitBtn = $('#auth-submit');
+    if (leftMs <= 0) {
+      if (cooldownTimer) { clearInterval(cooldownTimer); cooldownTimer = null; }
+      if (submitBtn && !busy) submitBtn.disabled = false;
+      return false;
+    }
+    const sec = Math.ceil(leftMs / 1000);
+    if (submitBtn) submitBtn.disabled = true;
+    if (errEl) errEl.textContent = `Зачекай ${sec} с перед наступною спробою.`;
+    if (!cooldownTimer) {
+      cooldownTimer = setInterval(() => {
+        if (!applyCooldownUi() && errEl && /Зачекай \d+ с/.test(errEl.textContent || '')) errEl.textContent = '';
+      }, 500);
+    }
+    return true;
+  }
 
   const cfg = () => ({
     url: String(PILOT_CLOUD?.supabaseUrl || '').replace(/\/$/, ''),
@@ -185,7 +227,7 @@ export function createEmailAuthUi(ctx) {
   }
 
   async function submitAuth() {
-    if (busy) return;
+    if (busy || applyCooldownUi()) return;
     const email = ($('#auth-email')?.value || '').trim();
     const password = $('#auth-password')?.value || '';
     const errEl = $('#auth-error');
@@ -215,14 +257,21 @@ export function createEmailAuthUi(ctx) {
       });
       const data = await res.json().catch(() => ({}));
       if (!res.ok) {
+        const cur = readBackoff();
+        const failures = cur.failures + 1;
+        const delay = nextAuthDelayMs(failures);
+        writeBackoff(failures, Date.now() + delay);
         const msg = data.error_description || data.msg || data.message || `Помилка (${res.status})`;
-        if (errEl) errEl.textContent = /already registered/i.test(msg)
+        const baseMsg = /already registered/i.test(msg)
           ? 'Цей Email уже зареєстровано. Перемкни на вкладку «Увійти».'
           : /invalid login/i.test(msg)
             ? 'Невірний Email або пароль.'
             : msg;
+        if (errEl) errEl.textContent = delay ? `${baseMsg} Пауза ${Math.round(delay / 1000)} с.` : baseMsg;
+        if (delay) applyCooldownUi();
         return;
       }
+      writeBackoff(0, 0);
       const session = saveAuthPayload(data);
       if (!session) {
         if (errEl) errEl.textContent = 'Підтвердь Email за посиланням у листі, а потім натисни «Увійти».';
@@ -266,6 +315,7 @@ export function createEmailAuthUi(ctx) {
   function bind() {
     setMode('signin');
     renderStatus();
+    applyCooldownUi();
     void ensureFreshToken().then(s => { if (s) renderStatus(); });
 
     $$('[data-auth-mode]').forEach(btn => btn.addEventListener('click', () => setMode(btn.dataset.authMode)));

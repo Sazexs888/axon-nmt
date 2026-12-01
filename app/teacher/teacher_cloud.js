@@ -2,6 +2,8 @@ import {PILOT_CLOUD} from '../pilot_config.js';
 
 const $ = id => document.getElementById(id);
 let lastRows = [];
+let teacherFails = 0;
+let teacherLockedUntil = 0;
 
 function csvCell(value) {
   const s = String(value ?? '').replace(/\r?\n/g, ' ');
@@ -56,6 +58,11 @@ function renderCloudTable(rows) {
 
 async function fetchCloudStudents() {
   const statusEl = $('teacher-cloud-status');
+  const waitLeft = teacherLockedUntil - Date.now();
+  if (waitLeft > 0) {
+    if (statusEl) statusEl.textContent = `Забагато невдалих спроб. Зачекай ${Math.ceil(waitLeft / 1000)} с.`;
+    return;
+  }
   const secret = $('teacher-cloud-secret')?.value || '';
   const classCode = $('teacher-cloud-class')?.value.trim() || null;
   const url = String(PILOT_CLOUD?.supabaseUrl || '').replace(/\/$/, '');
@@ -82,11 +89,19 @@ async function fetchCloudStudents() {
     });
     if (!res.ok) {
       const msg = await res.text();
-      if (statusEl) statusEl.textContent = msg.includes('invalid_teacher_secret')
-        ? 'Невірний секретний ключ учителя.'
-        : `Помилка сервера (${res.status}). Перевір, чи запущено supabase/telemetry.sql.`;
+      if (msg.includes('invalid_teacher_secret')) {
+        teacherFails++;
+        const steps = [0, 2000, 5000, 15000, 30000, 60000];
+        const delay = steps[Math.min(steps.length - 1, teacherFails)];
+        teacherLockedUntil = Date.now() + delay;
+        if (statusEl) statusEl.textContent = `Невірний секретний ключ учителя. Пауза ${Math.round(delay / 1000)} с.`;
+      } else if (statusEl) {
+        statusEl.textContent = `Помилка сервера (${res.status}). Перевір, чи запущено supabase/telemetry.sql.`;
+      }
       return;
     }
+    teacherFails = 0;
+    teacherLockedUntil = 0;
     const rows = await res.json();
     renderCloudTable(Array.isArray(rows) ? rows : []);
     if (statusEl) statusEl.textContent = `Завантажено учнів: ${rows.length}.`;

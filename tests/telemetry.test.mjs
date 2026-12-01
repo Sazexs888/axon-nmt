@@ -1,6 +1,16 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import {buildTelemetrySummary} from '../app/telemetry.js';
+import {nextAuthDelayMs} from '../app/email_auth.js';
+
+test('nextAuthDelayMs enforces progressive anti-brute-force cooldowns', () => {
+  assert.equal(nextAuthDelayMs(0), 0);
+  assert.equal(nextAuthDelayMs(1), 2000);
+  assert.equal(nextAuthDelayMs(2), 5000);
+  assert.equal(nextAuthDelayMs(3), 15000);
+  assert.equal(nextAuthDelayMs(4), 30000);
+  assert.equal(nextAuthDelayMs(10), 60000);
+});
 
 test('buildTelemetrySummary aggregates 4 subjects, vocab counts, and last NMT 200 score without private keys', () => {
   const state = {
