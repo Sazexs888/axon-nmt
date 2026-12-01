@@ -40,23 +40,39 @@ body[data-ui-style="glass"]::before {
   z-index: -1;
   pointer-events: none;
   background:
-    radial-gradient(50% 45% at 16% 12%, color-mix(in srgb, var(--accent) 24%, transparent), transparent 70%),
-    radial-gradient(45% 45% at 88% 82%, color-mix(in srgb, var(--accent-2, var(--accent)) 22%, transparent), transparent 70%);
+    radial-gradient(52% 48% at 14% 12%, color-mix(in srgb, var(--accent) 34%, transparent), transparent 68%),
+    radial-gradient(48% 48% at 88% 82%, color-mix(in srgb, var(--accent-2, var(--accent)) 32%, transparent), transparent 68%),
+    radial-gradient(36% 36% at 58% 44%, color-mix(in srgb, var(--accent) 16%, transparent), transparent 70%);
 }
 
-/* Translucent HUD chrome */
-body[data-ui-style="glass"] .sidebar {
-  background: var(--gl-surface);
-  backdrop-filter: blur(22px) saturate(1.4);
-  -webkit-backdrop-filter: blur(22px) saturate(1.4);
-  border-right: 1px solid var(--gl-neon);
-}
+/* Floating island sidebar & pill topbar on desktop (radically distinct HUD layout) */
+@media (min-width: 851px) {
+  body[data-ui-style="glass"]:not(.exam-strict) .sidebar {
+    inset: 16px auto 16px 16px;
+    width: 244px;
+    max-height: calc(100dvh - 32px);
+    border-radius: 26px;
+    border: 1.5px solid var(--gl-neon);
+    box-shadow: var(--gl-glow);
+    background: var(--gl-surface);
+    backdrop-filter: blur(24px) saturate(1.45);
+    -webkit-backdrop-filter: blur(24px) saturate(1.45);
+  }
 
-body[data-ui-style="glass"] .topbar {
-  background: var(--gl-surface);
-  backdrop-filter: blur(20px) saturate(1.4);
-  -webkit-backdrop-filter: blur(20px) saturate(1.4);
-  border-bottom: 1px solid var(--gl-neon);
+  body[data-ui-style="glass"]:not(.exam-strict) .main-area {
+    margin-left: 276px;
+  }
+
+  body[data-ui-style="glass"]:not(.exam-strict) .topbar {
+    margin: 16px 28px 0;
+    border-radius: 999px;
+    border: 1.5px solid var(--gl-neon);
+    box-shadow: var(--gl-glow-sm);
+    padding: 0 22px;
+    background: var(--gl-surface);
+    backdrop-filter: blur(22px) saturate(1.45);
+    -webkit-backdrop-filter: blur(22px) saturate(1.45);
+  }
 }
 
 /* Sticky settings bar uses near-solid frosted surface so scrolled text does not bleed through */
