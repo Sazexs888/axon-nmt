@@ -1,6 +1,6 @@
 // Persistent Email + Password authentication via Supabase Auth + cloud progress sync.
 // Session stays in localStorage across reloads and refreshes automatically via refresh_token.
-import {$, showToast} from './dom.js';
+import {$, $$, showToast} from './dom.js';
 import {PILOT_CLOUD} from './pilot_config.js';
 import {createBackupFlow} from './app_backup_flow.js';
 
@@ -27,6 +27,7 @@ function writeEmailSession(session, storage = globalThis.localStorage) {
 export function createEmailAuthUi(ctx) {
   const backupFlow = createBackupFlow(ctx);
   let busy = false;
+  let authMode = 'signin';
   let autoSyncTimer = null;
 
   const cfg = () => ({
@@ -34,23 +35,50 @@ export function createEmailAuthUi(ctx) {
     key: String(PILOT_CLOUD?.anonKey || ''),
   });
 
+  function setMode(nextMode) {
+    authMode = nextMode === 'signup' ? 'signup' : 'signin';
+    $$('[data-auth-mode]').forEach(btn => {
+      const on = btn.dataset.authMode === authMode;
+      btn.classList.toggle('active', on);
+      btn.setAttribute('aria-selected', String(on));
+    });
+    const classWrap = $('#auth-class-wrap');
+    const submitBtn = $('#auth-submit');
+    const hintEl = $('#auth-mode-hint');
+    const pwInput = $('#auth-password');
+    const errEl = $('#auth-error');
+    if (classWrap) classWrap.hidden = authMode !== 'signup';
+    if (submitBtn) submitBtn.textContent = authMode === 'signup' ? 'Створити акаунт' : 'Увійти в акаунт';
+    if (hintEl) {
+      hintEl.textContent = authMode === 'signup'
+        ? 'Одразу після створення ти ввійдеш у свій кабінет без підтвердження пошти.'
+        : 'Сесія зберігається на цьому пристрої — перезаходити щоразу не потрібно.';
+    }
+    if (pwInput) pwInput.setAttribute('autocomplete', authMode === 'signup' ? 'new-password' : 'current-password');
+    if (errEl) errEl.textContent = '';
+  }
+
   function renderStatus() {
     const s = readEmailSession();
     const outBox = $('#auth-actions-out');
     const inBox = $('#auth-actions-in');
     const statusEl = $('#auth-status');
+    const emailEl = $('#auth-user-email');
+    const sideSub = $('.profile-copy small');
     if (outBox) outBox.hidden = Boolean(s);
     if (inBox) inBox.hidden = !s;
+    if (emailEl) emailEl.textContent = s?.email || s?.userId || '';
+    if (sideSub) sideSub.textContent = s ? (s.email || 'Акаунт підключено') : 'Увійти або налаштування';
     if (statusEl) {
       statusEl.textContent = s
-        ? `Ви увійшли як ${s.email || s.userId}. Сесія збережена — перезаходити щоразу не потрібно.${s.syncedAt ? ` Синхронізовано: ${new Date(s.syncedAt).toLocaleString('uk-UA', {dateStyle: 'short', timeStyle: 'short'})}.` : ''}`
-        : 'Увійди або створи акаунт через Email і пароль, щоб зберігати прогрес між ПК і телефоном.';
+        ? `Сесія збережена на цьому пристрої.${s.syncedAt ? ` Остання синхронізація: ${new Date(s.syncedAt).toLocaleString('uk-UA', {dateStyle: 'short', timeStyle: 'short'})}.` : ''}`
+        : '';
     }
   }
 
   function setBusy(val) {
     busy = val;
-    for (const id of ['#auth-signin', '#auth-signup', '#auth-sync-up', '#auth-sync-down', '#auth-signout']) {
+    for (const id of ['#auth-submit', '#auth-sync-up', '#auth-sync-down', '#auth-signout']) {
       const btn = $(id);
       if (btn) btn.disabled = val;
     }
@@ -156,7 +184,7 @@ export function createEmailAuthUi(ctx) {
     }
   }
 
-  async function submitAuth(mode) {
+  async function submitAuth() {
     if (busy) return;
     const email = ($('#auth-email')?.value || '').trim();
     const password = $('#auth-password')?.value || '';
@@ -164,10 +192,12 @@ export function createEmailAuthUi(ctx) {
     if (errEl) errEl.textContent = '';
     if (!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)) {
       if (errEl) errEl.textContent = 'Введи коректний Email.';
+      $('#auth-email')?.focus();
       return;
     }
     if (password.length < 6) {
       if (errEl) errEl.textContent = 'Пароль має містити щонайменше 6 символів.';
+      $('#auth-password')?.focus();
       return;
     }
     const {url, key} = cfg();
@@ -177,7 +207,7 @@ export function createEmailAuthUi(ctx) {
     }
     setBusy(true);
     try {
-      const endpoint = mode === 'signup' ? `${url}/auth/v1/signup` : `${url}/auth/v1/token?grant_type=password`;
+      const endpoint = authMode === 'signup' ? `${url}/auth/v1/signup` : `${url}/auth/v1/token?grant_type=password`;
       const res = await fetch(endpoint, {
         method: 'POST',
         headers: {'Content-Type': 'application/json', apikey: key},
@@ -187,7 +217,7 @@ export function createEmailAuthUi(ctx) {
       if (!res.ok) {
         const msg = data.error_description || data.msg || data.message || `Помилка (${res.status})`;
         if (errEl) errEl.textContent = /already registered/i.test(msg)
-          ? 'Цей Email уже зареєстровано. Натисни «Увійти».'
+          ? 'Цей Email уже зареєстровано. Перемкни на вкладку «Увійти».'
           : /invalid login/i.test(msg)
             ? 'Невірний Email або пароль.'
             : msg;
@@ -199,12 +229,18 @@ export function createEmailAuthUi(ctx) {
         return;
       }
       if ($('#auth-password')) $('#auth-password').value = '';
-      if (!ctx.state.profile?.name) {
-        ctx.state.profile.name = email.split('@')[0].slice(0, 40);
-        ctx.saveState();
+      if (authMode === 'signup') {
+        const classCode = ($('#auth-class-code')?.value || '').trim().slice(0, 32);
+        if (classCode) {
+          ctx.state.profile.classCode = classCode;
+          const profileClassInput = $('#profile-class-code');
+          if (profileClassInput) profileClassInput.value = classCode;
+        }
       }
+      if (!ctx.state.profile?.name) ctx.state.profile.name = email.split('@')[0].slice(0, 40);
+      ctx.saveState();
       renderStatus();
-      if (mode === 'signup') {
+      if (authMode === 'signup') {
         await pushProgress({silent: true});
         showToast('Акаунт створено! Сесію збережено.');
       } else {
@@ -228,10 +264,24 @@ export function createEmailAuthUi(ctx) {
   }
 
   function bind() {
+    setMode('signin');
     renderStatus();
     void ensureFreshToken().then(s => { if (s) renderStatus(); });
-    $('#auth-signin')?.addEventListener('click', () => void submitAuth('signin'));
-    $('#auth-signup')?.addEventListener('click', () => void submitAuth('signup'));
+
+    $$('[data-auth-mode]').forEach(btn => btn.addEventListener('click', () => setMode(btn.dataset.authMode)));
+    $('#auth-form')?.addEventListener('submit', event => {
+      event.preventDefault();
+      void submitAuth();
+    });
+    $('#auth-toggle-pw')?.addEventListener('click', () => {
+      const pw = $('#auth-password');
+      const eye = $('#auth-toggle-pw');
+      if (!pw || !eye) return;
+      const show = pw.type === 'password';
+      pw.type = show ? 'text' : 'password';
+      eye.setAttribute('aria-pressed', String(show));
+      eye.setAttribute('aria-label', show ? 'Приховати пароль' : 'Показати пароль');
+    });
     $('#auth-sync-up')?.addEventListener('click', () => void pushProgress());
     $('#auth-sync-down')?.addEventListener('click', () => void pullProgress());
     $('#auth-signout')?.addEventListener('click', () => {

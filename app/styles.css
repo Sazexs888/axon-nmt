@@ -787,3 +787,19 @@ body[data-theme="light"]{--mint:var(--correct-text,#176b4a);--rose:var(--wrong-t
 .vocab-badge-known{background:color-mix(in srgb,var(--mint,#4ad295) 18%,transparent);color:var(--mint,#4ad295);border-color:color-mix(in srgb,var(--mint,#4ad295) 45%,transparent)}
 .vocab-badge-unknown{background:color-mix(in srgb,var(--amber,#eeb86e) 18%,transparent);color:var(--amber,#eeb86e);border-color:color-mix(in srgb,var(--amber,#eeb86e) 45%,transparent)}
 @media(max-width:640px){.vocab-row{flex-direction:column}.vocab-row-actions{width:100%}.vocab-summary-grid{grid-template-columns:repeat(2,1fr)}}
+.auth-tabs{display:grid;grid-template-columns:1fr 1fr;gap:6px;padding:4px;border-radius:12px;background:var(--surface-2);border:1px solid var(--line);margin-bottom:14px}
+.auth-tab{min-height:38px;border:0;border-radius:9px;background:transparent;color:var(--muted);font-weight:600;cursor:pointer}
+.auth-tab.active{background:var(--accent);color:var(--on-accent,#0b0d14)}
+.auth-form{display:flex;flex-direction:column;gap:12px}
+.auth-field{display:flex;flex-direction:column;gap:6px}
+.auth-field span{font-size:13px;color:var(--muted);font-weight:500}
+.auth-field input{width:100%;min-height:42px;padding:10px 12px;border:1px solid var(--line);border-radius:10px;background:var(--surface-2);color:var(--text)}
+.auth-password-wrap{position:relative;display:flex;align-items:center}
+.auth-password-wrap input{padding-right:44px}
+.auth-eye-btn{position:absolute;right:4px;min-width:36px;min-height:36px;border:0;background:transparent;color:var(--muted);cursor:pointer}
+.auth-submit-btn{width:100%;min-height:44px;margin-top:2px}
+.auth-hint{margin:0}
+.auth-user-card{padding:12px 14px;border-radius:12px;border:1px solid var(--line);background:var(--surface-2);margin-bottom:12px}
+.auth-user-meta{display:flex;flex-wrap:wrap;align-items:center;gap:8px;margin-bottom:4px}
+.auth-active-badge{background:color-mix(in srgb,var(--mint,#4ad295) 18%,transparent);color:var(--mint,#4ad295);border-color:color-mix(in srgb,var(--mint,#4ad295) 45%,transparent)}
+.auth-error-text{color:var(--rose,#ff7a8a);margin-top:8px}
