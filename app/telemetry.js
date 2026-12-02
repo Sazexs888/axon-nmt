@@ -60,21 +60,43 @@ export function buildTelemetrySummary(state) {
 let syncTimer = null;
 let lastPayloadHash = '';
 
-export async function pushTelemetrySnapshot(state, {fetchImpl = globalThis.fetch} = {}) {
+// Security audit MED-1: a random per-device write token; the server keeps only its SHA-256, so knowing a
+// student_id is not enough to overwrite that student's row. Stored apart from the `vektor-*` backup keys.
+const TOKEN_KEY = 'axon-telemetry-token';
+export function telemetryToken(storage = globalThis.localStorage) {
+  try {
+    let token = storage?.getItem(TOKEN_KEY) || '';
+    if (!/^[0-9a-f]{64}$/.test(token)) {
+      const bytes = new Uint8Array(32);
+      globalThis.crypto.getRandomValues(bytes);
+      token = Array.from(bytes, b => b.toString(16).padStart(2, '0')).join('');
+      storage?.setItem(TOKEN_KEY, token);
+    }
+    return token;
+  } catch {
+    return '';
+  }
+}
+
+export async function pushTelemetrySnapshot(state, {fetchImpl = globalThis.fetch, storage = globalThis.localStorage} = {}) {
   const url = String(PILOT_CLOUD?.supabaseUrl || '').replace(/\/$/, '');
   const key = String(PILOT_CLOUD?.anonKey || '');
   if (!url || !key || typeof fetchImpl !== 'function') return {ok: false, reason: 'unconfigured'};
   const studentId = String(state?.participantId || '').trim();
   if (studentId.length < 4) return {ok: false, reason: 'no_student_id'};
 
-  const classCode = String(state?.profile?.classCode || 'open').trim() || 'open';
-  const displayName = String(state?.profile?.name || '').trim().slice(0, 40);
+  // Security audit MED-2: statistics leave the device only after the student joins a class by entering
+  // its code (an explicit action); without a class nothing is sent. The code is limited to a short token.
+  const classCode = String(state?.profile?.classCode || '').trim().slice(0, 12);
+  if (!classCode) return {ok: false, reason: 'no_class'};
+  const token = telemetryToken(storage);
+  if (!token) return {ok: false, reason: 'no_token'};
   const summary = buildTelemetrySummary(state);
   const bodyObj = {
     p_student_id: studentId,
     p_class_code: classCode,
-    p_display_name: displayName,
     p_summary: summary,
+    p_token: token,
   };
   const hash = JSON.stringify(bodyObj);
   if (hash === lastPayloadHash) return {ok: true, skipped: true};

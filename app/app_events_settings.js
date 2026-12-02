@@ -8,6 +8,7 @@ import {withFutureParticipantCode, attemptsToCsv, makeParticipantId, DEFAULT_REC
 import {validPilotCode, pilotVariant} from './pilot.js';
 import {createAccountUi} from './app_account.js';
 import {createEmailAuthUi} from './email_auth.js';
+import {bindCustomMediaControls} from './media_prefs.js';
 
 export function createSettingsEvents(ctx) {
   function bindEventsC() {
@@ -77,6 +78,10 @@ export function createSettingsEvents(ctx) {
     $$('[data-typography]').forEach(field => { field.addEventListener('input', () => saveTypography(field)); field.addEventListener('change', () => saveTypography(field)); });
     $('#reset-typography').addEventListener('click', () => { ctx.state.profile.typography = {...defaultState().profile.typography}; ctx.saveState(); ctx.applyPreferences(); showToast('Рекомендовані налаштування читання відновлено.'); });
     $('#ui-style-mode')?.addEventListener('change', e => { ctx.state.profile.uiStyle = ['classic', 'editorial', 'cushion', 'swiss', 'glass'].includes(e.target.value) ? e.target.value : 'classic'; ctx.saveState(); ctx.applyPreferences(); });
+    bindCustomMediaControls({showToast, onChange: () => renderProfile(ctx.state)});
+    document.querySelector('.settings-gear-link')?.addEventListener('click', () => {
+      setTimeout(() => document.getElementById('settings-tab-look')?.click(), 60);
+    });
     $('#profile-name').addEventListener('input', e => { ctx.state.profile.name = e.target.value.trim().slice(0,40); ctx.saveState(); renderProfile(ctx.state); });
     $('#profile-class-code')?.addEventListener('input', e => { ctx.state.profile.classCode = e.target.value.trim().slice(0,32); ctx.saveState(); });
     $('#profile-avatar').addEventListener('change', e => { ctx.state.profile.avatarColor = e.target.value; ctx.saveState(); renderProfile(ctx.state); });

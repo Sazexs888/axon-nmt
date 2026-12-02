@@ -1,5 +1,6 @@
 import {activitySummary, pluralUk} from './model.js';
 import {GEMINI_THEMES} from './gemini_themes.js';
+import {applyCustomMedia} from './media_prefs.js';
 
 const CURATED_GEMINI_IDS = ['rankova_kava','lon','shavliya','terakota','burshtyn','zakhid_u_karpatakh','hlybokyi_okean','pivnichne_syayvo','obsydian','tsytrus','pop_art','sakura','vektor'];
 const CURATED_NATIVE = {
@@ -89,6 +90,7 @@ export function applyAppearance(state, doc=globalThis.document) {
   }
   doc.body.classList.toggle('reduce-motion', Boolean(state.reduceMotion));
   doc.body.dataset.uiStyle = ['classic', 'editorial', 'cushion', 'swiss', 'glass'].includes(state?.profile?.uiStyle) ? state.profile.uiStyle : 'classic';
+  applyCustomMedia(doc);
   return palette;
 }
 
@@ -106,6 +108,7 @@ export function renderProfile(state, doc=globalThis.document) {
   const color = ['violet','mint','blue','amber','rose','cyan','coral','green'].includes(profile.avatarColor) ? profile.avatarColor : 'violet';
   const initial = (profile.name || 'Учень').trim().split(/\s+/).slice(0,2).map(part => [...part][0] || '').join('').toLocaleUpperCase('uk') || 'У';
   doc.querySelectorAll('.avatar,.top-avatar').forEach(node => { node.textContent = initial; node.dataset.avatarColor = color; });
+  applyCustomMedia(doc);
   const nameLabel = doc.querySelector('.profile-copy b');
   if (nameLabel) nameLabel.textContent = profile.name?.trim() || 'Мій профіль';
   const greeting=doc.querySelector('#home-greeting'); if(greeting) greeting.textContent=profile.name?.trim() || 'досліднику';

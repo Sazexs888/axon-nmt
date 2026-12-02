@@ -1,6 +1,6 @@
 import {PILOT_CLOUD} from '../pilot_config.js';
 
-const $ = id => document.getElementById(id);
+const $ = id => globalThis.document?.getElementById(id) ?? null;
 let lastRows = [];
 let teacherFails = 0;
 let teacherLockedUntil = 0;
@@ -11,16 +11,16 @@ function csvCell(value) {
   return `"${safe.replace(/"/g, '""')}"`;
 }
 
-function td(text) {
-  const cell = document.createElement('td');
+function td(text, doc = globalThis.document) {
+  const cell = doc.createElement('td');
   cell.textContent = String(text ?? '');
   return cell;
 }
 
-function renderCloudTable(rows) {
-  const tbody = $('teacher-cloud-tbody');
-  const wrap = $('teacher-cloud-table-wrap');
-  const exportBtn = $('teacher-cloud-csv');
+export function renderCloudTable(rows, doc = globalThis.document) {
+  const tbody = doc?.getElementById('teacher-cloud-tbody');
+  const wrap = doc?.getElementById('teacher-cloud-table-wrap');
+  const exportBtn = doc?.getElementById('teacher-cloud-csv');
   if (!tbody || !wrap) return;
   tbody.replaceChildren();
   lastRows = rows;
@@ -40,17 +40,17 @@ function renderCloudTable(rows) {
       : '—';
     const updated = row.updated_at ? new Date(row.updated_at).toLocaleString('uk-UA') : '—';
 
-    const tr = document.createElement('tr');
+    const tr = doc.createElement('tr');
     tr.append(
-      td(row.display_name || row.student_id),
-      td(row.class_code || 'open'),
-      td(s.attemptsTotal ?? 0),
-      td(`${s.accuracyPct ?? 0}%`),
-      td(`${fmtSubj('math')} / ${fmtSubj('ukrainian')} / ${fmtSubj('history')} / ${fmtSubj('english')}`),
-      td(`${vocab.known ?? 0} / ${vocab.unknown ?? 0}`),
-      td(exam),
-      td(`${s.minutes ?? 0} хв`),
-      td(updated),
+      td(row.student_id, doc),
+      td(row.class_code || 'open', doc),
+      td(s.attemptsTotal ?? 0, doc),
+      td(`${s.accuracyPct ?? 0}%`, doc),
+      td(`${fmtSubj('math')} / ${fmtSubj('ukrainian')} / ${fmtSubj('history')} / ${fmtSubj('english')}`, doc),
+      td(`${vocab.known ?? 0} / ${vocab.unknown ?? 0}`, doc),
+      td(exam, doc),
+      td(`${s.minutes ?? 0} хв`, doc),
+      td(updated, doc),
     );
     tbody.appendChild(tr);
   }
@@ -75,6 +75,11 @@ async function fetchCloudStudents() {
     if (statusEl) statusEl.textContent = 'Введи секретний ключ учителя.';
     return;
   }
+  if (!classCode) {
+    // Each teacher key belongs to one class (security audit CRIT-1): the class is required.
+    if (statusEl) statusEl.textContent = 'Вкажи код свого класу — ключ учителя діє лише для одного класу.';
+    return;
+  }
   if (statusEl) statusEl.textContent = 'Завантаження даних із сервера…';
 
   try {
@@ -87,9 +92,14 @@ async function fetchCloudStudents() {
       },
       body: JSON.stringify({p_secret: secret, p_class_code: classCode}),
     });
-    if (!res.ok) {
-      const msg = await res.text();
-      if (msg.includes('rate_limited')) {
+    // The server reports auth errors as a status row (so failed attempts are logged); older deployments raised them.
+    const body = res.ok ? await res.json().catch(() => []) : null;
+    const status = res.ok ? (Array.isArray(body) && body[0]?.status) || 'ok' : '';
+    if (!res.ok || status !== 'ok') {
+      const msg = res.ok ? status : await res.text();
+      if (msg.includes('class_required')) {
+        if (statusEl) statusEl.textContent = 'Вкажи код свого класу — ключ учителя діє лише для одного класу.';
+      } else if (msg.includes('rate_limited')) {
         teacherLockedUntil = Date.now() + 300000;
         if (statusEl) statusEl.textContent = 'Сервер тимчасово заблокував спроби через часті помилки (пауза 5 хв).';
       } else if (msg.includes('invalid_teacher_secret')) {
@@ -105,8 +115,8 @@ async function fetchCloudStudents() {
     }
     teacherFails = 0;
     teacherLockedUntil = 0;
-    const rows = await res.json();
-    renderCloudTable(Array.isArray(rows) ? rows : []);
+    const rows = (Array.isArray(body) ? body : []).filter(row => row && row.student_id);
+    renderCloudTable(rows);
     if (statusEl) statusEl.textContent = `Завантажено учнів: ${rows.length}.`;
   } catch {
     if (statusEl) statusEl.textContent = 'Не вдалося з’єднатися з сервером (перевір інтернет).';
@@ -115,7 +125,7 @@ async function fetchCloudStudents() {
 
 function downloadCloudCsv() {
   if (!lastRows.length) return;
-  const header = ['ID', 'Імʼя', 'Клас', 'Спроби', 'Точність %', 'Математика', 'Українська', 'Історія', 'Англійська', 'Словник Знаю', 'Словник Не знаю', 'Останній НМТ', 'Хвилини', 'Оновлено'];
+  const header = ['ID', 'Клас', 'Спроби', 'Точність %', 'Математика', 'Українська', 'Історія', 'Англійська', 'Словник Знаю', 'Словник Не знаю', 'Останній НМТ', 'Хвилини', 'Оновлено'];
   const lines = [header.map(csvCell).join(',')];
   for (const row of lastRows) {
     const s = row.summary || {};
@@ -123,7 +133,7 @@ function downloadCloudCsv() {
     const f = id => (subj[id]?.attempts ? `${subj[id].correct}/${subj[id].attempts}` : '0');
     const exam = s.lastExam ? `${s.lastExam.subjectId} ${s.lastExam.score200 ?? 'не склав'} (${s.lastExam.raw}/${s.lastExam.total})` : '';
     lines.push([
-      row.student_id, row.display_name || '', row.class_code || 'open',
+      row.student_id, row.class_code || 'open',
       s.attemptsTotal ?? 0, s.accuracyPct ?? 0,
       f('math'), f('ukrainian'), f('history'), f('english'),
       s.vocab?.known ?? 0, s.vocab?.unknown ?? 0,

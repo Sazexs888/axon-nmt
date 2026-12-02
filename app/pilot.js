@@ -1,12 +1,13 @@
 /** Local-only helpers for the optional classroom pilot. */
 export function validPilotCode(value) {
-  return /^P(?:0[1-9]|[1-9][0-9])$/i.test(String(value || '').trim());
+  // P01–P99 (codes already issued) or an unguessable P + 8 hex digits (security audit MED-4).
+  return /^P(?:0[1-9]|[1-9][0-9]|[0-9A-F]{8})$/i.test(String(value || '').trim());
 }
 
 /** Stable FNV-1a parity assignment; the code is a pseudonym, never personal data. */
 export function pilotVariant(code) {
   const normalized = String(code || '').trim().toUpperCase();
-  if (!validPilotCode(normalized)) throw new Error('Код пілоту має бути P01–P99.');
+  if (!validPilotCode(normalized)) throw new Error('Код пілоту має бути у форматі P01–P99 або P та 8 символів.');
   let hash = 0x811c9dc5;
   for (const char of `${normalized}|protocol-v3`) {
     hash ^= char.charCodeAt(0);

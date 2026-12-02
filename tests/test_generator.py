@@ -41,13 +41,16 @@ class GeneratedBankTests(unittest.TestCase):
 
     def test_each_template_is_independently_verified_for_200_seeds(self):
         misconceptions = {row["id"]: row for row in DOC["misconceptions"]}
+        all_misconceptions = list(misconceptions.values())
         for template in DOC["templates"]:
             if template.get("enabled", True) is False:
                 self.assertTrue(template.get("disabled_reason"))
                 continue
+            one = {"templates": [template], "misconceptions": all_misconceptions}
             with self.subTest(template=template["id"]):
+                # 200 seeds per template (restored 02.12.2026: the suite runs in ~3 min after the audit speed-ups,
+                # so the earlier cut to 60 seeds is no longer needed and would weaken coverage).
                 for seed in range(200):
-                    one = {"templates": [template], "misconceptions": list(misconceptions.values())}
                     item = generate(seed, 1, one)["questions"][0]
                     self.assertTrue(verify_instance(template, item))
                     expected = evaluate(template["answer_expr"], item["params"])

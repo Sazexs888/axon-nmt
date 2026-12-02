@@ -17,3 +17,13 @@ create policy own_progress_all on public.user_progress
   with check (auth.uid() = user_id);
 
 grant select, insert, update, delete on public.user_progress to authenticated;
+
+-- Security audit HIGH-2: one account's backup must stay bounded (sign-ups themselves are limited in
+-- Supabase Auth settings: e-mail confirmation, CAPTCHA, rate limits).
+do $$
+begin
+  if not exists (select 1 from pg_constraint where conname = 'user_progress_payload_size') then
+    alter table public.user_progress
+      add constraint user_progress_payload_size check (pg_column_size(payload) < 2000000) not valid;
+  end if;
+end $$;

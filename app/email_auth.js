@@ -108,8 +108,12 @@ export function createEmailAuthUi(ctx) {
     const statusEl = $('#auth-status');
     const emailEl = $('#auth-user-email');
     const sideSub = $('.profile-copy small');
+    const topCta = $('#top-auth-cta');
+    const topAvatar = $('.top-avatar');
     if (outBox) outBox.hidden = Boolean(s);
     if (inBox) inBox.hidden = !s;
+    if (topCta) topCta.hidden = Boolean(s);
+    if (topAvatar) topAvatar.hidden = !s;
     if (emailEl) emailEl.textContent = s?.email || s?.userId || '';
     if (sideSub) sideSub.textContent = s ? (s.email || 'Акаунт підключено') : 'Увійти або налаштування';
     if (statusEl) {
@@ -244,8 +248,10 @@ export function createEmailAuthUi(ctx) {
       $('#auth-email')?.focus();
       return;
     }
-    if (password.length < 6) {
-      if (errEl) errEl.textContent = 'Пароль має містити щонайменше 6 символів.';
+    // New accounts need 8+ characters (security audit MED-5); existing 6-character passwords can still sign in.
+    const minLength = authMode === 'signup' ? 8 : 6;
+    if (password.length < minLength) {
+      if (errEl) errEl.textContent = `Пароль має містити щонайменше ${minLength} символів.`;
       $('#auth-password')?.focus();
       return;
     }
@@ -269,8 +275,9 @@ export function createEmailAuthUi(ctx) {
         const delay = nextAuthDelayMs(failures);
         writeBackoff(failures, Date.now() + delay);
         const msg = data.error_description || data.msg || data.message || `Помилка (${res.status})`;
+        // Neutral wording: do not confirm whether an e-mail is registered (security audit MED-5).
         const baseMsg = /already registered/i.test(msg)
-          ? 'Цей Email уже зареєстровано. Перемкни на вкладку «Увійти».'
+          ? 'Не вдалося створити акаунт із цим Email. Якщо він уже твій — спробуй вкладку «Увійти».'
           : /invalid login/i.test(msg)
             ? 'Невірний Email або пароль.'
             : msg;
@@ -294,7 +301,6 @@ export function createEmailAuthUi(ctx) {
           if (profileClassInput) profileClassInput.value = classCode;
         }
       }
-      if (!ctx.state.profile.name) ctx.state.profile.name = email.split('@')[0].slice(0, 40);
       ctx.saveState();
       renderStatus();
       if (authMode === 'signup') {
@@ -328,6 +334,16 @@ export function createEmailAuthUi(ctx) {
     void ensureFreshToken().then(s => { if (s) renderStatus(); });
 
     $$('[data-auth-mode]').forEach(btn => btn.addEventListener('click', () => setMode(btn.dataset.authMode)));
+    $$('[data-open-auth]').forEach(btn => btn.addEventListener('click', () => {
+      const mode = btn.dataset.openAuth === 'signup' ? 'signup' : 'signin';
+      setMode(mode);
+      document.querySelector('.nav-item.profile-link')?.click();
+      setTimeout(() => {
+        document.getElementById('settings-tab-profile')?.click();
+        document.getElementById('email-auth-panel')?.scrollIntoView({behavior: 'smooth', block: 'center'});
+        document.getElementById('auth-email')?.focus();
+      }, 40);
+    }));
     $('#auth-form')?.addEventListener('submit', event => {
       event.preventDefault();
       void submitAuth();
@@ -351,7 +367,17 @@ export function createEmailAuthUi(ctx) {
       setBusy(true);
       try { await pullProgress(); } finally { setBusy(false); applyCooldownUi(); }
     });
-    $('#auth-signout')?.addEventListener('click', () => {
+    $('#auth-signout')?.addEventListener('click', async () => {
+      const s = readEmailSession();
+      const {url, key} = cfg();
+      if (s?.accessToken && url && key) {
+        try {
+          await fetch(`${url}/auth/v1/logout`, {
+            method: 'POST',
+            headers: {apikey: key, Authorization: `Bearer ${s.accessToken}`},
+          });
+        } catch {}
+      }
       writeEmailSession(null);
       renderStatus();
       showToast('Ви вийшли з акаунту на цьому пристрої.');

@@ -85,6 +85,19 @@ body[data-ui-style="swiss"] :is(.panel, .hero-card, .subject-card, .subject-hub-
   body[data-ui-style="swiss"]:not(.exam-strict) .sidebar-bottom {
     margin-top: 0;
     margin-left: auto;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+  }
+
+  body[data-ui-style="swiss"]:not(.exam-strict) .settings-gear-link {
+    width: auto;
+    margin-bottom: 0;
+    padding: 8px 10px;
+  }
+
+  body[data-ui-style="swiss"]:not(.exam-strict) .settings-gear-link span {
+    display: none;
   }
 
   body[data-ui-style="swiss"]:not(.exam-strict) .nav-item.profile-link {

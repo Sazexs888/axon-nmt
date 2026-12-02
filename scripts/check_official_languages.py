@@ -19,6 +19,13 @@ OPTION_MARKER_RE = re.compile(r"(?:^|\s)[АБВГДA-E]\s{1,4}\S")
 END_RE = re.compile(r"(?:[?.:…»)]|_{2,})\s*$")
 BLACKLIST_RE = re.compile(r"Знайди ключову ознаку|Прочитай умову повністю|Зістав умову з варіантами|позиція\s+\d|Перевір,? що обраний варіант|відтворені з офіційного PDF|за умовою офіційного PDF|потрібно додатково перевірити", re.I)
 
+def _fast_ratio(a: str, b: str, threshold: float) -> float:
+    sm = difflib.SequenceMatcher(None, a, b)
+    if sm.real_quick_ratio() < threshold or sm.quick_ratio() < threshold:
+        return 0.0
+    return sm.ratio()
+
+
 def strict_question_errors(q: dict) -> list[str]:
     """Reject lossy PDF transcriptions before they reach the learner."""
     errors = []
@@ -141,16 +148,16 @@ def main() -> int:
             explanations.append((q.get('id'), ' '.join(str(q.get('explanation','')).casefold().split())))
         for i, (qid, text) in enumerate(explanations):
             for other, other_text in explanations[i+1:]:
-                if text and difflib.SequenceMatcher(None, text, other_text).ratio() >= .85:
+                if text and _fast_ratio(text, other_text, .85) >= .85:
                     errors.append(f"{qid}/{other}: duplicate explanation similarity")
     for i, (qid, idea, steps, answer) in enumerate(explanation_blocks):
         for other, oidea, osteps, oanswer in explanation_blocks[i+1:]:
-            if idea and difflib.SequenceMatcher(None, str(idea).casefold(), str(oidea).casefold()).ratio() >= .8:
+            if idea and _fast_ratio(str(idea).casefold(), str(oidea).casefold(), .8) >= .8:
                 errors.append(f"{qid}/{other}: duplicate idea block")
             for left, right in zip(steps if isinstance(steps,list) else [], osteps if isinstance(osteps,list) else []):
-                if difflib.SequenceMatcher(None, str(left).casefold(), str(right).casefold()).ratio() >= .8:
+                if _fast_ratio(str(left).casefold(), str(right).casefold(), .8) >= .8:
                     errors.append(f"{qid}/{other}: duplicate step block")
-            if answer and difflib.SequenceMatcher(None, str(answer).casefold(), str(oanswer).casefold()).ratio() >= .8:
+            if answer and _fast_ratio(str(answer).casefold(), str(oanswer).casefold(), .8) >= .8:
                 errors.append(f"{qid}/{other}: duplicate answer block")
     if errors:
         print('\n'.join('ERROR: '+e for e in errors)); return 1

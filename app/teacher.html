@@ -24,7 +24,7 @@
       <p class="muted">Збирає зведену статистику всіх учнів по 4 предметах, балах НМТ та «Словнику 5000» напряму з сервера без ручного збору файлів.</p>
       <div class="card-study-top" style="margin-bottom:10px;">
         <label>Секретний ключ учителя<input id="teacher-cloud-secret" type="password" autocomplete="off" placeholder="Ключ із teacher_secrets"></label>
-        <label>Код класу (необов’язково)<input id="teacher-cloud-class" type="text" autocomplete="off" placeholder="Наприклад, 11-А"></label>
+        <label>Код класу<input id="teacher-cloud-class" required type="text" autocomplete="off" placeholder="Наприклад, 11-А"></label>
       </div>
       <div class="backup-actions">
         <button class="primary-button" id="teacher-cloud-load" type="button">Завантажити учнів із сервера</button>
@@ -34,7 +34,7 @@
       <div class="teacher-heat-scroll" id="teacher-cloud-table-wrap" hidden tabindex="0" aria-label="Таблиця учнів із сервера">
         <table class="teacher-heat">
           <thead>
-            <tr><th>Учень</th><th>Клас</th><th>Спроби</th><th>Точність</th><th>М / У / І / А</th><th>Словник (Знаю/Не знаю)</th><th>Останній НМТ</th><th>Час</th><th>Оновлено</th></tr>
+            <tr><th>ID учня</th><th>Клас</th><th>Спроби</th><th>Точність</th><th>М / У / І / А</th><th>Словник (Знаю/Не знаю)</th><th>Останній НМТ</th><th>Час</th><th>Оновлено</th></tr>
           </thead>
           <tbody id="teacher-cloud-tbody"></tbody>
         </table>

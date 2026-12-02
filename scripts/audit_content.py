@@ -33,6 +33,13 @@ UKRAINIAN_RULE_CUE = re.compile(
 )
 DATE_LIKE = re.compile(r"\b(?:\d{1,2}[./-]\d{1,2}[./-]\d{2,4}|\d{3,4}\s*(?:р(?:оку)?\.?|до н\.?\s*е\.?))\b", re.I)
 PROTECTED_DEMO_IDS = {"m1", "m2", "e1", "e2", "u1", "u2", "h1", "h2"}
+
+
+def _fast_ratio(a: str, b: str, threshold: float = 0.0) -> float:
+    sm = difflib.SequenceMatcher(None, a, b)
+    if threshold > 0.0 and (sm.real_quick_ratio() < threshold or sm.quick_ratio() < threshold):
+        return 0.0
+    return sm.ratio()
 GENERIC_DISTRACTOR_NOTE = re.compile(r"не\s+задовольняє\s+ключову\s+умову", re.I)
 OFFICIAL_PLACEHOLDER = re.compile(
     r"за\s+умовою\s+офіційного\s+PDF|див\.?\s*PDF|відтворені\s+з\s+офіційного\s+PDF|"
@@ -386,7 +393,7 @@ def audit_content(content: dict, allowlist_path: Path = ALLOWLIST_PATH) -> tuple
                     continue
                 a = _norm(first.get("prompt", ""), numbers=True)
                 b = _norm(second.get("prompt", ""), numbers=True)
-                similarity = difflib.SequenceMatcher(None, a, b).ratio()
+                similarity = _fast_ratio(a, b, 0.65)
                 common = set(map(_norm, first.get("choices", []))) & set(map(_norm, second.get("choices", [])))
                 first_answer, second_answer = first.get("answer"), second.get("answer")
                 same_key = (isinstance(first_answer, int) and isinstance(second_answer, int)
@@ -466,12 +473,12 @@ def audit_content(content: dict, allowlist_path: Path = ALLOWLIST_PATH) -> tuple
                             continue
                         if GENERIC_DISTRACTOR_NOTE.search(note):
                             errors.append(f"detailed-note-template[{qid}]: шаблонна відмова замість пояснення помилки")
-                        similarity = difflib.SequenceMatcher(None, _norm(note), _norm(q.get("explanation", ""))).ratio()
+                        similarity = _fast_ratio(_norm(note), _norm(q.get("explanation", "")), 0.60)
                         if similarity > 0.60:
                             errors.append(f"detailed-note-repeats-solution[{qid}]: similarity={similarity:.2f}")
                     for i, first in enumerate(values):
                         for second in values[i + 1:]:
-                            if difflib.SequenceMatcher(None, _norm(first), _norm(second)).ratio() >= 0.92:
+                            if _fast_ratio(_norm(first), _norm(second), 0.92) >= 0.92:
                                 errors.append(f"detailed-notes-duplicate[{qid}]")
                                 break
         if isinstance(answer, int) and 0 <= answer < len(choices):
@@ -493,10 +500,11 @@ def audit_content(content: dict, allowlist_path: Path = ALLOWLIST_PATH) -> tuple
         summary = lesson.get("summary", [])
         lesson_sentences = []
         for paragraph in [*lesson.get("explain_from_zero", []), *lesson.get("full_explanation", [])]:
-            lesson_sentences.extend(re.split(r"(?<=[.!?])\s+", str(paragraph)))
+            lesson_sentences.extend(_norm(s) for s in re.split(r"(?<=[.!?])\s+", str(paragraph)))
         for point in summary if isinstance(summary, list) else []:
+            norm_point = _norm(point)
             for sentence in lesson_sentences:
-                similarity = difflib.SequenceMatcher(None, _norm(point), _norm(sentence)).ratio()
+                similarity = _fast_ratio(norm_point, sentence, 0.80)
                 if similarity >= 0.80:
                     errors.append(f"summary-reuses-lesson[{topic_id}]: similarity={similarity:.2f}")
                     break
@@ -516,7 +524,7 @@ def audit_content(content: dict, allowlist_path: Path = ALLOWLIST_PATH) -> tuple
         for q in by_topic.get(topic_id, []):
             if q.get("id") == check.get("id") or "diagnostic" not in q.get("purposes", []):
                 continue
-            sim = difflib.SequenceMatcher(None, _norm(check.get("prompt", ""), True), _norm(q.get("prompt", ""), True)).ratio()
+            sim = _fast_ratio(_norm(check.get("prompt", ""), True), _norm(q.get("prompt", ""), True), 0.85)
             if sim >= 0.85:
                 warnings.append(f"lesson-diagnostic-overlap[{topic_id}]: {check.get('id')} / {q.get('id')} similarity={sim:.2f}")
         # Any task of the topic must not be answered by the lesson text itself (found by Claude in 5.2:
